@@ -1,0 +1,25 @@
+benchmark بند 15 — ظلمة + جرافيك معًا (مولّد موسوم)
+العتبات المعلنة قبل التشغيل: {"contrast_normal_min": 4.5, "contrast_large_min": 3.0, "contrast_grey_margin": 0.35, "dark_luma_threshold": 0.18, "occlusion_frame_max": 0.25, "subject_occlusion_max": 0.1, "band_lift_max": 0.15, "frame_lift_max": 0.05, "declared_before_run": true, "applied": false}
+- تدرج-أملس-نص-أبيض-تعتيم: dark=True luma=0.1375 تباين_أسوأ=17.198 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=-0.0073 رفع_إطار=-0.0013 banding=clean look_pass=True applied=False
+- تدرج-مكمم-باندينج: dark=True luma=0.1375 تباين_أسوأ=16.831 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=-0.0061 رفع_إطار=-0.0013 banding=banding look_pass=False applied=False
+- تدرج-مكمم-مذبذب-dither: dark=True luma=0.1375 تباين_أسوأ=17.015 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=-0.0071 رفع_إطار=-0.0013 banding=clean look_pass=True applied=False
+- سواد-شبه-تام-بلا-تعتيم: dark=True luma=0.0229 تباين_أسوأ=20.262 مقروء=True حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.1197 رفع_إطار=0.0221 banding=not_applicable look_pass=True applied=False
+- نص-رمادي-داكن-على-داكن: dark=True luma=0.0688 تباين_أسوأ=1.369 مقروء=False حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.012 رفع_إطار=0.0011 banding=not_applicable look_pass=False applied=False
+- رقعة-ساطعة-خلف-الكابشن-بلا-تعتيم: dark=True luma=0.1466 تباين_أسوأ=2.442 مقروء=False حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.0566 رفع_إطار=0.0102 banding=clean look_pass=False applied=False
+- رقعة-ساطعة-مع-تعتيم-قوي: dark=True luma=0.1466 تباين_أسوأ=14.52 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=-0.2605 رفع_إطار=-0.0469 banding=clean look_pass=True applied=False
+- تعتيم-ضخم-يحجب-الإطار: dark=True luma=0.1375 تباين_أسوأ=17.731 مقروء=True حجب_إطار=0.6 حجب_موضوع=0.0 رفع_شريط=-0.0167 رفع_إطار=-0.046 banding=clean look_pass=False applied=False
+- كابشن-فوق-الموضوع: dark=True luma=0.1092 تباين_أسوأ=16.496 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.8071 رفع_شريط=0.0035 رفع_إطار=0.0006 banding=clean look_pass=False applied=False
+- كابشن-بعيد-عن-الموضوع: dark=True luma=0.1092 تباين_أسوأ=20.144 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=0.0953 رفع_إطار=0.0172 banding=clean look_pass=True applied=False
+- تعتيم-فاتح-يرفع-الظلمة: dark=True luma=0.0688 تباين_أسوأ=5.924 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=0.3995 رفع_إطار=0.0709 banding=not_applicable look_pass=False applied=False
+- نص-أحمر-متوهج-على-داكن: dark=True luma=0.0229 تباين_أسوأ=3.689 مقروء=False حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.0306 رفع_إطار=0.006 banding=not_applicable look_pass=False applied=False
+- ضجيج-حساس-داكن: dark=True luma=0.0536 تباين_أسوأ=19.305 مقروء=True حجب_إطار=0.18 حجب_موضوع=0.0 رفع_شريط=0.0968 رفع_إطار=0.0174 banding=not_applicable look_pass=True applied=False
+- خلفية-متوسطة-ليست-مظلمة: dark=False luma=0.4202 تباين_أسوأ=5.3 مقروء=True حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.0714 رفع_إطار=0.0134 banding=not_applicable look_pass=True applied=False
+- تباين-منطقة-رمادية: dark=False luma=0.4508 تباين_أسوأ=4.765 مقروء=True حجب_إطار=0.022 حجب_موضوع=0.0 رفع_شريط=0.0659 رفع_إطار=0.0108 banding=not_applicable look_pass=True applied=False
+حساب dark: judged=15 tp=13 fp=0 fn=0 tn=2 مستبعد=0
+حساب readable_normal: judged=14 tp=11 fp=0 fn=0 tn=3 مستبعد=1
+حساب occlusion_ok: judged=15 tp=13 fp=0 fn=0 tn=2 مستبعد=0
+حساب lift_ok: judged=15 tp=14 fp=0 fn=0 tn=1 مستبعد=0
+حساب banding_ok: judged=15 tp=14 fp=0 fn=0 tn=1 مستبعد=0
+حساب look_pass_candidate: judged=13 tp=6 fp=0 fn=0 tn=7 مستبعد=2
+ok=True applied=False publish=False
+حد: مشاهد وغليفات مولّدة معلومة الأقنعة، لا خام راوٍ حقيقي ولا خط عربي حقيقي ولا حكم بصري بشري/هاتف؛ عتبات الحجب/الرفع مقترحة بانتظار خام حقيقي وتأكيد المستخدم، ولا يُفرض أي إصلاح افتراضيًا

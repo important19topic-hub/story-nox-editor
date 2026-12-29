@@ -1,0 +1,48 @@
+{
+ "label": "generated_testsrc2_sine_not_real_raw",
+ "thresholds_declared_before_run": {
+  "T1_psnr_single_gte_two_minus_db": 0.05,
+  "T2_invocations": {
+   "single": 1,
+   "two_pass": 2
+  },
+  "T3_single_wall_lt_two_pass_wall": true,
+  "T4_both_verified": true
+ },
+ "spec": {
+  "name": "benchmark-مواصفة.mp4",
+  "format": "mp4",
+  "codec": "h264",
+  "width": 640,
+  "height": 360,
+  "fps": 15,
+  "videoKbps": 1200,
+  "audioKbps": 96,
+  "range": "full"
+ },
+ "intermediate_settings": "h264 2500kbps 1120x630@30 aac128k",
+ "single_pass": {
+  "ok": true,
+  "verified": true,
+  "ffmpeg_invocations": 1,
+  "wall_s": 4.231,
+  "psnr_db_vs_lossless_reference": 27.586323,
+  "size_bytes": 747148
+ },
+ "two_pass_existing": {
+  "ok": true,
+  "verified": true,
+  "ffmpeg_invocations": 2,
+  "wall_s": 10.382,
+  "psnr_db_vs_lossless_reference": 27.514558,
+  "size_bytes": 737401
+ },
+ "checks": {
+  "T1_psnr": true,
+  "T2_invocations": true,
+  "T3_wall": true,
+  "T4_verified": true
+ },
+ "all_pass": true,
+ "limits": "مولّد موسوم 4ث؛ لا خام راوٍ ولا مشاهدة بشرية؛ الوسيط بإعدادات معلنة واحدة لا كل إعدادات مشروع"
+}

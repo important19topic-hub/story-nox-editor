@@ -1,0 +1,609 @@
+{
+  "ok": true,
+  "item": "15 ظلمة + جرافيك معًا — benchmark مولّد موسوم",
+  "thresholds_declared_before_run": {
+    "contrast_normal_min": 4.5,
+    "contrast_large_min": 3.0,
+    "contrast_grey_margin": 0.35,
+    "dark_luma_threshold": 0.18,
+    "occlusion_frame_max": 0.25,
+    "subject_occlusion_max": 0.1,
+    "band_lift_max": 0.15,
+    "frame_lift_max": 0.05,
+    "declared_before_run": true,
+    "applied": false
+  },
+  "cases": [
+    {
+      "case": "تدرج-أملس-نص-أبيض-تعتيم",
+      "scene": "gradient_smooth",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1375,
+        "mean_luma_composite": 0.1362,
+        "contrast_median": 17.594,
+        "contrast_worst": 17.198,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": -0.0073,
+        "frame_lift": -0.0013,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "تدرج-مكمم-باندينج",
+      "scene": "gradient_quantized",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": false,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1375,
+        "mean_luma_composite": 0.1362,
+        "contrast_median": 17.769,
+        "contrast_worst": 16.831,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": -0.0061,
+        "frame_lift": -0.0013,
+        "lift_ok": true,
+        "banding_verdict": "banding",
+        "banding_ok": false,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "banding_ok",
+          "fix": "dither عند التحويل ل8-bit أو مسار 10-bit (Q1)",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "تدرج-مكمم-مذبذب-dither",
+      "scene": "gradient_dithered",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1375,
+        "mean_luma_composite": 0.1362,
+        "contrast_median": 17.594,
+        "contrast_worst": 17.015,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": -0.0071,
+        "frame_lift": -0.0013,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "سواد-شبه-تام-بلا-تعتيم",
+      "scene": "flat_near_black",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.0229,
+        "mean_luma_composite": 0.045,
+        "contrast_median": 20.262,
+        "contrast_worst": 20.262,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.1197,
+        "frame_lift": 0.0221,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "نص-رمادي-داكن-على-داكن",
+      "scene": "flat_dark",
+      "expected": {
+        "dark": true,
+        "readable_normal": false,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.0688,
+        "mean_luma_composite": 0.0699,
+        "contrast_median": 1.369,
+        "contrast_worst": 1.369,
+        "readable_normal": false,
+        "readable_large": false,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.012,
+        "frame_lift": 0.0011,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "readable_normal",
+          "fix": "ارفع تباين النص أو أضف/قوِّ تعتيمًا خلف الكابشن",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "رقعة-ساطعة-خلف-الكابشن-بلا-تعتيم",
+      "scene": "bright_patch_in_band",
+      "expected": {
+        "dark": true,
+        "readable_normal": false,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1466,
+        "mean_luma_composite": 0.1568,
+        "contrast_median": 2.442,
+        "contrast_worst": 2.442,
+        "readable_normal": false,
+        "readable_large": false,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0566,
+        "frame_lift": 0.0102,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "readable_normal",
+          "fix": "ارفع تباين النص أو أضف/قوِّ تعتيمًا خلف الكابشن",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "رقعة-ساطعة-مع-تعتيم-قوي",
+      "scene": "bright_patch_in_band",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1466,
+        "mean_luma_composite": 0.0997,
+        "contrast_median": 14.52,
+        "contrast_worst": 14.52,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": -0.2605,
+        "frame_lift": -0.0469,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "تعتيم-ضخم-يحجب-الإطار",
+      "scene": "gradient_smooth",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": false,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1375,
+        "mean_luma_composite": 0.0915,
+        "contrast_median": 18.072,
+        "contrast_worst": 17.731,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.6,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": false,
+        "band_lift": -0.0167,
+        "frame_lift": -0.046,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "occlusion_ok",
+          "fix": "صغّر شريط الجرافيك أو انقله بعيدًا عن الموضوع",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "كابشن-فوق-الموضوع",
+      "scene": "subject_dark",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": false,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1092,
+        "mean_luma_composite": 0.1098,
+        "contrast_median": 18.701,
+        "contrast_worst": 16.496,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.8071,
+        "occlusion_ok": false,
+        "band_lift": 0.0035,
+        "frame_lift": 0.0006,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "occlusion_ok",
+          "fix": "صغّر شريط الجرافيك أو انقله بعيدًا عن الموضوع",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "كابشن-بعيد-عن-الموضوع",
+      "scene": "subject_dark",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.1092,
+        "mean_luma_composite": 0.1264,
+        "contrast_median": 20.381,
+        "contrast_worst": 20.144,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0953,
+        "frame_lift": 0.0172,
+        "lift_ok": true,
+        "banding_verdict": "clean",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "تعتيم-فاتح-يرفع-الظلمة",
+      "scene": "flat_dark",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": false,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.0688,
+        "mean_luma_composite": 0.1396,
+        "contrast_median": 5.924,
+        "contrast_worst": 5.924,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.3995,
+        "frame_lift": 0.0709,
+        "lift_ok": false,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "lift_ok",
+          "fix": "خفّض سطوع/ألفا الجرافيك حتى لا يرفع ظلمة المشهد",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "نص-أحمر-متوهج-على-داكن",
+      "scene": "flat_near_black",
+      "expected": {
+        "dark": true,
+        "readable_normal": false,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": false
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.0229,
+        "mean_luma_composite": 0.0289,
+        "contrast_median": 3.689,
+        "contrast_worst": 3.689,
+        "readable_normal": false,
+        "readable_large": true,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0306,
+        "frame_lift": 0.006,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": false,
+        "applied": false
+      },
+      "proposed_fixes": [
+        {
+          "dimension": "readable_normal",
+          "fix": "ارفع تباين النص أو أضف/قوِّ تعتيمًا خلف الكابشن",
+          "applied": false
+        }
+      ],
+      "applied": false
+    },
+    {
+      "case": "ضجيج-حساس-داكن",
+      "scene": "noisy_dark",
+      "expected": {
+        "dark": true,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": true
+      },
+      "measured": {
+        "dark": true,
+        "mean_luma_scene": 0.0536,
+        "mean_luma_composite": 0.071,
+        "contrast_median": 20.027,
+        "contrast_worst": 19.305,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.18,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0968,
+        "frame_lift": 0.0174,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "خلفية-متوسطة-ليست-مظلمة",
+      "scene": "flat_mid_grey",
+      "expected": {
+        "dark": false,
+        "readable_normal": true,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": null
+      },
+      "measured": {
+        "dark": false,
+        "mean_luma_scene": 0.4202,
+        "mean_luma_composite": 0.4337,
+        "contrast_median": 5.3,
+        "contrast_worst": 5.3,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0714,
+        "frame_lift": 0.0134,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    },
+    {
+      "case": "تباين-منطقة-رمادية",
+      "scene": "flat_grey_zone",
+      "expected": {
+        "dark": false,
+        "readable_normal": null,
+        "occlusion_ok": true,
+        "lift_ok": true,
+        "banding_ok": true,
+        "look_pass_candidate": null
+      },
+      "measured": {
+        "dark": false,
+        "mean_luma_scene": 0.4508,
+        "mean_luma_composite": 0.4616,
+        "contrast_median": 4.765,
+        "contrast_worst": 4.765,
+        "readable_normal": true,
+        "readable_large": true,
+        "occlusion_frame": 0.022,
+        "occlusion_subject": 0.0,
+        "occlusion_ok": true,
+        "band_lift": 0.0659,
+        "frame_lift": 0.0108,
+        "lift_ok": true,
+        "banding_verdict": "not_applicable",
+        "banding_ok": true,
+        "look_pass_candidate": true,
+        "applied": false
+      },
+      "proposed_fixes": [],
+      "applied": false
+    }
+  ],
+  "scores": {
+    "dark": {
+      "judged": 15,
+      "excluded_grey_or_na": 0,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2
+    },
+    "readable_normal": {
+      "judged": 14,
+      "excluded_grey_or_na": 1,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "tn": 3
+    },
+    "occlusion_ok": {
+      "judged": 15,
+      "excluded_grey_or_na": 0,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2
+    },
+    "lift_ok": {
+      "judged": 15,
+      "excluded_grey_or_na": 0,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1
+    },
+    "banding_ok": {
+      "judged": 15,
+      "excluded_grey_or_na": 0,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1
+    },
+    "look_pass_candidate": {
+      "judged": 13,
+      "excluded_grey_or_na": 2,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7
+    }
+  },
+  "proposed_fixes_applied": false,
+  "applied": false,
+  "publish": false,
+  "limit": "مشاهد وغليفات مولّدة معلومة الأقنعة، لا خام راوٍ حقيقي ولا خط عربي حقيقي ولا حكم بصري بشري/هاتف؛ عتبات الحجب/الرفع مقترحة بانتظار خام حقيقي وتأكيد المستخدم، ولا يُفرض أي إصلاح افتراضيًا"
+}

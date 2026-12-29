@@ -1,0 +1,6 @@
+Benchmark تمريرة واحدة Deliver — مولّد موسوم لا خام حقيقي
+عتبات معلنة قبل التشغيل: {'T1_psnr_single_gte_two_minus_db': 0.05, 'T2_invocations': {'single': 1, 'two_pass': 2}, 'T3_single_wall_lt_two_pass_wall': True, 'T4_both_verified': True}
+تمريرة واحدة: PSNR=27.586323dB زمن=4.231ث استدعاءات=1 verified=True
+مسار ثنائي قائم: PSNR=27.514558dB زمن=10.382ث استدعاءات=2 verified=True
+فحوص: {'T1_psnr': True, 'T2_invocations': True, 'T3_wall': True, 'T4_verified': True} — الكل ناجح: True
+حدود: مولّد موسوم 4ث؛ لا خام راوٍ ولا مشاهدة بشرية؛ الوسيط بإعدادات معلنة واحدة لا كل إعدادات مشروع

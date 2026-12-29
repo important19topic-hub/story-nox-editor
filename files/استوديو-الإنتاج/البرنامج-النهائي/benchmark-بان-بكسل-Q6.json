@@ -1,0 +1,262 @@
+{
+ "benchmark": "q6-pan-pixel/1",
+ "item": "Q6 بان من البكسل",
+ "thresholds": {
+  "pan_limit_pct_s": 12.0,
+  "zoom_limit_pct_s": 10.0,
+  "rate_tol_abs_pct_s": 1.5,
+  "rate_tol_rel": 0.18,
+  "classify_pass_max_true": 8.0,
+  "classify_block_min_true": 16.0,
+  "zoom_only_pan_max_pct_s": 6.0,
+  "static_pan_max_pct_s": 1.0,
+  "shift_tol_px": 1.5,
+  "declared_before_run": true,
+  "applied": false
+ },
+ "applied": false,
+ "cases": [
+  {
+   "case": "pan-4",
+   "true_pan_rate_pct_s": 4.0,
+   "expected_verdict": "pass",
+   "verdict": "pass",
+   "zoom_verdict": "pass",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 0.004,
+   "peak_pan_rate_pct_s": 4.065,
+   "median_pan_rate_pct_s": 3.924,
+   "pan_rate_error_pct_s": 0.065,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan-8",
+   "true_pan_rate_pct_s": 8.0,
+   "expected_verdict": "pass",
+   "verdict": "pass",
+   "zoom_verdict": "pass",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 0.008,
+   "peak_pan_rate_pct_s": 8.17,
+   "median_pan_rate_pct_s": 8.04,
+   "pan_rate_error_pct_s": 0.17,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan-16",
+   "true_pan_rate_pct_s": 16.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "pass",
+   "pan_verdict": "blocked",
+   "peak_zoom_rate_pct_s": 0.006,
+   "peak_pan_rate_pct_s": 16.248,
+   "median_pan_rate_pct_s": 16.081,
+   "pan_rate_error_pct_s": 0.248,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan-24-crf32",
+   "true_pan_rate_pct_s": 24.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "pass",
+   "pan_verdict": "blocked",
+   "peak_zoom_rate_pct_s": 0.012,
+   "peak_pan_rate_pct_s": 24.137,
+   "median_pan_rate_pct_s": 23.918,
+   "pan_rate_error_pct_s": 0.137,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan-diagonal-15",
+   "true_pan_rate_pct_s": 15.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "pass",
+   "pan_verdict": "blocked",
+   "peak_zoom_rate_pct_s": 0.014,
+   "peak_pan_rate_pct_s": 15.225,
+   "median_pan_rate_pct_s": 14.945,
+   "pan_rate_error_pct_s": 0.225,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan-vertical-18",
+   "true_pan_rate_pct_s": 18.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "pass",
+   "pan_verdict": "blocked",
+   "peak_zoom_rate_pct_s": 0.019,
+   "peak_pan_rate_pct_s": 18.484,
+   "median_pan_rate_pct_s": 18.083,
+   "pan_rate_error_pct_s": 0.484,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  },
+  {
+   "case": "zoom-slow-only",
+   "true_pan_rate_pct_s": 0.0,
+   "expected_verdict": "pass",
+   "verdict": "pass",
+   "zoom_verdict": "pass",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 7.112,
+   "peak_pan_rate_pct_s": 0.84,
+   "median_pan_rate_pct_s": 0.358,
+   "pan_rate_error_pct_s": 0.84,
+   "pan_usable": "40/42",
+   "checks": {
+    "verdict": true,
+    "no_false_pan": true
+   },
+   "ok": true
+  },
+  {
+   "case": "zoom-fast-only",
+   "true_pan_rate_pct_s": 0.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "blocked",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 14.956,
+   "peak_pan_rate_pct_s": 2.904,
+   "median_pan_rate_pct_s": 1.036,
+   "pan_rate_error_pct_s": 2.904,
+   "pan_usable": "23/42",
+   "checks": {
+    "verdict": true,
+    "blocked_by_zoom_not_pan": true
+   },
+   "ok": true
+  },
+  {
+   "case": "static",
+   "true_pan_rate_pct_s": 0.0,
+   "expected_verdict": "pass",
+   "verdict": "pass",
+   "zoom_verdict": "pass",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 0.0,
+   "peak_pan_rate_pct_s": 0.0,
+   "median_pan_rate_pct_s": 0.0,
+   "pan_rate_error_pct_s": 0.0,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "static_pan": true
+   },
+   "ok": true
+  },
+  {
+   "case": "cuts-over-static",
+   "true_pan_rate_pct_s": 0.0,
+   "expected_verdict": "pass",
+   "verdict": "pass",
+   "zoom_verdict": "pass",
+   "pan_verdict": "pass",
+   "peak_zoom_rate_pct_s": 0.0,
+   "peak_pan_rate_pct_s": 0.0,
+   "median_pan_rate_pct_s": 0.0,
+   "pan_rate_error_pct_s": 0.0,
+   "pan_usable": "30/42",
+   "checks": {
+    "verdict": true,
+    "static_pan": true,
+    "cut_windows_excluded": true
+   },
+   "ok": true
+  },
+  {
+   "case": "blank",
+   "true_pan_rate_pct_s": 0.0,
+   "expected_verdict": "unverifiable",
+   "verdict": "unverifiable",
+   "zoom_verdict": "unverifiable",
+   "pan_verdict": "unverifiable",
+   "peak_zoom_rate_pct_s": null,
+   "peak_pan_rate_pct_s": null,
+   "median_pan_rate_pct_s": null,
+   "pan_rate_error_pct_s": null,
+   "pan_usable": "0/42",
+   "checks": {
+    "verdict": true
+   },
+   "ok": true
+  },
+  {
+   "case": "pan16-plus-zoom-slow",
+   "true_pan_rate_pct_s": 16.0,
+   "expected_verdict": "blocked",
+   "verdict": "blocked",
+   "zoom_verdict": "pass",
+   "pan_verdict": "blocked",
+   "peak_zoom_rate_pct_s": 2.848,
+   "peak_pan_rate_pct_s": 17.473,
+   "median_pan_rate_pct_s": 16.444,
+   "pan_rate_error_pct_s": 1.473,
+   "pan_usable": "42/42",
+   "checks": {
+    "verdict": true,
+    "rate": true
+   },
+   "ok": true
+  }
+ ],
+ "declared_case": {
+  "case": "declared-slow-pan-executed-16",
+  "declared_plan_ok": true,
+  "declared_peak_pan_rate_pct_s": 3.75,
+  "pixel_pan_verdict": "blocked",
+  "pixel_peak_pan_rate_pct_s": 16.248,
+  "declared_lie": true,
+  "ok": true
+ },
+ "scores": {
+  "cases": 12,
+  "cases_ok": 12,
+  "pan_rate_cases": 7,
+  "pan_rate_within_tol": 7,
+  "max_pan_rate_error_pct_s": 1.473,
+  "declared_lie_detected": true
+ },
+ "ok": true,
+ "limits": [
+  "نسيج مولّد موسوم لا خام راوٍ حقيقي (P1)",
+  "تصنيف عند حد 12%/ث نفسه منطقة رمادية معلنة: يُدّعى pass عند حقيقي ≤8 وblocked عند ≥16 فقط",
+  "حركة موضوع مهيمن قد تُقرأ بانًا؛ الدوران بلا حكم بكسل",
+  "حجب التصدير القانوني على البان يحتاج ربط المنسق في برنامج.py — applied=False هنا",
+  "لا مشاهدة بشرية ولا فحص هاتف (R7/P1)"
+ ],
+ "workdir": "/tmp/q6-pan-bench-w6avvx8g"
+}

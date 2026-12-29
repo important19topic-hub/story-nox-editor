@@ -1,0 +1,452 @@
+{
+  "caption": {
+    "ass_alignment": 2,
+    "ass_back_colour": "&HA0000000",
+    "ass_bold": -1,
+    "ass_encoding": 1,
+    "ass_outline_colour": "&H00000000",
+    "ass_primary_colour": "&H00FFFFFF",
+    "box_height_ratio": [
+      92,
+      1280
+    ],
+    "box_width_ratio": [
+      620,
+      720
+    ],
+    "candidate_scales": [
+      1.0,
+      0.85,
+      0.72
+    ],
+    "default_cy_ratio": [
+      1010,
+      1280
+    ],
+    "moved_from_default_threshold_px": 40,
+    "reference_height_px": 1280,
+    "reference_width_px": 720,
+    "scan_step_px": 20
+  },
+  "caption_hierarchical": {
+    "alignment": 2,
+    "back_colour": "&H64000000",
+    "bold": -1,
+    "border_style": 1,
+    "boxed": {
+      "border_style": 3,
+      "outline_px": 10,
+      "shadow_px": 0
+    },
+    "font_family": "Noto Kufi Arabic",
+    "font_size_min_px": 28,
+    "font_size_width_ratio": [
+      88,
+      1000
+    ],
+    "margin_lr_width_ratio": [
+      7,
+      100
+    ],
+    "margin_v_height_ratio": [
+      16,
+      100
+    ],
+    "outline_px": 4,
+    "reference_font_size_px": 63,
+    "reference_margin_lr_px": 50,
+    "reference_margin_v_px": 205,
+    "shadow_px": 2
+  },
+  "colors": {
+    "caption_box_fill_rgba": [
+      0,
+      0,
+      0,
+      165
+    ],
+    "caption_outline": "#000000",
+    "caption_secondary": "#FFD700",
+    "caption_shock": "#FF4040",
+    "caption_text": "#FFFFFF",
+    "ui_accent": "#ffd43b",
+    "ui_accent_2": "#e86a10",
+    "ui_accent_rgb": [
+      255,
+      212,
+      59
+    ],
+    "ui_bg": "#14100c",
+    "ui_muted": "#b8a888",
+    "ui_panel": "#2c2318",
+    "ui_text_on_panel": "#ffffff"
+  },
+  "fonts": {
+    "arabic_font_candidates": [
+      {
+        "relative_to_program": [
+          "..",
+          "..",
+          "..",
+          "مكتبة-ملحقات-Story-Nox",
+          "04-النصوص-والفونتات",
+          "Almarai",
+          "Almarai-ExtraBold.ttf"
+        ]
+      },
+      {
+        "absolute": "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"
+      },
+      {
+        "absolute": "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"
+      }
+    ],
+    "badge_size_px": 12,
+    "caption_family": "Almarai",
+    "caption_min_size_px": 24,
+    "caption_size_px": 44,
+    "caption_size_step_px": 2,
+    "graph_label_size_px": 10,
+    "ui_badge_px": 9,
+    "ui_body_px": 13,
+    "ui_caption_overlay_px": 18,
+    "ui_clip_px": 11,
+    "ui_hint_px": 10,
+    "ui_ruler_px": 10,
+    "ui_small_px": 12,
+    "ui_thumb_px": 11,
+    "ui_title_px": 20,
+    "ui_track_label_px": 12
+  },
+  "graph_layer": {
+    "center_y_ratio": 0.42,
+    "core_highlight_rgb": [
+      255,
+      240,
+      235
+    ],
+    "core_min_radius_px": 6,
+    "core_outline_rgb": [
+      255,
+      220,
+      210
+    ],
+    "core_outline_width_px": 3,
+    "core_radius_px": 44,
+    "core_rgba_rgb": [
+      230,
+      30,
+      40
+    ],
+    "font_bold_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "glow_alphas": [
+      36,
+      60,
+      90
+    ],
+    "glow_radius_1_ratio": 1.9,
+    "glow_radius_2_ratio": 1.45,
+    "glow_radius_3_ratio": 1.15,
+    "glow_rgb": [
+      255,
+      60,
+      50
+    ],
+    "grid_rgba": [
+      255,
+      255,
+      255,
+      34
+    ],
+    "grid_width_px": 1,
+    "highlight_radius_ratio": 0.35,
+    "keyframe_fill_rgba": [
+      10,
+      12,
+      20,
+      255
+    ],
+    "keyframe_outline_width_px": 2,
+    "keyframe_radius_px": 5,
+    "label_gap_px": 14,
+    "label_offset_y_px": 18,
+    "label_size_px": 14,
+    "line_width_px": 3,
+    "panel_fill_rgba": [
+      8,
+      10,
+      18,
+      205
+    ],
+    "panel_inset_bottom_px": 12,
+    "panel_inset_top_px": 26,
+    "panel_inset_x_px": 10,
+    "panel_outline_rgba": [
+      255,
+      255,
+      255,
+      70
+    ],
+    "panel_outline_width_px": 1,
+    "playhead_rgba": [
+      255,
+      255,
+      255,
+      230
+    ],
+    "playhead_width_px": 2,
+    "plot_bottom_ratio": 0.8,
+    "plot_height_ratio": 0.2,
+    "plot_pad_ratio": 0.06,
+    "prop_colors": {
+      "opacity": [
+        255,
+        110,
+        180
+      ],
+      "scale": [
+        120,
+        255,
+        170
+      ],
+      "speed": [
+        190,
+        150,
+        255
+      ],
+      "x": [
+        64,
+        196,
+        255
+      ],
+      "y": [
+        255,
+        176,
+        64
+      ]
+    },
+    "title_offset_y_px": 22,
+    "title_rgba": [
+      235,
+      240,
+      255,
+      255
+    ],
+    "title_size_px": 17,
+    "trail_alpha": 70,
+    "trail_length": 14,
+    "trail_radius_ratio": 0.55,
+    "trail_rgb": [
+      255,
+      70,
+      60
+    ]
+  },
+  "notes": "Q2: ملف design tokens واحد تقرأ منه وحدات الجرافيك/الكابشن. كل قيمة هنا مطابقة حرفيًا للقيمة الموزعة سابقًا في الكود (بلا تغيير بصري افتراضي). المصادر: إصلاح-صوت-وكابشن.py (كابشن طبقي + ASS) وسحب-قص-وغراف.py (CSS الغراف). إكمال Q2: ui/graph_layer/scope + مقاسات UI من واجهة-prompt07 وتمديد-وجلد وبرنامج.py وتحرير-دقيق ومميزات/وحدة-متقدم وPROP_COLORS وطبقة الغراف وسكوب — مطابقة حرفيًا للقائم. توحيد Q2/هرمي: caption_hierarchical يوثق قيم ASS الهرمي الحاكمة فعليًا (Noto Kufi، حجم 63 وMarginV 205 عند مرجع 720x1280 عبر نسب العرض/الارتفاع، Back/Outline/Shadow، boxed) وcolors.caption_secondary الذهبي #FFD700 لملء الكاراوكي؛ كابشن-هرمي يستهلكها مع caption_shock #FF4040 وتعبئة الصندوق caption_box_fill_rgba. قيم caption/fonts/safe_margins الحالية تبقى لمسار الكابشن الطبقي وحده بلا تغيير.",
+  "radii": {
+    "caption_box_px": 18,
+    "graph_panel_px": 14,
+    "ui_badge_px": 4,
+    "ui_button_px": 9,
+    "ui_canvas_px": 8,
+    "ui_card_large_px": 14,
+    "ui_card_px": 8,
+    "ui_clip_px": 6,
+    "ui_input_px": 8,
+    "ui_lane_px": 8,
+    "ui_overlay_px": 10,
+    "ui_toast_px": 10,
+    "ui_video_px": 12
+  },
+  "safe_margins": {
+    "ass_margin_l_px": 50,
+    "ass_margin_r_px": 50,
+    "ass_margin_v_px": 180,
+    "caption_safe_bottom_px": 60,
+    "caption_safe_top_px": 70
+  },
+  "scope": {
+    "alert_rgb": [
+      255,
+      120,
+      120
+    ],
+    "axis_label_rgb": [
+      150,
+      150,
+      160
+    ],
+    "bg_rgb": [
+      18,
+      18,
+      22
+    ],
+    "channel_b_rgb": [
+      90,
+      140,
+      255
+    ],
+    "channel_g_rgb": [
+      80,
+      220,
+      120
+    ],
+    "channel_r_rgb": [
+      230,
+      80,
+      80
+    ],
+    "grid_rgb": [
+      55,
+      55,
+      65
+    ],
+    "metric_rgb": [
+      210,
+      210,
+      210
+    ],
+    "panel_outline_rgb": [
+      90,
+      90,
+      100
+    ],
+    "peak_rgb": [
+      255,
+      255,
+      255
+    ],
+    "title_rgb": [
+      220,
+      220,
+      220
+    ],
+    "vector_label_rgb": [
+      200,
+      200,
+      200
+    ],
+    "wave_mean_rgb": [
+      255,
+      255,
+      120
+    ],
+    "wave_rgb": [
+      70,
+      160,
+      90
+    ]
+  },
+  "spacing": {
+    "badge_padding_px": [
+      4,
+      8
+    ],
+    "caption_text_inset_total_px": 36,
+    "scale_px": [
+      4,
+      8,
+      12,
+      18,
+      36,
+      50
+    ],
+    "ui_badge_margin_px": 4,
+    "ui_badge_padding_h_px": 3,
+    "ui_border_width_px": 1,
+    "ui_border_width_strong_px": 2,
+    "ui_button_padding_px": [
+      9,
+      16
+    ],
+    "ui_canvas_height_px": 56,
+    "ui_card_margin_px": 14,
+    "ui_card_padding_px": 14,
+    "ui_clip_height_px": 26,
+    "ui_clip_padding_px": [
+      4,
+      6
+    ],
+    "ui_clip_top_px": 4,
+    "ui_extend_snap_line_width_px": 2,
+    "ui_extend_snap_threshold_px": 8,
+    "ui_extend_tip_offset_x_px": 12,
+    "ui_extend_tip_offset_y_px": 34,
+    "ui_fine_bar_padding_px": [
+      6,
+      10
+    ],
+    "ui_fine_help_padding_px": 16,
+    "ui_gap_px": 8,
+    "ui_grid_gap_px": 16,
+    "ui_handle_width_px": 9,
+    "ui_hover_edge_margin_px": 140,
+    "ui_hover_min_top_px": 8,
+    "ui_hover_offset_x_px": 14,
+    "ui_hover_offset_y_px": 150,
+    "ui_hover_width_px": 120,
+    "ui_input_padding_px": 8,
+    "ui_lane_height_px": 34,
+    "ui_note_pin_px": 10,
+    "ui_overlay_padding_px": [
+      6,
+      10
+    ],
+    "ui_p07_breakpoint_px": 850,
+    "ui_p07_gap_px": 14,
+    "ui_page_px": 18,
+    "ui_progress_height_px": 16,
+    "ui_rubric_height_px": 160,
+    "ui_rubric_plot_bottom_px": 4,
+    "ui_rubric_plot_inset_px": 8,
+    "ui_rubric_width_px": 640,
+    "ui_ruler_height_px": 18,
+    "ui_ruler_margin_px": 94,
+    "ui_thumb_height_px": 96,
+    "ui_thumb_strip_padding_v_px": 4,
+    "ui_thumb_width_px": 72,
+    "ui_timeline_index_max_height_px": 260,
+    "ui_toast_offset_px": 18,
+    "ui_toast_padding_px": [
+      10,
+      14
+    ],
+    "ui_track_label_width_px": 86,
+    "ui_track_margin_px": 7
+  },
+  "ui": {
+    "black": "#000",
+    "black_overlay_alpha": 0.45,
+    "border": "#3a2f22",
+    "card": "#211a13",
+    "clip_audio": "#2f9e44",
+    "clip_caption": "#7b4fd0",
+    "clip_cut": "#c92a2a",
+    "clip_sfx": "#c2255c",
+    "clip_video": "#2b6cb0",
+    "error_bg": "#5c1616",
+    "error_border": "#ff8787",
+    "extend_min_clip_width_pct": 0.5,
+    "extend_snap_z_index": 6,
+    "extend_tip_z_index": 51,
+    "font_family": "sans-serif",
+    "hover_preview_z_index": 60,
+    "input_border": "#555",
+    "light_bg": "#f4efe6",
+    "light_border": "#e8ddc9",
+    "light_text": "#161616",
+    "note_pin_z_index": 6,
+    "rubric_black": "#ff8787",
+    "rubric_motion": "#8ce99a",
+    "spatial_pin_z_index": 7,
+    "success": "#8ce99a",
+    "text": "#f2ead9",
+    "toast_max_width_vw": 80,
+    "toast_z_index": 99,
+    "wave": "#b2f2bb",
+    "wave_lane_alpha": 0.55,
+    "white": "#fff"
+  },
+  "version": "design-tokens/1"
+}

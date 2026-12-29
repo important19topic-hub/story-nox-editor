@@ -1,0 +1,117 @@
+{
+  "ease_handles": {
+    "ease_in": [
+      0.42,
+      0.0
+    ],
+    "ease_in_out": [
+      0.42,
+      -0.42
+    ],
+    "ease_out": [
+      0.0,
+      -0.58
+    ],
+    "hold": null,
+    "linear": null
+  },
+  "elements": {
+    "camera_pan": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_inout_quart",
+      "min_duration_s": 0.4
+    },
+    "camera_push": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_inout_sine",
+      "min_duration_s": 0.4
+    },
+    "documentary_preset": {
+      "drift_x_px": 24.0,
+      "drift_y_px": -10.0,
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_in_out",
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "push": 0.08
+    },
+    "graph_curve": {
+      "duration_s": null,
+      "duration_source": "curve_points",
+      "easing": "ease_in_out",
+      "interp": "bezier"
+    },
+    "graph_layer": {
+      "duration_s": 4.0,
+      "duration_source": "config_default_caller_overrides",
+      "easing": "ease_in_out",
+      "fps": 24
+    },
+    "graph_series": {
+      "easing": "ease_in_out",
+      "fps": 24
+    },
+    "image_clip": {
+      "duration_s": 3.0,
+      "duration_source": "config_default_caller_overrides",
+      "easing": "hold"
+    },
+    "keyframe_camera": {
+      "duration_s": null,
+      "duration_source": "clip_or_keyframe_times",
+      "easing": "ease_in_out"
+    },
+    "motion_keyframes_export": {
+      "duration_s": null,
+      "duration_source": "curve_points",
+      "easing": "ease_in_out",
+      "fps": 12
+    },
+    "motion_render": {
+      "duration_s": null,
+      "duration_source": "caller_or_keyframe_times",
+      "easing": "ease_in_out",
+      "fps": 24
+    },
+    "reveal": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "anticipate"
+    },
+    "shock_hit": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_out_expo"
+    },
+    "title_pop": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_out_back"
+    },
+    "title_word": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_out_cubic"
+    },
+    "transition": {
+      "duration_s": null,
+      "duration_source": "caller",
+      "easing": "ease_inout_cubic"
+    },
+    "ui_toast": {
+      "duration_s": 6.0,
+      "duration_source": "config",
+      "easing": "hold"
+    }
+  },
+  "notes": "Q4: ملف motion-config واحد لمدد/easing كل عنصر. كل قيمة مطابقة للافتراضي القائم سابقًا (بلا تغيير سلوك افتراضي). المصادر: تحسين-موشن-وكاش.py (DEFAULT_EASE/documentary_preset/graph fps)، سحب-قص-وغراف.py (interp الافتراضي bezier ومقابض ease_curve)، تحسين-مكتبة/ج/senior_motion.py (DEFAULT_EASING وحد مدة الكاميرا 0.4ث). إكمال Q4: graph_layer 4ث/24fps وimage_clip 3ث وui_toast 6ث وmotion_render 24fps من الافتراضيات المتفرقة؛ عناصر caller تبقى null بلا مدة مخترعة وتُحسم بـresolve_duration.",
+  "policy": {
+    "linear_banned_by_default": true,
+    "linear_requires_justification": true,
+    "min_justification_chars": 8
+  },
+  "version": "motion-config/1"
+}

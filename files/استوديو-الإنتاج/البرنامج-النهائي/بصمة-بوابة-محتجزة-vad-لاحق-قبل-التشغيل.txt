@@ -1,0 +1,294 @@
+{
+ "fingerprint_sha256": "1d3a6d57e1c77b82d42bc337305f15cfea8f89531f766fe81e57245741e30a80",
+ "criteria": {
+  "noise_only_state_in": [
+   "no_speech",
+   "review"
+  ],
+  "noise_only_false_max_s": 0.5,
+  "noise_only_silence_proposals_max": 0,
+  "music_only_false_max_s": 0.5,
+  "variable_no_collapse": true,
+  "selected_false_mean_max_s": 1.0,
+  "selected_false_max_s": 3.0,
+  "false_reduction_vs_prev_min": 0.4,
+  "normal_cov_mean_min": 0.92,
+  "normal_cov_case_mean_min": 0.8,
+  "whisper_cov_mean_min": 0.75,
+  "whisper_events_cov_ge_half_frac_min": 0.8,
+  "variable_whisper_cov_mean_min": 0.7,
+  "high_fan_whisper_cov_mean_min": 0.7,
+  "variable_hard_whisper_protected_mean_min": 0.7,
+  "breath_island_cov_mean_max": 0.35,
+  "breath_protected_cov_mean_min": 0.7,
+  "silence_eaten_total_max_s": 0.35,
+  "nonverbal_flag_recall_min": 0.75,
+  "overlap_flag_recall_min": 0.6,
+  "false_flags_total_max": 14,
+  "v5_stays_speech_not_collapsed_frac_min": 0.8,
+  "v5_stays_pool_min": 2,
+  "whisper_only_not_no_speech": true,
+  "silence_proposals_adaptive_frac_min": 0.8,
+  "proposals_only_required": true,
+  "runtime_per_case_max_s": 30.0
+ },
+ "cases": [
+  [
+   "osc9_fan",
+   7741001,
+   "variable",
+   "fan",
+   "osc9_-23pm8",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc21_pink",
+   7741002,
+   "variable",
+   "pink",
+   "osc21_-25pm7",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_fan_up2",
+   7741003,
+   "variable",
+   "fan",
+   "jump_-26_-17_-22",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_pink_down2",
+   7741004,
+   "variable",
+   "pink",
+   "jump_-16_-27",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_fan_up2",
+   7741005,
+   "variable",
+   "fan",
+   "ramp_-28_-15",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_brown_down2",
+   7741006,
+   "variable",
+   "brown",
+   "ramp_-15_-27",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc13_white",
+   7741007,
+   "variable_hard",
+   "white",
+   "osc13_-24pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc13_blue",
+   7741008,
+   "variable_hard",
+   "blue",
+   "osc13_-25pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan14_whisper",
+   7741009,
+   "high_fan",
+   "fan",
+   -14,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan15_breath2",
+   7741010,
+   "high_fan",
+   "fan",
+   -15,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan17_overlap",
+   7741011,
+   "high_fan",
+   "fan",
+   -17,
+   [
+    "events"
+   ]
+  ],
+  [
+   "pink22_hum",
+   7741012,
+   "stationary",
+   "pink",
+   -22,
+   [
+    "events",
+    "hum"
+   ]
+  ],
+  [
+   "white25",
+   7741013,
+   "stationary",
+   "white",
+   -25,
+   [
+    "events"
+   ]
+  ],
+  [
+   "blue24",
+   7741014,
+   "stationary",
+   "blue",
+   -24,
+   [
+    "events"
+   ]
+  ],
+  [
+   "brown18",
+   7741015,
+   "stationary",
+   "brown",
+   -18,
+   [
+    "events"
+   ]
+  ],
+  [
+   "clean_speech2",
+   7741016,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "events"
+   ]
+  ],
+  [
+   "music_speech2",
+   7741017,
+   "clean_music",
+   "pink",
+   -46,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_speech3",
+   7741018,
+   "clean_music",
+   "pink",
+   -40,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_only2",
+   7741019,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "music_loud",
+    "no_speech"
+   ]
+  ],
+  [
+   "noise_fan20",
+   7741020,
+   "noise_only",
+   "fan",
+   -20,
+   []
+  ],
+  [
+   "noise_pink23",
+   7741021,
+   "noise_only",
+   "pink",
+   -23,
+   []
+  ],
+  [
+   "noise_osc_fan2",
+   7741022,
+   "noise_only",
+   "fan",
+   "osc9_-23pm8",
+   []
+  ],
+  [
+   "noise_osc_pink2",
+   7741023,
+   "noise_only",
+   "pink",
+   "osc13_-24pm7",
+   []
+  ],
+  [
+   "noise_jump_white",
+   7741024,
+   "noise_only",
+   "white",
+   "jump_-28_-17_-23",
+   []
+  ],
+  [
+   "burst_pauses2",
+   7741025,
+   "burst",
+   "burst",
+   -19,
+   [
+    "events"
+   ]
+  ],
+  [
+   "whisper_only2",
+   7741026,
+   "whisper_only",
+   "fan",
+   -23,
+   [
+    "whisper_only"
+   ]
+  ]
+ ]
+}
+candidate_sha256: cd1ec99f3907d329340486ef4bf2e9edbfe611954cfa078624680dc62bde5682  مرشح-vad-لاحق.py
+gate_sha256: 08bc4c6e6e31b91fed0cf4474bab6041c10d2fcf45c8bd993b3007f333454423  بوابة-محتجزة-vad-لاحق.py
+note: بصمة المعايير/الحالات أعلاه كُتبت قبل أي توليد/تشغيل للبوابة؛ المرشح مجمد عند هذه البصمة ولا يُضبط على البوابة بعد رؤيتها.

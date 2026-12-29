@@ -1,0 +1,6 @@
+بصمة بوابة مرشح hybrid الخامس والعشرين المحتجزة — مجمدة قبل أي توليد/تشغيل
+fingerprint_sha256: 620c64b48d9ab3963f7e61a9484163b650a025b9e63d820db3e3d0d10f454661
+candidate_sha256: 4ae0ae94c14849440c136b80ebc8b9bd45438e5d57f00ae52a6c802e7aed1461
+gate_sha256: 56ec49d431425f9bdc374904918599c1aaf0a82c225f2a4dc428b6ab72af6ef4
+seeds_plans: [59381011, 59381127, 59381243, 59381361] (جديدة تمامًا؛ بحث قبل الكتابة في ملفات المشروع بلا ظهور)
+criteria: {"align_plans_mae_equals_twenty_fourth": true, "align_plans_mae_worst_max_s": 0.1, "auto_delete_any": false, "pairs_fn_lte_twenty_fourth": true, "pairs_fp_lte_twenty_fourth": true, "pairs_fp_max_of_18": 1, "pairs_severe_fp_max": 0, "pairs_tp_gte_twenty_fourth": true, "pairs_tp_min_of_18": 16, "plans_f1_gte_twenty_fourth": true, "plans_fn_max": 0, "plans_fp_max": 0, "review_nonzero_cut_max": 0, "sequences_all_correct": true, "silence_plans_all_long_hit": true, "silence_plans_eaten_per_plan_max_s": 0.05}

@@ -1,0 +1,6 @@
+بصمة بوابة مرشح hybrid السابع والعشرين المحتجزة — مجمدة قبل أي توليد/تشغيل
+fingerprint_sha256: 1a098cd89b756bb78f75ee16cf961deea7b2ec03d8c66efe477711519d428063
+candidate_sha256: 922831e214b980bd43c0241128bd12501af5c94a6fc828663b55fe1db86d9381
+gate_sha256: 1e1cdeb2da37e872eb39ea795c14737120c1d7395c7b77f780eee847412d5fd8
+seeds_plans: [82539011, 82539127, 82539243, 82539361] (جديدة تمامًا؛ بحث grep قبل الكتابة في ملفات المشروع بصفر نتائج)
+criteria: {"align_plans_mae_equals_twenty_sixth": true, "align_plans_mae_worst_max_s": 0.1, "auto_delete_any": false, "pairs_fn_lte_twenty_sixth": true, "pairs_fp_lte_twenty_sixth": true, "pairs_fp_max_of_18": 1, "pairs_severe_fp_max": 0, "pairs_tp_gte_twenty_sixth": true, "pairs_tp_min_of_18": 16, "plans_f1_gte_twenty_sixth": true, "plans_fn_max": 0, "plans_fp_max": 0, "review_nonzero_cut_max": 0, "sequences_all_correct": true, "silence_plans_all_long_hit": true, "silence_plans_eaten_per_plan_max_s": 0.05}

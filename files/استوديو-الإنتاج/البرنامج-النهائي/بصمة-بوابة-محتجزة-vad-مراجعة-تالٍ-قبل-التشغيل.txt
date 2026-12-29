@@ -1,0 +1,245 @@
+{
+ "fingerprint_sha256": "9f49eec20fe90ce7725abefd30c747b34d4d69a6aa281a9f10f81a14d322f339",
+ "criteria": {
+  "noise_only_all_no_speech": true,
+  "noise_only_false_max_s": 0.0,
+  "variable_no_collapse": true,
+  "selected_false_mean_max_s": 1.0,
+  "selected_false_max_s": 3.0,
+  "false_reduction_vs_old_selected_min": 0.5,
+  "normal_cov_mean_min": 0.92,
+  "normal_cov_case_mean_min": 0.8,
+  "whisper_cov_mean_min": 0.75,
+  "whisper_events_cov_ge_half_frac_min": 0.8,
+  "variable_whisper_cov_mean_min": 0.7,
+  "high_fan_whisper_cov_mean_min": 0.7,
+  "breath_island_cov_mean_max": 0.35,
+  "breath_protected_cov_mean_min": 0.7,
+  "silence_eaten_total_max_s": 0.35,
+  "nonverbal_flag_recall_min": 0.75,
+  "overlap_flag_recall_min": 0.6,
+  "false_flags_total_max": 14,
+  "v5_stays_when_not_collapsed_frac_min": 0.8,
+  "whisper_only_not_no_speech": true,
+  "silence_proposals_adaptive_frac_min": 0.8,
+  "proposals_only_required": true,
+  "runtime_per_case_max_s": 30.0
+ },
+ "cases": [
+  [
+   "osc_fan",
+   9932001,
+   "variable",
+   "fan",
+   "osc11_-22pm7",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc_pink",
+   9932002,
+   "variable",
+   "pink",
+   "osc17_-24pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_fan_up",
+   9932003,
+   "variable",
+   "fan",
+   "jump_-27_-16_-23",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_pink_down",
+   9932004,
+   "variable",
+   "pink",
+   "jump_-15_-26",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_fan_up",
+   9932005,
+   "variable",
+   "fan",
+   "ramp_-29_-16",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_brown_down",
+   9932006,
+   "variable",
+   "brown",
+   "ramp_-16_-28",
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan15_whisper",
+   9932007,
+   "high_fan",
+   "fan",
+   -15,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan16_breath",
+   9932008,
+   "high_fan",
+   "fan",
+   -16,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan18_overlap",
+   9932009,
+   "high_fan",
+   "fan",
+   -18,
+   [
+    "events"
+   ]
+  ],
+  [
+   "pink23_hum",
+   9932010,
+   "stationary",
+   "pink",
+   -23,
+   [
+    "events",
+    "hum"
+   ]
+  ],
+  [
+   "white26",
+   9932011,
+   "stationary",
+   "white",
+   -26,
+   [
+    "events"
+   ]
+  ],
+  [
+   "blue25",
+   9932012,
+   "stationary",
+   "blue",
+   -25,
+   [
+    "events"
+   ]
+  ],
+  [
+   "brown19",
+   9932013,
+   "stationary",
+   "brown",
+   -19,
+   [
+    "events"
+   ]
+  ],
+  [
+   "clean_speech",
+   9932014,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "events"
+   ]
+  ],
+  [
+   "music_speech",
+   9932015,
+   "clean_music",
+   "pink",
+   -46,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_only",
+   9932016,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "music_loud",
+    "no_speech"
+   ]
+  ],
+  [
+   "noise_fan21",
+   9932017,
+   "noise_only",
+   "fan",
+   -21,
+   []
+  ],
+  [
+   "noise_pink24",
+   9932018,
+   "noise_only",
+   "pink",
+   -24,
+   []
+  ],
+  [
+   "noise_osc_fan",
+   9932019,
+   "noise_only",
+   "fan",
+   "osc11_-22pm7",
+   []
+  ],
+  [
+   "noise_jump_fan",
+   9932020,
+   "noise_only",
+   "fan",
+   "jump_-27_-16_-23",
+   []
+  ],
+  [
+   "burst_pauses",
+   9932021,
+   "burst",
+   "burst",
+   -20,
+   [
+    "events"
+   ]
+  ],
+  [
+   "whisper_only",
+   9932022,
+   "whisper_only",
+   "fan",
+   -24,
+   [
+    "whisper_only"
+   ]
+  ]
+ ]
+}

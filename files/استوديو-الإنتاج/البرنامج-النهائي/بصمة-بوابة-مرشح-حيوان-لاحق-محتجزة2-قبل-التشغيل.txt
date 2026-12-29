@@ -1,0 +1,6 @@
+بصمة بوابة مرشح حيوان-لاحق المحتجزة — مجمدة قبل أي توليد/تشغيل
+fingerprint_sha256: a4c97ad6e3cf7c536e70e05946683e7da9f9bffe622601879ed62fc50e5b5d4a
+candidate_sha256: 7ca0727e39180c84d7b766e47297b62b28fc7027b521e2743e77fe33b33ecdfe
+gate_sha256: 3974314c28c918c18a3381de6d02fc000d93379476110d9dd2d1e1f9c6f15407
+seeds_plans: [61803551, 61803567, 61803583, 61803599] (جديدة تمامًا؛ بحث قبل الكتابة في ملفات البرنامج النهائي وحالة البناء بلا ظهور)
+criteria: {"align_plans_mae_equals_fifteenth": true, "align_plans_mae_worst_max_s": 0.1, "auto_delete_any": false, "pairs_fn_lte_fifteenth": true, "pairs_fp_lte_fifteenth": true, "pairs_fp_max_of_18": 1, "pairs_severe_fp_max": 0, "pairs_tp_gte_fifteenth": true, "pairs_tp_min_of_18": 16, "plans_f1_gte_fifteenth": true, "plans_fn_max": 0, "plans_fp_max": 0, "review_nonzero_cut_max": 0, "sequences_all_correct": true, "silence_plans_all_long_hit": true, "silence_plans_eaten_per_plan_max_s": 0.05}

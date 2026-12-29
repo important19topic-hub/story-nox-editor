@@ -1,0 +1,8 @@
+بصمة بوابة مرشح hybrid بعد اللاحق — مجمدة قبل التشغيل
+================================================================
+SHA-256 للخطط+الأزواج+المعايير: 80784ba39824b90593ad38d633152441015bfcc9c17e38d0a6844accb7ec4e93
+خطط: ['مقهى-الحي', 'مخزن-الأدوات', 'بستان-الوادي', 'قبو-البيت'] بذور: [20290611, 20290629, 20290713, 20290727]
+أزواج: 36 (18 موجبة + 18 سالبة)
+معايير مجمدة: {"plans_retakes_after_fn_max": 0, "plans_retakes_after_fp_max": 0, "plans_retakes_after_f1_gte_hybrid": true, "pairs_after_tp_min_of_18": 16, "pairs_after_fp_max_of_18": 1, "pairs_severe_fp_max": 0, "pairs_after_tp_gte_hybrid": true, "pairs_after_fp_lte_hybrid": true, "pairs_after_fn_lte_hybrid": true, "silence_after_all_long_hit": true, "silence_after_speech_eaten_per_plan_max_s": 0.05, "align_after_mae_per_plan_max_s": 0.1, "align_after_mae_mean_lte_hybrid_plus_s": 0.001, "align_after_within100_mean_gte_hybrid_minus": 0.001, "align_anchored_after_mae_per_plan_max_s": 0.09, "align_anchored_after_mae_mean_lte_hybrid_plus_s": 0.001, "align_anchored_no_fallback": true, "auto_delete_any": false}
+لا تقاطع جمل مع بوابات hybrid/التالي/اللاحق/v3 المكشوفة (فُحص قبل التجميد).
+لم يُشغَّل المرشح على هذه البيانات قبل كتابة هذا الملف. أي تعديل لاحق يغيّر البصمة ويُلزم بوابة جديدة ببيانات جديدة.

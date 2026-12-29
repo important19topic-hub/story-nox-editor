@@ -1,0 +1,402 @@
+{
+ "kind": "Q7-regression-proof-snapshot",
+ "generated_at_riyadh": "2026-12-21T00:20:09+03:00",
+ "source_state": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/أساس-R/STATE.json",
+ "source_state_sha256_at_extraction": "e9dd5a004a122ea8242db9b14103b0ee934651019c9c4f4f13e12fa3807b37bd",
+ "total": 27,
+ "counts": {
+  "no_before_after_pair": 10,
+  "incomplete_numeric": 2,
+  "regression_in_metric": 11,
+  "eligible": 4
+ },
+ "clip_benchmark_entries": 0,
+ "semantic_limit": "benchmark مجموعة regression (19 مجموعة اختبارات) لا كليب فيديو؛ جودة الفيديو unverified بهذا البرهان",
+ "rows": [
+  {
+   "index": 1,
+   "label": "before F1-F4 edits (parent run 2026-12-20 17:00 Riyadh)",
+   "entry": {
+    "step": "before F1-F4 edits (parent run 2026-12-20 17:00 Riyadh)",
+    "result": "verify 5/5, suites 19/19"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 2,
+   "label": "after F1/F2/F3/F4",
+   "entry": {
+    "step": "after F1/F2/F3/F4",
+    "result": "verify 5/5, suites 19/19 in 89.2s"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 3,
+   "label": "after retiring جولة-تحرير-دقيق-وتلوين",
+   "entry": {
+    "step": "after retiring جولة-تحرير-دقيق-وتلوين",
+    "result": "19/19"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 4,
+   "label": "after retiring جولة-سحب-وغراف-وتلوين-حر",
+   "entry": {
+    "step": "after retiring جولة-سحب-وغراف-وتلوين-حر",
+    "result": "19/19"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 5,
+   "label": "F5 retire 40 folders one by one",
+   "entry": {
+    "step": "F5 retire 40 folders one by one",
+    "result": "19/19 before and after each; one 18/19 flake rerun 19/19 logged"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 6,
+   "label": "after F2+F4+F5 combined (coordinator verify)",
+   "entry": {
+    "step": "after F2+F4+F5 combined (coordinator verify)",
+    "result": "verify 5/5, suites 19/19 in 88.2s"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 7,
+   "label": "after Prompt07 batches",
+   "entry": {
+    "step": "after Prompt07 batches",
+    "result": "prompt07 35/35, تحرير 24/24, suites 19/19; coordinator verify 5/5 in 87.4s"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 8,
+   "label": "after F4 retire both servers + P07 wiring (coordinator verify)",
+   "entry": {
+    "step": "after F4 retire both servers + P07 wiring (coordinator verify)",
+    "result": "verify 5/5, suites 19/19 in 93.1s; prompt07 63/63; grep HTTPServer 1 file"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 9,
+   "label": "overlay caption drag + R7 attempt + Q audit/Q1 module (coordinator verify)",
+   "entry": {
+    "step": "overlay caption drag + R7 attempt + Q audit/Q1 module (coordinator verify)",
+    "result": "verify 5/5, suites 19/19 in 89.5s; overlay 26/26; prompt07 63/63; تحرير 24/24; خط-لون-Q1 17/17; R7 blocked timeout"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 10,
+   "label": "Q1 integration + caption ASS + Q2 tokens + Q4 motion-config + Q6 zoom gate (coordinator verify)",
+   "entry": {
+    "step": "Q1 integration + caption ASS + Q2 tokens + Q4 motion-config + Q6 zoom gate (coordinator verify)",
+    "result": "verify 5/5, suites 19/19 in 133.9s; Q1 14/14+17/17; caption-pos 10/10; Q2 17/17; Q4 22/22; Q6 35/35; no-reason zoom Q6Rejected, with-reason accepted"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": null,
+   "after_suites_passed": null,
+   "category": "no_before_after_pair"
+  },
+  {
+   "index": 11,
+   "label": "توكنات/موشن إكمال + 03 + 12 + 10",
+   "entry": {
+    "date": "2026-12-20",
+    "round": "توكنات/موشن إكمال + 03 + 12 + 10",
+    "before": "19/19",
+    "after": "verify 5/5 والمجموعات 19/19 في 127.0ث EXIT=0",
+    "targeted": "إكمال Q2/Q4 29/29، Q2 17/17، Q4 22/22، موصلات/اعتماد 38/38، قواعد منزل 17/17"
+   },
+   "before_seconds": null,
+   "after_seconds": 127.0,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "incomplete_numeric"
+  },
+  {
+   "index": 12,
+   "label": "بوابات 08/14/15 وخارطات 06/07/16 وفريق 09/11/13",
+   "entry": {
+    "round": "بوابات 08/14/15 وخارطات 06/07/16 وفريق 09/11/13",
+    "before": "verify 5/5، مجموعات 19/19 في 128.5ث",
+    "after": "verify 5/5، مجموعات 19/19 في 130.3ث",
+    "unit": "بوابات 38/38، منتقي 21/21، 09-11-13 ‏34/34"
+   },
+   "before_seconds": 128.5,
+   "after_seconds": 130.3,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 13,
+   "label": "2026-12-20 ربط 09/11/13/16 + Q3/Q5",
+   "entry": {
+    "when": "2026-12-20 ربط 09/11/13/16 + Q3/Q5",
+    "before": "verify 5/5 والمجموعات 19/19 في 130.3ث",
+    "after": "verify 5/5 والمجموعات 19/19 في 135.3ث EXIT0؛ ربط 39/39 وQ3 13/13 وQ5 24/24"
+   },
+   "before_seconds": 130.3,
+   "after_seconds": 135.3,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 14,
+   "label": "ربط Q3/Q5 و05/02/01",
+   "entry": {
+    "round": "ربط Q3/Q5 و05/02/01",
+    "before": "verify 5/5 و19/19 في 135.3ث",
+    "after": "verify 5/5 و19/19 في 135.5ث EXIT0"
+   },
+   "before_seconds": 135.3,
+   "after_seconds": 135.5,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 15,
+   "label": "كابشن-هرمي أشكال وسلسلة خط (توجيه هندسي senior)",
+   "entry": {
+    "round": "كابشن-هرمي أشكال وسلسلة خط (توجيه هندسي senior)",
+    "before": "تشغيل-كل-الاختبارات.py: 19/19 EXIT=0",
+    "after": "تشغيل-كل-الاختبارات.py: 19/19 EXIT=0؛ اختبارات أشكال جديدة 38/38؛ دمج-أ 45/45"
+   },
+   "before_seconds": null,
+   "after_seconds": null,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "incomplete_numeric"
+  },
+  {
+   "index": 16,
+   "label": "stems Q3/14 + مقترنة سلوكية + Q1/Q2/Q7 + توحيد أدوار بوابة 14",
+   "entry": {
+    "round": "stems Q3/14 + مقترنة سلوكية + Q1/Q2/Q7 + توحيد أدوار بوابة 14",
+    "before": "verify 5/5 والمجموعات 19/19 في 130.6ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 135.5ث EXIT=0",
+    "targeted": "stems 28/28، مقترنة 231/231، باندينج/جرافيك/دمج 49/49، بوابات 08/14/15 ‏39/39"
+   },
+   "before_seconds": 130.6,
+   "after_seconds": 135.5,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 17,
+   "label": "ربط Q1 banding وQ2 supersample وQ7 تكامل بمسار التصدير",
+   "entry": {
+    "round": "ربط Q1 banding وQ2 supersample وQ7 تكامل بمسار التصدير",
+    "before": "verify 5/5 والمجموعات 19/19 في 134.0ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 144.9ث EXIT=0",
+    "targeted": "باندينج/جرافيك/دمج 56/56؛ تصدير فعلي q1 banding وq2 rendered وتكامل 3 تعارضات"
+   },
+   "before_seconds": 134.0,
+   "after_seconds": 144.9,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 18,
+   "label": "بوابات run + توسع04 + Q6 بكسل + Q7/02 مفروضة",
+   "entry": {
+    "round": "بوابات run + توسع04 + Q6 بكسل + Q7/02 مفروضة",
+    "before": "verify 5/5 والمجموعات 19/19 في 140.4ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 141.4ث EXIT=0",
+    "targeted": "run gates 10/10، توسع 9/9، Q6 بكسل 18/18، Q7/02 ‏25/25"
+   },
+   "before_seconds": 140.4,
+   "after_seconds": 141.4,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 19,
+   "label": "delta history + Q6 pixel auto + Q2 burn-in plan",
+   "entry": {
+    "date": "2026-12-20",
+    "before": "verify 5/5 و19/19 في 141.4ث",
+    "after": "verify 5/5 و19/19 في 141.9ث EXIT=0",
+    "scope": "delta history + Q6 pixel auto + Q2 burn-in plan"
+   },
+   "before_seconds": 141.4,
+   "after_seconds": 141.9,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 20,
+   "label": "Noto OFL + حد 2000 + ملاحظات مكانية 06-01",
+   "entry": {
+    "round": "Noto OFL + حد 2000 + ملاحظات مكانية 06-01",
+    "before": "verify 5/5 و19/19 في 138.3ث",
+    "after": "verify 5/5 والمجموعات 19/19 في 141.2ث EXIT=0",
+    "targeted": "أساس-R ناجحة، دلتا 23/23، حدود 15/15، تحرير 24/24، prompt07 72/72"
+   },
+   "before_seconds": 138.3,
+   "after_seconds": 141.2,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 21,
+   "label": "ربط هاتف12 + history.push + خطة بطاقات06-05",
+   "entry": {
+    "round": "ربط هاتف12 + history.push + خطة بطاقات06-05",
+    "before": "verify 5/5 والمجموعات 19/19 في 140.0ث EXIT=0",
+    "after": "أول بعد 18/19 فلايك واجهة 409!=400 (منفردة OK) ثم إعادة verify 5/5 و19/19 في 154.9ث EXIT=0",
+    "targeted": "هاتف HTTP 47/47، دلتا 28/28، حدود 26/26، تحرير 24/24، بطاقات06 54/54، ربط09-16 39/39، موصلات/اعتماد 38/38، نهائي 17/17"
+   },
+   "before_seconds": 140.0,
+   "after_seconds": 154.9,
+   "before_suites_passed": 19,
+   "after_suites_passed": 18,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 22,
+   "label": "واجهة بروح DaVinci (صفحات Media..Deliver)",
+   "entry": {
+    "round": "واجهة بروح DaVinci (صفحات Media..Deliver)",
+    "before": "verify 5/5 والمجموعات 19/19 في 146.1ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 138.9ث EXIT=0",
+    "targeted": "prompt07 79/79 (72+7 RZ)، node --check JS_OK، GET / 200 بحجم 119394 و/api/timeline 200، لا id مكرر؛ بصري حقيقي unverified R7"
+   },
+   "before_seconds": 146.1,
+   "after_seconds": 138.9,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "eligible"
+  },
+  {
+   "index": 23,
+   "label": "واجهة Photo/Inspector بروح المرجع الإضافي",
+   "entry": {
+    "round": "واجهة Photo/Inspector بروح المرجع الإضافي",
+    "before": "verify 5/5 والمجموعات 19/19 في 138.9ث EXIT=0 (prompt07 79/79)",
+    "after": "verify 5/5 والمجموعات 19/19 في 140.0ث EXIT=0",
+    "targeted": "prompt07 83/83، لا id مكرر، HTML مصدر 126090 بايت؛ بصري حقيقي unverified R7"
+   },
+   "before_seconds": 138.9,
+   "after_seconds": 140.0,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 24,
+   "label": "GLASS3DMOTION2",
+   "entry": {
+    "at": "2026-12-20",
+    "item": "GLASS3DMOTION2",
+    "before": "verify 5/5 والمجموعات 19/19 في 101.9ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 96.3ث EXIT=0"
+   },
+   "before_seconds": 101.9,
+   "after_seconds": 96.3,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "eligible"
+  },
+  {
+   "index": 25,
+   "label": "DUALTIMELINE",
+   "entry": {
+    "at": "2026-12-20",
+    "item": "DUALTIMELINE",
+    "before": "verify 5/5 والمجموعات 19/19 في 98.9ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 96.9ث EXIT=0"
+   },
+   "before_seconds": 98.9,
+   "after_seconds": 96.9,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "eligible"
+  },
+  {
+   "index": 26,
+   "label": "TLSYNCP07",
+   "entry": {
+    "at": "2026-12-20",
+    "item": "TLSYNCP07",
+    "before": "verify 5/5 والمجموعات 19/19 في 101.1ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 103.7ث EXIT=0",
+    "targeted": "مزامنة 27/27، prompt07 107/107، مزدوج 22/22، كل الصفحات 37/37، تحرير 24/24؛ بصري متصفح حقيقي unverified R7"
+   },
+   "before_seconds": 101.1,
+   "after_seconds": 103.7,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "regression_in_metric"
+  },
+  {
+   "index": 27,
+   "label": "UNLINKPREFLIGHTTOKENSQAUDIT",
+   "entry": {
+    "at": "2026-12-20",
+    "item": "UNLINKPREFLIGHTTOKENSQAUDIT",
+    "before": "verify 5/5 والمجموعات 19/19 في 114.0ث EXIT=0",
+    "after": "verify 5/5 والمجموعات 19/19 في 105.1ث EXIT=0",
+    "targeted": "فصل صوت 51/51، run 10/10، prompt07 107/107، مزدوج 22/22، توكنات Q2 17/17"
+   },
+   "before_seconds": 114.0,
+   "after_seconds": 105.1,
+   "before_suites_passed": 19,
+   "after_suites_passed": 19,
+   "category": "eligible"
+  }
+ ]
+}

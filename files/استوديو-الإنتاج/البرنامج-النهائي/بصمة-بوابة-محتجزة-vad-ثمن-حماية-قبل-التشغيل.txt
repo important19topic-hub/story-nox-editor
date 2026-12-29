@@ -1,0 +1,329 @@
+بصمة بوابة VAD ثمن حماية المحتجزة — مكتوبة قبل أي توليد/تشغيل للبوابة
+البذور 7749001-7749029: تحقق بالبحث في ملفات البرنامج النهائي قبل هذه الجولة، لا ظهور لـ7749 قط، ولم تُستخدم في ضبط المرشح (التطوير مكشوفتا 7741xxx و6647xxx).
+{
+ "fingerprint_sha256": "0b266bb273a7167b955f9a0dba3cf89abd5560d93d2c9c0f396e9a5c863cee1f",
+ "criteria": {
+  "noise_only_state_in": [
+   "no_speech",
+   "review"
+  ],
+  "noise_only_false_max_s": 0.5,
+  "noise_only_silence_proposals_max": 0,
+  "music_only_false_max_s": 0.5,
+  "variable_no_collapse": true,
+  "selected_false_mean_max_s": 1.0,
+  "selected_false_max_s": 3.0,
+  "false_not_worse_than_later_s": 0.5,
+  "normal_cov_mean_min": 0.92,
+  "normal_cov_case_mean_min": 0.8,
+  "whisper_protected_mean_min": 0.85,
+  "whisper_protected_ge_half_frac_min": 0.85,
+  "variable_whisper_protected_mean_min": 0.8,
+  "high_fan_whisper_protected_mean_min": 0.8,
+  "variable_hard_whisper_protected_mean_min": 0.7,
+  "breath_island_cov_mean_max": 0.35,
+  "breath_protected_cov_mean_min": 0.7,
+  "silence_eaten_total_max_s": 0.35,
+  "nonverbal_flag_recall_min": 0.75,
+  "overlap_flag_recall_min": 0.6,
+  "false_flags_total_max": 8,
+  "false_flags_reduction_vs_later_min": 0.4,
+  "v5_stays_when_corroborated_frac_min": 0.8,
+  "v5_corroborated_pool_min": 2,
+  "variable_hard_not_v5": true,
+  "whisper_only_not_no_speech": true,
+  "silence_proposals_safe_eligible_frac_min": 0.8,
+  "silence_proposals_total_vs_guard_min_ratio": 1.0,
+  "proposals_only_required": true,
+  "runtime_per_case_max_s": 30.0
+ },
+ "cases": [
+  [
+   "osc13_white_c",
+   7749001,
+   "variable_hard",
+   "white",
+   "osc13_-24pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc19_white_c",
+   7749002,
+   "variable_hard",
+   "white",
+   "osc19_-22pm7",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_white_c",
+   7749003,
+   "variable_hard",
+   "white",
+   "jump_-28_-17_-23",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_blue_c",
+   7749004,
+   "variable_hard",
+   "blue",
+   "ramp_-27_-16",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc15_blue_c",
+   7749005,
+   "variable_hard",
+   "blue",
+   "osc15_-25pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_blue_c",
+   7749006,
+   "variable_hard",
+   "blue",
+   "jump_-27_-16_-22",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc13_fan_c",
+   7749007,
+   "variable",
+   "fan",
+   "osc13_-25pm7",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_pink_c",
+   7749008,
+   "variable",
+   "pink",
+   "jump_-27_-18_-24",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_pink_c",
+   7749009,
+   "variable",
+   "pink",
+   "ramp_-17_-28",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc17_brown_c",
+   7749010,
+   "variable",
+   "brown",
+   "osc17_-22pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan15_c",
+   7749011,
+   "high_fan",
+   "fan",
+   -15,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan17_c",
+   7749012,
+   "high_fan",
+   "fan",
+   -17,
+   [
+    "events"
+   ]
+  ],
+  [
+   "white27_c",
+   7749013,
+   "stationary",
+   "white",
+   -27,
+   [
+    "events"
+   ]
+  ],
+  [
+   "blue26_c",
+   7749014,
+   "stationary",
+   "blue",
+   -26,
+   [
+    "events"
+   ]
+  ],
+  [
+   "pink24_hum_c",
+   7749015,
+   "stationary",
+   "pink",
+   -24,
+   [
+    "events",
+    "hum"
+   ]
+  ],
+  [
+   "clean_c",
+   7749016,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "events"
+   ]
+  ],
+  [
+   "music_v5_c1",
+   7749017,
+   "clean_music",
+   "pink",
+   -47,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_v5_c2",
+   7749018,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_v5_c3",
+   7749019,
+   "clean_music",
+   "pink",
+   -46,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_hard_c",
+   7749020,
+   "clean_music",
+   "pink",
+   -40,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_only_c",
+   7749021,
+   "clean_music",
+   "pink",
+   -47,
+   [
+    "music_loud",
+    "no_speech"
+   ]
+  ],
+  [
+   "noise_fan_c",
+   7749022,
+   "noise_only",
+   "fan",
+   -20,
+   []
+  ],
+  [
+   "noise_pink_c",
+   7749023,
+   "noise_only",
+   "pink",
+   -23,
+   []
+  ],
+  [
+   "noise_osc_fan_c",
+   7749024,
+   "noise_only",
+   "fan",
+   "osc13_-24pm7",
+   []
+  ],
+  [
+   "noise_osc_pink_c",
+   7749025,
+   "noise_only",
+   "pink",
+   "osc17_-25pm6",
+   []
+  ],
+  [
+   "noise_jump_white_c",
+   7749026,
+   "noise_only",
+   "white",
+   "jump_-28_-17_-23",
+   []
+  ],
+  [
+   "noise_osc_blue_c",
+   7749027,
+   "noise_only",
+   "blue",
+   "osc13_-24pm6",
+   []
+  ],
+  [
+   "burst_c",
+   7749028,
+   "burst",
+   "burst",
+   -19,
+   [
+    "events"
+   ]
+  ],
+  [
+   "whisper_only_c",
+   7749029,
+   "whisper_only",
+   "fan",
+   -25,
+   [
+    "whisper_only"
+   ]
+  ]
+ ]
+}
+candidate_sha256: a956828df4302e860c897bcf74f1a7c76d1467a4d99497b5af0c9df763bf34eb  مرشح-vad-ثمن-حماية.py
+gate_sha256: ef38aa2de145635b3cda1783d54f5306f39d3fcb6befc7a83598964d265523ec  بوابة-محتجزة-vad-ثمن-حماية.py
+note: بصمة المعايير/الحالات أعلاه كُتبت قبل أي توليد/تشغيل للبوابة؛ المرشح مجمد عند هذه البصمة ولا يُضبط على البوابة بعد رؤيتها ولا تُعدَّل المعايير بعد النتائج.

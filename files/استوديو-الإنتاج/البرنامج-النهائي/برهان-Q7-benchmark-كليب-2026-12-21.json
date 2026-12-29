@@ -1,0 +1,465 @@
+{
+ "kind": "Q7-same-clip-benchmark",
+ "generated_at_riyadh": "2026-12-21T00:26:39+03:00",
+ "clip": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+ "clip_sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+ "project": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/مشروع-صغير.json",
+ "export_final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/نهائي-بكابشن.mp4",
+ "export_ok": true,
+ "sign_off_blocked": true,
+ "q_integration_conflicts": [
+  "Q1 banding مقاس بعتبات غير معايرة: الاعتماد الكامل محجوب حتى مراجعة/معايرة",
+  "Q3 علو غير متحقق كاملًا (stems/غياب معلن): لا اعتماد كامل رغم مرور البوابة"
+ ],
+ "q_gates": {
+  "proof_gate": {},
+  "export_gates_08_14_15": {
+   "verdict": "warn",
+   "sign_off_blocked": false,
+   "errors": []
+  },
+  "q3_loudness_gate": {
+   "verdict": "pass_with_not_applicable",
+   "ok": true,
+   "blocked": false,
+   "sign_off_blocked": true,
+   "fully_verified": false,
+   "reasons": [
+    "not_applicable[stem_not_provided] dialogue_to_bed_ratio_db: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران",
+    "not_applicable[stem_not_provided] dialogue_centering: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم"
+   ],
+   "errors": []
+  },
+  "q1_banding_gate": {
+   "verdict": "banding",
+   "sign_off_blocked": true,
+   "reasons": [
+    "banding مقاس في فريمات النهائي عند [1.0, 2.0, 3.0]ث بعتبات مقترحة غير معايرة — الاعتماد الكامل محجوب حتى مراجعة بشرية/معايرة، والناتج مسودة بلا حذف آلي"
+   ],
+   "errors": [],
+   "banded_at_s": [
+    1.0,
+    2.0,
+    3.0
+   ]
+  },
+  "q2_graphics_export": {
+   "verdict": "not_declared",
+   "sign_off_blocked": false
+  },
+  "q5_transitions": {
+   "verdict": "pass",
+   "errors": []
+  },
+  "q6_zoom": {
+   "ok": true,
+   "moves": 0
+  },
+  "q6_pixel_gate": {
+   "verdict": "pass",
+   "sign_off_blocked": false,
+   "reasons": [
+    "Q6 بكسل: ذروة مقاسة 0.09%/ث ≤ حد 10.0%/ث (بلا زوم معلن — القياس فعلي لا not_declared)"
+   ],
+   "errors": [],
+   "peak_rate_pct_s": 0.09
+  }
+ },
+ "q1_color_kinds": [
+  "rec709"
+ ],
+ "q_integration_dimensions": {
+  "Q1_color": {
+   "verdict": false,
+   "target": "youtube"
+  },
+  "Q1_banding": {
+   "verdict": "banding",
+   "banded_at_s": [
+    1.0,
+    2.0,
+    3.0
+   ]
+  },
+  "Q2_graphics": {
+   "verdict": "not_declared",
+   "burn_in": false,
+   "standalone_reencode": null,
+   "single_pass": null,
+   "mode": null,
+   "conflicts": [],
+   "window": null
+  },
+  "Q3_loudness": {
+   "verdict": "pass_with_not_applicable",
+   "fully_verified": false
+  },
+  "Q4_motion": {
+   "verdict": "validated",
+   "elements": 16
+  },
+  "Q5_transitions": {
+   "verdict": "pass"
+  },
+  "Q6_zoom": {
+   "ok": true,
+   "moves": 0,
+   "pixel_verdict": "pass",
+   "pixel_peak_rate_pct_s": 0.09,
+   "pixel_max_rate_pct_s": 10.0
+  }
+ },
+ "before": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+  "sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "bytes": 109939,
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "duration_s": 4.0,
+  "video_codec": "h264",
+  "color_space": null,
+  "color_primaries": null,
+  "color_transfer": null,
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "proof_verdict": "pass",
+  "proof_score": 10.0,
+  "proof_deductions": [],
+  "lufs": -15.45,
+  "true_peak_dbtp": -8.25,
+  "lra": 0.1,
+  "black_seconds": 0.0,
+  "freeze_seconds": 0.0,
+  "silence_seconds": 0.0,
+  "longest_silence_s": 0.0,
+  "decode_ok": true,
+  "frames_pixel": [
+   {
+    "at_s": 1.0,
+    "mean_rgb": [
+     34.194,
+     51.196,
+     85.39
+    ],
+    "std_rgb": [
+     8.764,
+     12.811,
+     17.842
+    ],
+    "mean_luma": 56.927
+   },
+   {
+    "at_s": 2.0,
+    "mean_rgb": [
+     34.63,
+     51.808,
+     86.185
+    ],
+    "std_rgb": [
+     8.378,
+     12.211,
+     17.053
+    ],
+    "mean_luma": 57.541
+   },
+   {
+    "at_s": 3.0,
+    "mean_rgb": [
+     35.791,
+     53.303,
+     88.218
+    ],
+    "std_rgb": [
+     7.33,
+     10.626,
+     14.904
+    ],
+    "mean_luma": 59.104
+   }
+  ],
+  "proof_report": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/proof-قبل/خام-صغير-proof.json"
+ },
+ "after": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/نهائي-بكابشن.mp4",
+  "sha256": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+  "bytes": 236292,
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "duration_s": 4.0,
+  "video_codec": "h264",
+  "color_space": "bt709",
+  "color_primaries": "bt709",
+  "color_transfer": "bt709",
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "proof_verdict": "pass",
+  "proof_score": 10.0,
+  "proof_deductions": [],
+  "lufs": -15.45,
+  "true_peak_dbtp": -11.21,
+  "lra": 0.1,
+  "black_seconds": 0.0,
+  "freeze_seconds": 0.0,
+  "silence_seconds": 0.0,
+  "longest_silence_s": 0.0,
+  "decode_ok": true,
+  "frames_pixel": [
+   {
+    "at_s": 1.0,
+    "mean_rgb": [
+     35.403,
+     41.878,
+     64.17
+    ],
+    "std_rgb": [
+     39.344,
+     24.138,
+     31.326
+    ],
+    "mean_luma": 47.15
+   },
+   {
+    "at_s": 2.0,
+    "mean_rgb": [
+     35.706,
+     42.293,
+     64.905
+    ],
+    "std_rgb": [
+     38.972,
+     22.803,
+     30.745
+    ],
+    "mean_luma": 47.635
+   },
+   {
+    "at_s": 3.0,
+    "mean_rgb": [
+     36.57,
+     43.194,
+     65.818
+    ],
+    "std_rgb": [
+     39.532,
+     23.645,
+     31.249
+    ],
+    "mean_luma": 48.527
+   }
+  ],
+  "proof_report": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/proof-بعد/نهائي-بكابشن-proof.json"
+ },
+ "benchmark_before": {
+  "clip_sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "metrics": {
+   "proof_score": {
+    "value": 10.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "lufs_deviation_from_-16": {
+    "value": 0.55,
+    "direction": "lower",
+    "tolerance": 0.05
+   },
+   "peak_headroom_db": {
+    "value": 7.25,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "black_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "freeze_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "silence_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "width_px": {
+    "value": 720.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "height_px": {
+    "value": 1280.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "fps": {
+    "value": 24.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "duration_no_truncation_s": {
+    "value": 4.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   }
+  }
+ },
+ "benchmark_after": {
+  "clip_sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "metrics": {
+   "proof_score": {
+    "value": 10.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "lufs_deviation_from_-16": {
+    "value": 0.55,
+    "direction": "lower",
+    "tolerance": 0.05
+   },
+   "peak_headroom_db": {
+    "value": 10.21,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "black_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "freeze_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "silence_seconds": {
+    "value": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0
+   },
+   "width_px": {
+    "value": 720.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "height_px": {
+    "value": 1280.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "fps": {
+    "value": 24.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   },
+   "duration_no_truncation_s": {
+    "value": 4.0,
+    "direction": "higher",
+    "tolerance": 0.0
+   }
+  }
+ },
+ "comparison": {
+  "ok": true,
+  "same_clip": true,
+  "clip": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "rows": [
+   {
+    "metric": "black_seconds",
+    "before": 0.0,
+    "after": 0.0,
+    "delta": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "duration_no_truncation_s",
+    "before": 4.0,
+    "after": 4.0,
+    "delta": 0.0,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "fps",
+    "before": 24.0,
+    "after": 24.0,
+    "delta": 0.0,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "freeze_seconds",
+    "before": 0.0,
+    "after": 0.0,
+    "delta": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "height_px",
+    "before": 1280.0,
+    "after": 1280.0,
+    "delta": 0.0,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "lufs_deviation_from_-16",
+    "before": 0.55,
+    "after": 0.55,
+    "delta": 0.0,
+    "direction": "lower",
+    "tolerance": 0.05,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "peak_headroom_db",
+    "before": 7.25,
+    "after": 10.21,
+    "delta": 2.96,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "improved"
+   },
+   {
+    "metric": "proof_score",
+    "before": 10.0,
+    "after": 10.0,
+    "delta": 0.0,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "silence_seconds",
+    "before": 0.0,
+    "after": 0.0,
+    "delta": 0.0,
+    "direction": "lower",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   },
+   {
+    "metric": "width_px",
+    "before": 720.0,
+    "after": 720.0,
+    "delta": 0.0,
+    "direction": "higher",
+    "tolerance": 0.0,
+    "verdict": "neutral"
+   }
+  ],
+  "blockers": []
+ },
+ "semantic_limit": "كليب عينة مركّب قصير (4ث) لا خام راوٍ بشري؛ لا سماع/مشاهدة بشرية ولا فحص هاتف؛ sign_off محجوب ما دامت تعارضات التكامل قائمة، وdone-gate لا يُفتح بهذا وحده",
+ "applied": false,
+ "publish": false
+}

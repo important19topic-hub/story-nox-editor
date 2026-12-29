@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """اختبارات مسار ج: كابشن طبقي، LUFS/ذروة، سماع بديل، لا تراجع."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("fix", os.path.join(HERE, "إصلاحات-ج.py"))
@@ -50,7 +54,7 @@ with tempfile.TemporaryDirectory() as td:
 # مخرجات التشغيل إن وجدت: لا تراجع
 rep_path = os.path.join(HERE, "تقرير-التشغيل.json")
 if os.path.exists(rep_path):
-    r = json.load(open(rep_path, encoding="utf-8"))
+    r = read_json(rep_path)
     check("لا تراجع شامل", r["no_regression"]["pass"], json.dumps(r["no_regression"], ensure_ascii=False))
     check("تصادم كابشن صفر", r["caption"]["total_overlap_px"] == 0)
     check("LUFS نهائي بالهدف", abs(r["lufs"]["after"]["LUFS"] + 16) <= 0.5, str(r["lufs"]["after"]))

@@ -11,6 +11,10 @@
 لا نشر ولا محتوى غير مدرج ولا تعديل لملفات الحالة العامة.
 التشغيل: python3 تشغيل-الجولة-ج.py   (من أي مجلد)
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, re, subprocess, sys, tempfile
 
 ROUND = os.path.dirname(os.path.abspath(__file__))
@@ -105,8 +109,8 @@ BROLL_RAW = [  # (ملف، بدء، مدة) مجموعها 60ث
 
 
 def build_raw():
-    transcript = json.load(open(os.path.join(
-        STUDIO, "عينات-المراحل", "تفريغ-وقص", "تفريغ.json"), encoding="utf-8"))
+    transcript = read_json(os.path.join(
+        STUDIO, "عينات-المراحل", "تفريغ-وقص", "تفريغ.json"))
     sents = transcript["sentences"]
     speech_src = os.path.join(STUDIO, "عينات-المراحل", "تفريغ-وقص", "خام-كلام.mp3")
     broll_dir = os.path.join(LIB, "03-الصور-وB-roll", "فيديو-B-roll")

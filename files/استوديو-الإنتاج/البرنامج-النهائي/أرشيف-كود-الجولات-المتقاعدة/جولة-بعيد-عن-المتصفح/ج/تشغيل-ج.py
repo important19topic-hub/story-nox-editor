@@ -3,6 +3,10 @@
 """تشغيل مسار ج كاملًا: خام أصعب -> تفريغ محلي -> قص -> كابشن طبقي ->
 صوت LUFS/ذروة -> ماستر بلا كابشن + نسخة بكابشن + جانبي -> proof ->
 سماع بديل + حزمة بشرية -> بطاقة أدوار ولا تراجع."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, math, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -15,7 +19,7 @@ ASR_PY = os.path.expanduser("~/workspace/tools/asr-venv/bin/python")
 
 def asr(path, out_json):
     if os.path.exists(out_json):
-        return json.load(open(out_json, encoding="utf-8"))
+        return read_json(out_json)
     wav = out_json + ".wav"
     run(["ffmpeg","-y","-v","error","-i",path,"-vn","-ac","1","-ar","16000",wav])
     path = wav
@@ -29,7 +33,7 @@ def asr(path, out_json):
             "for w in (s.words or [])]} for s in segs]};"
             "json.dump(out,open(sys.argv[2],'w',encoding='utf-8'),ensure_ascii=False,indent=1)")
     run([ASR_PY, "-c", code, path, out_json])
-    return json.load(open(out_json, encoding="utf-8"))
+    return read_json(out_json)
 
 def sim(a, b):
     A, B = set(F.norm_words(a)), set(F.norm_words(b))

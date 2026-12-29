@@ -40,6 +40,10 @@
 ويُبصمان، لكن لا نموذج يقرأهما ويتصرف ذاتيًا داخل هذا المشغّل.
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 
 import hashlib
 import json
@@ -4266,7 +4270,7 @@ def supervisor_audit_chain(deliveries, expected=None, chain=None):
 def run_weak7_office112() -> dict:
     """OFFICE112: السبعة عند 8.4 — سلسلة مبصومة + تمرين + بوابة جديدة.
     الدرجة ثابتة 8.4 قبل/بعد بصدق: لا دليل مهمة حقيقية/مراجعة بشرية."""
-    words = json.load(open(SAMPLE_TRANSCRIPT, encoding="utf-8"))
+    words = read_json(SAMPLE_TRANSCRIPT)
     deliveries, reports = [], []
     for aid in WEAK7_ORDER:
         name, job = AGENT_NAMES[aid]
@@ -4379,7 +4383,7 @@ def run_documented_weak7_office112() -> dict:
         f.write(f"مؤشرات تعاون بعد: {result['collaboration']['after_office112']}\n")
         f.write("لا اعتماد ذاتي؛ درجات ثابتة 8.4؛ غير جاهز لنشر.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {"producer-01": "01-المنتج-المنسق.txt",
                       "motion-04": "04-الموشن.txt",
@@ -4736,7 +4740,7 @@ def run_chain11_office113() -> dict:
     بجولتين وبوابة محتجزة جديدة. الدرجات الرسمية ثابتة بلا رفع."""
     import time as _time
     t0 = _time.time()
-    words = json.load(open(SAMPLE_TRANSCRIPT, encoding="utf-8"))
+    words = read_json(SAMPLE_TRANSCRIPT)
     deliveries, reports = [], []
     for aid in CHAIN11_ORDER:
         name, job = AGENT_NAMES[aid]
@@ -4878,7 +4882,7 @@ def run_documented_chain11_office113() -> dict:
         f.write("لا اعتماد ذاتي؛ درجات رسمية ثابتة ومستوى L1 للجميع؛ "
                 "جاهزية تمرين فقط؛ غير جاهز لنشر.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -5584,7 +5588,7 @@ def run_documented_hard11_office114() -> dict:
         f.write("لا اعتماد ذاتي؛ درجات رسمية ثابتة ومستوى L1 للجميع؛ "
                 "جاهزية تمرين فقط؛ غير جاهز لنشر.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -6284,7 +6288,7 @@ def run_documented_hard15_office115() -> dict:
                 "جاهزية تمرين فقط؛ غير جاهز لنشر بلا خام حقيقي موسوم "
                 "ومراجعة بشرية وفحص هاتف.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -6999,7 +7003,7 @@ def run_documented_hard16_office117() -> dict:
                 "جاهزية تمرين فقط؛ غير جاهز لنشر بلا خام حقيقي موسوم "
                 "ومراجعة بشرية وفحص هاتف.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -7535,7 +7539,7 @@ def run_documented_toolctl_office118() -> dict:
                 "درجة التحكم قياس تمرين فقط؛ غير جاهز لنشر بلا خام "
                 "حقيقي موسوم ومراجعة بشرية وفحص هاتف.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -7644,7 +7648,7 @@ def _toolctl119_prev():
     """درجات OFFICE118 قبل: من سجلها المبصوم إن وجد، وإلا إعادة حسابها."""
     path = os.path.join(OFFICE_DIR, "سجل-تحكم-أدوات-OFFICE118.json")
     try:
-        prev = json.load(open(path, encoding="utf-8"))
+        prev = read_json(path)
         deliveries = prev["deliveries"]
     except Exception:
         deliveries = run_toolctl_office118()["deliveries"]
@@ -8086,7 +8090,7 @@ def run_documented_toolctl119_office119() -> dict:
                 "درجة التحكم قياس تمرين فقط؛ غير جاهز لنشر بلا خام "
                 "حقيقي موسوم ومراجعة بشرية وفحص هاتف.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}
@@ -8204,7 +8208,7 @@ TOOLCTL120_TRAIN_FACTOR = 0.45
 
 def _toolctl120_prev():
     path = os.path.join(OFFICE_DIR, "سجل-تدريب-أضعف-أداة-OFFICE119.json")
-    prev = json.load(open(path, encoding="utf-8"))
+    prev = read_json(path)
     out = {}
     for d in prev["deliveries"]:
         r = d["payload"]["result"]
@@ -8697,7 +8701,7 @@ def run_documented_toolctl120_office120() -> dict:
                 "درجة التحكم قياس تمرين فقط؛ غير جاهز لنشر بلا خام "
                 "حقيقي موسوم ومراجعة بشرية وفحص هاتف.\n")
     matrix_path = os.path.join(OFFICE_DIR, "خبرة", "مصفوفة-المهارات.json")
-    matrix = json.load(open(matrix_path, encoding="utf-8"))
+    matrix = read_json(matrix_path)
     by_agent = {d["agent_id"]: d for d in result["deliveries"]}
     playbook_files = {r["agent_id"]: os.path.basename(r["playbook"])
                       for r in load_office_registry().values()}

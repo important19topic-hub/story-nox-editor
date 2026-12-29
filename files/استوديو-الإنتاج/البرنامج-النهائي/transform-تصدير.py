@@ -110,6 +110,10 @@ keyframes,gfx,clip_start} تبقى مقبولة بسلوكها الحرفي (ح�
 حرفيًا.
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 
 import json
 import math
@@ -1279,7 +1283,7 @@ def apply_transform_file(path, spec, out=None):
 
 if __name__ == "__main__":
     if len(sys.argv) >= 2 and sys.argv[1] == "خطة":
-        spec = json.load(open(sys.argv[2], encoding="utf-8")) \
+        spec = read_json(sys.argv[2]) \
             if len(sys.argv) > 2 else None
         print(json.dumps(transform_plan(spec), ensure_ascii=False))
     else:

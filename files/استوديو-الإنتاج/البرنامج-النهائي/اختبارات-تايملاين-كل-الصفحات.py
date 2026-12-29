@@ -9,6 +9,10 @@
 وMAP/SLOTS/grid تحمل timeline في الصفحات الثمانية بعقدة #tl واحدة
 تنتقل (نفس البيانات والplayhead). اللقط البصري الحي unverified (R7).
 التشغيل: python3 اختبارات-تايملاين-كل-الصفحات.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy
 import importlib.util
 import json
@@ -208,8 +212,7 @@ def main():
         check("تحرير كابشن شغال", code == 200, r)
         code, r = jhttp(base, "/api/edit", {"op": "undo"})
         check("undo شغال", code == 200, r)
-        saved = json.load(open(os.path.join(TMP, "مشروع-صغير.json"),
-                               encoding="utf-8"))
+        saved = read_json(os.path.join(TMP, "مشروع-صغير.json"))
         check("الحفظ على القرص بعد التحريرات",
               saved["schema"] == "story-nox-unified/2")
     finally:

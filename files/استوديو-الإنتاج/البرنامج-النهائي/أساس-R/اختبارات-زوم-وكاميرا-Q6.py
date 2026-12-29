@@ -4,6 +4,10 @@
 المسبب ضمن الحد، easing إلزامي، Ken Burns نحو الموضوع، سجل مقروء،
 ومحوّلات المسارات القائمة (موشن/غراف/Auto Frame/push_last).
 تشغيل: python3 اختبارات-زوم-وكاميرا-Q6.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -128,7 +132,7 @@ check("سجل نصي فيه السبب والمعدل والحكم",
 with tempfile.TemporaryDirectory() as td:
     paths = q6.write_log(report, os.path.join(td, "سجل-Q6.txt"))
     ok = os.path.exists(paths["txt"]) and os.path.exists(paths["json"])
-    data = json.load(open(paths["json"], encoding="utf-8"))
+    data = read_json(paths["json"])
     check("write_log يكتب txt+json قابلين للقراءة",
           ok and data["moves"][0]["reason_code"] == "emphasize_face"
           and "سجل حركات" in open(paths["txt"], encoding="utf-8").read())

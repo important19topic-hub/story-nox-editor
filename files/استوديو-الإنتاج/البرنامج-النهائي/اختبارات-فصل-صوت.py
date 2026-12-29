@@ -27,6 +27,10 @@ ffprobe وقياس نوافذ: الصمت قبل/بعد المنقول المق�
 وreport معًا، وصريح مقترن كامل بكليب السرعة يكتم مضمّنه
 والجزئي يرجع pipeline معلنًا بلا مضاعفة.
 التشغيل: python3 اختبارات-فصل-صوت.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy
 import importlib.util
 import json
@@ -238,7 +242,7 @@ def main():
           r["audio_clip_id"] == "صوت-أ" and r["start"] == 0.0
           and r["duration"] == 2.0 and r["source_in"] == 0.0
           and r["source_out"] == 2.0 and r["gain_db"] == -6.0, r)
-    saved = json.load(open(path, encoding="utf-8"))
+    saved = read_json(path)
     saved_clips = [c for t in saved["timeline"]["tracks"]
                    for c in t["clips"]]
     saved_audio = next((c for c in saved_clips if c["id"] == "صوت-أ"),
@@ -524,7 +528,7 @@ def main():
     st7.edit({"op": "unlink_audio", "clip_id": "أ"})
     st7.edit({"op": "delete", "clip_id": "صوت-أ"})
     guard7 = prog.runner().schema.UnifiedProject.from_dict(
-        json.load(open(p7, encoding="utf-8")))
+        read_json(p7))
     injected = prog._ensure_unlinked_silence_guard(
         guard7, base_dir=TMP)
     injected_clips = [c for t in guard7.timeline.tracks
@@ -571,7 +575,7 @@ def main():
           f"أ={db_a7} ب={db_b7}")
     check("حدّ أ/قياس: مستوى ب ≈ رندر fix (±3dB، لا مضاعفة ولا إسقاط)",
           abs(db_b7 - db_b6) <= 3.0, f"ب report={db_b7} fix={db_b6}")
-    saved7 = json.load(open(p7, encoding="utf-8"))
+    saved7 = read_json(p7)
     check("حدّ أ: حقن الحارس ذاكري فقط، ملف المشروع بلا كليبات صوت",
           not [c for t in saved7["timeline"]["tracks"]
                if t["kind"] == "audio" for c in t["clips"]]

@@ -7,6 +7,10 @@
 بعد: محاذاة-نهائي-ملتصق (جزر كلمات / مراسٍ جمل / فك التصاق) مدمجة
 في البرنامج النهائي نفسه. تشغيل: python3 اختبار-محاذاة-نهائي-ملتصق.py
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import math
@@ -42,7 +46,7 @@ v2 = load("t_v2", os.path.join(FINAL, "تحسين-كابشن-محاذاة.py"))
 prog = load("t_prog", os.path.join(FINAL, "برنامج.py"))
 
 script = open(os.path.join(TRAIN, "سكربت-المحفوظ.txt"), encoding="utf-8").read()
-manifest = json.load(open(os.path.join(TRAIN, "بيان-مرجعي.json"), encoding="utf-8"))
+manifest = read_json(os.path.join(TRAIN, "بيان-مرجعي.json"))
 truth = [{"word": w["word"], "start": w["timeline_start"],
           "end": w["timeline_end"]}
          for km in manifest["kept_map"] for w in km["words"]]

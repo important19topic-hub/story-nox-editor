@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 59283741 (بحث rg في ملفات المشروع النصية py/txt/json/md وأسماء الملفات صفر نتائج قبل التشغيل، وكذلك مشتقاتها +4242/+7777/+8888/+9999/+1111 صفر؛ السابقة 84729163 خام 1103.70ث/134 جملة بطاقة 1.11/10) — أقسى بمعايير معلنة: قيادة 42ث (38)، همس ×15 أخفت 2dB إضافية حتى -78.5 (-76.5)، صراخ +51 (+49)، هادئ -55 (-53)، محجوبة -39/-41/-43 (-37/-39/-41) تحت حيوان حاجب أعلى +2dB، صمت أقصى 80ث (72) و60/44/34/30، قفزات ضجيج أبيض +46×16 (+43×14) وأزرق +44×11 (+41×9) وswell +47 (+44) وتأرجح أوسع (أبيض 8±49، أزرق 6±43، مروحة 2±36)، هسهسة +5 وهمهمة -1 ودرون +2 ووردي 0، ريفيرب حتى 20ث (16)، تداخلات صوتية +12/+14/+16/+17، فجوة كلمات (0,0.002). القائم الافتراضي فقط بلا أي --opt-in؛ حارس هجين-ثاني-وعشرون وانزلاق-لاحق-ثامن (أحدث مدمجين في برنامج.py وقت التشغيل) بلا opt-in على مسار غير موجود. اقتراحات باعتماد فقط، لا B-roll/حذف آلي؛ عينة simulated_proposal + proof + Q."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -487,7 +491,7 @@ def run_cli(args, timeout=2700):
     key=hashlib.sha256(json.dumps(args,ensure_ascii=False).encode()).hexdigest()[:16]
     cp=os.path.join(HERE,"كاش-cli-"+key+".json")
     if os.path.exists(cp):
-        return json.load(open(cp,encoding="utf-8"))
+        return read_json(cp)
     out=_run_cli_raw(args,timeout)
     json.dump(out,open(cp,"w",encoding="utf-8"),ensure_ascii=False)
     return out
@@ -955,7 +959,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

@@ -11,6 +11,10 @@ feather/invert/opacity)، وملف ffmpeg داخل/خارج القناع ±4
 وcrossfade_ms opt-in عند حدود نوافذ clips[] (غائب/صفر = قطع
 صلب حرفيًا، و400ms منحدر smoothstep مقاس عبر الهوية).
 التشغيل: python3 اختبارات-power-window-تصدير.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -999,8 +1003,7 @@ os.makedirs(wire_tmp)
 for _f in ("خام-صغير.mp4", "بطاقة-باب.png"):
     shutil.copy(os.path.join(HERE, "عينة", _f),
                 os.path.join(wire_tmp, _f))
-_proj = json.load(open(os.path.join(HERE, "عينة", "مشروع-صغير.json"),
-                       encoding="utf-8"))
+_proj = read_json(os.path.join(HERE, "عينة", "مشروع-صغير.json"))
 # مشروع مصغّر (180x320/0.3ث): geq بطيء جدًا فلا يُختبر الربط
 # بدقة العينة الكاملة؛ برهان البكسل الكامل في اختبارات الوحدة أعلاه
 _proj["timeline"].update({"width": 180, "height": 320, "fps": 10})

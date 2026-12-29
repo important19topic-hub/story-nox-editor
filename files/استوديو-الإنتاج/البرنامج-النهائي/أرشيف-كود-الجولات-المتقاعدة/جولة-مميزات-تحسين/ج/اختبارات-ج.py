@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """اختبارات وحدة ج: إصلاح سحب DOM/HTTP + فصول من كابشن + منصات دفعة.
 بلا متصفح مستخدم: node --check + DOM وهمي + HTTP محلي على نسخة مشروع."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -157,8 +161,7 @@ ok("لا تحذيرات فصول على عينة سليمة", res["warnings"] ==
 short = feat.build_chapters(caps[:3], duration=9.5)
 ok("فصول قصيرة: تحذير <3 فصول صريح لا إخفاء",
    any("3 فأكثر" in w for w in short["warnings"]), short["warnings"])
-proj = json.load(open(os.path.join(FINAL, "عينة", "مشروع-صغير.json"),
-                      encoding="utf-8"))
+proj = read_json(os.path.join(FINAL, "عينة", "مشروع-صغير.json"))
 from_proj = feat.captions_from(proj)
 ok("كابشن من dict مشروع موحّد (كليبان نصيان)",
    len(from_proj) == 2 and from_proj[0]["text"] == "لا تفتح الباب", from_proj)

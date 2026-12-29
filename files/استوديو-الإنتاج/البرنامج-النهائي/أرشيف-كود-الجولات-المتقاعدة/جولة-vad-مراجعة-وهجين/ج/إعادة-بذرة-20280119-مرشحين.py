@@ -6,6 +6,10 @@
 بـ--opt-in صريح فقط). اقتراحات فقط auto_delete=False، عينة
 محاكاة اقتراح موسومة ليست حذفًا آليًا ولا اعتماد نشر.
 لا ثري دي ولا نشر ولا مدفوع ولا B-roll."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -95,10 +99,10 @@ def align_with_candidate(script, raw, sel, cand):
 
 
 def main():
-    before = json.load(open(os.path.join(
-        OLD, "نتائج-تدريب-أقسى-جديد.json"), encoding="utf-8"))
-    manifest = json.load(open(os.path.join(
-        OLD, "بيان-خام-أقسى-جديد.json"), encoding="utf-8"))
+    before = read_json(os.path.join(
+        OLD, "نتائج-تدريب-أقسى-جديد.json"))
+    manifest = read_json(os.path.join(
+        OLD, "بيان-خام-أقسى-جديد.json"))
     gen = load("rerun_gen", os.path.join(OLD, "تدريب-أقسى-جديد.py"))
     assert gen.SEED == 20280119
     real, v5, data = gen.build()          # نفس المولد والبذرة حرفيًا
@@ -300,7 +304,7 @@ def main():
     proof = {"exit": proof_cli["exit"]}
     pj = os.path.join(HERE, "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "duration_s": d.get("مدة_ثانية"),

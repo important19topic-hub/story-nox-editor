@@ -12,6 +12,10 @@
 للخام والنهائي، مقارنة رقمية بالبيان، وبطاقة تقييم لكل دور + تغطية قائمتي
 العشرين بندًا بندًا.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -146,8 +150,7 @@ def main():
     os.makedirs(HERE, exist_ok=True)
     raw = os.path.join(HERE, "خام-أقوى-ج.mp4")
     reuse = "--reuse" in sys.argv
-    manifest = (json.load(open(os.path.join(HERE, "بيان-الخام-المرجعي.json"),
-                               encoding="utf-8"))
+    manifest = (read_json(os.path.join(HERE, "بيان-الخام-المرجعي.json"))
                 if reuse and "--rebuild-raw" not in sys.argv
                 else build_raw(raw))
     json.dump(manifest, open(os.path.join(HERE, "بيان-الخام-المرجعي.json"),
@@ -157,8 +160,7 @@ def main():
     print(f"الخام: {total:.2f}ث")
 
     # 1) تفريغ + قاموس
-    result = (json.load(open(os.path.join(HERE, "تفريغ-الخام.json"),
-                             encoding="utf-8")) if reuse
+    result = (read_json(os.path.join(HERE, "تفريغ-الخام.json")) if reuse
               else tc.apply_glossary(tc.transcribe(raw)))
     json.dump(result, open(os.path.join(HERE, "تفريغ-الخام.json"), "w",
                            encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -170,8 +172,7 @@ def main():
     print(f"تفريغ: {len(sentences)} جملة، WER={w} ({nh}/{nr} كلمة)")
 
     # 2) اقتراح قص + مديات إبقاء
-    proposals = (json.load(open(os.path.join(HERE, "اقتراحات-القص.json"),
-                                encoding="utf-8")) if reuse
+    proposals = (read_json(os.path.join(HERE, "اقتراحات-القص.json")) if reuse
                  else tc.detect(sentences, total))
     json.dump(proposals, open(os.path.join(HERE, "اقتراحات-القص.json"), "w",
                               encoding="utf-8"), ensure_ascii=False, indent=1)

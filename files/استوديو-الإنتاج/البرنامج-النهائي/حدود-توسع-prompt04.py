@@ -49,6 +49,10 @@ indent=2، وlist_projects يتخطى *.history.json والمسجلة، وundo
 على قرص افتراضي قد لا تشبه قرص المستخدم.
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 
 import copy
 import gc
@@ -273,7 +277,7 @@ def measure_size(n_clips: int, n_tracks: int, workdir: str) -> dict:
 
     # املأ التاريخ بـ49 لقطة كما بعد 49 تحريرًا، ثم افتح من جديد
     hist = history_mod()
-    current = json.load(open(project_path, encoding="utf-8"))
+    current = read_json(project_path)
     history_path = project_path + ".history.json"
     _write_json_fsync(history_path, {
         "schema": hist.HISTORY_SCHEMA, "project": project_path,

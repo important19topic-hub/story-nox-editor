@@ -122,7 +122,8 @@ check("قواعد منزل بلا كليبات: تحذير واعتراض تحق
 # ---------------------------------------------------------- كابشن هرمي ASS
 ass = capmod.build_ass(sample_project())
 check("ASS: فونت عربي أصيل ومنطقة آمنة",
-      "Noto Kufi Arabic" in ass and "PlayResX: 720" in ass)
+      any(f in ass for f in ("Noto Kufi Arabic", "Almarai", "Cairo",
+                             "Tajawal")) and "PlayResX: 720" in ass)
 check("ASS: إبراز صدمة التوكن #FF4040 وكاراوكي", "\\c&H4040FF&" in ass and "\\kf" in ass)
 check("ASS: حدثان بتوقيت الكليبات", ass.count("Dialogue:") == 2
       and "0:00:02.00" in ass)

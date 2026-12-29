@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """سلامة بوابة مرشح ذروة احتفاظ آمن: بصمة/بذور/نتائج/حكم."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -42,7 +46,7 @@ check("criteria_retention_frozen",
       gate.CRITERIA["safe_regime_retention_frac_min"] == 0.80
       and gate.CRITERIA["eaten_total_max_s"] == 0.0)
 
-res = json.load(open(gate.RESULTS_PATH, encoding="utf-8")) \
+res = read_json(gate.RESULTS_PATH) \
     if os.path.exists(gate.RESULTS_PATH) else {}
 check("results_fingerprint_matches",
       res.get("fingerprint_sha256") == gate.fingerprint())

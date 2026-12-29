@@ -16,6 +16,10 @@
 لا متصفح، لا شبكة، لا مدفوع. الاعتماد: ffmpeg لفك الصوت + numpy.
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import argparse, json, math, os, subprocess, sys
 import numpy as np
 
@@ -161,7 +165,7 @@ def load_timed_words(path: str) -> list[dict]:
     يقبل: {"words":[{word,start,end}]} أو Whisper {"segments":[{words:[...]}]}
     أو قائمة مباشرة. التوقيت يُحترم كما هو؛ نصلح الرتابة فقط ونعلّم الإصلاح.
     """
-    data = json.load(open(path, encoding="utf-8"))
+    data = read_json(path)
     raw = []
     if isinstance(data, dict) and "segments" in data:
         for seg in data["segments"]:

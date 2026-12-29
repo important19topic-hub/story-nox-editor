@@ -7,6 +7,10 @@
 الأمان الحالية. وترتيب كلمات الكاراوكي والمختلط عربي/إنجليزي/رقم
 يُفحص في نص ASS الفعلي لا بالتوقيت وحده."""
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 
 import importlib.util
 import json
@@ -141,9 +145,8 @@ with tempfile.TemporaryDirectory() as td:
           parse_style(ass_fb)[1]["Fontname"] == "Almarai")
 
     # ---- كل مرشح في السلسلة مدرج في manifest بترخيص OFL
-    manifest = json.load(open(os.path.join(
-        STUDIO, "البرنامج-النهائي", "أساس-R", "manifest-التراخيص.json"),
-        encoding="utf-8"))
+    manifest = read_json(os.path.join(
+        STUDIO, "البرنامج-النهائي", "أساس-R", "manifest-التراخيص.json"))
     for cand in capmod.FONT_CANDIDATES:
         hits = [e for e in manifest["entries"]
                 if cand.path.endswith(e["file"]) or e["file"] == cand.path]
@@ -180,8 +183,8 @@ with tempfile.TemporaryDirectory() as td:
 
 
     # ---- توحيد Q2: التوكنات تحكم ASS الهرمي فعليًا (لا قيم موزعة)
-    tokens = json.load(open(os.path.join(
-        STUDIO, "البرنامج-النهائي", "design-tokens.json"), encoding="utf-8"))
+    tokens = read_json(os.path.join(
+        STUDIO, "البرنامج-النهائي", "design-tokens.json"))
     hier_tok = tokens["caption_hierarchical"]
     colors = tokens["colors"]
 

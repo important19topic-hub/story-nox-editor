@@ -11,6 +11,10 @@
 العينة محاكاة اقتراح موسومة (تطبيق افتراضي لاقتراحات القص + loudnorm)
 وليست حذفًا آليًا ولا اعتماد نشر. لا يعدّل برنامج.py ولا ملفات غيره.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -423,7 +427,7 @@ def main():
     proof = {"exit": proof_cli["exit"]}
     pj = os.path.join(HERE, "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"), "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),
                       "peak_dbtp": d.get("علو", {}).get("ذروة_dBTP"),

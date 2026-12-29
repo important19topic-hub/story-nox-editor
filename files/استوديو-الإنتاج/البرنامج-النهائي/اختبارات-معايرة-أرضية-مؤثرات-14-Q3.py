@@ -8,6 +8,10 @@
 وأن وكيل الحجب النطاقي يفرّق نوع المؤثر وسياقه عند LUFS نفسه،
 وأن stems/Q3 بأدواتهما القائمة يعطيان الأرقام المسجلة.
 التشغيل: python3 اختبارات-معايرة-أرضية-مؤثرات-14-Q3.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -192,7 +196,7 @@ with tempfile.TemporaryDirectory(prefix="calib-test-") as td:
           str(center))
 
     txt_path, json_path = result["report_paths"]
-    saved = json.load(open(json_path, encoding="utf-8"))
+    saved = read_json(json_path)
     check("تقرير معايرة مكتوب txt+json والمحفوظ applied=False",
           os.path.isfile(txt_path) and os.path.isfile(json_path)
           and saved["applied"] is False

@@ -4,6 +4,10 @@
 استئناف) ← صوت مرحلي نحو -16/-1.5 + كابشن كلمة بكلمة مقروء ← proof.
 نفس خام/تفريغ الجولة السابقة للمقارنة العادلة (بلا إعادة تفريغ/مدفوع).
 تشغيل: python3 تشغيل-الجولة.py  (داخليًا مرتان: الثانية تثبت الاستئناف)"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -43,7 +47,7 @@ dump = lambda path, data: json.dump(
 def run_pipeline():
     total = taf.duration(RAW)
     sentences = taf.apply_glossary(
-        json.load(open(TRANSCRIPT, encoding="utf-8")))["sentences"]
+        read_json(TRANSCRIPT))["sentences"]
     project = core.Project.from_dict({
         "name": "عينة جولة أقوى أ", "clips": [{"path": RAW, "end": total}],
         "style": "horror_cold",

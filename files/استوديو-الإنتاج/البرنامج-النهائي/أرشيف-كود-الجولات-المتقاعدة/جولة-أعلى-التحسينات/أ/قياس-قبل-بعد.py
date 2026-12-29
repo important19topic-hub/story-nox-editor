@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """قياس قبل/بعد: Q7 الهامشية وحالات الحماية + محاذاة مركبة و0022.
 يكتب تقرير-قبل-بعد.json/.txt وعينة-محاذاة-0022.json بجانبه."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -132,9 +136,8 @@ report["alignment"]["synthetic_9"] = {"old_energy_silence": agg(old_maes),
                                       "new_spectral_dp": agg(new_maes)}
 
 # 0022 الحقيقي مقابل مرجع ASR المباشر (72 كلمة؛ المستوفاة مستبعدة)
-ref = json.load(open(os.path.join(
-    STUDIO, "تطوير-كابشن-وتصدير", "كلمات", "كلمات-0022-موقوتة.json"),
-    encoding="utf-8"))["words"]
+ref = read_json(os.path.join(
+    STUDIO, "تطوير-كابشن-وتصدير", "كلمات", "كلمات-0022-موقوتة.json"))["words"]
 audio = os.path.join(STUDIO, "تطوير-كابشن-وتصدير", "قاعدة-نظيفة-0022.mp4")
 script = " ".join(w["word"] for w in ref)
 idx = [i for i, w in enumerate(ref) if w["source"] == "asr"]

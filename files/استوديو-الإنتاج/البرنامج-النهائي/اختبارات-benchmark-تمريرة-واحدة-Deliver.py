@@ -4,6 +4,10 @@
 التشغيل ونتيجة موسومة مولّدة، بلا رندر جديد هنا (الرندر في
 benchmark نفسه واختبارات أدوات-صوت-ومهام).
 التشغيل: python3 اختبارات-benchmark-تمريرة-واحدة-Deliver.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -50,7 +54,7 @@ check("benchmark_graph_builds_single_pass",
       built["ok"] and built["ffmpeg_invocations"] == 1
       and built["argv"].count("-filter_complex") == 1)
 result_path = os.path.join(HERE, "benchmark-تمريرة-واحدة-Deliver.json")
-result = json.load(open(result_path, encoding="utf-8")) \
+result = read_json(result_path) \
     if os.path.isfile(result_path) else {}
 check("benchmark_result_labeled_all_pass",
       result.get("label") == "generated_testsrc2_sine_not_real_raw"

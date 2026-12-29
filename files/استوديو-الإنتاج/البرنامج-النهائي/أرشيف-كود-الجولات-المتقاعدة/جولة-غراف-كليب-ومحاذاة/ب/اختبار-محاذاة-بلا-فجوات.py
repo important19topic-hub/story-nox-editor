@@ -4,6 +4,10 @@
 جزر مُصلحة أو أنوية مقاطع) على مركّب متصل وبفجوات بثلاث بذور
 (تطوير/محتجزة/ثالثة لم تُمس أثناء الضبط) + عينة الملتصق السابقة.
 تشغيل: python3 اختبار-محاذاة-بلا-فجوات.py  (يكتب نتائج-الاختبار.json)"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -44,8 +48,8 @@ summary = {}
 for suffix, label in (("", "تطوير"), ("-محتجزة", "محتجزة"),
                       ("-ثالثة", "ثالثة")):
     for kind in ("بلا-فجوات", "بفجوات"):
-        ref = json.load(open(os.path.join(
-            HERE, f"مرجع-{kind}{suffix}.json"), encoding="utf-8"))["words"]
+        ref = read_json(os.path.join(
+            HERE, f"مرجع-{kind}{suffix}.json"))["words"]
         audio = os.path.join(HERE, f"عينة-{kind}{suffix}.wav")
         samples = fix.decode_audio_mono_16k(audio)
         old_isl, old_meta = sp.align_caption_words_spliced(
@@ -89,8 +93,7 @@ for suffix, label in (("", "تطوير"), ("-محتجزة", "محتجزة"),
 # ---- عينة الملتصق السابقة (نهائي تدريب 81.96ث/129 كلمة): لا تراجع
 script2 = open(os.path.join(TRAIN, "سكربت-المحفوظ.txt"),
                encoding="utf-8").read()
-manifest = json.load(open(os.path.join(TRAIN, "بيان-مرجعي.json"),
-                          encoding="utf-8"))
+manifest = read_json(os.path.join(TRAIN, "بيان-مرجعي.json"))
 truth = [{"word": w["word"], "start": w["timeline_start"],
           "end": w["timeline_end"]}
          for km in manifest["kept_map"] for w in km["words"]]
@@ -107,8 +110,7 @@ check("سابقة: MAE <=0.025ث (كان 0.0196 بالجزر، لا تراجع)"
       e_prev["start_mae"] <= 0.025, f"MAE={e_prev['start_mae']}")
 
 # ---- مراسٍ جمل على المتصل: نافذة كل جملة من المرجع (حدود معلومة)
-ref = json.load(open(os.path.join(HERE, "مرجع-بلا-فجوات.json"),
-                     encoding="utf-8"))["words"]
+ref = read_json(os.path.join(HERE, "مرجع-بلا-فجوات.json"))["words"]
 lines = [ln for ln in script.splitlines() if ln.strip()]
 anchors, idx = [], 0
 for ln in lines:

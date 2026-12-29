@@ -4,6 +4,10 @@
 فاسدة وlinear غير مبرر، تطابق الافتراضي مع القائم (كي فريمات/غراف/
 senior_motion).
 تشغيل: python3 اختبارات-إعدادات-موشن-Q4.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import inspect
 import json
@@ -32,7 +36,7 @@ def check(name, cond, detail=""):
 
 
 def rejects(name, mutate):
-    data = json.load(open(mc.CONFIG_PATH, encoding="utf-8"))
+    data = read_json(mc.CONFIG_PATH)
     mutate(data)
     try:
         mc.validate_motion_config(data)
@@ -91,7 +95,7 @@ rejects("يرفض مدة سالبة",
 rejects("يرفض إلغاء سياسة حظر linear",
         lambda d: d["policy"].__setitem__("linear_banned_by_default", False))
 rejects("يرفض عنصرًا مفقودًا", lambda d: d["elements"].pop("shock_hit"))
-data = json.load(open(mc.CONFIG_PATH, encoding="utf-8"))
+data = read_json(mc.CONFIG_PATH)
 data["elements"]["transition"].update(
     easing="linear", justification="مؤشر ميكانيكي مقصود بسرعة ثابتة")
 ok_cfg = mc.validate_motion_config(data)

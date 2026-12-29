@@ -9,6 +9,10 @@ undo/رفض حذف آخر لقطة/ملف تالف يُحفظ في .bak لا ي�
 مرتبة ورفض فارغ/سالب، بروكسي/proof لمفقود، ومصادر تشخيص بقائمة
 بيضاء ترفض المجهول. لا لمس لبيانات المشروع الحقيقية.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -310,7 +314,7 @@ with tempfile.TemporaryDirectory() as td:
     check("حفظ تلقائي: restore فعلي يكتب الهدف ويتحقق من بصمته",
           rec["restored"] is True
           and fine.check_project_file(proj_path)["ok"] is True
-          and json.load(open(proj_path, encoding="utf-8"))["name"] == "ن")
+          and read_json(proj_path)["name"] == "ن")
     corrupt = os.path.join(td, "corrupt.json")
     open(corrupt, "w", encoding="utf-8").write("{مقطوع")
     check("فحص ملف مشروع: JSON مقطوع ومفقود فشل صريح لا ok",

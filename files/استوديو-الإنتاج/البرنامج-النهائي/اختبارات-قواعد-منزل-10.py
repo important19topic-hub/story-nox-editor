@@ -4,6 +4,10 @@
 تُحجب/تُحذّر برسالة، غياب الملف يفشل بوضوح، خطاف ما بعد الرندر يقترح
 بلا اعتماد آلي ولا لمس لملف القواعد. كل شيء في مجلد مؤقت + نسخة من
 ملف القواعد الحقيقي؛ لا لمس للأصل ولا STATE ولا حالة البناء."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib, importlib.util, json, os, shutil, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -38,7 +42,7 @@ def main():
     shutil.copyfile(REAL_RULES, rules_copy)
     os.environ["STORY_NOX_HOUSE_RULES_PATH"] = rules_copy
     h = load_mod("house10_test", os.path.join(HERE, "قواعد-منزل-10.py"))
-    real = json.load(open(REAL_RULES, encoding="utf-8"))
+    real = read_json(REAL_RULES)
 
     # 1) مشروع تالٍ يقرأ القواعد فعلًا: نسخة/عدد/هاش من الملف نفسه
     ok_spec = {"transition_s": 0.2, "graphics_clear_of_face": True}
@@ -55,7 +59,7 @@ def main():
           f"warnings={[w['id'] for w in rep['warnings']]}")
 
     # 2) العتبة من الملف لا من الكود: تعديل نسخة الاختبار يغيّر الحكم
-    data = json.load(open(rules_copy, encoding="utf-8"))
+    data = read_json(rules_copy)
     for r in data["قواعد"]:
         if r["id"] == "R01":
             r["فحص"] = "transition_s<=0.1"
@@ -165,7 +169,7 @@ def main():
               "قواعد المنزل" in str(e) and "مفقودة" in str(e),
               type(e).__name__)
     os.environ["STORY_NOX_HOUSE_RULES_PATH"] = rules_copy
-    bad_proj = json.load(open(sample, encoding="utf-8"))
+    bad_proj = read_json(sample)
     bad_proj.setdefault("house_spec", {}).update(
         {"transition_s": 3.0, "graphics_over_face": True})
     bad_path = os.path.join(tmp, "مشروع-مخالف.json")

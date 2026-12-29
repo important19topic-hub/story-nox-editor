@@ -5,6 +5,10 @@
 التشغيل: python3 اختبارات-فهرس-تايملاين-وmutations-دائمة.py
 لا نشر ولا حذف آلي لملف منشأ: تراجع أول تصدير ينقله محفوظًا.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -226,8 +230,8 @@ def main():
               and "بصمة" in tl["mutations"]["warning"]
               and tl["mutations"]["can_undo"] is False
               and len(quarantined) == 1
-              and json.load(open(os.path.join(
-                  tmp, quarantined[0]), encoding="utf-8"))["undo"]
+              and read_json(os.path.join(
+                  tmp, quarantined[0]))["undo"]
               == [], str(tl["mutations"])[:300])
         check("ملف المشروع المنشأ باقٍ بعد كل ذلك",
               os.path.isfile(created))

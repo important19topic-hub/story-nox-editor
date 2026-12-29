@@ -8,6 +8,10 @@
 بلا نشر، بلا ثري دي، بلا استهلاك مدفوع. الخام مركّب من عينة كلام عربية
 حقيقية موجودة + B-roll مكتبة موثقة — ليس قصة راوٍ حقيقية.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, re, subprocess, sys, tempfile, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -140,10 +144,10 @@ def main():
     reuse = "--reuse" in sys.argv and os.path.exists(raw) \
         and os.path.exists(man_p) and os.path.exists(asr_p)
     if reuse:  # إعادة تشغيل القص فأعلى دون إعادة بناء/تفريغ مكلفين
-        man = json.load(open(man_p, encoding="utf-8"))
-        asr = json.load(open(asr_p, encoding="utf-8"))
-        proof_raw = json.load(open(os.path.join(
-            HERE, "خام-صعب-طويل-proof.json"), encoding="utf-8"))
+        man = read_json(man_p)
+        asr = read_json(asr_p)
+        proof_raw = read_json(os.path.join(
+            HERE, "خام-صعب-طويل-proof.json"))
         print("reuse raw+asr", man["مدة_الخام"], flush=True)
     else:
         man = build_raw(raw)

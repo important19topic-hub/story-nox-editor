@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """اختبارات تقرير علو Q3: عينات مولدة بـffmpeg وقياس فعلي وحالات حجب مقاسة."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -71,7 +75,7 @@ with tempfile.TemporaryDirectory() as td:
     check("تقرير مرفق بجانب الناتج txt+json",
           os.path.isfile(txt) and os.path.isfile(js)
           and "نسبة حوار/سرير" in open(txt, encoding="utf-8").read()
-          and json.load(open(js, encoding="utf-8"))["verdict"] == "pass",
+          and read_json(js)["verdict"] == "pass",
           f"{txt} | {js}")
 
     # فشل 1: حوار منحرف يسارًا فقط

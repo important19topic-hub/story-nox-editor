@@ -7,6 +7,10 @@
   python3 اختبارات-مباشر-وكاش.py اختبار  # اختبارات بعد التعديل + قياس بعد
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 
 import importlib.util
 import json
@@ -187,8 +191,7 @@ def main():
           ov.get("audio_mode") == "pipeline", ov.get("audio_mode"))
     before = {}
     if os.path.isfile(os.path.join(HERE, "قبل.json")):
-        before = json.load(open(os.path.join(HERE, "قبل.json"),
-                                encoding="utf-8"))
+        before = read_json(os.path.join(HERE, "قبل.json"))
 
     def before_reconstructed(out):
         """المسار القديم بمكوناته: رندر تسلسلي+حرق+بوابات (المشغّل)

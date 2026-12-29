@@ -7,6 +7,10 @@
 فحص تراجع عن العمليات القائمة move/trim/reorder/delete/undo/redo.
 لا يُعدَّل برنامج.py ولا العينة؛ يُتحقق ببصمة قبل/بعد.
 التشغيل: python3 اختبارات-تحرير-متقدم.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -107,7 +111,7 @@ try:
     shutil.copytree(SAMPLE, work)
     # مسار كابشن ثانٍ بكليب متداخل زمنيًا مع ك1 لاختبار رفض validate
     ppath = os.path.join(work, "مشروع-عينة.json")
-    data = json.load(open(ppath, encoding="utf-8"))
+    data = read_json(ppath)
     data["timeline"]["tracks"].append(
         {"id": "كابشن-2", "kind": "caption", "z_order": 21, "muted": False,
          "hidden": False, "clips": [

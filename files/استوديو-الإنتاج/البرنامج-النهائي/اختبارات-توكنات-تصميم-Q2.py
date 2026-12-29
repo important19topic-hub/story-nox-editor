@@ -3,6 +3,10 @@
 """اختبارات Q2 design tokens معزولة: قراءة من الملف الواحد، رفض قيمة
 فاسدة، تطابق الافتراضي مع القيم الموزعة سابقًا في الكابشن/الغراف.
 تشغيل: python3 اختبارات-توكنات-تصميم-Q2.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy
 import importlib.util
 import json
@@ -32,7 +36,7 @@ def check(name, cond, detail=""):
 
 
 def rejects(name, mutate):
-    data = json.load(open(dt.TOKENS_PATH, encoding="utf-8"))
+    data = read_json(dt.TOKENS_PATH)
     mutate(data)
     try:
         dt.validate_design_tokens(data)

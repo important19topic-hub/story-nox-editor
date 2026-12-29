@@ -7,6 +7,10 @@ SFX فقط يُسقط سرد الخام كله بصمت، وقد تنجح الب
   فحص  مشروع.json            → تقرير JSON؛ خروج 1 عند خطر سقوط سرد
   إصلاح مشروع.json مخرج.json → يعكس كليبات الفيديو صوتًا صريحًا ويحفظ SFX
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy, json, sys
 
 def analyze(proj):
@@ -57,7 +61,7 @@ def fix(proj):
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
-    proj = json.load(open(sys.argv[2],encoding="utf-8"))
+    proj = read_json(sys.argv[2])
     if cmd in ("فحص","check"):
         rep = analyze(proj); print(json.dumps(rep,ensure_ascii=False,indent=1))
         sys.exit(1 if rep["narration_drop_risk"] else 0)

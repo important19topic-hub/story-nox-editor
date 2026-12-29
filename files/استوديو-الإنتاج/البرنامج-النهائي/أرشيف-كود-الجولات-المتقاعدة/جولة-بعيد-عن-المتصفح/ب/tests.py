@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """اختبارات مسار ب — تُشغَّل بعد proof_run.py:  python3 tests.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import json, os, sys, tempfile, unittest
 import numpy as np
 
@@ -15,7 +19,7 @@ SAMPLES = os.path.join(HERE, "عينات")
 class CaptionAlign(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.proof = json.load(open(os.path.join(HERE, "proof.json"), encoding="utf-8"))
+        cls.proof = read_json(os.path.join(HERE, "proof.json"))
         cls.wav = os.path.join(SAMPLES, "صوت-حدود-معروفة.wav")
         cls.script = open(os.path.join(SAMPLES, "سكربت.txt"), encoding="utf-8").read().strip()
 
@@ -65,10 +69,8 @@ class CaptionAlign(unittest.TestCase):
 class Rubric(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.cal = json.load(open(os.path.join(HERE, "calibration.json"),
-                                 encoding="utf-8"))["thresholds"]
-        cls.held = json.load(open(os.path.join(HERE, "rubric-heldout-results.json"),
-                                  encoding="utf-8"))
+        cls.cal = read_json(os.path.join(HERE, "calibration.json"))["thresholds"]
+        cls.held = read_json(os.path.join(HERE, "rubric-heldout-results.json"))
 
     def test_heldout_all_correct(self):
         wrong = [k for k, v in self.held.items() if not v["correct"]]

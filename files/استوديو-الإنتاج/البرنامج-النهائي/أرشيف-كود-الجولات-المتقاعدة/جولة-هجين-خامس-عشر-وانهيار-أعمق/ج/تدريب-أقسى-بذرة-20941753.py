@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 20941753 (بُحث عنها في ملفات المشروع py/txt/json/md بلا أي نتيجة قبل التشغيل) — أقسى من 20941753: 63 جملة بإضافة همس ثامن -56.5 وجملة طويلة ثالثة وتصحيح رقم ثالث وفخ حيوان قطة/كلب، صمت حتى 20ث وقيادة 11ث، همس -50..-56.5 ×8، ضجيج أبيض/أزرق متغير بذروات وقفزات أعلى (+22/+20 وتأرجح swell +23)، ريفيرب أقوى وأطول حتى 4.2ث، تداخلات وضحك/بكاء أعلى، محاولات تصحيح ×11 وفخاخ تكملة و«مو X» قصصية ×3 وقرابة/ألوان/طقس/حيوان، سواد/تجميد/داكن حي. القائم الافتراضي فقط: مسار-موحد (v5) + محاولات + محاذاة راوي-واقعي عبر برنامج.py دون أي --opt-in إطلاقًا؛ حارس بلا opt-in لأحدث مرشحين (هجين-خامس-عشر وانهيار-أعمق-لاحق). نفس صيغة بطاقة وأوزان 20941753 حرفيًا. اقتراحات باعتماد فقط auto_delete/auto_apply=False، لا B-roll، لا حذف آلي؛ عينة محاكاة اقتراح موسومة simulated_proposal + proof + Q1-Q7."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -651,7 +655,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

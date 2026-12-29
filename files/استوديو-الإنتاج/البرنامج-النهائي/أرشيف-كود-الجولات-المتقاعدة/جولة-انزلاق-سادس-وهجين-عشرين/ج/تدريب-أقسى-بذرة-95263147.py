@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 95263147 (grep صفر نتائج قبل التشغيل؛ السابقة 84120753 خام 1015.64ث بطاقة 1.11/10) — أقسى: قيادة 30ث، همس ×15 أخفت 2dB حتى -72.5، صراخ +45، هادئ -49، محجوبة -33/-35/-37 تحت حيوان، صمت حتى 56ث، قفزات ضجيج +38/+36 وswell +39، ريفيرب حتى 12.5ث. القائم الافتراضي فقط بلا أي --opt-in؛ حارس هجين-تاسع-عشر وذروة-ضجيج-لاحق بلا opt-in. اقتراحات باعتماد فقط، لا B-roll/حذف آلي؛ عينة simulated_proposal + proof + Q."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -461,7 +465,7 @@ def run_cli(args, timeout=2700):
     key=hashlib.sha256(json.dumps(args,ensure_ascii=False).encode()).hexdigest()[:16]
     cp=os.path.join(HERE,"كاش-cli-"+key+".json")
     if os.path.exists(cp):
-        return json.load(open(cp,encoding="utf-8"))
+        return read_json(cp)
     out=_run_cli_raw(args,timeout)
     json.dump(out,open(cp,"w",encoding="utf-8"),ensure_ascii=False)
     return out
@@ -929,7 +933,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

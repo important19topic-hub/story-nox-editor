@@ -10,6 +10,10 @@ auto_delete/auto_apply=False، لا تعديل برنامج.py ولا حالة �
 فحص تعميم إضافي: نفس مولّد الأقسى ببذور أخرى + خطتا v5
 الأوسع dev/heldout (موسيقى) قبل/بعد بنفس التعريفات.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -134,8 +138,7 @@ def main():
     real, v5, data = gen.build()
     assert gen.SEED == 20271207
     # تحقق البيانات نفسها: بيان الجولة السابقة + بصمة الخام
-    manifest = json.load(open(os.path.join(GEN_DIR, "بيان-خام-أقسى.json"),
-                              encoding="utf-8"))
+    manifest = read_json(os.path.join(GEN_DIR, "بيان-خام-أقسى.json"))
     same_utts = manifest["utterances"] == data["utts"]
     raw_hash = hashlib.sha256(
         np.asarray(data["raw"], dtype=np.float64).tobytes()).hexdigest()

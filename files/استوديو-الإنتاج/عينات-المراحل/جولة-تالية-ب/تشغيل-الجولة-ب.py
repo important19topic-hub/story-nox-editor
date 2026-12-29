@@ -11,6 +11,10 @@
  6) انتقالات motion الأربعة + بوابة الدفع في موصلات.py + proof نهائي
 المخرجات كلها في هذا المجلد، والملخص ملخص-الجولة-ب.json.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, socket, subprocess, sys, time, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -106,8 +110,8 @@ def main():
               ["c1", "c2", "c3", "c4"] and p["revision"] == 0, p["revision"])
 
         code, p = http(port, "/api/project/move", {"id": "c2", "to": 0})
-        disk = json.load(open(proj_path, encoding="utf-8"))
-        bak = json.load(open(proj_path + ".bak", encoding="utf-8"))
+        disk = read_json(proj_path)
+        bak = read_json(proj_path + ".bak")
         check("ترتيب + حفظ تلقائي على القرص",
               [c["id"] for c in p["clips"]] == ["c2", "c1", "c3", "c4"]
               and disk["revision"] == 1 and bak["revision"] == 0
@@ -164,7 +168,7 @@ def main():
             server.kill()
 
     # ---------- بناء التايملاين المحرَّر
-    project = json.load(open(proj_path, encoding="utf-8"))
+    project = read_json(proj_path)
     timeline_out = os.path.join(HERE, "تايملاين-محرر.mp4")
     built = prog.render_timeline_project(project, timeline_out, base_dir=STUDIO)
     check("بناء تايملاين بانتقالات",

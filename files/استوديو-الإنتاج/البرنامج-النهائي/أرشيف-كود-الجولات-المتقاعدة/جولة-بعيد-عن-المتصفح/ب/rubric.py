@@ -10,6 +10,10 @@
 احتياطية معلنة. فشل صلب عند انهيار بُعد حرج مهما كان المتوسط.
 """
 from __future__ import annotations
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import argparse, json, math, os, subprocess, sys
 import numpy as np
 
@@ -196,7 +200,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     cal = None
     if a.calibration and os.path.isfile(a.calibration):
-        cal = json.load(open(a.calibration, encoding="utf-8"))["thresholds"]
+        cal = read_json(a.calibration)["thresholds"]
     results = [evaluate(v, cal) for v in a.videos]
     text = json.dumps(results, ensure_ascii=False, indent=1)
     if a.out:

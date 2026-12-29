@@ -3,6 +3,10 @@
 """اختبارات ربط Q3 بمسار التصدير: run_q3_export_gate قياس فعلي،
 سليم مقبول، منحرف محجوب، غياب حوار/سرير not_applicable معلن لا
 نجاح صامت، وأخطاء تعود dict محجوبًا بأصلها بلا رفع استثناء."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -69,7 +73,7 @@ with tempfile.TemporaryDirectory() as td:
           os.path.dirname(txt) == td and os.path.isfile(txt)
           and os.path.isfile(js)
           and "proposed_unconfirmed" in open(txt, encoding="utf-8").read()
-          and json.load(open(js, encoding="utf-8"))["ok"] is True
+          and read_json(js)["ok"] is True
           and r["thresholds_status"].startswith("proposed_unconfirmed")
           and "بانتظار تأكيد المستخدم" in
           r["threshold_sources"]["lufs_tolerance_db"], f"{txt} | {js}")

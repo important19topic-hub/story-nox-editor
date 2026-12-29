@@ -7,6 +7,10 @@ PROP_COLORS/طبقة الغراف، تمديد-وجلد، HTML برنامج.py،
 الواحد، وتغيير التوكن/الكونفيج يغيّر الناتج، والافتراضي مطابق للقائم
 حرفيًا. مدد caller تبقى null بلا رقم مخترع.
 تشغيل: python3 اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy
 import hashlib
 import importlib.util
@@ -56,7 +60,7 @@ for name, mutate in (
          lambda d: d["spacing"].__setitem__("bogus", 3)),
         ("يرفض scope rgb خارج 255",
          lambda d: d["scope"].__setitem__("bg_rgb", [0, 0, 999]))):
-    data = json.load(open(dt.TOKENS_PATH, encoding="utf-8"))
+    data = read_json(dt.TOKENS_PATH)
     mutate(data)
     try:
         dt.validate_design_tokens(data)
@@ -335,7 +339,7 @@ for name, mutate in (
          lambda d: d["graph_layer"].__setitem__("plot_pad_ratio", 0)),
         ("يرفض مفتاح ui مجهولًا غير لوني",
          lambda d: d["ui"].__setitem__("bogus", "x"))):
-    data = json.load(open(dt.TOKENS_PATH, encoding="utf-8"))
+    data = read_json(dt.TOKENS_PATH)
     mutate(data)
     try:
         dt.validate_design_tokens(data)

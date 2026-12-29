@@ -11,6 +11,10 @@ ColorNodeGraphLogic وColorCurvesLogic وColorWheelsLogic JS حرفية
 منسوخ ببصمة framemd5 وHDR مرفوض، وcrossfade_adjacent opt-in
 (غائب/False حرفيًا بلا مفتاح، وTrue مزج مباشر بلا هوية).
 التشغيل: python3 اختبارات-color-node-graph-تصدير.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -386,8 +390,7 @@ os.makedirs(wire_tmp)
 for _f in ("خام-صغير.mp4", "بطاقة-باب.png"):
     shutil.copy(os.path.join(HERE, "عينة", _f),
                 os.path.join(wire_tmp, _f))
-_proj = json.load(open(os.path.join(HERE, "عينة", "مشروع-صغير.json"),
-                       encoding="utf-8"))
+_proj = read_json(os.path.join(HERE, "عينة", "مشروع-صغير.json"))
 for _t in _proj["timeline"]["tracks"]:
     _t["clips"] = [c for c in _t["clips"] if c.get("kind") != "text"]
     for _c in _t["clips"]:

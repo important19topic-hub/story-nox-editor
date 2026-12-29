@@ -7,6 +7,10 @@ HERE/STUDIO/SUITES في مجلد مؤقت فلا تُمس نتائج regression 
 حارس: مرشح لا يطابق شيئًا يجب أن يفشل صراحة وألا يمسح النتائج
 السابقة بادعاء 0/0 ناجحة.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import contextlib
 import importlib.util
 import io
@@ -81,9 +85,8 @@ with tempfile.TemporaryDirectory() as td:
               code == 0 and results[0]["exit"] == 0
               and "ok suite" in results[0]["tail"])
         import hashlib
-        man = json.load(open(os.path.join(
-            here, "نتائج-كل-الاختبارات.manifest.json"),
-            encoding="utf-8"))
+        man = read_json(os.path.join(
+            here, "نتائج-كل-الاختبارات.manifest.json"))
         check("manifest بصمات مكتوب وبصمتا النتائج تطابقان الملفين",
               man["suites_total"] == 1 and man["suites_passed"] == 1
               and man["results_json_sha256"] == hashlib.sha256(

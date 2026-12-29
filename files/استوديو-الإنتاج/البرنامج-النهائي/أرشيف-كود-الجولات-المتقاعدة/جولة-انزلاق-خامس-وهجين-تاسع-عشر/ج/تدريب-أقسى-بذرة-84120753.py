@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 84120753 (بُحث عنها وعن مشتقاتها grep في ملفات المشروع py/txt/json/md بلا أي نتيجة قبل التشغيل؛ السابقة 73019486 خام 789.34ث/105 جملة/906 كلمة بطاقة 1.11/10) — أطول وأقسى: قيادة 26ث، همس ×15 حتى -70.5dB، صراخ مقصوص +42، هادئ -46، ثلاثة أسطر محجوبة -30/-32/-34dB تحت حيوان أقوى لقياس انزلاق بعد كل محجوب، فخاخ حشو قبل مرجع عارٍ ×4 + أحادي فرق ×2 + عالي احتواء ×2، فخاخ مو X وقرابة ولون وطقس وحيوان إضافية، محاولات إضافية ×3، صمت أطول حتى 48ث، ضجيج أبيض/أزرق متغير أقوى (قفزات +35/+33 وswell +36)، هسهسة/مروحة/همهمة/درون/وردي أقوى، ريفيرب حتى 10.5ث، تداخل/غير كلامي ×12 وحيوان ×12، سواد/تجميد/داكن حي ×6. القائم الافتراضي فقط دون أي --opt-in إطلاقًا؛ حارس بلا opt-in لأحدث مرشحين (هجين-ثامن-عشر وذروة-ضجيج-لاحق). نفس صيغة بطاقة وأوزان الجولة السابقة. اقتراحات باعتماد فقط auto_delete/auto_apply=False، لا B-roll، لا حذف/إدراج آلي؛ عينة simulated_proposal + proof + Q معلنة."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -919,7 +923,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

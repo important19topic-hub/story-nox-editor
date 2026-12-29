@@ -4,6 +4,10 @@
 صريحة: changelog ناقص محجوب، benchmark بتراجع محجوب، فشل غير مسجل
 محجوب، وسليم يمر. ملفات مؤقتة فقط؛ لا لمس للسجل/النتائج الحقيقيين
 إلا قراءة تحقق صيغة."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import hashlib
 import importlib.util
 import json
@@ -317,7 +321,7 @@ with tempfile.TemporaryDirectory() as td:
           and out2["skipped_already_recorded"] == [5]
           and len(log02.read_log(log)) == 1
           and out2["proof_sha256"] == out["proof_sha256"])
-    snap = json.load(open(proof, encoding="utf-8"))
+    snap = read_json(proof)
     check("لقطة البرهان توثق كل السجلات وتصنيفها وبصمة مصدرها",
           snap["total"] == 5 and len(snap["rows"]) == 5
           and snap["source_state_sha256_at_extraction"]
@@ -381,7 +385,7 @@ with tempfile.TemporaryDirectory() as td:
           and last["برهان_بصمة"]["sha256"]
           == hashlib.sha256(open(proof, "rb").read()).hexdigest()
           and gate.quality_gate("Q7", log)["allowed"])
-    snap = json.load(open(proof, encoding="utf-8"))
+    snap = read_json(proof)
     check("لقطة برهان benchmark توثق قبل/بعد والتعارضات والحد الدلالي",
           snap["kind"] == "Q7-same-clip-benchmark"
           and snap["comparison"]["ok"]

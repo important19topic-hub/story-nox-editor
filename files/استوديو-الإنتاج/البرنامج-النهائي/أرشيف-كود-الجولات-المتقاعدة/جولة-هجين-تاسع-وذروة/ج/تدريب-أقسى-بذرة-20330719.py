@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب أقسى ببذرة جديدة تمامًا 20330719 (بحث بلا نتيجة في ملفات المشروع) — أطول وأقسى من 20330719: همس -36..-40 ×6، ضجيج أبيض/أزرق متغير بقفزات لذروة قصوى فوق +2 السابق، ريفيرب أقوى وأطول، تداخلان وضحك/بكاء أعلى، تصحيح اسم/رقم ×2 ومكان/اعتراض زمني، محاولات وفخاخ تكملة قرابة/ألوان/طقس موسعة، صمت حتى 8ث، سواد/تجميد/داكن حي. يُشغَّل القائم فقط: vad-ثمن-حماية + هجين-ثامن عبر برنامج.py --opt-in صريح، ولا مرشحي هذه الجولة (تاسع/ذروة) إطلاقًا؛ حارس بلا opt-in يثبت candidate_ran=False وبقاء الافتراضي. نفس صيغة بطاقة وأوزان بذرة 20330719. اقتراحات باعتماد فقط auto_delete/auto_apply=False، لا B-roll، لا حذف آلي؛ العينة محاكاة اقتراح موسومة + proof + Q."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -602,7 +606,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

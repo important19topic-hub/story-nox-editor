@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 28461937 (grep -R -F في ~/workspace/goals/story-nox-2/files/ صفر نتائج قبل التشغيل، وكذلك مشتقاتها +4242/+7777/+8888/+9999/+1111 صفر في المحتوى وأسماء الملفات؛ السابقة 17010738 خام 1196.80ث/134 جملة بطاقة 1.11/10 ومحاذاة MAE 37.7665ث وproof fail 1.6) — أقسى بمعايير معلنة: قيادة 54ث (50)، همس ×15 أخفت 2dB إضافية حتى -84.5 (-82.5)، صراخ +57 (+55)، هادئ -61 (-59)، محجوبة -45/-47/-49 (-43/-45/-47) تحت حيوان حاجب أعلى +2dB، صمت أقصى 106ث (96) و80/58/46/40 (72/52/42/36)، قفزات ضجيج أبيض +52×19 (+50×18) وأزرق +50×14 (+48×13) وswell +56 (+53) وتأرجح أوسع (أبيض 13±58، أزرق 11±52، مروحة 7±45)، هسهسة +11 وهمهمة +4 ودرون +7 ووردي +5، ريفيرب حتى 32ث (28)، تداخلات صوتية +17/+19/+21/+22 وغير كلامي/حيوان +2dB، فجوة كلمات (0,0.001). القائم الافتراضي فقط بلا أي --opt-in؛ حارس هجين-خامس-وعشرون وانزلاق-لاحق-ثامن (أحدث مدمجين في برنامج.py وقت التشغيل؛ انزلاق تاسع/عاشر غير مدمجين) بلا opt-in على مسار غير موجود. اقتراحات باعتماد فقط، لا B-roll/حذف آلي؛ عينة simulated_proposal + proof + Q."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -489,7 +493,7 @@ def run_cli(args, timeout=2700):
     key=hashlib.sha256(json.dumps(args,ensure_ascii=False).encode()).hexdigest()[:16]
     cp=os.path.join(HERE,"كاش-cli-"+key+".json")
     if os.path.exists(cp):
-        return json.load(open(cp,encoding="utf-8"))
+        return read_json(cp)
     out=_run_cli_raw(args,timeout)
     json.dump(out,open(cp,"w",encoding="utf-8"),ensure_ascii=False)
     return out
@@ -957,7 +961,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

@@ -6,6 +6,10 @@
 فتح، مشروع كبير (حجم ملف التاريخ)، هجرة ملف لقطات قديم، كشف تعديل
 خارجي بالبصمة، سقف القيود، وملف تالف. تشغيل:
 python3 اختبارات-تاريخ-دلتا-prompt04.py"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy
 import importlib.util
 import json
@@ -102,7 +106,7 @@ with tempfile.TemporaryDirectory() as td:
 
     # ------------------------------------------ 2) إعادة فتح من القرص
     h2 = adv.PersistentHistory(pp, cap=50)
-    raw = json.load(open(pp + ".history.json", encoding="utf-8"))
+    raw = read_json(pp + ".history.json")
     check("إعادة فتح: صيغة delta/1 وقيود دلتا وبصمة مطابقة",
           raw.get("history_format") == "delta/1"
           and all("d" in e for e in raw["undo"] + raw["redo"])
@@ -135,7 +139,7 @@ with tempfile.TemporaryDirectory() as td:
     for expected in reversed(states[:4]):
         cur = h.undo_step(cur)
         ok = ok and cur == expected
-    raw = json.load(open(pp + ".history.json", encoding="utf-8"))
+    raw = read_json(pp + ".history.json")
     check("هجرة قديم: undo كامل يطابق المرجع والملف صار delta/1",
           ok and raw.get("history_format") == "delta/1"
           and all("d" in e for e in raw["undo"] + raw["redo"]))
@@ -243,7 +247,7 @@ with tempfile.TemporaryDirectory() as td:
         ok = ok and st2.project.to_dict() == expected
     check("UiState: undo/redo متعدد بعد إعادة فتح يطابق اللقطات", ok)
     # تعديل خارجي على ملف المشروع ثم إعادة فتح: تحذير + رفض undo
-    data = json.load(open(pp, encoding="utf-8"))
+    data = read_json(pp)
     data["name"] = "تعديل خارجي"
     with open(pp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """اختبارات تحسين-كابشن-محاذاة.py (عامل أ): Q7 هامشية + محاذاة طيفية.
 تشغيل: python3 اختبارات-كابشن-محاذاة.py  (يخرج 1 عند أي فشل)"""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util
 import json
 import os
@@ -202,9 +206,8 @@ check("كلمات موقوتة تُحترم حرفيًا",
       and meta["method"] == "timed_transcript")
 
 # 0022 الحقيقي مقابل مرجع ASR المباشر: أفضل من الحالية 0.601ث بهامش
-ref = json.load(open(os.path.join(
-    STUDIO, "تطوير-كابشن-وتصدير", "كلمات", "كلمات-0022-موقوتة.json"),
-    encoding="utf-8"))["words"]
+ref = read_json(os.path.join(
+    STUDIO, "تطوير-كابشن-وتصدير", "كلمات", "كلمات-0022-موقوتة.json"))["words"]
 pred, meta = new.align_caption_words_v2(
     audio_path=os.path.join(STUDIO, "تطوير-كابشن-وتصدير",
                             "قاعدة-نظيفة-0022.mp4"),

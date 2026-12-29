@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """مسار ج: تدريب بذرة أقسى جديدة تمامًا 35817429 (rg -F في ~/workspace/goals/story-nox-2/files/ صفر محتوى وأسماء ملفات قبل الإنشاء/التشغيل، وكذلك مشتقاتها +4242/+7777/+8888/+9999/+1111 صفر؛ السابقة 99146090 خام 1246.51ث/134 جملة/1137 كلمة بطاقة 1.11/10 ومحاذاة MAE 44.9218ث وproof fail 5.0 وQ فاشلة Q1/Q3/Q4/Q5) — أقسى قليلًا بمعايير معلنة: قيادة 62ث (58)، همس ×15 أخفت 1.5dB إضافية حتى -87.5 (-86.0)، صراخ +61 (+59)، هادئ -65 (-63)، محجوبة -49/-51/-53 (-47/-49/-51) تحت حيوان حاجب أعلى +2dB، صمت أقصى 122ث (114) و92/66/54/48 (86/62/50/44)، قفزات ضجيج أبيض +56×21 (+54×20) وأزرق +54×16 (+52×15) وswell +62 (+59) وتأرجح أوسع (أبيض 15±62، أزرق 13±56، مروحة 9±49)، هسهسة +13 وهمهمة +6 ودرون +9 ووردي +7، ريفيرب حتى 40ث (36)، تداخلات صوتية +19/+21/+23/+24 وغير كلامي/حيوان غير حاجب +1dB، فجوة كلمات (0,0.0002). نفس صيغة/أوزان البطاقة. القائم الافتراضي فقط بلا أي --opt-in؛ حراس هجين-سابع-وعشرون وانزلاق-لاحق-حادي-عشر وذروة-ضجيج-لاحق (أحدث مدمجين في برنامج.py وقت التشغيل؛ انزلاق ثانٍ عشر غير مدمج) بلا opt-in على مسار غير موجود. اقتراحات باعتماد فقط، لا B-roll/حذف/إدراج آلي؛ عينة simulated_proposal + proof + Q."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import importlib.util, json, os, subprocess, sys
 import numpy as np
 
@@ -491,7 +495,7 @@ def run_cli(args, timeout=2700):
     key=hashlib.sha256(json.dumps(args,ensure_ascii=False).encode()).hexdigest()[:16]
     cp=os.path.join(HERE,"كاش-cli-"+key+".json")
     if os.path.exists(cp):
-        return json.load(open(cp,encoding="utf-8"))
+        return read_json(cp)
     out=_run_cli_raw(args,timeout)
     json.dump(out,open(cp,"w",encoding="utf-8"),ensure_ascii=False)
     return out
@@ -961,7 +965,7 @@ def main():
     pj = os.path.join(HERE,
                       "عينة-نهائية-simulated_proposal-proof.json")
     if os.path.isfile(pj):
-        d = json.load(open(pj, encoding="utf-8"))
+        d = read_json(pj)
         proof.update({"verdict": d.get("verdict"),
                       "score": d.get("درجة_من_10"),
                       "LUFS": d.get("علو", {}).get("LUFS"),

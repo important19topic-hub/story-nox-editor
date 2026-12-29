@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """اختبارات جولة أ: خام صعب → تصدير عبر البرنامج النهائي + واجهته الواحدة.
 كل المخرجات داخل هذا المجلد. لا متصفح (HTTP محلي بـurllib)، لا نشر."""
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import copy, json, os, subprocess, sys, time, urllib.request, urllib.error
 import numpy as np
 
@@ -30,7 +34,7 @@ def rms_db(path, a, b):
 
 final = os.path.join(HERE, "نهائي-أ.mp4"); raw = os.path.join(HERE, "خام-مركب-صعب-جديد.mp4")
 proj_path = os.path.join(HERE, "مشروع-المحرر.json")
-proj = json.load(open(proj_path, encoding="utf-8"))
+proj = read_json(proj_path)
 
 # 1) قياس صوت: موازنة الكسب وقص الذيل/الصمت
 raw_s1, raw_s2 = rms_db(raw,3.3,5.9), rms_db(raw,9.55,12.15)
@@ -153,7 +157,7 @@ for label, pp in [("مكسور", trap_path), ("مصلح", fixed_path)]:
           else "المصلح أعاد السرد ونجح الخط")
 
 # فخ يغطي: SFX مسموع بدل السرد — proof أمسكه أيضًا (عدم تزامن/ذروة)
-cov = json.load(open(os.path.join(NEG,"ناتج-فخ-يغطي","نهائي-بكابشن-proof.json"),encoding="utf-8"))
+cov = read_json(os.path.join(NEG,"ناتج-فخ-يغطي","نهائي-بكابشن-proof.json"))
 check("فخ SFX يغطي: proof يرفض رغم صوت مسموع", cov.get("verdict")=="fail",
       f"{cov.get('درجة_من_10')}/10 {cov.get('أسباب_الفشل')}")
 

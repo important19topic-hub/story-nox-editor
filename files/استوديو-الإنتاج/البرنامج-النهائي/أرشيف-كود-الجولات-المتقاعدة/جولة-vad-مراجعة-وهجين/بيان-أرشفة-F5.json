@@ -1,0 +1,104 @@
+{
+ "folder": "جولة-vad-مراجعة-وهجين",
+ "original_location": "جولة-vad-مراجعة-وهجين",
+ "canonical_module": "البرنامج-النهائي/مرشح-vad-مراجعة-تالٍ.py + البرنامج-النهائي/مرشح-hybrid-الخامس.py",
+ "archived_at_utc": "2026-12-20T14:34:14.507401+00:00",
+ "files": [
+  {
+   "rel": "أ/بصمة-البوابة-قبل-التوليد.txt",
+   "sha256": "9b7932cd6ba452c60c0967a6b0c903dedd1da79a8fc7d19c7ddc83611b38bccc",
+   "bytes": 3193
+  },
+  {
+   "rel": "أ/تقرير-بوابة-محتجزة-vad-مراجعة-تالٍ.txt",
+   "sha256": "7d4681d005750b71f668a88aab526fda8982b93678e21982ea7afba84f6eb648",
+   "bytes": 7111
+  },
+  {
+   "rel": "أ/عينة-اقتراحات.json",
+   "sha256": "ee85b9d9a2cb44d06b99ecf6f3f64e3262a986d3953174ee536296a163bcd7e9",
+   "bytes": 15361
+  },
+  {
+   "rel": "أ/نتائج-بوابة-محتجزة-vad-مراجعة-تالٍ.json",
+   "sha256": "1d4a8636f074620784a21f1d32a5410f8d604d90a28242a28dda975ae3c38aed",
+   "bytes": 48843
+  },
+  {
+   "rel": "ب/بصمة-بوابة-مرشح-hybrid-الخامس-قبل-التشغيل.txt",
+   "sha256": "5fe86c587ade95994556dba4af33f85dcd05b84a5958062a523bf89516d408f2",
+   "bytes": 840
+  },
+  {
+   "rel": "ب/تقرير-بوابة-مرشح-hybrid-الخامس.txt",
+   "sha256": "0efe5a1ac5fbbb5a068827e84dfc08904e017b38325bde9f6c5bf47c4aa223c2",
+   "bytes": 5728
+  },
+  {
+   "rel": "ب/ملخص-مسار-ب-مرشح-hybrid-الخامس.txt",
+   "sha256": "89034d1a72eecc222f5a9ee0eb7ddba5072debb1464e217175fc892a14183502",
+   "bytes": 6165
+  },
+  {
+   "rel": "ب/نتائج-بوابة-مرشح-hybrid-الخامس.json",
+   "sha256": "00049e3faf093bbea4dd5063ebb06b58dfff562f36bcc2338b398e32dc8eec27",
+   "bytes": 30971
+  },
+  {
+   "rel": "ج/إعادة-بذرة-20280119-مرشحين.py",
+   "sha256": "e4ae0337acd4de08dab2a104e88528ab7ca078456358f55dc7529d77ae3ec889",
+   "bytes": 23644
+  },
+  {
+   "rel": "ج/بطاقة-تقييم-إعادة.txt",
+   "sha256": "213f1a479ea2a257143cb99a522180d119fbf65dd9dda1bf8f53829dfff1f097",
+   "bytes": 507
+  },
+  {
+   "rel": "ج/تقرير-إعادة-بذرة-20280119.txt",
+   "sha256": "d652e76d2bcd2abcba5008eda2f2e02e824ad12b9c6ac7021fa190dd806c0df8",
+   "bytes": 2368
+  },
+  {
+   "rel": "ج/داكن-black_frozen.json",
+   "sha256": "4a5482d63f342122126d494dfa4eab7be3b062b90a87f50f9347f39e1018962f",
+   "bytes": 2388
+  },
+  {
+   "rel": "ج/داكن-dark_alive_breath.json",
+   "sha256": "0ccccd35014b4add68fcf4acbbfcc5ec6b5b47e36ef12fca9767f07b52947a62",
+   "bytes": 2155
+  },
+  {
+   "rel": "ج/داكن-dark_alive_candle.json",
+   "sha256": "bb23d5a56005a7925924ed2ecea2e51b98819eccd441f5590015438d2549e47a",
+   "bytes": 2164
+  },
+  {
+   "rel": "ج/داكن-dark_frozen.json",
+   "sha256": "319b33d490f58d8890b0f121c38bae7656ff1e0bc1de4421998c73baa7c8142b",
+   "bytes": 2381
+  },
+  {
+   "rel": "ج/داكن-dramatic_black.json",
+   "sha256": "d577c03b9fe22e1711d531157ea3dc825d46bb54eafbf680c75b477ab029e1bd",
+   "bytes": 2140
+  },
+  {
+   "rel": "ج/داكن-freeze_bright.json",
+   "sha256": "d6684afdfdb8430ffb10bfdbb11380289d4b3dfc792a31093ba37208d2059862",
+   "bytes": 2169
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "dc4a6b7e6acdf9307d3bc30bc0bb041b5a9a9cb8f4fb832d22b61e0fb45ff59d",
+   "bytes": 2422
+  },
+  {
+   "rel": "ج/نتائج-إعادة-بذرة-20280119.json",
+   "sha256": "f3b7f024ad1cb8cf11d804ed5c287ff07a302a61d73805b731f89347fe6660c1",
+   "bytes": 8860
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

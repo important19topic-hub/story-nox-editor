@@ -1,0 +1,282 @@
+{
+ "checks": [
+  {
+   "name": "1أ رصد فخ SFX فقط",
+   "pass": true,
+   "detail": "مسار صوت فعّال موجود وكليبات فيديو مكشوفة: المشغّل لن يعكس صوت الخام، فيسقط السرد بصمت وتبقى المؤثرات وحدها مسموعة"
+  },
+  {
+   "name": "1ب ثواني مكشوفة = مدة الكليب كاملة",
+   "pass": true,
+   "detail": "8.0"
+  },
+  {
+   "name": "1ج الإصلاح يغلق الخطر",
+   "pass": true,
+   "detail": "['صوت-سرد-مصلح-خام-1-1']"
+  },
+  {
+   "name": "1د الإصلاح ثابت عند التكرار (لا كليبات مكررة)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "1هـ وضع block يحجب قبل الرندر",
+   "pass": true,
+   "detail": "مكشوف 8.0ث"
+  },
+  {
+   "name": "1و بلا مسار صوت: عكس ضمني، لا خطر",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "1ز مسار مؤثرات مكتوم: لا خطر",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "1ح صمت مقصود gain=-70: معفى",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "1ط تغطية جزئية: مكشوف 5ث وإصلاح للفجوة فقط",
+   "pass": true,
+   "detail": "مكشوف=5.0 مضاف=[{'id': 'صوت-سرد-مصلح-خام-1-1', 'kind': 'audio', 'source': 'خام-عينة.mp4', 'timeline_start': 3.0, 'source_in': 3.0, 'source_out': 8.0, 'duration': 5.0, 'text': '', 'opacity': 1.0, 'gain_db': 0.0, 'scale': 1.0}]"
+  },
+  {
+   "name": "1ي RMS نافذة السرد: قبل صمت وبعد مسموع",
+   "pass": true,
+   "detail": "قبل -90.0dB ← بعد -16.41dB"
+  },
+  {
+   "name": "2أ محاذاة طاقة/صمت: خطأ بداية صغير",
+   "pass": true,
+   "detail": "MAE بداية 0.028ث، نهاية 0.004ث"
+  },
+  {
+   "name": "2ب أفضل من تناسب طول الكلمة (حتى بعد ضبطه على مدى الكلام)",
+   "pass": true,
+   "detail": "صوتية 0.028ث مقابل تناسب 0.267ث"
+  },
+  {
+   "name": "2ج مصدر كل كلمة معلَّم energy_silence_dp",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "2د كلمات التفريغ الموقوتة تُحترم + تحقق طاقة متقاطع",
+   "pass": true,
+   "detail": "mean_voiced=1.0"
+  },
+  {
+   "name": "2هـ صمت فقط يرفع خطأ صريحًا",
+   "pass": true,
+   "detail": "كلام غير كافٍ للمحاذاة: 0.00s مُصوِّتة لـ3 كلمة — أوقف بدل اختراع توقيت"
+  },
+  {
+   "name": "3أ قبل: الموضع الافتراضي يصادم فعليًا",
+   "pass": true,
+   "detail": "55200px²"
+  },
+  {
+   "name": "3ب بعد: حلّال الطبقة تصادم 0px مقاس",
+   "pass": true,
+   "detail": "max=0px²"
+  },
+  {
+   "name": "3ج ماستر بلا كابشن مطابق بايتًا للمصدر (الإطفاء = الماستر)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3د برهان بكسل: داخل الصندوق يختلف وخارجه يطابق",
+   "pass": true,
+   "detail": "داخل 23.237 خارج 0.011"
+  },
+  {
+   "name": "3هـ نسختان بنفس المدة والصوت + جانبيات ASS/SRT/VTT",
+   "pass": true,
+   "detail": "مدة 8.0←8.0"
+  },
+  {
+   "name": "3و كلمة الصدمة معلَّمة في حدثها",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3ز عند الاستحالة يُصرَّح بالتصادم لا يُدّعى الصفر",
+   "pass": true,
+   "detail": "29436px²"
+  }
+ ],
+ "numbers": {
+  "narration_window_rms_db": {
+   "before_sfx_only": -90.0,
+   "after_fix": -16.41
+  },
+  "alignment": {
+   "method": "energy_silence_dp",
+   "start_mae_s": 0.028,
+   "end_mae_s": 0.004,
+   "proportional_start_mae_s": 0.267,
+   "speech_segments": [
+    [
+     0.48,
+     1.0
+    ],
+    [
+     1.23,
+     1.55
+    ],
+    [
+     1.73,
+     2.05
+    ],
+    [
+     2.28,
+     2.9
+    ],
+    [
+     3.13,
+     3.65
+    ],
+    [
+     3.93,
+     4.5
+    ],
+    [
+     4.73,
+     5.2
+    ],
+    [
+     5.43,
+     6.1
+    ]
+   ],
+   "words": [
+    {
+     "word": "الطرقة",
+     "start": 0.48,
+     "end": 1.0,
+     "confidence": 1.0,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "جت",
+     "start": 1.22,
+     "end": 1.56,
+     "confidence": 0.943,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "من",
+     "start": 1.72,
+     "end": 2.06,
+     "confidence": 0.943,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "**داخل**",
+     "start": 2.28,
+     "end": 2.9,
+     "confidence": 1.0,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "البيت",
+     "start": 3.12,
+     "end": 3.66,
+     "confidence": 0.964,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "وسمعت",
+     "start": 3.92,
+     "end": 4.5,
+     "confidence": 0.983,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "اسمي",
+     "start": 4.72,
+     "end": 5.2,
+     "confidence": 0.98,
+     "source": "energy_silence_dp"
+    },
+    {
+     "word": "يناديني",
+     "start": 5.42,
+     "end": 6.1,
+     "confidence": 0.986,
+     "source": "energy_silence_dp"
+    }
+   ]
+  },
+  "layered_caption": {
+   "naive_default_max_overlap_px": 55200,
+   "solved_max_overlap_px": 0,
+   "events": [
+    {
+     "text": "الطرقة جت من",
+     "start": 0.48,
+     "end": 2.06,
+     "box": [
+      50,
+      790,
+      620,
+      92
+     ],
+     "moved": true,
+     "overlap_px": 0
+    },
+    {
+     "text": "داخل البيت وسمعت",
+     "start": 2.28,
+     "end": 4.5,
+     "box": [
+      50,
+      790,
+      620,
+      92
+     ],
+     "moved": true,
+     "overlap_px": 0
+    },
+    {
+     "text": "اسمي يناديني",
+     "start": 4.72,
+     "end": 6.1,
+     "box": [
+      50,
+      970,
+      620,
+      92
+     ],
+     "moved": false,
+     "overlap_px": 0
+    }
+   ],
+   "pixel_proof": {
+    "probe_time": 3.39,
+    "event_text": "داخل البيت وسمعت",
+    "mean_abs_diff_inside_caption_box": 23.237,
+    "mean_abs_diff_outside_caption_box": 0.011
+   },
+   "master_byte_identical": true
+  },
+  "preflight": {
+   "uncovered_before_s": 8.0,
+   "uncovered_after_s": 0.0,
+   "added_audio_clips": [
+    "صوت-سرد-مصلح-خام-1-1"
+   ]
+  }
+ },
+ "sample": {
+  "master": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/ب/عينة/ماستر-بلا-كابشن.mp4",
+  "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/ب/عينة/نهائي-بكابشن-طبقي.mp4"
+ },
+ "summary": "22/22"
+}

@@ -1,0 +1,214 @@
+{
+ "checks": [
+  {
+   "check": "split",
+   "ok": true,
+   "detail": "خام-1-ب"
+  },
+  {
+   "check": "caption_text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "add_clip من ملف",
+   "ok": true,
+   "detail": "صوت"
+  },
+  {
+   "check": "move_track غير متوافق يُرفض",
+   "ok": true,
+   "detail": "كليب audio لا يوضع على مسار تراكب (video) — المسموح: video/image"
+  },
+  {
+   "check": "move_track بين المسارات",
+   "ok": true,
+   "detail": "خام-1-ب"
+  },
+  {
+   "check": "ملف تاريخ دائم",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "can_undo بعد إعادة تشغيل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "undo دائم بعد إعادة تشغيل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "can_redo بعد إعادة ثانية",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "redo دائم",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HTML فيه split/سحب",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "فحص يرصد فخ SFX ويخرج 1",
+   "ok": true,
+   "detail": "{'narration_drop_risk': True, 'sfx_only_trap': True, 'active_audio_tracks': ['مؤثرات'], 'audio_clips': 1, 'video_clips': 1, 'uncovered_narration_seconds': 8.0, 'uncovered_video_clips': ['خام-1'], 'per_clip': [{'clip_id': 'خام-1', 'source': 'خام-عينة.mp4', 'timeline_start': 0.0, 'timeline_end': 8.0, "
+  },
+  {
+   "check": "تصدير التدريب ok",
+   "ok": true,
+   "detail": "{'verdict': 'pass', 'حكم': 'ناجح', 'درجة_من_10': 8.4, 'مدة_ثانية': 8.0, 'علو': {'LUFS': -18.18, 'ذروة_dBTP': -3.54, 'LRA': 2.9}, 'كونتاكت': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/نهائي-بكابشن-كونتاكت.jpg', 'تقرير': '/home/hatch/wo"
+  },
+  {
+   "check": "فحص قبلي أصلح الفخ",
+   "ok": true,
+   "detail": "['صوت-سرد-مصلح-خام-1-1']"
+  },
+  {
+   "check": "محاذاة صوتية مستخدمة",
+   "ok": true,
+   "detail": "energy_silence_dp"
+  },
+  {
+   "check": "ماستر بلا كابشن موجود",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "جانبيات كابشن",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "نهائي موجود",
+   "ok": true,
+   "detail": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/نهائي-بكابشن.mp4"
+  },
+  {
+   "check": "سرد مسموع لا صمت",
+   "ok": true,
+   "detail": "['[Parsed_volumedetect_0 @ 0x78ab98001f40] mean_volume: -17.1 dB']"
+  },
+  {
+   "check": "Q6 ناجحة (لا عقاب غياب زوم)",
+   "ok": true,
+   "detail": "{'Q1': False, 'Q2': False, 'Q3': True, 'Q4': True, 'Q5': True, 'Q6': True, 'Q7': True}"
+  },
+  {
+   "check": "Q7 ناجحة (محتوى هامش لا يُتهم)",
+   "ok": true,
+   "detail": "{'Q1': False, 'Q2': False, 'Q3': True, 'Q4': True, 'Q5': True, 'Q6': True, 'Q7': True}"
+  }
+ ],
+ "passed": 21,
+ "total": 21,
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 8.4,
+  "مدة_ثانية": 8.0,
+  "علو": {
+   "LUFS": -18.18,
+   "ذروة_dBTP": -3.54,
+   "LRA": 2.9
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": [
+   "سواد 20% من المدة"
+  ]
+ },
+ "preflight": {
+  "mode": "fix",
+  "ok": true,
+  "before": {
+   "narration_drop_risk": true,
+   "sfx_only_trap": true,
+   "active_audio_tracks": [
+    "مؤثرات"
+   ],
+   "audio_clips": 1,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 8.0,
+   "uncovered_video_clips": [
+    "خام-1"
+   ],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-عينة.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 8.0,
+     "duration": 8.0,
+     "uncovered_intervals": [
+      [
+       0.0,
+       8.0
+      ]
+     ],
+     "uncovered_seconds": 8.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "مسار صوت فعّال موجود وكليبات فيديو مكشوفة: المشغّل لن يعكس صوت الخام، فيسقط السرد بصمت وتبقى المؤثرات وحدها مسموعة"
+  },
+  "after": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [
+    "مؤثرات",
+    "صوت-سرد-مصلح"
+   ],
+   "audio_clips": 2,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-عينة.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 8.0,
+     "duration": 8.0,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "added_audio_clips": [
+   "صوت-سرد-مصلح-خام-1-1"
+  ]
+ },
+ "quality_gates": {
+  "Q1": false,
+  "Q2": false,
+  "Q3": true,
+  "Q4": true,
+  "Q5": true,
+  "Q6": true,
+  "Q7": true
+ },
+ "layered": {
+  "master_no_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/ماستر-بلا-كابشن.mp4",
+  "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/نهائي-بكابشن-طبقي.mp4",
+  "sidecars": "{'ass': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/كابشن-طبقي.ass', 'srt': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/كابشن-طبقي.srt', 'vtt': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/تكامل-وتدريب/ناتج-تدريب/كابشن-طبقي.vtt'}",
+  "max_overlap_px": "0",
+  "pixel_proof": "{'probe_time': 5.41, 'event_text': 'وسمعت اسمي', 'mean_abs_diff_inside_caption_box': 28.8, 'mean_abs_diff_outside_caption_box': 0.013}",
+  "master_is_byte_identical_to_source": "True"
+ },
+ "editor_score_10": 8.0,
+ "sample": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-إصلاح-كل-المشاكل/عينة-نهائية-بعد-الإصلاح.mp4",
+ "limits": "خام تركيبي لا راوٍ حقيقي؛ لا سماع بشري ولا فحص هاتف؛ سحب المؤشر لم يُختبر بصريًا (لا متصفح)؛ عوائق كابشن صريحة فقط بلا كشف وجه تلقائي",
+ "score_note": "proof 8.4 وQ3-Q7 ناجحة وفحص قبلي أصلح الفخ، لكن Q1/Q2 فاشلتان على العينة التركيبية الداكنة؛ لا 8.5"
+}

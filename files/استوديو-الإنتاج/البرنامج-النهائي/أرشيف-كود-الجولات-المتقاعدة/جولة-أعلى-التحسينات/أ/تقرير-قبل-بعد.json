@@ -1,0 +1,663 @@
+{
+ "q7": {
+  "هامشية-مميزات": {
+   "before": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score_present_only",
+      5.96,
+      false
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      0.812,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "after": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      0.812,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 16,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 0.812,
+    "events": [
+     {
+      "frames": [
+       1,
+       7
+      ],
+      "n_frames": 7,
+      "band_top": 0.901,
+      "band_bottom": 0.9323,
+      "band_inside_assumed_zone": false,
+      "edge_norm_median": 0.0184,
+      "bright_norm_median": 0.0062,
+      "score": 10.0
+     },
+     {
+      "frames": [
+       9,
+       14
+      ],
+      "n_frames": 6,
+      "band_top": 0.7812,
+      "band_bottom": 0.8125,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.0313,
+      "bright_norm_median": 0.0154,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 0.538,
+    "max_band_bottom": 0.9323,
+    "diagnosed_cause": [
+     "موضع: حدث كابشن خارج منطقة قياس Q7 الثابتة 0.62..0.9 (حلّال طبقي أزاحه) فقيست حوافه/سطوعه في مكان خالٍ"
+    ]
+   }
+  },
+  "تسرّب-دائم": {
+   "before": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0144,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      true,
+      false
+     ]
+    ]
+   },
+   "after": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0144,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      true,
+      false
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 20,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 1.0,
+    "events": [
+     {
+      "frames": [
+       0,
+       19
+      ],
+      "n_frames": 20,
+      "band_top": 0.7422,
+      "band_bottom": 0.7839,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.03,
+      "bright_norm_median": 0.0308,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 1.0,
+    "max_band_bottom": 0.7839,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  },
+  "تسرّب-دائم-مع-إعلان-متفرق": {
+   "before": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score_present_only",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0144,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      true,
+      false
+     ]
+    ]
+   },
+   "after": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0144,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      true,
+      false
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 20,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 1.0,
+    "events": [
+     {
+      "frames": [
+       0,
+       19
+      ],
+      "n_frames": 20,
+      "band_top": 0.7422,
+      "band_bottom": 0.7839,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.03,
+      "bright_norm_median": 0.0308,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 1.0,
+    "max_band_bottom": 0.7839,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  },
+  "متفرق-غير-معلن": {
+   "before": {
+    "pass": false,
+    "score": 5.0,
+    "acceptance": [
+     [
+      "caption_score",
+      0.0,
+      false
+     ],
+     [
+      "caption_present_ratio",
+      0.25,
+      false
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "after": {
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      0.25,
+      false
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 20,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 0.25,
+    "events": [
+     {
+      "frames": [
+       0,
+       4
+      ],
+      "n_frames": 5,
+      "band_top": 0.7422,
+      "band_bottom": 0.7839,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.0381,
+      "bright_norm_median": 0.0397,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 1.0,
+    "max_band_bottom": 0.7839,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  },
+  "متفرق-معلن": {
+   "before": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score_present_only",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      0.25,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "after": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio_declared_sparse",
+      0.25,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 20,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 0.25,
+    "events": [
+     {
+      "frames": [
+       0,
+       4
+      ],
+      "n_frames": 5,
+      "band_top": 0.7422,
+      "band_bottom": 0.7839,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.0381,
+      "bright_norm_median": 0.0397,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 1.0,
+    "max_band_bottom": 0.7839,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  },
+  "محتوى-هامش-مشهدي": {
+   "before": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "after": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      1.0,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 20,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 1.0,
+    "events": [
+     {
+      "frames": [
+       0,
+       19
+      ],
+      "n_frames": 20,
+      "band_top": 0.7422,
+      "band_bottom": 0.7839,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.03,
+      "bright_norm_median": 0.0308,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 1.0,
+    "max_band_bottom": 0.7839,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  },
+  "نهائي-صغير": {
+   "before": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score",
+      9.25,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      0.812,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "after": {
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     [
+      "caption_score_events_in_actual_band",
+      10.0,
+      true
+     ],
+     [
+      "caption_present_ratio",
+      0.812,
+      true
+     ],
+     [
+      "caption_spill_bottom_margin",
+      0.0,
+      true
+     ],
+     [
+      "permanent_caption_leak",
+      false,
+      true
+     ]
+    ]
+   },
+   "diagnosis": {
+    "frames": 16,
+    "assumed_zone": [
+     0.62,
+     0.9
+    ],
+    "present_ratio_band_or_zone": 0.812,
+    "events": [
+     {
+      "frames": [
+       1,
+       7
+      ],
+      "n_frames": 7,
+      "band_top": 0.8047,
+      "band_bottom": 0.8307,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.016,
+      "bright_norm_median": 0.0045,
+      "score": 10.0
+     },
+     {
+      "frames": [
+       9,
+       14
+      ],
+      "n_frames": 6,
+      "band_top": 0.8047,
+      "band_bottom": 0.8307,
+      "band_inside_assumed_zone": true,
+      "edge_norm_median": 0.0242,
+      "bright_norm_median": 0.0066,
+      "score": 10.0
+     }
+    ],
+    "caption_score_events_weighted": 10.0,
+    "worst_event_score": 10.0,
+    "worst_event_share": 0.538,
+    "max_band_bottom": 0.8307,
+    "diagnosed_cause": [
+     "لا انحراف موضع/خلط أحداث مكشوف"
+    ]
+   }
+  }
+ },
+ "alignment": {
+  "synthetic_9": {
+   "old_energy_silence": {
+    "start_mae": 0.0224,
+    "start_median": 0.0211,
+    "start_p90": 0.0298,
+    "start_within_50ms": 0.9908,
+    "start_within_100ms": 0.9908,
+    "end_mae": 0.0103
+   },
+   "new_spectral_dp": {
+    "start_mae": 0.0099,
+    "start_median": 0.008,
+    "start_p90": 0.0118,
+    "start_within_50ms": 0.9908,
+    "start_within_100ms": 0.9908,
+    "end_mae": 0.0134
+   }
+  },
+  "real_0022_vs_asr_direct_72": {
+   "old_energy_silence": {
+    "n": 72,
+    "start_mae": 0.6011,
+    "start_median": 0.5,
+    "start_p90": 1.16,
+    "start_max": 1.78,
+    "start_within_50ms": 0.028,
+    "start_within_100ms": 0.083,
+    "end_mae": 0.6597
+   },
+   "new_spectral_dp": {
+    "n": 72,
+    "start_mae": 0.2223,
+    "start_median": 0.1505,
+    "start_p90": 0.4666,
+    "start_max": 0.785,
+    "start_within_50ms": 0.139,
+    "start_within_100ms": 0.306,
+    "end_mae": 0.2089
+   },
+   "old_seconds": 15.03,
+   "new_seconds": 1.47,
+   "note": "مرجع ASR نفسه تقريبي؛ المستوفاة 8 كلمات مستبعدة من القياس"
+  }
+ }
+}

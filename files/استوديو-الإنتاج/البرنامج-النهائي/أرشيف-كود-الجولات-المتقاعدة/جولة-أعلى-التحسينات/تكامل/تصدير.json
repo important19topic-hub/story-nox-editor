@@ -1,0 +1,211 @@
+{
+ "ok": true,
+ "preflight": {
+  "mode": "fix",
+  "ok": true,
+  "before": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-صغير.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.0,
+     "duration": 4.0,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "after": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-صغير.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.0,
+     "duration": 4.0,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "added_audio_clips": []
+ },
+ "project": "عينة-البرنامج-النهائي",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 4.0,
+  "lufs": -15.47,
+  "true_peak": -4.56,
+  "pass": true,
+  "أسباب": []
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "export_options": {
+  "chunked": false,
+  "word_captions": true,
+  "words_path": null,
+  "align_script_path": null,
+  "layered_captions": true,
+  "obstacles_path": null,
+  "auto_obstacles": true,
+  "chunk_seconds": 6.0,
+  "workers": 4,
+  "preset": "medium",
+  "crf": 18
+ },
+ "variant": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن-طبقي.mp4",
+ "encode": {
+  "mode": "layered_caption"
+ },
+ "word_caption": {
+  "count": 6,
+  "timing": "proportional_from_caption_clips",
+  "sources": {
+   "proportional": 6
+  },
+  "meta": null,
+  "words_path": null,
+  "layered_caption": {
+   "master_no_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/ماستر-بلا-كابشن.mp4",
+   "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن-طبقي.mp4",
+   "sidecars": {
+    "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.ass",
+    "srt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.srt",
+    "vtt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.vtt"
+   },
+   "max_overlap_px": 0,
+   "pixel_proof": {
+    "probe_time": 2.95,
+    "event_text": "الطرقة تعرف اسمك",
+    "mean_abs_diff_inside_caption_box": 55.982,
+    "mean_abs_diff_outside_caption_box": 0.043
+   },
+   "master_is_byte_identical_to_source": true,
+   "auto_obstacles": {
+    "coverage": 0.1,
+    "kinds": {
+     "subject": 2
+    },
+    "mean_conf_accepted": 0.75,
+    "obstacles": 2,
+    "detector": {
+     "opencv": false,
+     "mediapipe": false,
+     "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+     "paid_or_download": false,
+     "identity_recognition": false,
+     "backend_v2": "old(face+motion) + head-shoulders fg-profile + partial-skin-expand + profile-eye (numpy/scipy/PIL)",
+     "face_model_on_disk": false,
+     "excluded_unclear_license": "dpdfnet onnx داخل مشروع ملغي — لم يُستخدم",
+     "audio_backend": "scipy STFT spectral-gate + hum-bin notch + ffmpeg loudnorm 2-pass"
+    }
+   }
+  }
+ },
+ "layered_caption": {
+  "master_no_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/ماستر-بلا-كابشن.mp4",
+  "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن-طبقي.mp4",
+  "sidecars": {
+   "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.ass",
+   "srt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.srt",
+   "vtt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/كابشن-طبقي.vtt"
+  },
+  "max_overlap_px": 0,
+  "pixel_proof": {
+   "probe_time": 2.95,
+   "event_text": "الطرقة تعرف اسمك",
+   "mean_abs_diff_inside_caption_box": 55.982,
+   "mean_abs_diff_outside_caption_box": 0.043
+  },
+  "master_is_byte_identical_to_source": true,
+  "auto_obstacles": {
+   "coverage": 0.1,
+   "kinds": {
+    "subject": 2
+   },
+   "mean_conf_accepted": 0.75,
+   "obstacles": 2,
+   "detector": {
+    "opencv": false,
+    "mediapipe": false,
+    "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+    "paid_or_download": false,
+    "identity_recognition": false,
+    "backend_v2": "old(face+motion) + head-shoulders fg-profile + partial-skin-expand + profile-eye (numpy/scipy/PIL)",
+    "face_model_on_disk": false,
+    "excluded_unclear_license": "dpdfnet onnx داخل مشروع ملغي — لم يُستخدم",
+    "audio_backend": "scipy STFT spectral-gate + hum-bin notch + ffmpeg loudnorm 2-pass"
+   }
+  }
+ },
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 10.0,
+  "مدة_ثانية": 4.0,
+  "علو": {
+   "LUFS": -15.47,
+   "ذروة_dBTP": -4.56,
+   "LRA": 0.0
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/تكامل/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "house_violations": [
+  "R12"
+ ]
+}

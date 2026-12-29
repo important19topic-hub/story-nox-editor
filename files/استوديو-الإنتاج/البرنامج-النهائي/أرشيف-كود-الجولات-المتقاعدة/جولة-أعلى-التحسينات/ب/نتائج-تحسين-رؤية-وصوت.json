@@ -1,0 +1,470 @@
+{
+ "vision": {
+  "old": {
+   "frontal": {
+    "n": 5,
+    "hit": 4,
+    "ious": [
+     0.769,
+     0.672,
+     0.774,
+     0.774
+    ],
+    "recall_iou>=0.35": 0.8,
+    "mean_iou_hits": 0.747
+   },
+   "masked": {
+    "n": 5,
+    "hit": 0,
+    "ious": [],
+    "recall_iou>=0.35": 0.0,
+    "mean_iou_hits": null
+   },
+   "profile": {
+    "n": 5,
+    "hit": 2,
+    "ious": [
+     0.362,
+     0.341,
+     0.35,
+     0.353
+    ],
+    "recall_iou>=0.35": 0.4,
+    "mean_iou_hits": 0.351
+   },
+   "still": {
+    "n": 5,
+    "hit": 0,
+    "ious": [],
+    "recall_iou>=0.35": 0.0,
+    "mean_iou_hits": null
+   },
+   "neg": {
+    "n": 8,
+    "hit": 0,
+    "ious": [],
+    "recall_iou>=0.35": 0.0,
+    "mean_iou_hits": null
+   }
+  },
+  "v2": {
+   "frontal": {
+    "n": 5,
+    "hit": 5,
+    "ious": [
+     0.829,
+     0.711,
+     0.834,
+     0.526,
+     0.834
+    ],
+    "recall_iou>=0.35": 1.0,
+    "mean_iou_hits": 0.747
+   },
+   "masked": {
+    "n": 5,
+    "hit": 5,
+    "ious": [
+     0.724,
+     0.733,
+     0.741,
+     0.724,
+     0.92
+    ],
+    "recall_iou>=0.35": 1.0,
+    "mean_iou_hits": 0.768
+   },
+   "profile": {
+    "n": 5,
+    "hit": 5,
+    "ious": [
+     0.387,
+     0.508,
+     0.581,
+     0.565,
+     0.86
+    ],
+    "recall_iou>=0.35": 1.0,
+    "mean_iou_hits": 0.58
+   },
+   "still": {
+    "n": 5,
+    "hit": 4,
+    "ious": [
+     0.556,
+     0.419,
+     0.442,
+     0.468
+    ],
+    "recall_iou>=0.35": 0.8,
+    "mean_iou_hits": 0.471
+   },
+   "neg": {
+    "n": 8,
+    "hit": 0,
+    "ious": [],
+    "recall_iou>=0.35": 0.0,
+    "mean_iou_hits": null
+   }
+  },
+  "old_false_positives_of_8": 0,
+  "v2_false_positives_of_8": 0,
+  "note": "prev=نفس الإطار: لا حركة؛ 5 لكل صنف إيجابي"
+ },
+ "masked_video_track": {
+  "old_coverage": 0.933,
+  "v2_coverage": 1.0,
+  "v2_kinds": {
+   "masked_head": 15
+  },
+  "obstacles": [
+   {
+    "name": "موضوع-تلقائي-1(subject)",
+    "start": 0.0,
+    "end": 2.0,
+    "box": [
+     80,
+     73,
+     195,
+     451
+    ],
+    "conf": 0.789,
+    "kind": "subject"
+   },
+   {
+    "name": "موضوع-تلقائي-2(subject)",
+    "start": 2.0,
+    "end": 3.0,
+    "box": [
+     79,
+     76,
+     196,
+     407
+    ],
+    "conf": 0.789,
+    "kind": "subject"
+   }
+  ]
+ },
+ "audio_synthetic": {
+  "snr_vs_ref_before": {
+   "snr_db": 4.14,
+   "correlation": 0.7837,
+   "lag_samples": 0,
+   "lag_ms": 0.0,
+   "gain_fit": 0.6182,
+   "samples": 384000,
+   "pause_noise_dbfs": -28.61,
+   "speech_correlation": 0.8698
+  },
+  "snr_vs_ref_after": {
+   "snr_db": 6.04,
+   "correlation": 0.8668,
+   "lag_samples": 0,
+   "lag_ms": 0.0,
+   "gain_fit": 0.3779,
+   "samples": 384000,
+   "pause_noise_dbfs": -37.05,
+   "speech_correlation": 0.897
+  },
+  "report": {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/صوت-مفسد-ضجيج-وهمهمة.wav",
+   "dst": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/صوت-منظف.wav",
+   "chain_info": {
+    "method": "spectral-gate STFT (scipy) + hum-bin notch + sub55 attenuation, zero latency",
+    "floor_db": -16.0,
+    "over_subtraction": 1.2,
+    "pause_frac": 0.0,
+    "hum_notches_hz": [
+     50,
+     100,
+     150,
+     200,
+     250,
+     300
+    ],
+    "rejected": "afftdn: تأخير 25ms مقاس وSNR مقابل مرجع بلا كسب؛ anlmdn: ارتباط سالب بلا محاذاة"
+   },
+   "target_lufs": -16.0,
+   "true_peak_target": -1.5,
+   "before": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/صوت-مفسد-ضجيج-وهمهمة.wav",
+    "duration_s": 8.0,
+    "noise_floor_dbfs": -25.15,
+    "speech_level_dbfs": -17.69,
+    "snr_est_db": 7.46,
+    "hum": {
+     "fundamental": 50,
+     "score_db": 21.24,
+     "harmonics_hz": [
+      50,
+      100,
+      150,
+      200,
+      250,
+      300
+     ]
+    },
+    "lufs": -21.59,
+    "true_peak_dbtp": -7.55
+   },
+   "after": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/صوت-منظف.wav",
+    "duration_s": 8.0,
+    "noise_floor_dbfs": -30.36,
+    "speech_level_dbfs": -11.3,
+    "snr_est_db": 19.07,
+    "hum": {
+     "fundamental": 50,
+     "score_db": 18.42,
+     "harmonics_hz": [
+      50,
+      100,
+      150,
+      200,
+      300
+     ]
+    },
+    "lufs": -16.01,
+    "true_peak_dbtp": -1.86
+   },
+   "snr_est_gain_db": 11.61,
+   "gate": {
+    "lufs_within_1_of_target": true,
+    "true_peak_ok": true,
+    "snr_est_improved": true,
+    "duration_preserved": true,
+    "pass": true
+   },
+   "limits": "قياس آلي فقط؛ لا سماع بشري — البوابة الطيفية قد تترك أثرًا على سرد حقيقي يحتاج مراجعة أذن، وقوة auto تعتمد SNR تقديريًا خشنًا."
+  }
+ },
+ "audio_real_sample_degraded": {
+  "snr_vs_ref_before": {
+   "snr_db": 13.76,
+   "correlation": 0.9788,
+   "lag_samples": 0,
+   "lag_ms": 0.0,
+   "gain_fit": 0.9577,
+   "samples": 192512,
+   "pause_noise_dbfs": -18.67,
+   "speech_correlation": 0.9874
+  },
+  "snr_vs_ref_after": {
+   "snr_db": 12.82,
+   "correlation": 0.9735,
+   "lag_samples": 0,
+   "lag_ms": 0.0,
+   "gain_fit": 1.0337,
+   "samples": 192512,
+   "pause_noise_dbfs": -24.18,
+   "speech_correlation": 0.9936
+  },
+  "report": {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-مفسد.wav",
+   "dst": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-منظف.wav",
+   "chain_info": {
+    "method": "spectral-gate STFT (scipy) + hum-bin notch + sub55 attenuation, zero latency",
+    "floor_db": -8.0,
+    "over_subtraction": 0.5,
+    "pause_frac": 0.0,
+    "hum_notches_hz": [
+     50,
+     100,
+     150,
+     200,
+     250
+    ],
+    "rejected": "afftdn: تأخير 25ms مقاس وSNR مقابل مرجع بلا كسب؛ anlmdn: ارتباط سالب بلا محاذاة"
+   },
+   "target_lufs": -16.0,
+   "true_peak_target": -1.5,
+   "before": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-مفسد.wav",
+    "duration_s": 4.011,
+    "noise_floor_dbfs": -18.54,
+    "speech_level_dbfs": -11.61,
+    "snr_est_db": 6.93,
+    "hum": {
+     "fundamental": 50,
+     "score_db": 18.35,
+     "harmonics_hz": [
+      50,
+      100,
+      150,
+      200,
+      250
+     ]
+    },
+    "lufs": -15.29,
+    "true_peak_dbtp": -6.34
+   },
+   "after": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-منظف.wav",
+    "duration_s": 4.011,
+    "noise_floor_dbfs": -25.07,
+    "speech_level_dbfs": -11.49,
+    "snr_est_db": 13.58,
+    "hum": {
+     "fundamental": 50,
+     "score_db": 18.04,
+     "harmonics_hz": [
+      50,
+      100,
+      150,
+      200,
+      250
+     ]
+    },
+    "lufs": -16.0,
+    "true_peak_dbtp": -6.67
+   },
+   "snr_est_gain_db": 6.65,
+   "gate": {
+    "lufs_within_1_of_target": true,
+    "true_peak_ok": true,
+    "snr_est_improved": true,
+    "duration_preserved": true,
+    "pass": true
+   },
+   "limits": "قياس آلي فقط؛ لا سماع بشري — البوابة الطيفية قد تترك أثرًا على سرد حقيقي يحتاج مراجعة أذن، وقوة auto تعتمد SNR تقديريًا خشنًا."
+  }
+ },
+ "audio_clean_input": {
+  "snr_vs_ref": {
+   "snr_db": 15.06,
+   "correlation": 0.9843,
+   "lag_samples": 0,
+   "lag_ms": 0.0,
+   "gain_fit": 1.0543,
+   "samples": 192512,
+   "pause_noise_dbfs": -24.74,
+   "speech_correlation": 0.9997
+  },
+  "report": {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-مرجع.wav",
+   "dst": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-نظيف-بعد-تنظيف.wav",
+   "chain_info": {
+    "method": "spectral-gate STFT (scipy) + hum-bin notch + sub55 attenuation, zero latency",
+    "floor_db": -8.0,
+    "over_subtraction": 0.5,
+    "pause_frac": 0.0,
+    "hum_notches_hz": [],
+    "rejected": "afftdn: تأخير 25ms مقاس وSNR مقابل مرجع بلا كسب؛ anlmdn: ارتباط سالب بلا محاذاة"
+   },
+   "target_lufs": -16.0,
+   "true_peak_target": -1.5,
+   "before": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-مرجع.wav",
+    "duration_s": 4.011,
+    "noise_floor_dbfs": -19.23,
+    "speech_level_dbfs": -11.79,
+    "snr_est_db": 7.44,
+    "hum": {
+     "fundamental": null,
+     "score_db": 7.41,
+     "harmonics_hz": []
+    },
+    "lufs": -15.45,
+    "true_peak_dbtp": -8.25
+   },
+   "after": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-أعلى-التحسينات/ب/حقيقي-نظيف-بعد-تنظيف.wav",
+    "duration_s": 4.011,
+    "noise_floor_dbfs": -26.16,
+    "speech_level_dbfs": -11.65,
+    "snr_est_db": 14.5,
+    "hum": {
+     "fundamental": null,
+     "score_db": 5.37,
+     "harmonics_hz": []
+    },
+    "lufs": -16.08,
+    "true_peak_dbtp": -7.99
+   },
+   "snr_est_gain_db": 7.06,
+   "gate": {
+    "lufs_within_1_of_target": true,
+    "true_peak_ok": true,
+    "snr_est_improved": true,
+    "duration_preserved": true,
+    "pass": true
+   },
+   "limits": "قياس آلي فقط؛ لا سماع بشري — البوابة الطيفية قد تترك أثرًا على سرد حقيقي يحتاج مراجعة أذن، وقوة auto تعتمد SNR تقديريًا خشنًا."
+  }
+ },
+ "checks": [
+  {
+   "check": "رؤية frontal: v2 استدعاء >= الحالي",
+   "pass": true,
+   "detail": "old=0.8 v2=1.0 IoU v2=0.747"
+  },
+  {
+   "check": "رؤية masked: v2 استدعاء >= الحالي",
+   "pass": true,
+   "detail": "old=0.0 v2=1.0 IoU v2=0.768"
+  },
+  {
+   "check": "رؤية profile: v2 استدعاء >= الحالي",
+   "pass": true,
+   "detail": "old=0.4 v2=1.0 IoU v2=0.58"
+  },
+  {
+   "check": "رؤية still: v2 استدعاء >= الحالي",
+   "pass": true,
+   "detail": "old=0.0 v2=0.8 IoU v2=0.471"
+  },
+  {
+   "check": "رؤية ملثم+ساكن: v2 >= 0.8 لكل منهما",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "رؤية سلبيات: إنذارات كاذبة v2 <= 1/8",
+   "pass": true,
+   "detail": "old=0 v2=0"
+  },
+  {
+   "check": "رفض صريح بلا شخص",
+   "pass": true,
+   "detail": "لا بشرة/حركة كافية في الإطار"
+  },
+  {
+   "check": "تتبع ملثم: تغطية v2 > الحالي و>=0.8",
+   "pass": true,
+   "detail": "old=0.933 v2=1.0 kinds={'masked_head': 15}"
+  },
+  {
+   "check": "عوائق كابشن من تتبع v2 بصيغة قائمة",
+   "pass": true,
+   "detail": "[{\"name\": \"موضوع-تلقائي-1(subject)\", \"start\": 0.0, \"end\": 2.0, \"box\": [80, 73, 195, 451], \"conf\": 0.789, \"kind\": \"subject\"}, {\"name\": \"موضوع-تلقائي-2(subject)\", \"start\": 2.0, \"end\": 3.0, \"box\": [79, 76, 196, 407], \"conf\": 0.789, \"kind\": \"subject\"}]"
+  },
+  {
+   "check": "صوت مركب: همهمة 50 مكتشفة",
+   "pass": true,
+   "detail": "{\"fundamental\": 50, \"score_db\": 21.24, \"harmonics_hz\": [50, 100, 150, 200, 250, 300]}"
+  },
+  {
+   "check": "صوت مركب: SNR مقابل المرجع يتحسن >=1.2dB وصمت أنظف >=6dB",
+   "pass": true,
+   "detail": "SNR 4.14->6.04 dB, pause -28.61->-37.05 dBFS, speech_corr 0.897"
+  },
+  {
+   "check": "صوت مركب: بوابة LUFS/ذروة/مدة",
+   "pass": true,
+   "detail": "LUFS -21.59->-16.01, TP -1.86, gate={'lufs_within_1_of_target': True, 'true_peak_ok': True, 'snr_est_improved': True, 'duration_preserved': True, 'pass': True}"
+  },
+  {
+   "check": "صوت حقيقي مفسد: صمت أنظف >=5dB وسرد محفوظ وبوابة تنجح",
+   "pass": true,
+   "detail": "SNR 13.76->12.82 dB, pause -18.67->-24.18, speech_corr 0.9936, LUFS->-16.0 TP -6.67"
+  },
+  {
+   "check": "تنظيف نظيف أصلًا: ارتباط >=0.9 وبوابة تنجح",
+   "pass": true,
+   "detail": "corr=0.9843 hum={'fundamental': None, 'score_db': 7.41, 'harmonics_hz': []} chain={'method': 'spectral-gate STFT (scipy) + hum-bin notch + sub55 attenuation, zero latency', 'floor_db': -8.0, 'over_subtraction': 0.5, 'pause_frac': 0.0, 'hum_notches_hz': [], 'rejected': 'afftdn: تأخير 25ms مقاس وSNR مقابل مرجع بلا كسب؛ anlmdn: ارتباط سالب بلا محاذاة'}"
+  }
+ ],
+ "passed": 14,
+ "total": 14
+}

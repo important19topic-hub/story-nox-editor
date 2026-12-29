@@ -1,0 +1,100 @@
+دمج إصلاح Q6/Q7 (وحدة ج) — مواضع دقيقة، لم تُعدَّل الملفات الأصلية
+======================================================================
+الوحدة: جولة-إصلاح-كل-المشاكل/ج/إصلاح-Q6-Q7.py
+  gate_q6(zoom, expect_zoom=None)  — zoom قاموس estimate_zoom الأصلي كما هو
+  gate_q7(gray_frames, vertical, expect_caption=True, caption_band=None)
+الاختبارات: جولة-إصلاح-كل-المشاكل/ج/اختبارات-إصلاح-Q6-Q7.py (18 اختبارًا)
+
+1) دمج-موحد/ب/جودة-Q1-Q7.py (الهدف الأساسي)
+----------------------------------------------------------------------
+أ) بعد تعريف estimate_zoom وقبل «# ---- البوابات» (قبل سطر 158
+   def measure_quality): الصق محتوى إصلاح-Q6-Q7.py من ثابت
+   ZOOM_MIN_PCT_S حتى نهاية gate_q7، دون _gate المكررة (الأصلية في
+   سطر ~41 بنفس البنية) ودون import numpy (موجود). أو أبقِ الوحدة
+   ملفًا بجانبه وحمّلها بـ_load القائمة في الملف نفسه:
+       fix_q67 = _load("إصلاح_Q67", "إصلاح-Q6-Q7.py")   # بعد سطر rubric=
+   الخيار الثاني أنظف: لا نسخ، والاختبارات تبقى على الوحدة نفسها.
+
+ب) توقيع measure_quality (سطر 158):
+       def measure_quality(path, expect_caption=True,
+                           expect_zoom=None, caption_band=None):
+   الافتراضي expect_zoom=None = غير معلن => الغياب لا يُعاقب (هذا وحده
+   يصلح فشل مهمة المحرر دون أي تغيير في المستدعين القائمين).
+
+ج) استبدال كتلة Q6 كاملة (أسطر 275-287، من «# Q6 زوم» إلى قبل
+   «# Q7 كابشن آمن») بـ:
+       zoom = estimate_zoom(gray, rgb_fps)
+       q6 = fix_q67.gate_q6(zoom, expect_zoom=expect_zoom)
+   (gray وrgb_fps موجودان أصلًا في measure_quality.)
+
+د) استبدال كتلة Q7 كاملة (أسطر 289-306، من «# Q7 كابشن آمن» إلى قبل
+   gates = [q1...] سطر 308) بـ:
+       q7 = fix_q67.gate_q7(gray, vertical=vertical,
+                            expect_caption=expect_caption,
+                            caption_band=caption_band)
+   ملاحظة: gray هنا بعرض 216px (extract_rgb) بينما سلسلة الروبريك
+   بعرض 270px؛ عتبات الوحدة مضبوطة ومختبرة على 216 (تكامل الاختبارات
+   يستخدم extract_rgb الأصلي نفسه). لا تستخدم dims["منطقة_كابشن"]
+   ولا bottom/top من series بعد الدمج — درجتها تخصم على محتوى الهامش.
+
+هـ) CLI (أسطر 335-338): أضف اختيارين ومرّرهما:
+       ap.add_argument("--expect-zoom", action="store_true",
+                       help="زوم مطلوب: غيابه فشل")
+       ap.add_argument("--caption-band", help="top,bottom كسور ارتفاع معلنة")
+       band = (tuple(float(x) for x in a.caption_band.split(","))
+               if a.caption_band else None)
+       rep = measure_quality(a.video, expect_caption=not a.no_caption,
+                             expect_zoom=True if a.expect_zoom else None,
+                             caption_band=band)
+
+2) البرنامج-النهائي/برنامج.py (تمرير القصد من المشروع)
+----------------------------------------------------------------------
+الاستدعاء الوحيد سطر 1175-1176:
+    quality_mod().measure_quality(
+        state.final_path, expect_caption=bool(state.project.caption_clips()))
+يبقى صحيحًا كما هو بعد الدمج (الافتراضيان يصلحان العيبين). للتمرير
+الصريح عند توفر القصد في المشروع:
+  - expect_zoom: لا حقل زوم في مخطط UnifiedProject حاليًا (فحص
+    دمج-موحد/أ/مخطط-موحد.py: لا zoom؛ scale في الكليب تركيب ثابت لا
+    حركة). لا تخترع استنتاجًا من scale. إن أُضيف حقل قصد (مثلًا
+    edit_requests أو style) مرّر True فقط عند طلب صريح، وإلا None.
+  - caption_band: captions في المشروع بلا موضع (DEFAULT_CAPTIONS في
+    نواة-البرنامج.py سطر 35: عرض/ارتفاع/كلمات فقط). إن أُضيف
+    captions["band_top"]/["band_bottom"] مرّرهما؛ حتى ذلك الحين
+    يعمل كشف التسرّب النصي المتقطع الاحتياطي.
+  مثال بعد إضافة الحقلين:
+    cfg = state.project.captions or {}
+    band = ((cfg["band_top"], cfg["band_bottom"])
+            if "band_top" in cfg and "band_bottom" in cfg else None)
+    quality_mod().measure_quality(state.final_path,
+        expect_caption=bool(state.project.caption_clips()),
+        expect_zoom=cfg.get("expect_zoom"), caption_band=band)
+
+3) اختبارات/برهان قائمان — أثر الدمج المتوقع
+----------------------------------------------------------------------
+- دمج-موحد/ب/اختبارات-جودة-Q.py وتشغيل-برهان-Q.py (prove سطر 139
+  يستدعي measure_quality(path) بلا قصد): يبقيان ناجحين بلا تعديل؛
+  Q6-ناجح (دفع سلس) ينجح، Q6-فاشل (قفزات ضارة واثقة) يفشل حتى بلا
+  طلب، Q7-ناجح ينجح وQ7-فاشل (بلا كابشن) يفشل. مُتحقق منه في
+  اختبارات الوحدة (TestRealClips) على المقاطع الأربعة نفسها.
+- تغيّر مقصود واحد: مقاطع أخرى في البرهان كانت تفشل Q6 عرضيًا
+  (مثل Q7-فاشل المسطح: pairs=0) ستنجح Q6 الآن؛ هذا هو الإصلاح،
+  وكل بوابة تُحاكم على عيبها هي في prove() فلا ينكسر التمييز.
+- measured في Q6/Q7 تتغير مفاتيحها (تضاف nonzero_share/present/
+  bottom_content_edge/bottom_text_ratio_median... وتختفي
+  bottom_margin_edge/top_margin_edge/caption_score الروبريكية).
+  أي مستهلك يقرأ تلك المفاتيح القديمة يجب تحديثه؛ فُحص برنامج.py:
+  لا يقرأها (يعرض التقرير JSON كما هو).
+
+4) حدود صريحة
+----------------------------------------------------------------------
+- تسرّب كابشن دائم الحضور (كابشن كلمة مستمر منزلق لآخر 5% بلا
+  تشغيل/إطفاء وبلا caption_band معلن) قد لا يُرصد بالاحتياطي؛
+  المسار الحاسم هو إعلان النطاق من المشروع (بند 2).
+- كابشن متفرق حضوره <0.5 من الفريمات ما يزال يفشل Q7 كما الأصل
+  (لم يُمس: خارج العيبين الموثقين)؛ إن صار القصد معلنًا يُمرَّر
+  كعتبة مستقبلًا.
+- زوم مطلوب أبطأ من 0.4%/ث أو مقطع أقصر من 3 أزواج (1.5ث بعينة
+  الأصل) يُعد غائبًا؛ عتبات معلنة في رأس الوحدة.
+- لا OCR: ضربات نص ساطعة رفيعة هي وكيل الكابشن، كما كان الأصل
+  حوافًا بلا OCR.

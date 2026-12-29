@@ -1,0 +1,143 @@
+‏دمج وحدة ب (إصلاح-صوت-وكابشن.py) في برنامج.py — مواضع دقيقة
+‏================================================================
+‏الهدف: ~/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/برنامج.py
+‏(1302 سطر عند كتابة هذا الملف؛ أرقام الأسطر أدناه منه حرفيًا.)
+‏لم يُعدَّل برنامج.py في هذه الجولة — هذا دليل الدمج فقط.
+‏مبدأ الدمج: الفحص القبلي مفعّل افتراضيًا بوضع fix (لا يفعل شيئًا إلا عند
+‏خطر حقيقي، وثابت عند التكرار)، والمحاذاة والكابشن الطبقي خلف أعلام
+‏اختيارية حتى يبقى السلوك الحالي حرفيًا بلا أعلام.
+
+‏0) نقل الوحدة ومحمّلها
+‏----------------------
+‏انسخ إصلاح-صوت-وكابشن.py إلى البرنامج-النهائي/ بجانب برنامج.py، ثم:
+‏- بعد سطر 64 (DEV_DIR) لا حاجة لثابت جديد؛ الوحدة بجانب HERE.
+‏- بعد word_caption_mod() (أسطر 112-115) أضف:
+
+    def fix_audio_caption_mod():
+        """فحص قبلي + محاذاة صوتية + كابشن طبقي (جولة إصلاح كل المشاكل/ب)."""
+        return _load("final_fix_audio_caption",
+                     os.path.join(HERE, "إصلاح-صوت-وكابشن.py"))
+
+‏1) الفحص القبلي قبل الرندر — داخل run_project_file (سطر 180)
+‏--------------------------------------------------------------
+‏الموضع الحاسم: بعد load_project وقبل runner().run_project (سطر 185)،
+‏حتى يُحجب/يُصلح قبل أي رندر لا بعده. عدّل التوقيع والجسم:
+
+    def run_project_file(project_path, out_dir, base_dir=None,
+                         preflight_mode="fix") -> dict:
+        project, kind, warnings = load_project(project_path)
+        base = os.path.abspath(base_dir) if base_dir else \
+            os.path.dirname(os.path.abspath(project_path))
+        fix = fix_audio_caption_mod()
+        fixed_dict, preflight = fix.preflight_before_render(
+            project, mode=preflight_mode, base_dir=base)
+        if preflight["added_audio_clips"]:
+            # إعادة بناء كائن موحّد من القاموس المصلح (المخططات القديمة
+            # المحوّلة تمر هنا أيضًا لأن project.to_dict() موحّد دائمًا)
+            project = runner().schema.UnifiedProject.from_dict(fixed_dict)
+        report = runner().run_project(project, os.path.abspath(out_dir),
+                                      base_dir=base)
+        ...  # وأضف "preflight": preflight إلى قاموس الإرجاع (سطر 186-195)
+
+‏ملاحظات:
+‏- وضع block يرفع fix.NarrationDropBlocked قبل الرندر؛ التقطه في main
+‏  (حول سطر 1288) وأعد رمز خروج 1 مع تقريره، لا 2 (ليس خطأ إدخال):
+    except fix_audio_caption_mod().NarrationDropBlocked as e:
+        _print({"ok": False, "blocked": True, "preflight": e.report})
+        return 1
+‏  (ضعه قبل except العام في نهاية main.)
+‏- أمر فحص (سطر 1257 تقريبًا داخل main): أضف للعرض دون إصلاح:
+    view["preflight"] = fix_audio_caption_mod().analyze_narration_drop_risk(
+        project, base_dir=os.path.dirname(os.path.abspath(args.project)))
+‏  واجعل رمز الخروج 1 إن narration_drop_risk (بجانب validation_errors).
+‏- CLI: في حلقة أوامر تشغيل/تصدير (أسطر 1206-1222) أضف للاثنين:
+    p.add_argument("--preflight", default="fix",
+                   choices=["fix", "block", "report"],
+                   help="فحص سقوط السرد قبل الرندر")
+‏  ومرّره في استدعاءي run_project_file/export_project_file داخل main،
+‏  وأضف preflight_mode إلى توقيع export_project_file (سطر 360) وتمريره
+‏  إلى run_project_file (سطر 370 تقريبًا).
+
+‏2) المحاذاة الصوتية — بديل التناسب في _load_words (سطر 233)
+‏--------------------------------------------------------------
+‏اليوم: بلا ملف كلمات تُشتق الكلمات بتناسب طول الكلمة من كليبات الكابشن
+‏وتُعلَّم source=proportional. الدمج لا يحذف ذلك بل يضيف طريقًا صوتيًا
+‏أعلى أولوية عند طلب صريح:
+‏- normalize_export_options (سطر 207): أضف align_script_path=None،
+‏  وإن وُجد فعّل word_captions=True (نفس منطق words_path سطر 213)،
+‏  وتحقق من وجود الملف، وأعد "align_script_path" في القاموس.
+‏- CLI تصدير (بعد --words سطر 1217):
+    p.add_argument("--align-script", default=None,
+                   help="نص سكربت لمحاذاة صوتية بالطاقة/الصمت")
+‏- في _apply_export_options (سطر 319) داخل فرع word_captions، قبل
+‏  _load_words (سطر 328 تقريبًا) استبدل التحميل ب:
+
+    fix = fix_audio_caption_mod()
+    if opts.get("align_script_path"):
+        script = open(opts["align_script_path"], encoding="utf-8").read()
+        words, meta = fix.align_caption_words_acoustically(
+            audio_path=base, script_text=script)
+        word_info = {"count": len(words), "timing": meta["method"],
+                     "sources": {"energy_silence_dp": len(words)},
+                     "meta": meta, "words_path": None}
+    else:
+        words, word_info = _load_words(opts["words_path"], project)
+
+‏  حيث base هو RAW_NAME (رندر-هرمي-بلا-كابشن.mp4، سطر 65/326) — صوته
+‏  سرد+مؤثرات ممزوجة؛ مؤثر صاخب فوق كلام قد يلوث VAD. الأفضل عند توفره:
+‏  ملف كلمات موقوتة من تفريغ (--words الحالي) أو صوت سرد معزول؛
+‏  المحاذاة الصوتية للسكربت وحده دون تفريغ. صرّح بذلك في --help.
+‏- كلمات المحاذاة تحمل **صدمة** كما في السكربت؛ _word_caption_track
+‏  (سطر 289) وchunk_words يتعاملان مع النص كما هو — تحقق أن وحدة
+‏  كابشن-كلمة تجرّد ** قبل الرسم (وإلا جرّدها في الدمج لا في الوحدة).
+
+‏3) الكابشن الطبقي القابل للإطفاء — فرع في _apply_export_options
+‏-----------------------------------------------------------------
+‏- CLI تصدير: 
+    p.add_argument("--layered-captions", action="store_true",
+                   help="ماستر بلا كابشن + نسخة كابشن طبقي + جانبيات")
+    p.add_argument("--obstacles", default=None,
+                   help="JSON عوائق [{name,start,end,box:[x,y,w,h]}]")
+‏  ومرّرهما عبر normalize_export_options/export_project_file كالمعتاد.
+‏- في _apply_export_options: إن layered_captions، لا تمر بمسار
+‏  _word_caption_track؛ بدلًا منه بعد الحصول على words (من --words أو
+‏  --align-script أو _load_words):
+
+    fix = fix_audio_caption_mod()
+    events = fix.group_words_into_caption_events(words, max_words=3)
+    obstacles = json.load(open(opts["obstacles_path"], encoding="utf-8")) \
+        if opts.get("obstacles_path") else []
+    layered = fix.export_master_and_captioned(base, events, obstacles,
+                                              out_dir)
+    # layered["master_no_caption"] = ماستر-بلا-كابشن.mp4 (إطفاء = هو)
+    # layered["captioned"] يحل محل final بنفس الإحلال الذري القائم
+    # (أسطر 352-356: copyfile إلى tmp ثم os.replace) حتى تعمل المعاينة
+    # وproof والجودة على النسخة بكابشن كما اليوم.
+    # وأعد في النتيجة: {"layered_caption": {k: layered[k] for k in
+    #   ("master_no_caption","sidecars","max_overlap_px","pixel_proof")}}
+
+‏- العوائق لا تُشتق تلقائيًا بعد: timeline_view (سطر 134) يعرض cards
+‏  بلا box، وهندسة تراكب الجرافيك/B-roll داخل الرندر الهرمي غير مكشوفة
+‏  هنا. حتى تُكشف، --obstacles صريح أو [] (موضع افتراضي، تصادم مقاس
+‏  ضد لا شيء = 0 بلا معنى — لا تعرضه كبرهان عندها). خطوة لاحقة مقترحة:
+‏  كشف box كل كليب graphics/broll من نموذج متعدد المسارات وتحويلها
+‏  عوائق تلقائيًا، ووجه الراوي من كشف وجه محلي إن أضيف.
+‏- بوابة مقترحة: إن max_overlap_px > 0 مع عوائق معطاة، تحذير صريح في
+‏  ملخص التصدير (لا فشل صامت ولا صفر مدّعى).
+
+‏4) اختبارات الدمج
+‏------------------
+‏- انسخ اختبارات-ب.py إلى البرنامج-النهائي/ وعدّل مسار تحميل الوحدة
+‏  ليكون بجانبه، وسجّله في تشغيل-كل-الاختبارات.py بجانب المجموعات
+‏  القائمة (لا تستبدل أي مجموعة).
+‏- أضف حالة تكامل واحدة على الأقل: مشروع فخ SFX صغير عبر
+‏  run_project_file نفسه (لا الوحدة وحدها) يثبت أن النهائي فيه سرد
+‏  مسموع (RMS نافذة السرد) وأن summary["preflight"] يوثق الإصلاح،
+‏  وحالة block تثبت عدم إنشاء نهائي-بكابشن.mp4 أصلًا.
+
+‏5) تراجع آمن
+‏-------------
+‏- بلا أعلام جديدة: التغيير الوحيد فحص قبلي fix، وهو لا يلمس مشروعًا
+‏  سليمًا (added_audio_clips فارغة → نفس الكائن يمر للرندر).
+‏- إلغاء كامل: احذف استدعاء preflight في run_project_file والمحمّل؛
+‏  الوحدة مستقلة ولا حالة مشتركة لها مع بقية البرنامج.

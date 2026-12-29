@@ -1,0 +1,34 @@
+{
+ "folder": "جولة-hybrid-تالٍ",
+ "original_location": "جولة-hybrid-تالٍ",
+ "canonical_module": "البرنامج-النهائي/مرشح-hybrid-تالٍ.py + البرنامج-النهائي/مرشح-hybrid-لاحق.py + البرنامج-النهائي/مسار-موحد-محاولات-وديناميكية.py",
+ "archived_at_utc": "2026-12-20T14:34:14.445585+00:00",
+ "files": [
+  {
+   "rel": "ج/بيان-خام-أقسى.json",
+   "sha256": "baf6a2f86cee00dc1a4f4993b17a33d1495bdd5fe02be4fb0eefa9e74ea7d1c9",
+   "bytes": 16243
+  },
+  {
+   "rel": "ج/تدريب-خام-أقسى.py",
+   "sha256": "1b609be24ae12daa14759551c6d0ea9277406f20ab4dfdce048bc5232ee8d7bc",
+   "bytes": 20419
+  },
+  {
+   "rel": "ج/تقرير-وبطاقة-تدريب-أقسى.txt",
+   "sha256": "e87bbb2aa00db96d5de13edac5ad8e7f96486c5462ac01581eafcf6e4040e960",
+   "bytes": 4722
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "1f4ce7188a75b1950511b0a474cd5039b542558542b7f4f4ae6edfeb18898eb5",
+   "bytes": 2252
+  },
+  {
+   "rel": "ج/نتائج-تدريب-أقسى.json",
+   "sha256": "782f2d77d1967b2375fba57fdddde6cb3b6b08887eeab3e0b0153154ea6e99db",
+   "bytes": 11383
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

@@ -1,0 +1,30 @@
+peak_w_osc peak fric=-14.52 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_w_jump peak fric=-12.62 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_osc peak fric=-11.78 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_ramp peak fric=-10.48 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_w_rampdn peak fric=-13.67 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_jump peak fric=-9.6 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_w_events peak_events fric=-14.61 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_events peak_events fric=-11.91 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_w_events2 peak_events fric=-13.42 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_events2 peak_events fric=-12.17 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_w_weather peak_weather fric=-14.45 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_b_weather peak_weather fric=-10.62 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_noise_w peak_noise_only fric=-10.48 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_noise_b peak_noise_only fric=-5.91 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+peak_whisper_w peak_whisper_only fric=-10.5 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+hard_w_m6 hard_control fric=-21.4 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+hard_b_m6 hard_control fric=-19.56 state=review spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+mod_w22 moderate fric=-30.11 state=adaptive spans 9->0->0 eaten 0.000->0.000->0.000 safe=False
+mod_b20 moderate fric=-25.67 state=adaptive spans 8->0->0 eaten 0.000->0.000->0.000 safe=False
+mod_w25 moderate fric=-33.19 state=adaptive spans 9->0->0 eaten 1.397->0.000->0.000 safe=False
+mod_w_osc moderate fric=-32.16 state=adaptive spans 0->0->0 eaten 0.000->0.000->0.000 safe=False
+stat_w29 stationary fric=-37.09 state=adaptive spans 10->0->0 eaten 0.000->0.000->0.000 safe=False
+stat_b28 stationary fric=-33.56 state=adaptive spans 11->0->0 eaten 0.000->0.000->0.000 safe=False
+clean_p48 clean fric=-61.7 state=adaptive spans 9->6->9 eaten 0.000->0.000->0.000 safe=True
+clean_p46_ev clean fric=-59.7 state=adaptive spans 10->5->10 eaten 0.000->0.000->0.000 safe=True
+var_fan variable fric=-42.36 state=adaptive spans 4->3->4 eaten 0.000->0.000->0.000 safe=True
+var_pink variable fric=-38.1 state=adaptive spans 7->4->6 eaten 0.000->0.000->0.000 safe=True
+mod_w_weather moderate_weather fric=-31.16 state=adaptive spans 10->0->0 eaten 0.000->0.000->0.000 safe=False
+SAFE retention unguarded=30 later=18 (0.600) new=29 (0.967)
+EATEN total [1.3970000000000002, 0.0, 0.0]

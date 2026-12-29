@@ -1,0 +1,75 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/مقاطع-داكن/freeze_bright.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 3.917,
+      "frames": 47,
+      "mean_luma": 125.23,
+      "black_ratio": 0.0,
+      "p95_luma": 224.74,
+      "structure_std": 64.005,
+      "structure_grad_p95": 37.923,
+      "chroma_mag": 164.762,
+      "noise_sigma": 0.0127,
+      "chroma_noise_sigma": 0.0381,
+      "chroma_noise_ratio": 3.006,
+      "dup_fraction": 1.0,
+      "baseline_return_fraction": 1.0,
+      "coherent_std_b4": 0.1155,
+      "coherent_std_b4_raw": 0.1155,
+      "coherent_std_b8": 0.0365,
+      "coherent_chroma_std": 0.1725,
+      "event_max_b4_excess": 0.3866,
+      "event_max_b4_raw": 0.3866,
+      "lag_block_max_excess": 0.1718,
+      "lag_chroma_max_excess": 0.7891,
+      "first_last_block_excess": 0.099,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0,
+      "global_luma_std": 0.0004,
+      "global_diff_autocorr": -0.394
+    },
+    "alive_score": 0.0266,
+    "score_parts": {
+      "coherent_b4": 0.048,
+      "coherent_b8": 0.0,
+      "event_b4": 0.0,
+      "lag_block": 0.0,
+      "first_last": 0.0,
+      "global_breath": 0.0,
+      "chroma_motion": 0.0
+    },
+    "is_dark": false,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "ليس-داكنًا",
+    "confidence": 0.8,
+    "reason": "متوسط إضاءة فوق نطاق الداكن؛ تجميده خارج وحدة السواد",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 3.933333,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 3.917,
+    "duration_s": 3.917,
+    "verdict": "ليس-داكنًا",
+    "confidence": 0.8,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": null,
+    "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

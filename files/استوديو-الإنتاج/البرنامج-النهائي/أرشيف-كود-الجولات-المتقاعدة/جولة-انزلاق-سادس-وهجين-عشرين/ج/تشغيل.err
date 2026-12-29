@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-سادس-وهجين-عشرين/ج/تدريب-أقسى-بذرة-95263147.py", line 1013, in <module>
+    main()
+  File "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-سادس-وهجين-عشرين/ج/تدريب-أقسى-بذرة-95263147.py", line 688, in main
+    "align": run_cli(["راوي-واقعي", "محاذاة", wav, script_path]),
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-سادس-وهجين-عشرين/ج/تدريب-أقسى-بذرة-95263147.py", line 446, in run_cli
+    r = subprocess.run([sys.executable,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/usr/bin/python3', '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/برنامج.py', 'راوي-واقعي', 'محاذاة', '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-سادس-وهجين-عشرين/ج/خام-أقسى-95263147.wav', '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-سادس-وهجين-عشرين/ج/سكربت-المحاذاة.txt']' timed out after 900 seconds

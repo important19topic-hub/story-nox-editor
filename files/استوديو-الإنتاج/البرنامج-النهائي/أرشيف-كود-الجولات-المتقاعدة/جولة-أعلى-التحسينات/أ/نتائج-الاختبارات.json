@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Q7 الهامشية قبل: فاشلة 5.96<6",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Q7 الهامشية بعد: ناجحة بدرجة أحداث في نطاقها الفعلي",
+  "pass": true,
+  "detail": "[{'metric': 'caption_score_events_in_actual_band', 'value': 10.0, 'threshold': '>=6.0 متوسط أحداث مرجّح بالمدة مقاسًا في نطاق كل حدث الفعلي مطبّعًا على مساحة المنطقة الأصلية، وأسوأ حدث كبير (>=20% حضور) >=4.0 (أسوأ=10.0 بحصة 0.538) وقاع النطاق الفعلي 0.9323 <=0.95 (هامش 0.95..1.0 تسرّب)', 'pass': True}, {'metric': 'caption_present_ratio_declared_sparse', 'value': 0.812, 'threshold': 'متفرق معلن: حضور >=0.040 و>=3 فريمات', 'pass': True}, {'metric': 'caption_spill_bottom_margin', 'value': 0.0, 'threshold': 'لا تسرّب نصي متقطع (>0.008 مع >=2 انتقال أو غياب من المنطقة)؛ حواف محتوى الهامش معلومة فقط', 'pass': True}, {'metric': 'permanent_caption_leak', 'value': False, 'threshold': 'false (نص هامش ثابت القناع والمشهد يتغير، أو كابشن عالق بالمنطقة؛ هامش: حضور=0.0 Dice=0.0 ثبات=0.0 تغيّر مشهد=3.177)', 'pass': True}]"
+ },
+ {
+  "name": "تشخيص: حدثان، الأول خارج منطقة القياس (0.901..0.932)",
+  "pass": true,
+  "detail": "[{\"frames\": [1, 7], \"n_frames\": 7, \"band_top\": 0.901, \"band_bottom\": 0.9323, \"band_inside_assumed_zone\": false, \"edge_norm_median\": 0.0184, \"bright_norm_median\": 0.0062, \"score\": 10.0}, {\"frames\": [9, 14], \"n_frames\": 6, \"band_top\": 0.7812, \"band_bottom\": 0.8125, \"band_inside_assumed_zone\": true, \"edge_norm_median\": 0.0313, \"bright_norm_median\": 0.0154, \"score\": 10.0}]"
+ },
+ {
+  "name": "عتبة الدرجة لم تُخفَّف (6.0 في نص البند)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "تسرّب دائم يبقى فاشلًا (intent=None)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "تسرّب دائم يبقى فاشلًا (intent={'caption_mode': 'sparse'})",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "متفرق غير معلن يبقى فاشلًا بالحضور",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "متفرق معلن ينجح",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "محتوى هامش مشهدي لا يُدان تسرّبًا",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "عينة صغيرة عادية: Q7 تبقى ناجحة (Q2 تباين هامشي سابق خارج النطاق)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "كابشن في هامش 0.95..1.0 يفشل بشرط الموضع في بند الدرجة",
+  "pass": true,
+  "detail": "[{\"frames\": [0, 15], \"n_frames\": 16, \"band_top\": 0.9583, \"band_bottom\": 0.9688, \"band_inside_assumed_zone\": false, \"edge_norm_median\": 0.0221, \"bright_norm_median\": 0.0207, \"score\": 10.0}]"
+ },
+ {
+  "name": "كابشن خافت لا يُنقَذ بتغيير القياس",
+  "pass": true,
+  "detail": "None"
+ },
+ {
+  "name": "محاذاة مركبة بذرة 0: MAE بداية <0.13ث ورتابة",
+  "pass": true,
+  "detail": "{'n': 20, 'start_mae': 0.0116, 'start_median': 0.01, 'start_p90': 0.014, 'start_max': 0.06, 'start_within_50ms': 0.95, 'start_within_100ms': 1.0, 'end_mae': 0.0219}"
+ },
+ {
+  "name": "محاذاة مركبة بذرة 1: MAE بداية <0.13ث ورتابة",
+  "pass": true,
+  "detail": "{'n': 20, 'start_mae': 0.0086, 'start_median': 0.009, 'start_p90': 0.0112, 'start_max': 0.02, 'start_within_50ms': 1.0, 'start_within_100ms': 1.0, 'end_mae': 0.0187}"
+ },
+ {
+  "name": "محاذاة مركبة بذرة 2: MAE بداية <0.13ث ورتابة",
+  "pass": true,
+  "detail": "{'n': 20, 'start_mae': 0.0059, 'start_median': 0.0065, 'start_p90': 0.011, 'start_max': 0.013, 'start_within_50ms': 1.0, 'start_within_100ms': 1.0, 'end_mae': 0.0095}"
+ },
+ {
+  "name": "صمت رقمي يُرفض صراحة",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "كلمات موقوتة تُحترم حرفيًا",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "0022 مقابل ASR: MAE بداية <0.30ث (الحالية 0.601)",
+  "pass": true,
+  "detail": "{'n': 72, 'start_mae': 0.2223, 'start_median': 0.1505, 'start_p90': 0.4666, 'start_max': 0.785, 'start_within_50ms': 0.139, 'start_within_100ms': 0.306, 'end_mae': 0.2089}"
+ }
+]

@@ -1,0 +1,159 @@
+{
+ "folder": "جولة-انزلاق-سادس-وهجين-عشرين",
+ "original_location": "جولة-انزلاق-سادس-وهجين-عشرين",
+ "canonical_module": "البرنامج-النهائي/مرشح-انزلاق-لاحق-سادس.py + البرنامج-النهائي/مرشح-hybrid-العشرون.py",
+ "archived_at_utc": "2026-12-20T14:34:15.066619+00:00",
+ "files": [
+  {
+   "rel": "ج/بطاقة-تقييم.txt",
+   "sha256": "cc50c2292e4fdbc30b07cbda3c9ad50b09a9a1ce086a007c9eb8c8300db22447",
+   "bytes": 858
+  },
+  {
+   "rel": "ج/بيان-خام-95263147.json",
+   "sha256": "ac9fab62624c2fe2b48aa18db898d978fb469aa40bc1902c3e9515c5c0794f28",
+   "bytes": 131162
+  },
+  {
+   "rel": "ج/تدريب-أقسى-بذرة-95263147.py",
+   "sha256": "fa11ce19e958dca79cbdffc504bd1459e851d7b6c06ca2f4a9e04060770d2a80",
+   "bytes": 58348
+  },
+  {
+   "rel": "ج/تشغيل.err",
+   "sha256": "b2b6840ef7148bd9ce40acf8a3b2c08794c701c964d72aa58a7fb2548cb9f719",
+   "bytes": 2088
+  },
+  {
+   "rel": "ج/تشغيل.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "rel": "ج/تشغيل2.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "rel": "ج/تشغيل2.log",
+   "sha256": "0ac92be3f0e911f012ba9bdcfc95063be84102f3081db41944303fdafb01bcbc",
+   "bytes": 10361
+  },
+  {
+   "rel": "ج/جمل-التفريغ.json",
+   "sha256": "bac1a1f777a35368f207c351a13d88ff532f9d628c075c62e91782cd038d5a45",
+   "bytes": 18623
+  },
+  {
+   "rel": "ج/سكربت-المحاذاة.txt",
+   "sha256": "24798b4701c1e215039aefcf063ae5f3d1fb3fd1e41e69c4876a998fc331a273",
+   "bytes": 10345
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "a1198d13f3b7bbf740c5e1755b8ca829fa63039f6d0430d023746fb897b858af",
+   "bytes": 4752
+  },
+  {
+   "rel": "ج/كاش-cli-0d3be108d9505a18.json",
+   "sha256": "05769cc54df9134e45f3671ac7477b36d20abf1e11f24d6d970e2760b5add9c8",
+   "bytes": 4415
+  },
+  {
+   "rel": "ج/كاش-cli-14bc2d3994b357c8.json",
+   "sha256": "2627cc8c8fb4802ebc97a20610397bbe52cdbef165154692ccad4d238341f11b",
+   "bytes": 2207
+  },
+  {
+   "rel": "ج/كاش-cli-2f265914f577143b.json",
+   "sha256": "9c5873599238c1e20201d894ee2c1c53da46ed77b812f320a01e9c4087171b10",
+   "bytes": 2199
+  },
+  {
+   "rel": "ج/كاش-cli-5e6d0f7ae0b6b9e7.json",
+   "sha256": "f5122b039d76743fbd27650ad6a584cf52289809f50edef2ff5aadd097bf54c4",
+   "bytes": 1259
+  },
+  {
+   "rel": "ج/كاش-cli-6f7a915b5d5117f8.json",
+   "sha256": "756979ad8cee1c7ff92699466e266c688f3e9bc706486c0672a0723c1402e2b6",
+   "bytes": 1022
+  },
+  {
+   "rel": "ج/كاش-cli-7276181cad888ddc.json",
+   "sha256": "3d672fac8934822d2e8bfa49211bb4c863052bd1af205707e673749d8dfb1ce4",
+   "bytes": 34831
+  },
+  {
+   "rel": "ج/كاش-cli-734b4e4342163eb9.json",
+   "sha256": "7c72239446675732bc94b43622dde314c6754b2932d781cab38449324d71c6ce",
+   "bytes": 2221
+  },
+  {
+   "rel": "ج/كاش-cli-7a5e6a550b7a441c.json",
+   "sha256": "14ce5f09abf26fae4cba8e84ad0c7a672fce79ddf4b5d2f51ea8610b1ebe2e98",
+   "bytes": 2186
+  },
+  {
+   "rel": "ج/كاش-cli-b9911b053ff4e38c.json",
+   "sha256": "438a706d57027ca991ddd18f61e77da7a54ea22216604eb4fb1f46ba88cb8ae1",
+   "bytes": 189797
+  },
+  {
+   "rel": "ج/كاش-cli-bb3ff70f4a6405f9.json",
+   "sha256": "f88a2d934fa3f154932d4274220c32d5ddb573a01cfa8b6a0543453a564dd5cd",
+   "bytes": 16527
+  },
+  {
+   "rel": "ج/كاش-cli-c59f7e3c3200225e.json",
+   "sha256": "14b5708d733a46631f524282e3155ec506316b8a21a68360150ee97cdd7ee43c",
+   "bytes": 10337
+  },
+  {
+   "rel": "ج/كاش-cli-df8aaf6f95ef9a97.json",
+   "sha256": "a8ff2317bf5b3c2b366f3f629c41dda3a5c6d5c17da5ef13cfc766382ea3258a",
+   "bytes": 2392
+  },
+  {
+   "rel": "ج/كاش-cli-fb693d65e1208e3d.json",
+   "sha256": "cdce2bcf0c4af243fcd67f39762463e42ff7ae2a2c6495010166352372507013",
+   "bytes": 2391
+  },
+  {
+   "rel": "ج/مقاطع-داكن/black_frozen.json",
+   "sha256": "17336a5fe6cb5367043716e707c9dbb3b0bc9a3a7a0afa806517ba956031c4d7",
+   "bytes": 2384
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_breath.json",
+   "sha256": "33c241e4bcf3f4b2047aa068fbf70c51036d3439147b4f6a62a4112051407c48",
+   "bytes": 2174
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_candle.json",
+   "sha256": "0002cc3a5ab5cd50f3e7f36a66314f9ae96866d981975bdd224c5b83b8b72238",
+   "bytes": 2160
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_frozen.json",
+   "sha256": "cad93e55a1e0b8f16d718aa78135e4a5b199461917dc4ce3670db900c4432327",
+   "bytes": 2387
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dramatic_black.json",
+   "sha256": "78b2b3acf7c0b11a2309249998581e032b9b2fa6c5771d31a73f6c6b66e7dec5",
+   "bytes": 2145
+  },
+  {
+   "rel": "ج/مقاطع-داكن/freeze_bright.json",
+   "sha256": "133e046a28c2f05180b8b98890e4d8a17372da069a86f666531aeddf02638c8e",
+   "bytes": 2160
+  },
+  {
+   "rel": "ج/نتائج-تدريب-بذرة-95263147.json",
+   "sha256": "08ee1d14f7db846d0b79e440ea730742cc4ee2f75f5e91e6258ff86f1e407296",
+   "bytes": 19553
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

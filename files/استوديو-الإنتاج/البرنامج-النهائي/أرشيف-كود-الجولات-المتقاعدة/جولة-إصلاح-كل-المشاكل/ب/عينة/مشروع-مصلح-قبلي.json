@@ -1,0 +1,115 @@
+{
+ "schema": "story-nox-unified/2",
+ "name": "عينة-فخ-sfx",
+ "timeline": {
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "tracks": [
+   {
+    "id": "رئيسي",
+    "kind": "video",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "text": "",
+      "opacity": 1.0,
+      "gain_db": 0.0,
+      "scale": 1.0,
+      "id": "خام-1",
+      "kind": "video",
+      "source": "خام-عينة.mp4",
+      "timeline_start": 0.0,
+      "source_in": 0.0,
+      "source_out": 8.0,
+      "duration": 8.0
+     }
+    ]
+   },
+   {
+    "id": "مؤثرات",
+    "kind": "audio",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "text": "",
+      "opacity": 1.0,
+      "gain_db": -8.0,
+      "scale": 1.0,
+      "id": "هبة",
+      "kind": "audio",
+      "source": "هبة-هواء.wav",
+      "timeline_start": 6.6,
+      "source_in": 0.0,
+      "source_out": 0.8,
+      "duration": 0.8
+     }
+    ]
+   },
+   {
+    "id": "كابشن",
+    "kind": "caption",
+    "z_order": 20,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "text": "الطرقة جت من داخل البيت وسمعت اسمي يناديني",
+      "opacity": 1.0,
+      "gain_db": 0.0,
+      "scale": 1.0,
+      "id": "ك1",
+      "kind": "text",
+      "source": "",
+      "timeline_start": 0.5,
+      "source_in": 0.0,
+      "source_out": null,
+      "duration": 5.6
+     }
+    ]
+   },
+   {
+    "id": "صوت-سرد-مصلح",
+    "kind": "audio",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "صوت-سرد-مصلح-خام-1-1",
+      "kind": "audio",
+      "source": "خام-عينة.mp4",
+      "timeline_start": 0.0,
+      "source_in": 0.0,
+      "source_out": 8.0,
+      "duration": 8.0,
+      "text": "",
+      "opacity": 1.0,
+      "gain_db": 0.0,
+      "scale": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "style": "horror_cold",
+ "captions": {},
+ "audio": {},
+ "export": {
+  "targets": [
+   "draft"
+  ]
+ },
+ "notes": [],
+ "broll": [],
+ "house_spec": {},
+ "edit_requests": [],
+ "approvals": {},
+ "provenance": {
+  "converted_from": "اختبارات-ب"
+ }
+}

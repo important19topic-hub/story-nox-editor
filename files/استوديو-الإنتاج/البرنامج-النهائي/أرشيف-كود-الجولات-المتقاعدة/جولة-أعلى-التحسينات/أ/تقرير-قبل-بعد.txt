@@ -1,0 +1,16 @@
+قياس قبل/بعد — عامل أ (Q7 هامشية + محاذاة كابشن)
+
+Q7 هامشية-مميزات: قبل pass=False score=7.5 ← بعد pass=True score=10.0
+Q7 تسرّب-دائم: قبل pass=False score=7.5 ← بعد pass=False score=7.5
+Q7 تسرّب-دائم-مع-إعلان-متفرق: قبل pass=False score=7.5 ← بعد pass=False score=7.5
+Q7 متفرق-غير-معلن: قبل pass=False score=5.0 ← بعد pass=False score=7.5
+Q7 متفرق-معلن: قبل pass=True score=10.0 ← بعد pass=True score=10.0
+Q7 محتوى-هامش-مشهدي: قبل pass=True score=10.0 ← بعد pass=True score=10.0
+Q7 نهائي-صغير: قبل pass=True score=10.0 ← بعد pass=True score=10.0
+
+تشخيص الهامشية: موضع: حدث كابشن خارج منطقة قياس Q7 الثابتة 0.62..0.9 (حلّال طبقي أزاحه) فقيست حوافه/سطوعه في مكان خالٍ
+أحداث: [{"frames": [1, 7], "n_frames": 7, "band_top": 0.901, "band_bottom": 0.9323, "band_inside_assumed_zone": false, "edge_norm_median": 0.0184, "bright_norm_median": 0.0062, "score": 10.0}, {"frames": [9, 14], "n_frames": 6, "band_top": 0.7812, "band_bottom": 0.8125, "band_inside_assumed_zone": true, "edge_norm_median": 0.0313, "bright_norm_median": 0.0154, "score": 10.0}]
+درجة أحداث مرجحة: 10.0 (العتبة 6.0 لم تتغير)
+
+محاذاة مركبة 9 عينات معلومة التوقيت: MAE بداية قديمة 0.0224 ← جديدة 0.0099؛ ضمن 100ms 0.9908 ← 0.9908
+محاذاة 0022 حقيقي مقابل ASR مباشر (72): MAE بداية قديمة 0.6011 ← جديدة 0.2223؛ وسيط 0.5 ← 0.1505؛ زمن 15.03ث ← 1.47ث

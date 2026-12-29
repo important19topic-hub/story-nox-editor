@@ -1,0 +1,1343 @@
+{
+ "words": [
+  {
+   "word": "تسعة",
+   "start": 0.01,
+   "end": 0.285,
+   "confidence": 0.891,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "طلاب",
+   "start": 0.285,
+   "end": 0.67,
+   "confidence": 0.952,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "طلعوا",
+   "start": 0.795,
+   "end": 1.284,
+   "confidence": 0.975,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لرحلة",
+   "start": 1.284,
+   "end": 1.681,
+   "confidence": 0.595,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سياحية",
+   "start": 1.681,
+   "end": 2.13,
+   "confidence": 0.609,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لكن",
+   "start": 2.135,
+   "end": 2.373,
+   "confidence": 0.696,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "للأسف…",
+   "start": 2.373,
+   "end": 2.9,
+   "confidence": 0.841,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ولا",
+   "start": 3.397,
+   "end": 3.935,
+   "confidence": 0.874,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "واحد",
+   "start": 3.935,
+   "end": 4.371,
+   "confidence": 0.952,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "منهم",
+   "start": 4.371,
+   "end": 4.767,
+   "confidence": 0.881,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "رجع",
+   "start": 4.767,
+   "end": 5.143,
+   "confidence": 0.58,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "القصة",
+   "start": 5.143,
+   "end": 5.686,
+   "confidence": 0.993,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "غريبة،",
+   "start": 5.686,
+   "end": 6.19,
+   "confidence": 0.967,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "مضى",
+   "start": 6.345,
+   "end": 6.635,
+   "confidence": 0.267,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "عليها",
+   "start": 6.635,
+   "end": 6.98,
+   "confidence": 0.802,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أكثر",
+   "start": 6.98,
+   "end": 7.206,
+   "confidence": 0.669,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "من",
+   "start": 7.206,
+   "end": 7.42,
+   "confidence": 0.435,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "65",
+   "start": 7.525,
+   "end": 7.825,
+   "confidence": 0.766,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سنة",
+   "start": 7.825,
+   "end": 8.03,
+   "confidence": 0.85,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "وإلى",
+   "start": 8.135,
+   "end": 8.463,
+   "confidence": 0.867,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الآن",
+   "start": 8.463,
+   "end": 8.79,
+   "confidence": 0.934,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "هذا",
+   "start": 8.79,
+   "end": 9.054,
+   "confidence": 0.929,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "اللغز",
+   "start": 9.054,
+   "end": 9.48,
+   "confidence": 0.865,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "جنّن",
+   "start": 9.561,
+   "end": 10.031,
+   "confidence": 0.966,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "العالم",
+   "start": 10.031,
+   "end": 10.472,
+   "confidence": 0.862,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كله",
+   "start": 10.472,
+   "end": 10.74,
+   "confidence": 0.834,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 10.956,
+   "end": 11.2,
+   "confidence": 0.255,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يوم",
+   "start": 11.234,
+   "end": 11.49,
+   "confidence": 0.117,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "23",
+   "start": 11.602,
+   "end": 11.9,
+   "confidence": 0.217,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يناير",
+   "start": 12.245,
+   "end": 12.605,
+   "confidence": 0.777,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "وتحديدًا",
+   "start": 12.605,
+   "end": 13.02,
+   "confidence": 0.985,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 13.415,
+   "end": 13.79,
+   "confidence": 0.832,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سنة",
+   "start": 13.864,
+   "end": 14.194,
+   "confidence": 0.838,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "1959",
+   "start": 14.194,
+   "end": 14.71,
+   "confidence": 0.786,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 14.795,
+   "end": 15.054,
+   "confidence": 0.656,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 15.054,
+   "end": 15.25,
+   "confidence": 0.854,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "شاب",
+   "start": 15.25,
+   "end": 15.583,
+   "confidence": 0.729,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "اسمه",
+   "start": 15.583,
+   "end": 15.85,
+   "confidence": 0.657,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "إيغور",
+   "start": 16.025,
+   "end": 16.57,
+   "confidence": 0.882,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "قرر",
+   "start": 16.785,
+   "end": 17.13,
+   "confidence": 0.963,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أن",
+   "start": 17.13,
+   "end": 17.441,
+   "confidence": 0.989,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يجمع",
+   "start": 17.441,
+   "end": 17.71,
+   "confidence": 0.651,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أخوياه",
+   "start": 17.71,
+   "end": 17.999,
+   "confidence": 0.899,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ويطلعون",
+   "start": 17.999,
+   "end": 18.386,
+   "confidence": 0.803,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "إلى",
+   "start": 18.386,
+   "end": 18.616,
+   "confidence": 0.957,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "رحلة",
+   "start": 18.616,
+   "end": 18.95,
+   "confidence": 0.607,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "رحلة",
+   "start": 19.061,
+   "end": 19.45,
+   "confidence": 0.875,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "استكشاف",
+   "start": 19.561,
+   "end": 19.98,
+   "confidence": 0.639,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "جبال",
+   "start": 20.315,
+   "end": 20.79,
+   "confidence": 0.97,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "روسيا",
+   "start": 20.954,
+   "end": 21.321,
+   "confidence": 0.746,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الجبل",
+   "start": 21.321,
+   "end": 21.781,
+   "confidence": 0.645,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "اللي",
+   "start": 21.781,
+   "end": 22.111,
+   "confidence": 0.918,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كانوا",
+   "start": 22.111,
+   "end": 22.467,
+   "confidence": 0.97,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "رايحين",
+   "start": 22.467,
+   "end": 22.823,
+   "confidence": 0.735,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "له",
+   "start": 22.823,
+   "end": 23.1,
+   "confidence": 0.79,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 23.122,
+   "end": 23.4,
+   "confidence": 0.865,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خطيرًا",
+   "start": 23.502,
+   "end": 23.964,
+   "confidence": 0.757,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "جدًا",
+   "start": 23.964,
+   "end": 24.35,
+   "confidence": 0.665,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 24.485,
+   "end": 24.76,
+   "confidence": 0.761,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يسمونه:",
+   "start": 24.76,
+   "end": 25.45,
+   "confidence": 0.954,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "جبل",
+   "start": 25.511,
+   "end": 25.766,
+   "confidence": 0.862,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الموت",
+   "start": 25.766,
+   "end": 26.265,
+   "confidence": 0.852,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لكن",
+   "start": 26.265,
+   "end": 26.474,
+   "confidence": 0.754,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "مع",
+   "start": 26.474,
+   "end": 26.833,
+   "confidence": 0.75,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كل",
+   "start": 26.833,
+   "end": 27.09,
+   "confidence": 0.974,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "هذا",
+   "start": 27.09,
+   "end": 27.43,
+   "confidence": 0.945,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كانوا",
+   "start": 27.555,
+   "end": 27.983,
+   "confidence": 0.856,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "مصرّين",
+   "start": 27.983,
+   "end": 28.41,
+   "confidence": 0.961,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يروحون",
+   "start": 28.492,
+   "end": 28.937,
+   "confidence": 0.979,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "إلى",
+   "start": 28.937,
+   "end": 29.26,
+   "confidence": 0.999,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "هذه",
+   "start": 29.26,
+   "end": 29.5,
+   "confidence": 0.581,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الرحلة",
+   "start": 29.5,
+   "end": 29.855,
+   "confidence": 0.556,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ويخيّمون",
+   "start": 29.855,
+   "end": 30.257,
+   "confidence": 0.896,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "فيها",
+   "start": 30.257,
+   "end": 30.581,
+   "confidence": 0.944,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ولا",
+   "start": 30.581,
+   "end": 30.859,
+   "confidence": 0.932,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يوقفهم",
+   "start": 30.859,
+   "end": 31.269,
+   "confidence": 0.846,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "شيء",
+   "start": 31.269,
+   "end": 31.68,
+   "confidence": 0.687,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الشباب",
+   "start": 31.765,
+   "end": 32.24,
+   "confidence": 0.866,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كانوا",
+   "start": 32.374,
+   "end": 32.81,
+   "confidence": 0.751,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "صاملين",
+   "start": 32.842,
+   "end": 33.39,
+   "confidence": 0.989,
+   "source": "spectral_flux_dp_v2"
+  }
+ ],
+ "meta": {
+  "method": "spectral_flux_dp_v2",
+  "vad": {
+   "noise_floor_db": -40.9,
+   "peak_db": -8.8,
+   "vad_threshold_db": -31.9
+  },
+  "audio_duration": 33.408,
+  "speech_segments": [
+   [
+    0.01,
+    2.89
+   ],
+   [
+    3.49,
+    6.43
+   ],
+   [
+    6.64,
+    10.71
+   ],
+   [
+    12.26,
+    13.02
+   ],
+   [
+    13.42,
+    15.85
+   ],
+   [
+    16.04,
+    16.54
+   ],
+   [
+    16.8,
+    19.98
+   ],
+   [
+    20.34,
+    24.34
+   ],
+   [
+    24.52,
+    27.42
+   ],
+   [
+    27.61,
+    32.22
+   ],
+   [
+    32.43,
+    33.39
+   ]
+  ],
+  "forced_aligner_available": false,
+  "note": "لا أداة محاذاة قسرية محلية على الجهاز؛ تحسين خوارزمي (تدفق طيفي + امتداد كلام + تنقيح onset)"
+ },
+ "reference_asr": [
+  {
+   "word": "تسعة",
+   "start": 0.0,
+   "end": 0.14,
+   "sent": 0,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "طلاب",
+   "start": 0.14,
+   "end": 0.7,
+   "sent": 0,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "طلاب"
+  },
+  {
+   "word": "طلعوا",
+   "start": 0.7,
+   "end": 1.1,
+   "sent": 0,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "طلعوا"
+  },
+  {
+   "word": "لرحلة",
+   "start": 1.2,
+   "end": 1.54,
+   "sent": 0,
+   "source": "asr",
+   "sim": 0.89,
+   "asr_word": "رحلة"
+  },
+  {
+   "word": "سياحية",
+   "start": 1.54,
+   "end": 2.06,
+   "sent": 0,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "سياحية"
+  },
+  {
+   "word": "لكن",
+   "start": 2.06,
+   "end": 2.34,
+   "sent": 1,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "لكن"
+  },
+  {
+   "word": "للأسف…",
+   "start": 2.34,
+   "end": 3.32,
+   "sent": 1,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "للأسف"
+  },
+  {
+   "word": "ولا",
+   "start": 3.32,
+   "end": 3.68,
+   "sent": 2,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "ولا"
+  },
+  {
+   "word": "واحد",
+   "start": 3.68,
+   "end": 4.0,
+   "sent": 2,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "واحد"
+  },
+  {
+   "word": "منهم",
+   "start": 4.0,
+   "end": 4.3,
+   "sent": 2,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "منهم"
+  },
+  {
+   "word": "رجع",
+   "start": 4.3,
+   "end": 4.68,
+   "sent": 2,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "رجع"
+  },
+  {
+   "word": "القصة",
+   "start": 4.68,
+   "end": 5.24,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "القصة"
+  },
+  {
+   "word": "غريبة،",
+   "start": 5.24,
+   "end": 5.56,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "غريبة"
+  },
+  {
+   "word": "مضى",
+   "start": 5.56,
+   "end": 5.88,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "مضى"
+  },
+  {
+   "word": "عليها",
+   "start": 5.88,
+   "end": 6.2,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "عليها"
+  },
+  {
+   "word": "أكثر",
+   "start": 6.2,
+   "end": 6.7,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "أكثر"
+  },
+  {
+   "word": "من",
+   "start": 6.7,
+   "end": 6.88,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "من"
+  },
+  {
+   "word": "65",
+   "start": 6.88,
+   "end": 7.46,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "65"
+  },
+  {
+   "word": "سنة",
+   "start": 7.46,
+   "end": 8.1,
+   "sent": 3,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "سنة"
+  },
+  {
+   "word": "وإلى",
+   "start": 8.1,
+   "end": 8.24,
+   "sent": 4,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "الآن",
+   "start": 8.24,
+   "end": 8.72,
+   "sent": 4,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "الأن"
+  },
+  {
+   "word": "هذا",
+   "start": 8.72,
+   "end": 9.08,
+   "sent": 4,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "هذا"
+  },
+  {
+   "word": "اللغز",
+   "start": 9.08,
+   "end": 9.46,
+   "sent": 4,
+   "source": "asr",
+   "sim": 0.5,
+   "asr_word": "لغة"
+  },
+  {
+   "word": "جنّن",
+   "start": 9.46,
+   "end": 9.94,
+   "sent": 4,
+   "source": "asr",
+   "sim": 0.67,
+   "asr_word": "جنة"
+  },
+  {
+   "word": "العالم",
+   "start": 9.94,
+   "end": 10.36,
+   "sent": 4,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "العالم"
+  },
+  {
+   "word": "كله",
+   "start": 10.36,
+   "end": 10.8,
+   "sent": 4,
+   "source": "asr",
+   "sim": 0.86,
+   "asr_word": "كلها"
+  },
+  {
+   "word": "في",
+   "start": 10.8,
+   "end": 11.13,
+   "sent": 5,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "يوم",
+   "start": 11.13,
+   "end": 11.46,
+   "sent": 5,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "23",
+   "start": 11.46,
+   "end": 11.79,
+   "sent": 5,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "يناير",
+   "start": 11.79,
+   "end": 12.12,
+   "sent": 5,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "وتحديدًا",
+   "start": 12.12,
+   "end": 13.38,
+   "sent": 6,
+   "source": "asr",
+   "sim": 0.92,
+   "asr_word": "تحديداً"
+  },
+  {
+   "word": "في",
+   "start": 13.38,
+   "end": 13.48,
+   "sent": 6,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "في"
+  },
+  {
+   "word": "سنة",
+   "start": 13.48,
+   "end": 13.74,
+   "sent": 6,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "سنة"
+  },
+  {
+   "word": "1959",
+   "start": 13.74,
+   "end": 14.32,
+   "sent": 6,
+   "source": "asr",
+   "sim": 0.5,
+   "asr_word": "1900"
+  },
+  {
+   "word": "كان",
+   "start": 14.32,
+   "end": 14.94,
+   "sent": 7,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كان"
+  },
+  {
+   "word": "في",
+   "start": 14.94,
+   "end": 15.12,
+   "sent": 7,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "في"
+  },
+  {
+   "word": "شاب",
+   "start": 15.12,
+   "end": 15.48,
+   "sent": 7,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "شاب"
+  },
+  {
+   "word": "اسمه",
+   "start": 15.48,
+   "end": 16.06,
+   "sent": 7,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "اسمه"
+  },
+  {
+   "word": "إيغور",
+   "start": 16.06,
+   "end": 16.42,
+   "sent": 7,
+   "source": "asr",
+   "sim": 0.75,
+   "asr_word": "إيو"
+  },
+  {
+   "word": "قرر",
+   "start": 16.42,
+   "end": 17.12,
+   "sent": 8,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "أن",
+   "start": 17.12,
+   "end": 17.26,
+   "sent": 8,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "أن"
+  },
+  {
+   "word": "يجمع",
+   "start": 17.26,
+   "end": 17.56,
+   "sent": 8,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "يجمع"
+  },
+  {
+   "word": "أخوياه",
+   "start": 17.56,
+   "end": 17.78,
+   "sent": 8,
+   "source": "asr",
+   "sim": 0.8,
+   "asr_word": "أخوه"
+  },
+  {
+   "word": "ويطلعون",
+   "start": 17.92,
+   "end": 18.3,
+   "sent": 8,
+   "source": "asr",
+   "sim": 0.92,
+   "asr_word": "يطلعون"
+  },
+  {
+   "word": "إلى",
+   "start": 18.3,
+   "end": 18.48,
+   "sent": 8,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "إلى"
+  },
+  {
+   "word": "رحلة",
+   "start": 18.48,
+   "end": 18.8,
+   "sent": 8,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "رحلة"
+  },
+  {
+   "word": "رحلة",
+   "start": 18.8,
+   "end": 19.36,
+   "sent": 9,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "رحلة"
+  },
+  {
+   "word": "استكشاف",
+   "start": 19.36,
+   "end": 19.96,
+   "sent": 9,
+   "source": "asr",
+   "sim": 0.86,
+   "asr_word": "السكشاف"
+  },
+  {
+   "word": "جبال",
+   "start": 19.96,
+   "end": 20.76,
+   "sent": 9,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "جبال"
+  },
+  {
+   "word": "روسيا",
+   "start": 20.76,
+   "end": 21.52,
+   "sent": 9,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "روسيا"
+  },
+  {
+   "word": "الجبل",
+   "start": 21.52,
+   "end": 21.96,
+   "sent": 10,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "الجبل"
+  },
+  {
+   "word": "اللي",
+   "start": 21.96,
+   "end": 22.12,
+   "sent": 10,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "اللي"
+  },
+  {
+   "word": "كانوا",
+   "start": 22.12,
+   "end": 22.22,
+   "sent": 10,
+   "source": "asr",
+   "sim": 0.75,
+   "asr_word": "كان"
+  },
+  {
+   "word": "رايحين",
+   "start": 22.22,
+   "end": 22.68,
+   "sent": 10,
+   "source": "asr",
+   "sim": 0.5,
+   "asr_word": "الرحيل"
+  },
+  {
+   "word": "له",
+   "start": 22.68,
+   "end": 22.82,
+   "sent": 10,
+   "source": "interpolated",
+   "sim": null,
+   "asr_word": null
+  },
+  {
+   "word": "كان",
+   "start": 22.82,
+   "end": 22.98,
+   "sent": 10,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كان"
+  },
+  {
+   "word": "خطيرًا",
+   "start": 23.32,
+   "end": 23.82,
+   "sent": 10,
+   "source": "asr",
+   "sim": 0.89,
+   "asr_word": "خطير"
+  },
+  {
+   "word": "جدًا",
+   "start": 23.82,
+   "end": 24.44,
+   "sent": 10,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "جداً"
+  },
+  {
+   "word": "كان",
+   "start": 24.44,
+   "end": 24.62,
+   "sent": 11,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كان"
+  },
+  {
+   "word": "يسمونه:",
+   "start": 24.62,
+   "end": 25.0,
+   "sent": 11,
+   "source": "asr",
+   "sim": 0.91,
+   "asr_word": "يسمون"
+  },
+  {
+   "word": "جبل",
+   "start": 25.34,
+   "end": 25.8,
+   "sent": 11,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "جبل"
+  },
+  {
+   "word": "الموت",
+   "start": 25.8,
+   "end": 26.18,
+   "sent": 11,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "الموت"
+  },
+  {
+   "word": "لكن",
+   "start": 26.18,
+   "end": 26.48,
+   "sent": 12,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "لكن"
+  },
+  {
+   "word": "مع",
+   "start": 26.48,
+   "end": 26.74,
+   "sent": 12,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "مع"
+  },
+  {
+   "word": "كل",
+   "start": 26.74,
+   "end": 26.94,
+   "sent": 12,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كل"
+  },
+  {
+   "word": "هذا",
+   "start": 26.94,
+   "end": 27.32,
+   "sent": 12,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "هذا"
+  },
+  {
+   "word": "كانوا",
+   "start": 27.32,
+   "end": 27.88,
+   "sent": 13,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كانوا"
+  },
+  {
+   "word": "مصرّين",
+   "start": 27.88,
+   "end": 28.2,
+   "sent": 13,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "مصرين"
+  },
+  {
+   "word": "يروحون",
+   "start": 28.2,
+   "end": 28.62,
+   "sent": 13,
+   "source": "asr",
+   "sim": 0.83,
+   "asr_word": "نروحون"
+  },
+  {
+   "word": "إلى",
+   "start": 28.62,
+   "end": 28.8,
+   "sent": 13,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "إلى"
+  },
+  {
+   "word": "هذه",
+   "start": 28.8,
+   "end": 29.16,
+   "sent": 13,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "هذه"
+  },
+  {
+   "word": "الرحلة",
+   "start": 29.16,
+   "end": 29.54,
+   "sent": 13,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "الرحلة"
+  },
+  {
+   "word": "ويخيّمون",
+   "start": 29.54,
+   "end": 30.16,
+   "sent": 14,
+   "source": "asr",
+   "sim": 0.86,
+   "asr_word": "وخيومون"
+  },
+  {
+   "word": "فيها",
+   "start": 30.16,
+   "end": 30.52,
+   "sent": 14,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "فيها"
+  },
+  {
+   "word": "ولا",
+   "start": 30.52,
+   "end": 30.88,
+   "sent": 14,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "ولا"
+  },
+  {
+   "word": "يوقفهم",
+   "start": 31.26,
+   "end": 31.42,
+   "sent": 14,
+   "source": "asr",
+   "sim": 0.6,
+   "asr_word": "فيهم"
+  },
+  {
+   "word": "شيء",
+   "start": 31.42,
+   "end": 31.78,
+   "sent": 14,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "شيء"
+  },
+  {
+   "word": "الشباب",
+   "start": 31.78,
+   "end": 32.22,
+   "sent": 15,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "الشباب"
+  },
+  {
+   "word": "كانوا",
+   "start": 32.22,
+   "end": 32.74,
+   "sent": 15,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "كانوا"
+  },
+  {
+   "word": "صاملين",
+   "start": 32.74,
+   "end": 33.3,
+   "sent": 15,
+   "source": "asr",
+   "sim": 1.0,
+   "asr_word": "صاملين"
+  }
+ ]
+}

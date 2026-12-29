@@ -1,0 +1,61 @@
+<!-- ===== تحرير متقدم (وحدة أ): أزرار split/إضافة/كابشن =====
+     تُلصق داخل شريط التحرير بجانب bDelete/bUndo في HTML القائم -->
+<button id="bSplit" class="alt">قصّ عند المؤشر (split)</button>
+<button id="bCapText" class="alt">تحرير نص الكابشن</button>
+<input id="addClipPath" placeholder="مسار ملف كليب للإضافة" style="width:200px">
+<button id="bAddClip" class="alt">إضافة كليب من ملف</button>
+<script>
+/* ===== تحرير متقدم (وحدة أ) — يُلصق قبل load().catch الأخيرة =====
+   1) في load() القائمة: lane.dataset.trackId=tr.id عند إنشاء lane.
+   2) استبدل attachDrag(el,c,lane,dur) بـattachDragX(el,c,lane,dur). */
+function laneAtPoint(x,y){const el=document.elementFromPoint(x,y);
+ const lane=el&&el.closest?el.closest('.lane'):null;
+ return lane?lane.dataset.trackId:null}
+function attachDragX(el,c,lane,dur){el.addEventListener('pointerdown',e=>{
+ SEL=c;document.querySelectorAll('.clip.sel').forEach(x=>x.classList.remove('sel'));
+ el.classList.add('sel');
+ $('selInfo').textContent='المحدد: '+c.id+' · '+c.start+'–'+c.end+'ث';
+ const mode=e.target.classList.contains('hstart')?'trim-start'
+  :e.target.classList.contains('hend')?'trim-end':'move';
+ const x0=e.clientX,w=lane.getBoundingClientRect().width;
+ let moved=false,dt=0,hoverTrack=c.track_id;
+ try{el.setPointerCapture(e.pointerId)}catch(_){}
+ const mv=ev=>{const dx=ev.clientX-x0;if(Math.abs(dx)>3)moved=true;
+  dt=Math.round((-dx/w*dur)*20)/20;   // RTL ولقط 0.05ث كما القائم
+  if(mode==='move'){el.style.right=Math.max(0,(c.start+dt)/dur*100)+'%';
+   hoverTrack=laneAtPoint(ev.clientX,ev.clientY)||hoverTrack;
+   document.querySelectorAll('.lane').forEach(l=>
+    l.style.outline=(l.dataset.trackId===hoverTrack
+     &&hoverTrack!==c.track_id)?'2px dashed #ffd43b':'')}
+  else if(mode==='trim-start'){const ns=Math.max(0,c.start+dt);
+   el.style.right=(ns/dur*100)+'%';
+   el.style.width=(Math.max(.1,c.duration-(ns-c.start))/dur*100)+'%'}
+  else el.style.width=(Math.max(.1,c.duration+dt)/dur*100)+'%'};
+ const up=()=>{el.removeEventListener('pointermove',mv);
+  el.removeEventListener('pointerup',up);
+  document.querySelectorAll('.lane').forEach(l=>l.style.outline='');
+  if(!moved){seek(c.start);show(c);return}
+  const start=Math.max(0,Math.round((c.start+dt)*1000)/1000);
+  if(mode==='move'&&hoverTrack&&hoverTrack!==c.track_id)
+   editOp({op:'move_track',clip_id:c.id,track_id:hoverTrack,start:start},
+    'نُقل '+c.id+' إلى مسار '+hoverTrack);
+  else if(mode==='move')editOp({op:'move',clip_id:c.id,start:start},
+   'نُقل '+c.id);
+  else editOp({op:'trim',clip_id:c.id,
+   edge:mode==='trim-start'?'start':'end',delta:dt},'قُصّ '+c.id)};
+ el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);
+ e.stopPropagation()})}
+$('bSplit').onclick=()=>{if(!SEL)return show('اختر كليبًا أولًا');
+ const at=Math.round(($('vid').currentTime||0)*1000)/1000;
+ editOp({op:'split',clip_id:SEL.id,at:at},
+  'قُصّ '+SEL.id+' عند '+at+'ث')};
+$('bCapText').onclick=()=>{if(!SEL)return show('اختر كليب كابشن أولًا');
+ const t=prompt('نص الكابشن (**كلمة** للإبراز):',SEL.text||'');
+ if(t===null)return;
+ editOp({op:'caption_text',clip_id:SEL.id,text:t},
+  'حُرّر نص '+SEL.id)};
+$('bAddClip').onclick=()=>{const p=$('addClipPath').value.trim();
+ if(!p)return show('اكتب مسار ملف الكليب أولًا');
+ editOp({op:'add_clip',source:p,
+  track_id:SEL?SEL.track_id:null},'أُضيف كليب من '+p)};
+</script>

@@ -1,0 +1,21 @@
+{
+ "passed": 36,
+ "failed": 0,
+ "failures": [],
+ "smoothness_eased_x": {
+  "max_abs_velocity": 38.995,
+  "max_abs_accel": 80.035,
+  "rms_jerk": 196.35,
+  "max_abs_jerk": 520.4,
+  "velocity_jump_at_joins": 0.0
+ },
+ "smoothness_linear_x": {
+  "max_abs_velocity": 20.8,
+  "max_abs_accel": 921.6,
+  "rms_jerk": 7398.53,
+  "max_abs_jerk": 88473.6,
+  "velocity_jump_at_joins": 9.6
+ },
+ "cache_cold_s": 1.2112,
+ "cache_warm_s": 0.092
+}

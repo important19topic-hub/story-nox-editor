@@ -1,0 +1,80 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-ثالث-وهجين-سابع-عشر/ج/مقاطع-داكن/dark_frozen.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 3.917,
+      "frames": 47,
+      "mean_luma": 32.42,
+      "black_ratio": 0.2542,
+      "p95_luma": 53.58,
+      "structure_std": 17.432,
+      "structure_grad_p95": 19.457,
+      "chroma_mag": 67.993,
+      "noise_sigma": 0.0064,
+      "chroma_noise_sigma": 0.0026,
+      "chroma_noise_ratio": 0.411,
+      "dup_fraction": 1.0,
+      "baseline_return_fraction": 1.0,
+      "coherent_std_b4": 0.027,
+      "coherent_std_b4_raw": 0.027,
+      "coherent_std_b8": 0.0059,
+      "coherent_chroma_std": 0.0053,
+      "event_max_b4_excess": 0.2212,
+      "event_max_b4_raw": 0.2212,
+      "lag_block_max_excess": 0.0923,
+      "lag_chroma_max_excess": 0.1094,
+      "first_last_block_excess": 0.0055,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0,
+      "global_luma_std": 0.0001,
+      "global_diff_autocorr": -0.577
+    },
+    "alive_score": 0.0,
+    "score_parts": {
+      "coherent_b4": 0.0,
+      "coherent_b8": 0.0,
+      "event_b4": 0.0,
+      "lag_block": 0.0,
+      "first_last": 0.0,
+      "global_breath": 0.0,
+      "chroma_motion": 0.0
+    },
+    "is_dark": true,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "مجمّد-ملون",
+    "confidence": 0.92,
+    "reason": "ثابت بلا حياة متماسكة ولا ضجيج حساس",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 3.933333,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 3.917,
+    "duration_s": 3.917,
+    "verdict": "مجمّد-ملون",
+    "confidence": 0.92,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": {
+      "type": "cut_or_cover",
+      "status": "بانتظار-اعتماد",
+      "recommended": "push_or_card_if_narration_else_cut",
+      "reason": "ثابت بلا حياة متماسكة ولا ضجيج حساس"
+    },
+    "note": "اقتراح فقط بانتظار اعتماد صريح؛ لا تطبيق آلي"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

@@ -1,0 +1,159 @@
+{
+ "folder": "جولة-احتفاظ-ومو-قصصي",
+ "original_location": "جولة-احتفاظ-ومو-قصصي",
+ "canonical_module": "البرنامج-النهائي/مرشح-ذروة-احتفاظ-آمن.py + البرنامج-النهائي/مرشح-hybrid-الحادي-عشر.py",
+ "archived_at_utc": "2026-12-20T14:34:14.804768+00:00",
+ "files": [
+  {
+   "rel": "أ/اختبارات-بوابة-مرشح-ذروة-احتفاظ-آمن.py",
+   "sha256": "bdb5c7edaff9599a5aa9b7cd28e16fc1833860def7cf1c2dd013a2b04f18bf0f",
+   "bytes": 2274
+  },
+  {
+   "rel": "أ/اختبارات-مرشح-ذروة-احتفاظ-آمن.py",
+   "sha256": "3d7e50bff8483389f5f6798c6836910b89dc79a3e87bdd06a084a3da95d42aac",
+   "bytes": 5760
+  },
+  {
+   "rel": "أ/بصمة-بوابة-مرشح-ذروة-احتفاظ-آمن-قبل-التشغيل.txt",
+   "sha256": "5759d922001068bc27a327847f777d60cd670f776208894f80c60307cbaef923",
+   "bytes": 4168
+  },
+  {
+   "rel": "أ/بوابة-مرشح-ذروة-احتفاظ-آمن.py",
+   "sha256": "a088e77da118af0e7d18218ff8655b84e8265b2e659c418dad5b4c45ccd117d5",
+   "bytes": 30158
+  },
+  {
+   "rel": "أ/تشخيص-مكشوفة.py",
+   "sha256": "4c09d80407dff4ae1c1616dd59ec203851851cffd6ccdbbd3392b3b3747f6181",
+   "bytes": 2373
+  },
+  {
+   "rel": "أ/تشخيص-مكشوفة.txt",
+   "sha256": "cfa41c48818c2761d0dfb6d8635ed608730946c813ee2bf1d1aadbaaf3253f20",
+   "bytes": 28027
+  },
+  {
+   "rel": "أ/تشغيل-بوابة-محتجزة.txt",
+   "sha256": "4942b823450a303e9ab319cae5e0fcec58a2f0b024ab5382c1cb2f133725f793",
+   "bytes": 8160
+  },
+  {
+   "rel": "أ/تقرير-بوابة-مرشح-ذروة-احتفاظ-آمن.txt",
+   "sha256": "15e30961dd27aee36e8223ad4445d1064b85b23f8c0dd9e7a17cd68a8628036d",
+   "bytes": 7553
+  },
+  {
+   "rel": "أ/قياس-مكشوفة.py",
+   "sha256": "c43eecc63bf86d358fb9dd8edd629d83f83cb427ad83c06f3f33e122406945fd",
+   "bytes": 1833
+  },
+  {
+   "rel": "أ/قياس-مكشوفة.txt",
+   "sha256": "7a1db70366973636b85ee186cfbcb570f8f899ac3d961e4412cb809e2485b4cf",
+   "bytes": 2858
+  },
+  {
+   "rel": "أ/نتائج-بوابة-مرشح-ذروة-احتفاظ-آمن.json",
+   "sha256": "3e4dc2d2acba773abd7abf1ab21bc9de773b4bf8008cadaf9abd957d96118421",
+   "bytes": 61764
+  },
+  {
+   "rel": "ب/اختبارات-مرشح-hybrid-الحادي-عشر.py",
+   "sha256": "a13e9f7efadf02bec19907f704f2cb24a215c259879ba6bfbd470287e37b65ec",
+   "bytes": 4772
+  },
+  {
+   "rel": "ب/بصمة-بوابة-مرشح-hybrid-الحادي-عشر-قبل-التشغيل.txt",
+   "sha256": "4a01e63e382afb4f620a05a5ec7dc54308155781f73c7aaaaf60c2b78aaa0d20",
+   "bytes": 1525
+  },
+  {
+   "rel": "ب/بوابة-مرشح-hybrid-الحادي-عشر.py",
+   "sha256": "990c82ea3f7de1510eff8b5abcda3172db11bb81d129f4747f3e8b5d6a0cdde9",
+   "bytes": 41352
+  },
+  {
+   "rel": "ب/تقرير-بوابة-مرشح-hybrid-الحادي-عشر.txt",
+   "sha256": "a05e6adbe7bc5b27b44d2c70e1d299b7ed3211bc5e78daee8be04597a0130369",
+   "bytes": 9176
+  },
+  {
+   "rel": "ب/ملخص-مسار-ب-مرشح-hybrid-الحادي-عشر.txt",
+   "sha256": "e63be59769ead1ad949897ea7be009ebcd84f6e36c363dd03769a2965cc340ef",
+   "bytes": 5122
+  },
+  {
+   "rel": "ب/نتائج-بوابة-مرشح-hybrid-الحادي-عشر.json",
+   "sha256": "96cf45ab7172e9a0b2abea7c09b8417f8d23019fdb518f14a56bb94af263f96c",
+   "bytes": 44286
+  },
+  {
+   "rel": "ج/بطاقة-تقييم.txt",
+   "sha256": "87d40b4adbf4c2daf6c29022b23b5eeda1ef1aa2b3d06aaa47ee168f631f82f3",
+   "bytes": 855
+  },
+  {
+   "rel": "ج/بيان-خام-20551837.json",
+   "sha256": "643eb209c3c3a5a64f0b98bb82c026ddd2e29219d14397c1f7e67a4b4c1c93d9",
+   "bytes": 52609
+  },
+  {
+   "rel": "ج/تدريب-أقسى-بذرة-20551837.py",
+   "sha256": "04b2a82c92074e299e7e4cea6a55fd22bf567ec12a6a242a095c9147bb6ffa20",
+   "bytes": 39170
+  },
+  {
+   "rel": "ج/جمل-التفريغ.json",
+   "sha256": "e28749cdbdd10b68ab2e85d5f4a03cf65ad9dcbdeaab638d78b4efa79dc0dd37",
+   "bytes": 7461
+  },
+  {
+   "rel": "ج/سكربت-المحاذاة.txt",
+   "sha256": "89ecd01099e5077d17a774375b0001a12a25eaf2eb84332e60510de288978e0c",
+   "bytes": 4202
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "54c9e2a084ec9d6f6c61b2776dd9f9554944a2e0d23bdbf6c3a58351bc5a9218",
+   "bytes": 2564
+  },
+  {
+   "rel": "ج/مقاطع-داكن/black_frozen.json",
+   "sha256": "0f65417dfbc6710c9c1b393439a2c2ca66889ece15a197cf11c536311649c758",
+   "bytes": 2366
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_breath.json",
+   "sha256": "7a476b9a00255eea388e4a7eb03ad15e1db47d700d86840030b1d9391a168846",
+   "bytes": 2159
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_candle.json",
+   "sha256": "9ca20de2b4d86bf2d9ffabdf45e040ce1b8f4690d62b797e9bd7354de6971c0c",
+   "bytes": 2157
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_frozen.json",
+   "sha256": "b829fb82b25cfcabafca25a6a792b32b266bfe388375b71753d5d3556fe18871",
+   "bytes": 2363
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dramatic_black.json",
+   "sha256": "3ab99cf62ed495014ce7e70cfca0eb0328c129e4609e4cf9296c970cee80b7fe",
+   "bytes": 2132
+  },
+  {
+   "rel": "ج/مقاطع-داكن/freeze_bright.json",
+   "sha256": "aa06f1e0504abf9ace1b648c5fd119914b3263b8b976a7b6e77eb14785cea069",
+   "bytes": 2145
+  },
+  {
+   "rel": "ج/نتائج-تدريب-بذرة-20551837.json",
+   "sha256": "38b071d2815af03eb1fbf5bbec7b6c6e864c56da74937248e60ce53e0e8f62df",
+   "bytes": 8786
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

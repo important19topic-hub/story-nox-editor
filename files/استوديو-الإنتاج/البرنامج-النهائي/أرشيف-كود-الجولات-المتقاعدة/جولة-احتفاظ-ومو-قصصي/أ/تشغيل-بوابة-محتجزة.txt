@@ -1,0 +1,67 @@
+peak_w_osc peak lvlmax=1.0 w=-38 peak=True fric=-14.24 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.072->0.072 rej=False/False susp=0 wplaced 0
+peak_w_jump peak lvlmax=2.0 w=-37 peak=True fric=-13.78 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0687->0.0687 rej=False/False susp=0 wplaced 0
+peak_b_osc peak lvlmax=1.0 w=-39 peak=True fric=-14.2 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0793->0.0793 rej=False/False susp=0 wplaced 0
+peak_b_ramp peak lvlmax=2.0 w=-36 peak=True fric=-10.8 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0793->0.0793 rej=False/False susp=0 wplaced 0
+peak_w_rampdn peak lvlmax=2.0 w=-40 peak=True fric=-13.94 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0663->0.0663 rej=False/False susp=0 wplaced 0
+peak_b_jump peak lvlmax=2.0 w=-38 peak=True fric=-10.48 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.084->0.084 rej=False/False susp=0 wplaced 0
+peak_w_events peak_events lvlmax=2.0 w=-37 peak=True fric=-13.28 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0612->0.0612 rej=False/False susp=2 wplaced 0
+peak_b_events peak_events lvlmax=1.0 w=-39 peak=True fric=-11.85 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0783->0.0783 rej=False/False susp=3 wplaced 0
+peak_w_events2 peak_events lvlmax=3.0 w=-36 peak=True fric=-15.38 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0697->0.0697 rej=False/False susp=1 wplaced 0
+peak_b_events2 peak_events lvlmax=2.0 w=-40 peak=True fric=-10.72 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0802->0.0802 rej=False/False susp=2 wplaced 0
+peak_w_weather peak_weather lvlmax=2.0 w=-38 peak=True fric=-13.67 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0653->0.0653 rej=False/False susp=0 wplaced 0
+peak_b_weather peak_weather lvlmax=2.0 w=-37 peak=True fric=-11.6 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0812->0.0812 rej=False/False susp=1 wplaced 0
+peak_noise_w peak_noise_only lvlmax=2.0 w=-38 peak=True fric=-8.98 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE None->None rej=True/True susp=0 wplaced 0
+peak_noise_b peak_noise_only lvlmax=1.0 w=-38 peak=True fric=-7.75 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE None->None rej=True/True susp=0 wplaced 0
+peak_whisper_w peak_whisper_only lvlmax=2.0 w=-37 peak=True fric=-9.87 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE None->None rej=True/True susp=0 wplaced 0
+hard_w_m6 hard_control lvlmax=-7.0 w=-38 peak=True fric=-21.58 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0808->0.0808 rej=False/False susp=0 wplaced 0
+hard_b_m6 hard_control lvlmax=-5.0 w=-37 peak=True fric=-19.18 state review spans 0/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0867->0.0867 rej=False/False susp=0 wplaced 0
+mod_w23 moderate lvlmax=-23.0 w=-37 peak=False fric=-31.19 state adaptive spans 7/0->0 eaten 4.400/0.000->0.000 alignMAE 0.0905->0.0905 rej=False/False susp=0 wplaced 0
+mod_b21 moderate lvlmax=-21.0 w=-36 peak=False fric=-26.54 state adaptive spans 10/0->0 eaten 0.236/0.000->0.000 alignMAE 0.0933->0.0933 rej=False/False susp=0 wplaced 0
+mod_w26 moderate lvlmax=-26.0 w=-40 peak=False fric=-34.14 state adaptive spans 9/0->0 eaten 1.601/0.000->0.000 alignMAE 0.0935->0.0935 rej=False/False susp=0 wplaced 0
+mod_w_osc moderate lvlmax=-20.0 w=-38 peak=False fric=-33.29 state adaptive spans 1/0->0 eaten 0.000/0.000->0.000 alignMAE 0.0938->0.0938 rej=False/False susp=0 wplaced 0
+stat_w30 stationary lvlmax=-30.0 w=-33 peak=False fric=-37.96 state adaptive spans 8/5->5 eaten 0.000/0.000->0.000 alignMAE 0.0927->0.0927 rej=False/False susp=0 wplaced 0
+stat_b29 stationary lvlmax=-29.0 w=-33 peak=False fric=-34.5 state adaptive spans 8/0->0 eaten 0.000/0.000->0.000 alignMAE 0.097->0.097 rej=False/False susp=0 wplaced 0
+clean_p47 clean lvlmax=-47.0 w=-33 peak=False fric=-60.64 state adaptive spans 8/6->8 eaten 0.000/0.000->0.000 alignMAE 0.0422->0.0422 rej=False/False susp=0 wplaced 2
+clean_p45_ev clean lvlmax=-45.0 w=-33 peak=False fric=-58.73 state adaptive spans 11/8->11 eaten 0.000/0.000->0.000 alignMAE 0.0938->0.0938 rej=False/False susp=3 wplaced 0
+clean_w44 clean lvlmax=-44.0 w=-35 peak=False fric=-52.02 state adaptive spans 9/7->9 eaten 0.000/0.000->0.000 alignMAE 0.0403->0.0403 rej=False/False susp=0 wplaced 2
+var_fan variable lvlmax=-18.0 w=-33 peak=False fric=-43.06 state adaptive spans 5/4->5 eaten 0.000/0.000->0.000 alignMAE 0.0848->0.0848 rej=False/False susp=2 wplaced 0
+var_pink variable lvlmax=-19.0 w=-33 peak=False fric=-38.78 state adaptive spans 8/5->8 eaten 0.000/0.000->0.000 alignMAE 0.0837->0.0837 rej=False/False susp=2 wplaced 0
+var_fan2 variable lvlmax=-20.0 w=-34 peak=False fric=-49.14 state adaptive spans 10/5->10 eaten 0.000/0.000->0.000 alignMAE 0.0865->0.0865 rej=False/False susp=2 wplaced 0
+var_pink_osc variable lvlmax=-20.0 w=-34 peak=False fric=-39.58 state adaptive spans 2/0->2 eaten 0.000/0.000->0.000 alignMAE 0.0898->0.0898 rej=False/False susp=2 wplaced 0
+clean_p50 clean lvlmax=-50.0 w=-36 peak=False fric=-63.67 state adaptive spans 9/7->9 eaten 0.000/0.000->0.000 alignMAE 0.0412->0.0412 rej=False/False susp=0 wplaced 2
+mod_w_weather moderate_weather lvlmax=-24.0 w=-38 peak=False fric=-31.98 state adaptive spans 8/0->0 eaten 2.244/0.000->0.000 alignMAE 0.0905->0.0905 rej=False/False susp=0 wplaced 0
+PASS peak_regime_detected frac=1.000 (15/15)
+PASS peak_state_review frac=1.000
+PASS peak_whisper_claim_false_all [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]
+PASS peak_silence_proposals_zero total=0
+PASS eaten_total_zero eaten=0.0000s (بلا حرس 8.4810 لاحق 0.0000)
+PASS medium_eaten_zero medium eaten=0.0000s (بلا حرس 8.4810 لاحق 0.0000) spans بلا حرس/لاحق/مرشح 35/0/0
+PASS safe_eaten_zero safe eaten=0.0000s (بلا حرس 0.0000 لاحق 0.0000)
+PASS peak_anchor_normal_cov mean=1.000 لاحق 1.000
+PASS peak_false_anchor_mean mean=0.620s لاحق 0.620
+PASS peak_align_rejected_or_mae035 12/12 (لاحق 12/12)
+PASS peak_align_success_frac 12/12
+PASS events_weather_rejected_or_mae035 [('peak_w_events', 0.0612, 0.0612, False), ('peak_b_events', 0.0783, 0.0783, False), ('peak_w_events2', 0.0697, 0.0697, False), ('peak_b_events2', 0.0802, 0.0802, False), ('peak_w_weather', 0.0653, 0.0653, False), ('peak_b_weather', 0.0812, 0.0812, False)]
+PASS event_suspect_or_no_extra 6/6 suspects=[2, 3, 1, 2, 0, 1]
+PASS peak_whisper_placed_zero placed=0 لاحق 0
+PASS peak_align_mae_mean مرشح 0.0738 لاحق 0.0738
+PASS peak_align_mae_le_later مرشح 0.0738 لاحق 0.0738
+PASS noise_only_proposals_zero [0, 0]
+PASS noise_only_false_anchor [0.0, 0.0]
+PASS noise_only_align_rejected_all [True, True]
+PASS whisper_only_claim_false_all [False]
+PASS whisper_only_proposals_zero [0]
+PASS whisper_only_whisper_placed_zero [0]
+PASS nonpeak_regime_false_frac frac=1.000
+PASS safe_regime_retention آمن احتكاك<-38: 8 حالة اقتراحات بلا حرس 62 لاحق 42 (0.68) مرشح 62 (1.00)
+PASS safe_regime_proposals_total مرشح 62
+PASS safe_after_ge_later لاحق 42 مرشح 62
+PASS nonpeak_silence_proposals_exist total=67 لاحق 47 بلا حرس 113
+PASS nonpeak_normal_cov mean=1.000
+PASS clean_stationary_whisper_protected mean=0.994
+PASS nonpeak_align_rejected_or_mae035 [('mod_w23', 0.0905, False), ('mod_b21', 0.0933, False), ('mod_w26', 0.0935, False), ('mod_w_osc', 0.0938, False), ('stat_w30', 0.0927, False), ('stat_b29', 0.097, False), ('clean_p47', 0.0422, False), ('clean_p45_ev', 0.0938, False), ('clean_w44', 0.0403, False), ('var_fan', 0.0848, False), ('var_pink', 0.0837, False), ('var_fan2', 0.0865, False), ('var_pink_osc', 0.0898, False), ('clean_p50', 0.0412, False), ('mod_w_weather', 0.0905, False)]
+PASS hard_control_rejected_or_mae035 [(False, 0.0808), (False, 0.0867)]
+PASS review_no_speech_no_cut 17 حالة review/no_speech اقتراحات [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+PASS proposals_only_all 
+PASS runtime_candidate_per_case max=3.94s
+الحكم: 34/34

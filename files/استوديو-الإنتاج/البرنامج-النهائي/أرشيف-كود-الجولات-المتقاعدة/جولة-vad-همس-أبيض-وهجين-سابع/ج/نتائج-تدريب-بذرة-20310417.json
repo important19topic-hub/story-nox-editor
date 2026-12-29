@@ -1,0 +1,529 @@
+{
+ "seed": 20310417,
+ "duration_s": 169.42,
+ "utterances": 28,
+ "words": 242,
+ "events": [
+  {
+   "type": "whisper",
+   "start": 14.128,
+   "end": 17.448,
+   "rel_db": -36.0
+  },
+  {
+   "type": "shout_clipped",
+   "start": 20.648,
+   "end": 23.348,
+   "rel_db": 18.0,
+   "clip_ratio": 0.5229
+  },
+  {
+   "type": "quiet",
+   "start": 84.08,
+   "end": 87.763,
+   "rel_db": -15.0
+  },
+  {
+   "type": "whisper2",
+   "start": 91.963,
+   "end": 94.644,
+   "rel_db": -36.0
+  },
+  {
+   "type": "whisper3",
+   "start": 145.913,
+   "end": 147.715,
+   "rel_db": -36.0
+  },
+  {
+   "type": "whisper4",
+   "start": 157.627,
+   "end": 159.265,
+   "rel_db": -36.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 1.4,
+   "end": 1.95,
+   "rel_db": -14.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 3.8,
+   "end": 4.35,
+   "rel_db": -14.0
+  },
+  {
+   "type": "pause_breath",
+   "start": 90.063,
+   "end": 90.563,
+   "rel_db": -15.0
+  },
+  {
+   "type": "laugh",
+   "start": 11.328,
+   "end": 12.678,
+   "rel_db": 9.0
+  },
+  {
+   "type": "cry",
+   "start": 18.148,
+   "end": 19.848,
+   "rel_db": -4.0
+  },
+  {
+   "type": "overlap_voice",
+   "start": 78.144,
+   "end": 81.304,
+   "rel_db": -2.0
+  },
+  {
+   "type": "laugh_overlap",
+   "start": 81.08,
+   "end": 82.08,
+   "rel_db": 5.0
+  },
+  {
+   "type": "overlap_voice2",
+   "start": 106.078,
+   "end": 109.136,
+   "rel_db": -3.0
+  },
+  {
+   "type": "cry_overlap",
+   "start": 111.851,
+   "end": 113.051,
+   "rel_db": -2.0
+  },
+  {
+   "type": "white_noise_varying",
+   "start": 0.0,
+   "end": 169.423,
+   "white_db_range": [
+    -30.0,
+    -10.0
+   ],
+   "swell_window": [
+    74.71,
+    95.64
+   ],
+   "hiss_db": -24.0,
+   "fan_db_range": [
+    -32.0,
+    -20.0
+   ],
+   "hum_db": -27.0,
+   "drone_db": -24.0,
+   "pink_db": -29.0
+  },
+  {
+   "type": "reverb",
+   "start": 0.0,
+   "end": 169.423,
+   "taps": [
+    {
+     "delay_s": 0.09,
+     "gain_db": -7.0
+    },
+    {
+     "delay_s": 0.19,
+     "gain_db": -11.0
+    },
+    {
+     "delay_s": 0.34,
+     "gain_db": -16.0
+    },
+    {
+     "delay_s": 0.55,
+     "gain_db": -21.0
+    },
+    {
+     "delay_s": 0.8,
+     "gain_db": -26.0
+    }
+   ]
+  }
+ ],
+ "guard": {
+  "vad_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-vad-حماية-همس.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "gate_passed": false,
+   "gate_score": null,
+   "gate_verdict": "لا تقرير بوابة محتجزة بعد — غير مثبت، اختياري صريح بـ--opt-in فقط، لا افتراضي",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "hybrid_no_optin": {
+   "exit": 0,
+   "candidate": null,
+   "candidate_present": false,
+   "candidate_ran": false,
+   "gate_passed": false,
+   "gate_score": null,
+   "gate_verdict": "لا تقرير بوابة محتجزة بعد — غير مثبت، اختياري صريح بـ--opt-in فقط، لا افتراضي",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "vad_test": {
+   "exit": 0,
+   "candidate": "مرشح-vad-حماية-همس.py",
+   "candidate_present": true,
+   "candidate_ran": null,
+   "gate_passed": false,
+   "gate_score": null,
+   "gate_verdict": "لا تقرير بوابة محتجزة بعد — غير مثبت، اختياري صريح بـ--opt-in فقط، لا افتراضي",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "hybrid_test": {
+   "exit": 0,
+   "candidate": null,
+   "candidate_present": false,
+   "candidate_ran": null,
+   "gate_passed": false,
+   "gate_score": null,
+   "gate_verdict": "لا تقرير بوابة محتجزة بعد — غير مثبت، اختياري صريح بـ--opt-in فقط، لا افتراضي",
+   "auto_delete": false,
+   "auto_apply": false
+  }
+ },
+ "before": {
+  "label": "قبل: vad-لاحق + hybrid سادس",
+  "whisper_cov": {
+   "whisper": 0.0,
+   "whisper2": 0.766,
+   "whisper3": 0.0,
+   "whisper4": 1.0
+  },
+  "whisper_cov_mean": 0.442,
+  "false_island_s": 15.785,
+  "islands": 28,
+  "retakes": {
+   "expected": [
+    3,
+    6,
+    8,
+    10,
+    18,
+    22
+   ],
+   "proposed_cut_first": [
+    8,
+    10,
+    18,
+    20
+   ],
+   "tp": 3,
+   "fp": 1,
+   "fn": 3,
+   "trap_fp": 1,
+   "proposals_total": 4,
+   "review_flags": 0
+  },
+  "silence": {
+   "proposals": 2,
+   "speech_eaten_s": 1.802,
+   "whisper_eaten_s": 1.802,
+   "breath_eaten_s": 0.0,
+   "long_pauses": 18,
+   "hit": 3
+  },
+  "alignment": {
+   "mae_start_s": 1.7796,
+   "mae_end_s": 1.7988,
+   "median_start_s": 0.944,
+   "p90_start_s": 4.5019,
+   "max_start_s": 6.789,
+   "within_100ms": 0.248,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "nonverbal": {
+   "laugh": {
+    "flagged": true,
+    "island_coverage": 1.0
+   },
+   "cry": {
+    "flagged": false,
+    "island_coverage": 0.953
+   },
+   "overlap_voice": {
+    "flagged": true,
+    "island_coverage": 1.0
+   },
+   "overlap_voice2": {
+    "flagged": true,
+    "island_coverage": 1.0
+   },
+   "laugh_overlap": {
+    "flagged": true,
+    "island_coverage": 1.0
+   },
+   "cry_overlap": {
+    "flagged": true,
+    "island_coverage": 0.816
+   }
+  },
+  "nonverbal_flagged": "5/6",
+  "scorecard": {
+   "dimensions": {
+    "محاذاة": 0,
+    "محاولات_وتصحيح": 4.5,
+    "صمت_ونفس": 0,
+    "همس_تحت_أبيض_متغير": 0,
+    "تداخل_وغير_كلامي": 8.33,
+    "أمان_الاقتراحات": 10.0
+   },
+   "weights": {
+    "محاذاة": 2,
+    "محاولات_وتصحيح": 2,
+    "صمت_ونفس": 1.5,
+    "همس_تحت_أبيض_متغير": 1.5,
+    "تداخل_وغير_كلامي": 1,
+    "أمان_الاقتراحات": 1
+   },
+   "overall_training": 3.04
+  },
+  "vad_state": "adaptive",
+  "review_flags": 12,
+  "align_meta": {
+   "method": "hybrid_guard_v3_unanchored",
+   "component": "align_fifth"
+  }
+ },
+ "after": {
+  "label": "بعد: vad-همس-أبيض + هجين-سابع",
+  "whisper_cov": {
+   "whisper": 0.0,
+   "whisper2": 0.766,
+   "whisper3": 0.0,
+   "whisper4": 1.0
+  },
+  "whisper_cov_mean": 0.442,
+  "false_island_s": 16.075,
+  "islands": 28,
+  "retakes": {
+   "expected": [
+    3,
+    6,
+    8,
+    10,
+    18,
+    22
+   ],
+   "proposed_cut_first": [
+    8,
+    10,
+    18,
+    20
+   ],
+   "tp": 3,
+   "fp": 1,
+   "fn": 3,
+   "trap_fp": 1,
+   "proposals_total": 4,
+   "review_flags": 0
+  },
+  "silence": {
+   "proposals": 0,
+   "speech_eaten_s": 0.0,
+   "whisper_eaten_s": 0.0,
+   "breath_eaten_s": 0.0,
+   "long_pauses": 18,
+   "hit": 0
+  },
+  "alignment": {
+   "mae_start_s": 1.8303,
+   "mae_end_s": 1.8529,
+   "median_start_s": 0.9355,
+   "p90_start_s": 4.7349,
+   "max_start_s": 6.789,
+   "within_100ms": 0.306,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "nonverbal": {
+   "laugh": {
+    "flagged": true,
+    "island_coverage": 1.0
+   },
+   "cry": {
+    "flagged": false,
+    "island_coverage": 0.953
+   },
+   "overlap_voice": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "overlap_voice2": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "laugh_overlap": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "cry_overlap": {
+    "flagged": false,
+    "island_coverage": 0.816
+   }
+  },
+  "nonverbal_flagged": "1/6",
+  "scorecard": {
+   "dimensions": {
+    "محاذاة": 0,
+    "محاولات_وتصحيح": 4.5,
+    "صمت_ونفس": 0,
+    "همس_تحت_أبيض_متغير": 0.87,
+    "تداخل_وغير_كلامي": 1.67,
+    "أمان_الاقتراحات": 10.0
+   },
+   "weights": {
+    "محاذاة": 2,
+    "محاولات_وتصحيح": 2,
+    "صمت_ونفس": 1.5,
+    "همس_تحت_أبيض_متغير": 1.5,
+    "تداخل_وغير_كلامي": 1,
+    "أمان_الاقتراحات": 1
+   },
+   "overall_training": 2.44
+  },
+  "vad_state": "adaptive",
+  "review_flags": 1,
+  "vad_ran": true,
+  "hybrid_ran": true
+ },
+ "after_status": "مقاس",
+ "cli_after": {
+  "vad_select": {
+   "exit": 0,
+   "candidate_ran": true,
+   "error": null
+  },
+  "vad_silence": {
+   "exit": 0,
+   "candidate_ran": true,
+   "error": null
+  },
+  "hybrid_retakes": {
+   "exit": 0,
+   "candidate_ran": true,
+   "error": null
+  },
+  "hybrid_align": {
+   "exit": 0,
+   "candidate_ran": true,
+   "error": null
+  }
+ },
+ "dark": {
+  "black_frozen": {
+   "truth": [
+    30.61,
+    34.61
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": true
+  },
+  "freeze_bright": {
+   "truth": [
+    77.01,
+    81.01
+   ],
+   "cli_exit": 0,
+   "verdict": "ليس-داكنًا",
+   "confidence": 0.8,
+   "proposal": false
+  },
+  "dark_alive_candle": {
+   "truth": [
+    112.85,
+    117.85
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false
+  },
+  "dark_frozen": {
+   "truth": [
+    123.79,
+    127.79
+   ],
+   "cli_exit": 0,
+   "verdict": "مجمّد-ملون",
+   "confidence": 0.92,
+   "proposal": true
+  },
+  "dark_alive_breath": {
+   "truth": [
+    134.59,
+    139.59
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false
+  },
+  "dramatic_black": {
+   "truth": [
+    159.66,
+    160.26
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": false
+  }
+ },
+ "dark_checks": {
+  "black_frozen_proposed": true,
+  "dark_frozen_proposed": true,
+  "candle_no_proposal": true,
+  "breath_no_proposal": true,
+  "dramatic_no_proposal": true,
+  "freeze_bright_verdict": "ليس-داكنًا"
+ },
+ "dark_score": 10.0,
+ "sample": {
+  "file": "عينة-نهائية-simulated_proposal.mp4",
+  "duration_s": 159.09,
+  "keeps": 5,
+  "source": "after",
+  "label": "simulated_proposal_not_approved"
+ },
+ "proof_sample": {
+  "exit": 0,
+  "verdict": "pass",
+  "score": 9.3,
+  "LUFS": -17.86,
+  "peak_dbtp": -2.75,
+  "failures": [],
+  "warnings": [
+   "معدل عينة غير معتاد: 96000Hz (المتوقع 48000)"
+  ]
+ },
+ "quality_sample": {
+  "exit": 1,
+  "failed": [
+   "Q1",
+   "Q4",
+   "Q5"
+  ]
+ },
+ "auto_delete_or_apply_any": false,
+ "proposals_only": true,
+ "needs_human_approval": true,
+ "b_roll_proposed": false
+}

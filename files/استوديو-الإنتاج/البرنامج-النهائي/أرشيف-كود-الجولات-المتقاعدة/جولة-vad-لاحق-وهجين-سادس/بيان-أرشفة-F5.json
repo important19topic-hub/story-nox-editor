@@ -1,0 +1,64 @@
+{
+ "folder": "جولة-vad-لاحق-وهجين-سادس",
+ "original_location": "جولة-vad-لاحق-وهجين-سادس",
+ "canonical_module": "البرنامج-النهائي/مرشح-vad-لاحق.py + البرنامج-النهائي/مرشح-hybrid-السادس.py",
+ "archived_at_utc": "2026-12-20T14:34:14.467102+00:00",
+ "files": [
+  {
+   "rel": "ج/إعادة-بذرة-20280119-مرشحين.py",
+   "sha256": "9d537964da7147cb3bd9f6c1ca151adcd16c24a3f41191454745d1ea6afe7c5c",
+   "bytes": 23925
+  },
+  {
+   "rel": "ج/بطاقة-تقييم-إعادة.txt",
+   "sha256": "2b08909e3b2f5ef128139944b17ed3829075d98a9e9f2f11474d1e85bdd6e2ff",
+   "bytes": 508
+  },
+  {
+   "rel": "ج/تقرير-إعادة-بذرة-20280119.txt",
+   "sha256": "ac09fc3555fb9570255a40003492598b0ad1b39e39bab8cd55a928654f08da6e",
+   "bytes": 2365
+  },
+  {
+   "rel": "ج/داكن-black_frozen.json",
+   "sha256": "4a5482d63f342122126d494dfa4eab7be3b062b90a87f50f9347f39e1018962f",
+   "bytes": 2388
+  },
+  {
+   "rel": "ج/داكن-dark_alive_breath.json",
+   "sha256": "0ccccd35014b4add68fcf4acbbfcc5ec6b5b47e36ef12fca9767f07b52947a62",
+   "bytes": 2155
+  },
+  {
+   "rel": "ج/داكن-dark_alive_candle.json",
+   "sha256": "bb23d5a56005a7925924ed2ecea2e51b98819eccd441f5590015438d2549e47a",
+   "bytes": 2164
+  },
+  {
+   "rel": "ج/داكن-dark_frozen.json",
+   "sha256": "319b33d490f58d8890b0f121c38bae7656ff1e0bc1de4421998c73baa7c8142b",
+   "bytes": 2381
+  },
+  {
+   "rel": "ج/داكن-dramatic_black.json",
+   "sha256": "d577c03b9fe22e1711d531157ea3dc825d46bb54eafbf680c75b477ab029e1bd",
+   "bytes": 2140
+  },
+  {
+   "rel": "ج/داكن-freeze_bright.json",
+   "sha256": "d6684afdfdb8430ffb10bfdbb11380289d4b3dfc792a31093ba37208d2059862",
+   "bytes": 2169
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "6b5d7235a4a64a7f3b41eaf5c25db97a081868b6a27fcf8e53d7aac11c92ad9d",
+   "bytes": 2436
+  },
+  {
+   "rel": "ج/نتائج-إعادة-بذرة-20280119.json",
+   "sha256": "51b16285a94ef2a3d36a5e6f5d99eac3327e24b4f662acde2aad4204efcde8c6",
+   "bytes": 8735
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

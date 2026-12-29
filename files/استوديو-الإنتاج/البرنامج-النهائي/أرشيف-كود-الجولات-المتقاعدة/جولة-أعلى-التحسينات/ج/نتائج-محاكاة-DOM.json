@@ -1,0 +1,368 @@
+{
+ "الحالية": {
+  "total": 31,
+  "passed": 27,
+  "failed": [
+   "split_outside_blocked",
+   "ctrl_z_in_input_ignored",
+   "caption_text_on_video_blocked",
+   "add_clip_not_on_caption_track"
+  ],
+  "results": [
+   {
+    "name": "load_renders_lanes_clips",
+    "ok": true,
+    "detail": "lanes=2 clips=3"
+   },
+   {
+    "name": "undo_redo_enabled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "drag_move",
+    "ok": true,
+    "detail": "{\"op\":\"move\",\"clip_id\":\"c1\",\"start\":0.5}"
+   },
+   {
+    "name": "trim_end",
+    "ok": true,
+    "detail": "{\"op\":\"trim\",\"clip_id\":\"c1\",\"edge\":\"end\",\"delta\":0.5}"
+   },
+   {
+    "name": "trim_start_clamped_source_in",
+    "ok": true,
+    "detail": "edits=0"
+   },
+   {
+    "name": "trim_start",
+    "ok": true,
+    "detail": "{\"op\":\"trim\",\"clip_id\":\"c1\",\"edge\":\"start\",\"delta\":0.5}"
+   },
+   {
+    "name": "drag_move_track",
+    "ok": true,
+    "detail": "{\"op\":\"move_track\",\"clip_id\":\"c1\",\"track_id\":\"كابشن\",\"start\":0}"
+   },
+   {
+    "name": "drag_far_no_track_change",
+    "ok": true,
+    "detail": "{\"op\":\"move\",\"clip_id\":\"c1\",\"start\":0.5}"
+   },
+   {
+    "name": "escape_cancels_drag",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "pointercancel_cancels_drag",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "right_click_ignored",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "click_selects_no_edit",
+    "ok": true,
+    "detail": "المحدد: c1 · 0–4ث"
+   },
+   {
+    "name": "split_inside",
+    "ok": true,
+    "detail": "{\"op\":\"split\",\"clip_id\":\"c1\",\"at\":2}"
+   },
+   {
+    "name": "split_outside_blocked",
+    "ok": false,
+    "detail": "أُرسل split خارجي: {\"op\":\"split\",\"clip_id\":\"c1\",\"at\":9}"
+   },
+   {
+    "name": "undo_button",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "redo_button",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_z_undo",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_shift_z_redo",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_z_in_input_ignored",
+    "ok": false,
+    "detail": "أطلق undo مشروع أثناء كتابة نص"
+   },
+   {
+    "name": "reorder_later",
+    "ok": true,
+    "detail": "{\"op\":\"reorder\",\"clip_id\":\"c1\",\"to_index\":1}"
+   },
+   {
+    "name": "reorder_at_edge_noop",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "delete_clip",
+    "ok": true,
+    "detail": "{\"op\":\"delete\",\"clip_id\":\"c1b\"}"
+   },
+   {
+    "name": "caption_text_ok",
+    "ok": true,
+    "detail": "{\"op\":\"caption_text\",\"clip_id\":\"c2\",\"text\":\"نص كابشن جديد\"}"
+   },
+   {
+    "name": "caption_text_on_video_blocked",
+    "ok": false,
+    "detail": "أُرسل caption_text لكليب فيديو"
+   },
+   {
+    "name": "add_clip_not_on_caption_track",
+    "ok": false,
+    "detail": "{\"op\":\"add_clip\",\"source\":\"/tmp/x.mp4\",\"track_id\":\"كابشن\"}"
+   },
+   {
+    "name": "add_clip_on_video_track",
+    "ok": true,
+    "detail": "{\"op\":\"add_clip\",\"source\":\"/tmp/x.mp4\",\"track_id\":\"رئيسي\"}"
+   },
+   {
+    "name": "project_switch",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "project_create",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "export_call",
+    "ok": true,
+    "detail": "{\"chunked\":false,\"word_captions\":false,\"chunk_seconds\":6,\"layered_captions\":false,\"align_script_path\":null,\"words_path\":null}"
+   },
+   {
+    "name": "note_add",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "lane_click_seek_rtl",
+    "ok": true,
+    "detail": "currentTime=10"
+   }
+  ],
+  "edit_ops": [
+   "move",
+   "trim",
+   "trim",
+   "move_track",
+   "move",
+   "split",
+   "split",
+   "undo",
+   "redo",
+   "undo",
+   "redo",
+   "undo",
+   "reorder",
+   "delete",
+   "caption_text",
+   "caption_text",
+   "add_clip",
+   "add_clip"
+  ]
+ },
+ "المصلحة": {
+  "total": 31,
+  "passed": 31,
+  "failed": [],
+  "results": [
+   {
+    "name": "load_renders_lanes_clips",
+    "ok": true,
+    "detail": "lanes=2 clips=3"
+   },
+   {
+    "name": "undo_redo_enabled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "drag_move",
+    "ok": true,
+    "detail": "{\"op\":\"move\",\"clip_id\":\"c1\",\"start\":0.5}"
+   },
+   {
+    "name": "trim_end",
+    "ok": true,
+    "detail": "{\"op\":\"trim\",\"clip_id\":\"c1\",\"edge\":\"end\",\"delta\":0.5}"
+   },
+   {
+    "name": "trim_start_clamped_source_in",
+    "ok": true,
+    "detail": "edits=0"
+   },
+   {
+    "name": "trim_start",
+    "ok": true,
+    "detail": "{\"op\":\"trim\",\"clip_id\":\"c1\",\"edge\":\"start\",\"delta\":0.5}"
+   },
+   {
+    "name": "drag_move_track",
+    "ok": true,
+    "detail": "{\"op\":\"move_track\",\"clip_id\":\"c1\",\"track_id\":\"كابشن\",\"start\":0}"
+   },
+   {
+    "name": "drag_far_no_track_change",
+    "ok": true,
+    "detail": "{\"op\":\"move\",\"clip_id\":\"c1\",\"start\":0.5}"
+   },
+   {
+    "name": "escape_cancels_drag",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "pointercancel_cancels_drag",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "right_click_ignored",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "click_selects_no_edit",
+    "ok": true,
+    "detail": "المحدد: c1 · 0–4ث"
+   },
+   {
+    "name": "split_inside",
+    "ok": true,
+    "detail": "{\"op\":\"split\",\"clip_id\":\"c1\",\"at\":2}"
+   },
+   {
+    "name": "split_outside_blocked",
+    "ok": true,
+    "detail": "محجوب"
+   },
+   {
+    "name": "undo_button",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "redo_button",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_z_undo",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_shift_z_redo",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ctrl_z_in_input_ignored",
+    "ok": true,
+    "detail": "محجوب"
+   },
+   {
+    "name": "reorder_later",
+    "ok": true,
+    "detail": "{\"op\":\"reorder\",\"clip_id\":\"c1\",\"to_index\":1}"
+   },
+   {
+    "name": "reorder_at_edge_noop",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "delete_clip",
+    "ok": true,
+    "detail": "{\"op\":\"delete\",\"clip_id\":\"c1b\"}"
+   },
+   {
+    "name": "caption_text_ok",
+    "ok": true,
+    "detail": "{\"op\":\"caption_text\",\"clip_id\":\"c2\",\"text\":\"نص كابشن جديد\"}"
+   },
+   {
+    "name": "caption_text_on_video_blocked",
+    "ok": true,
+    "detail": "محجوب"
+   },
+   {
+    "name": "add_clip_not_on_caption_track",
+    "ok": true,
+    "detail": "{\"op\":\"add_clip\",\"source\":\"/tmp/x.mp4\",\"track_id\":null}"
+   },
+   {
+    "name": "add_clip_on_video_track",
+    "ok": true,
+    "detail": "{\"op\":\"add_clip\",\"source\":\"/tmp/x.mp4\",\"track_id\":\"رئيسي\"}"
+   },
+   {
+    "name": "project_switch",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "project_create",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "export_call",
+    "ok": true,
+    "detail": "{\"chunked\":false,\"word_captions\":false,\"chunk_seconds\":6,\"layered_captions\":false,\"align_script_path\":null,\"words_path\":null}"
+   },
+   {
+    "name": "note_add",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "lane_click_seek_rtl",
+    "ok": true,
+    "detail": "currentTime=10"
+   }
+  ],
+  "edit_ops": [
+   "move",
+   "trim",
+   "trim",
+   "move_track",
+   "move",
+   "split",
+   "undo",
+   "redo",
+   "undo",
+   "redo",
+   "reorder",
+   "delete",
+   "caption_text",
+   "add_clip",
+   "add_clip"
+  ]
+ }
+}

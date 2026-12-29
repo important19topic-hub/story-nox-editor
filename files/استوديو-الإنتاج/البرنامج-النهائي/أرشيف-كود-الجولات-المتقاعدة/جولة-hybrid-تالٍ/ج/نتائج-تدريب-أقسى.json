@@ -1,0 +1,507 @@
+{
+ "seed": 20271207,
+ "duration_s": 83.56,
+ "utterances": 16,
+ "events": [
+  {
+   "type": "whisper",
+   "start": 11.723,
+   "end": 13.705,
+   "rel_db": -30.0
+  },
+  {
+   "type": "shout_clipped",
+   "start": 17.505,
+   "end": 20.641,
+   "rel_db": 16.0,
+   "clip_ratio": 0.41
+  },
+  {
+   "type": "whisper2",
+   "start": 75.8,
+   "end": 77.018,
+   "rel_db": -33.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 1.1,
+   "end": 1.65,
+   "rel_db": -14.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 3.0,
+   "end": 3.55,
+   "rel_db": -14.0
+  },
+  {
+   "type": "pause_breath",
+   "start": 74.2,
+   "end": 74.7,
+   "rel_db": -15.0
+  },
+  {
+   "type": "laugh",
+   "start": 8.723,
+   "end": 10.073,
+   "rel_db": 8.0
+  },
+  {
+   "type": "cry",
+   "start": 14.405,
+   "end": 16.105,
+   "rel_db": -4.0
+  },
+  {
+   "type": "overlap_voice",
+   "start": 56.095,
+   "end": 59.58,
+   "rel_db": -3.0
+  },
+  {
+   "type": "laugh_overlap",
+   "start": 57.63,
+   "end": 58.63,
+   "rel_db": 4.0
+  },
+  {
+   "type": "noise",
+   "start": 0.0,
+   "end": 83.555,
+   "fan_db": -21.0,
+   "hum_db": -27.0,
+   "drone_db": -24.0
+  },
+  {
+   "type": "reverb",
+   "start": 0.0,
+   "end": 83.555,
+   "taps": [
+    {
+     "delay_s": 0.13,
+     "gain_db": -10.0
+    },
+    {
+     "delay_s": 0.27,
+     "gain_db": -16.0
+    },
+    {
+     "delay_s": 0.44,
+     "gain_db": -22.0
+    }
+   ]
+  }
+ ],
+ "reverb_taps": [
+  [
+   0.13,
+   -10.0
+  ],
+  [
+   0.27,
+   -16.0
+  ],
+  [
+   0.44,
+   -22.0
+  ]
+ ],
+ "whisper_cov": {
+  "whisper": 1.0,
+  "whisper2": 1.0
+ },
+ "false_island_s": 23.188,
+ "silence_v5": {
+  "proposals": 0,
+  "speech_eaten_s": 0,
+  "breath_eaten_s": 0,
+  "long_pauses": 6,
+  "hit": 0
+ },
+ "silence_v3": {
+  "proposals": 10,
+  "speech_eaten_s": 3.2,
+  "long_pauses": 6,
+  "hit": 6
+ },
+ "alignment_v5": {
+  "mae_start_s": 5.834,
+  "mae_end_s": 5.9845,
+  "median_start_s": 6.178,
+  "p90_start_s": 10.2752,
+  "max_start_s": 13.102,
+  "within_100ms": 0.022,
+  "glued": 47,
+  "overlap": 0,
+  "overlap_total_s": -0.0,
+  "nonmonotonic_starts": 0,
+  "min_gap_s": 0.0
+ },
+ "alignment_hybrid": {
+  "mae_start_s": 0.5664,
+  "mae_end_s": 0.6066,
+  "median_start_s": 0.2,
+  "p90_start_s": 1.3752,
+  "max_start_s": 4.21,
+  "within_100ms": 0.338,
+  "glued": 0,
+  "overlap": 0,
+  "overlap_total_s": -0.0,
+  "nonmonotonic_starts": 0,
+  "min_gap_s": 0.02
+ },
+ "retakes_v5": {
+  "expected": [
+   3,
+   6,
+   8
+  ],
+  "proposed": [
+   3,
+   6,
+   8,
+   10
+  ],
+  "tp": 3,
+  "fp": 1,
+  "fn": 0,
+  "trap_fp": 1,
+  "review_flags": 5
+ },
+ "retakes_v3": {
+  "expected": [
+   3,
+   6,
+   8
+  ],
+  "proposed": [
+   8
+  ],
+  "tp": 1,
+  "fp": 0,
+  "fn": 2,
+  "trap_fp": 0,
+  "review_flags": 2
+ },
+ "retakes_hybrid": {
+  "expected": [
+   3,
+   6,
+   8
+  ],
+  "proposed": [
+   8
+  ],
+  "tp": 1,
+  "fp": 0,
+  "fn": 2,
+  "trap_fp": 0,
+  "review_flags": 2
+ },
+ "nonverbal": {
+  "laugh": {
+   "flagged": false,
+   "island_coverage": 1.0
+  },
+  "cry": {
+   "flagged": false,
+   "island_coverage": 1.0
+  },
+  "overlap_voice": {
+   "flagged": false,
+   "island_coverage": 1.0
+  },
+  "laugh_overlap": {
+   "flagged": false,
+   "island_coverage": 1.0
+  }
+ },
+ "dynamics": {
+  "range_before_db": 2.64,
+  "range_after_simulated_db": 2.64,
+  "proposals": [
+   {
+    "start": null,
+    "end": null,
+    "kind": "background_music",
+    "pause_rms_db": -42.33,
+    "target_rms_db": -25.67,
+    "proposed_gain_db": -6.0,
+    "limiter_ceiling_dbtp": null,
+    "action": "propose_music_duck",
+    "auto_apply": false,
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "موسيقى وقفات عالية نسبيًا: خفض/ducking مقترح تحت الكلام باعتماد، لا تطبيق آلي"
+   }
+  ]
+ },
+ "video_truth": {
+  "black": [
+   28.28,
+   31.28
+  ],
+  "freeze": [
+   55.77,
+   58.77
+  ],
+  "dark_live": [
+   73.1,
+   77.1
+  ]
+ },
+ "black_freeze": {
+  "periods": [
+   {
+    "id": 1,
+    "start_s": 28.267,
+    "end_s": 31.267,
+    "duration_s": 3.0,
+    "position": "وسط",
+    "category": "pure",
+    "black_ratio_mean": 1.0,
+    "mean_luma": 0.0,
+    "p95_luma_mean": 0.0,
+    "spatial_std_mean": 0.0,
+    "frozen_fraction": 1.0,
+    "live_evidence": 0.0,
+    "block_motion_max_median": 0.0,
+    "block_lag_max_median": 0.0,
+    "fade_context": false,
+    "boundary_precision_s": 0.0667,
+    "audio_rms_db": -26.24,
+    "audio_active_fraction": 0.806,
+    "narration_likely": true,
+    "narration_possible": false,
+    "narration_score": 0.591,
+    "audio_preserve_likely": true,
+    "audio_state": "سرد-مرجح",
+    "narration_features": {
+     "voice_band_ratio": 0.984,
+     "spectral_flatness": 0.0377,
+     "spectral_flux": 0.197,
+     "modulation_share": 0.418,
+     "zero_crossing_rate": 0.077,
+     "pause_fraction": 0.0,
+     "harmonicity": 0.619
+    },
+    "kind": "تجميد-سواد-ضمن-سماح-Q4",
+    "confidence": 0.45,
+    "actionable": true,
+    "reason": "تجميد سواد 3.00ث ضمن حد Q4 (3.0ث): لا يُفشل البوابة وحده، الإبقاء موصى به ما لم يكن عيبًا معروفًا"
+   },
+   {
+    "id": 2,
+    "start_s": 73.133,
+    "end_s": 77.133,
+    "duration_s": 4.0,
+    "position": "وسط",
+    "category": "pure",
+    "black_ratio_mean": 0.996,
+    "mean_luma": 0.87,
+    "p95_luma_mean": 2.0,
+    "spatial_std_mean": 9.15,
+    "frozen_fraction": 1.0,
+    "live_evidence": 0.0,
+    "block_motion_max_median": 0.506,
+    "block_lag_max_median": 0.931,
+    "fade_context": false,
+    "boundary_precision_s": 0.0667,
+    "audio_rms_db": -42.05,
+    "audio_active_fraction": 0.133,
+    "narration_likely": false,
+    "narration_possible": false,
+    "narration_score": 0.536,
+    "audio_preserve_likely": false,
+    "audio_state": "صوت-خافت",
+    "narration_features": {
+     "voice_band_ratio": 0.885,
+     "spectral_flatness": 0.3585,
+     "spectral_flux": 0.442,
+     "modulation_share": 0.11,
+     "zero_crossing_rate": 0.176,
+     "pause_fraction": 0.812,
+     "harmonicity": 0.149
+    },
+    "kind": "تجميد-سواد-يُفشل-Q4",
+    "confidence": 0.9,
+    "actionable": true,
+    "reason": "تجميد سواد 4.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده"
+   }
+  ],
+  "proposals": [
+   {
+    "id": 1,
+    "period_id": 1,
+    "type": "cut",
+    "label": "قص الفترة",
+    "start_s": 28.267,
+    "end_s": 31.267,
+    "duration_s": 3.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.05,
+    "recommended": false,
+    "preserves_duration": false,
+    "preserves_audio": false,
+    "expected_q4_effect": "يزيل التجميد ويقصّر المدة",
+    "title": "",
+    "warnings": [
+     "سرد مرجح فوق الفترة (درجة 0.591): القص يحذف 3.00ث من الصوت مع الصورة",
+     "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+    ]
+   },
+   {
+    "id": 2,
+    "period_id": 1,
+    "type": "title_card",
+    "label": "تغطية ببطاقة عنوان متحركة",
+    "start_s": 28.267,
+    "end_s": 31.267,
+    "duration_s": 3.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.5,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+    "title": "تدريب أقسى",
+    "warnings": []
+   },
+   {
+    "id": 3,
+    "period_id": 1,
+    "type": "freeze_last",
+    "label": "تغطية بتجميد آخر فريم حي",
+    "start_s": 28.267,
+    "end_s": 31.267,
+    "duration_s": 3.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.45,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يخفي السواد لكنه تجميد بذاته: أطول تجميد يبقى كما هو",
+    "title": "",
+    "warnings": []
+   },
+   {
+    "id": 4,
+    "period_id": 1,
+    "type": "push_last",
+    "label": "دفع بطيء على آخر فريم حي",
+    "start_s": 28.267,
+    "end_s": 31.267,
+    "duration_s": 3.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.5,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+    "title": "",
+    "warnings": []
+   },
+   {
+    "id": 5,
+    "period_id": 2,
+    "type": "cut",
+    "label": "قص الفترة",
+    "start_s": 73.133,
+    "end_s": 77.133,
+    "duration_s": 4.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.9,
+    "recommended": true,
+    "preserves_duration": false,
+    "preserves_audio": false,
+    "expected_q4_effect": "يزيل التجميد ويقصّر المدة",
+    "title": "",
+    "warnings": [
+     "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+    ]
+   },
+   {
+    "id": 6,
+    "period_id": 2,
+    "type": "title_card",
+    "label": "تغطية ببطاقة عنوان متحركة",
+    "start_s": 73.133,
+    "end_s": 77.133,
+    "duration_s": 4.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.9,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+    "title": "تدريب أقسى",
+    "warnings": []
+   },
+   {
+    "id": 7,
+    "period_id": 2,
+    "type": "freeze_last",
+    "label": "تغطية بتجميد آخر فريم حي",
+    "start_s": 73.133,
+    "end_s": 77.133,
+    "duration_s": 4.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.6,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يخفي السواد لكنه تجميد بذاته: أطول تجميد يبقى كما هو",
+    "title": "",
+    "warnings": [
+     "تغطية مجمّدة 4.00ث تتجاوز حد Q4 (3.0ث): تُخفي السواد لكن Q4 يبقى فاشلًا بأطول تجميد — الدفع أو البطاقة المتحركة يصلحانه"
+    ]
+   },
+   {
+    "id": 8,
+    "period_id": 2,
+    "type": "push_last",
+    "label": "دفع بطيء على آخر فريم حي",
+    "start_s": 73.133,
+    "end_s": 77.133,
+    "duration_s": 4.0,
+    "status": "بانتظار-اعتماد",
+    "confidence": 0.9,
+    "recommended": false,
+    "preserves_duration": true,
+    "preserves_audio": true,
+    "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+    "title": "",
+    "warnings": []
+   }
+  ],
+  "freeze_alerts": [],
+  "black_hit": 1,
+  "dark_hit": 1,
+  "dark_proposed": 4
+ },
+ "proof_sample": {
+  "exit": 0,
+  "verdict": "pass",
+  "score": 9.4,
+  "LUFS": -16.76,
+  "peak_dbtp": -3.2,
+  "failures": []
+ },
+ "auto_delete_any": false,
+ "auto_apply_any": false,
+ "proposals_only": true,
+ "scorecard": {
+  "dimensions": {
+   "محاذاة": 3.25,
+   "محاولات_وتصحيح": 7.07,
+   "صمت_ونفس": 2.0,
+   "همس_وصراخ_وديناميكية": 0,
+   "تداخل_وضحك": 0.0,
+   "سواد_وتجميد": 2,
+   "أمان_الاقتراحات": 10.0,
+   "جاهزية_نشر": 3.0
+  },
+  "overall_training": 3.56,
+  "note": "جاهزية النشر خارج المتوسط؛ مركّب لا راوٍ بشري"
+ }
+}

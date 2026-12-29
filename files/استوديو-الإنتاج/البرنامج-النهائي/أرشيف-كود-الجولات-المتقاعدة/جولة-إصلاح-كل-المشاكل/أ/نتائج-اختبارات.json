@@ -1,0 +1,241 @@
+{
+ "passed": 47,
+ "failed": 0,
+ "results": [
+  {
+   "name": "عينة صالحة عند الفتح",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "تاريخ دائم فارغ ابتداءً",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ffprobe: فيديو مضاف مدته 2ث",
+   "ok": true,
+   "detail": "{'path': '/tmp/adv-edit-hd_fkfqq/عمل/مقطع-مضاف.mp4', 'exists': True, 'duration': 2.0, 'kind': 'video', 'has_video': True, 'has_audio': True, 'width': 360, 'height': 640, 'fps': 24.0}"
+  },
+  {
+   "name": "ffprobe: صوت مضاف 1.5ث",
+   "ok": true,
+   "detail": "{'path': '/tmp/adv-edit-hd_fkfqq/عمل/صوت-مضاف.wav', 'exists': True, 'duration': 1.5, 'kind': 'audio', 'has_video': False, 'has_audio': True, 'width': None, 'height': None, 'fps': None}"
+  },
+  {
+   "name": "ffprobe: صورة بلا مدة",
+   "ok": true,
+   "detail": "{'path': '/tmp/adv-edit-hd_fkfqq/عمل/صورة-مضافة.png', 'exists': True, 'duration': None, 'kind': 'image', 'has_video': True, 'has_audio': False, 'width': 360, 'height': 640, 'fps': 25.0}"
+  },
+  {
+   "name": "ffprobe: ملف غائب يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ffprobe: ملف زائف يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split فيديو: شطران متلاصقان 1.5+2.5",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'split', 'clip_id': 'خام-1', 'new_clip_id': 'خام-1-ب', 'track_id': 'رئيسي', 'at': 1.5, 'first': {'start': 0.0, 'duration': 1.5, 'source_in': 0.0, 'source_out': 1.5}, 'second': {'start': 1.5, 'duration': 2.5, 'source_in': 1.5, 'source_out': 4.0}, 'saved': '/tmp/adv-edit-hd_fkfqq/عم"
+  },
+  {
+   "name": "split فيديو: مصدر متصل source_in/out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split: حُفظ على القرص",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split عند حافة يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split خارج الكليب يُرفض وبقي المشروع كما كان",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split كابشن: نص مقسوم بالكلمات تناسبيًا",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'split', 'clip_id': 'ك1', 'new_clip_id': 'ك1-ب', 'track_id': 'كابشن', 'at': 1.05, 'first': {'start': 0.2, 'duration': 0.85, 'source_in': 0.0, 'source_out': None, 'text': 'لا تفتح'}, 'second': {'start': 1.05, 'duration': 0.85, 'source_in': 0.85, 'source_out': None, 'text': '**الباب"
+  },
+  {
+   "name": "add_clip فيديو: أُضيف بمدة ffprobe على تراكب",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'add_clip', 'clip_id': 'مقطع-مضاف', 'track_id': 'تراكب', 'kind': 'video', 'source': 'مقطع-مضاف.mp4', 'start': 0.0, 'duration': 2.0, 'source_out': 2.0, 'probe': {'path': '/tmp/adv-edit-hd_fkfqq/عمل/مقطع-مضاف.mp4', 'exists': True, 'duration': 2.0, 'kind': 'video', 'has_video': True,"
+  },
+  {
+   "name": "add_clip صوت: اختار مسار صوت تلقائيًا بمدة 1.5",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'add_clip', 'clip_id': 'صوت-مضاف', 'track_id': 'صوت', 'kind': 'audio', 'source': 'صوت-مضاف.wav', 'start': 0.0, 'duration': 1.5, 'source_out': 1.5, 'probe': {'path': '/tmp/adv-edit-hd_fkfqq/عمل/صوت-مضاف.wav', 'exists': True, 'duration': 1.5, 'kind': 'audio', 'has_video': False, 'ha"
+  },
+  {
+   "name": "add_clip صورة: مدة عرض معطاة وإلحاق بعد آخر كليب",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'add_clip', 'clip_id': 'صورة-مضافة', 'track_id': 'تراكب', 'kind': 'image', 'source': 'صورة-مضافة.png', 'start': 2.0, 'duration': 1.2, 'source_out': None, 'probe': {'path': '/tmp/adv-edit-hd_fkfqq/عمل/صورة-مضافة.png', 'exists': True, 'duration': None, 'kind': 'image', 'has_video': "
+  },
+  {
+   "name": "add_clip ملف غائب يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "add_clip مدة تتجاوز الملف تُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "add_clip نوع مخالف للمسار يُرفض (صوت على فيديو)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "caption_text: حُرّر وجُرّد وحُفظ",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'caption_text', 'clip_id': 'ك2', 'track_id': 'كابشن', 'old_text': '**الطرقة** تعرف اسمك', 'text': '**الطرقة** تعرف اسمك أنت', 'start': 2.1, 'duration': 1.7, 'saved': '/tmp/adv-edit-hd_fkfqq/عمل/مشروع-عينة.json', 'backup': '/tmp/adv-edit-hd_fkfqq/عمل/مشروع-عينة.json.bak', 'can_undo"
+  },
+  {
+   "name": "caption_text فارغ يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "caption_text على كليب فيديو يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "move_track: فيديو من تراكب إلى رئيسي عند 4ث",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'move_track', 'clip_id': 'مقطع-مضاف', 'from_track': 'تراكب', 'track_id': 'رئيسي', 'start': 4.0, 'duration': 2.0, 'overlaps': [], 'saved': '/tmp/adv-edit-hd_fkfqq/عمل/مشروع-عينة.json', 'backup': '/tmp/adv-edit-hd_fkfqq/عمل/مشروع-عينة.json.bak', 'can_undo': True, 'can_redo': False, "
+  },
+  {
+   "name": "move_track لنفس المسار يُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "move_track غير متوافق يُرفض (كابشن إلى فيديو)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "move_track كابشن متداخل يرفضه validate في _commit ويُستعاد",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "مشروع صالح بعد كل العمليات الجديدة",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "تاريخ دائم: ملف جانبي موجود وبصمة تطابق الحالة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "بعد إعادة التشغيل: undo متاح بنفس العمق",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "undo بعد إعادة التشغيل: رجع الكليب لتراكب وحُفظ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "redo يبقى بعد إعادة تشغيل ثانية",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "redo بعد إعادة التشغيل: عاد النقل لرئيسي",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "تحرير جديد يمسح redo الدائم",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "بصمة تكشف تعديلًا خارجيًا",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "تاريخ تالف: تحذير + نقل جانبًا + بداية فارغة",
+   "ok": true,
+   "detail": "ملف تاريخ تالف (Expecting property name enclosed in double quotes: line 1 column 2 (char 1)) نُقل إلى تالف.json.history.json.bad-1797714547 وبُدئ تاريخ فارغ"
+  },
+  {
+   "name": "سقف undo الدائم يحترم cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائم move يعمل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائم trim يعمل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائم delete يعمل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائم undo بالذاكرة يعمل كما كان",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائم redo بالذاكرة يعمل كما كان",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "عملية مجهولة تُرفض في الموزّع الجديد",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "مقتطف JS: عمليات split/add_clip/caption_text/move_track",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "مقتطف JS: صياغة سليمة (node --check)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ملف المقتطف مطابق لثابت الوحدة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "برنامج.py الأصلي لم يُمسّ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "عينة المشروع لم تُمسّ",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

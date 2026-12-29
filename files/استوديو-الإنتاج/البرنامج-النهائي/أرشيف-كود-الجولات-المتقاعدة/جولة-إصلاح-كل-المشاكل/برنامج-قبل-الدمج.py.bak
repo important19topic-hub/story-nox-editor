@@ -1,0 +1,1302 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+برنامج المونتاج — نقطة الدخول النهائية الواحدة (Story Nox)
+============================================================
+مشغّل واحد يربط الوحدات القائمة دون إعادة كتابتها:
+
+  تشغيل/تصدير  ← دمج-موحد/أ/مشغّل-موحد.py run_project
+                 (مخطط موحّد story-nox-unified/2 + محولات 8 مخططات +
+                  كابشن هرمي + رندر متعدد المسارات + بوابات + استئناف
+                  محرك-داخلي.Pipeline + نواة-البرنامج + طبقة البرومبتات 16)
+  proof        ← proof.py الموحّدة (فك ترميز/سواد/تجميد/صمت/LUFS/ذروة/
+                  تزامن/كونتاكت/درجة من 10)
+  جودة Q1-Q7  ← دمج-موحد/ب/جودة-Q1-Q7.py (من الواجهة)
+  موجة صوتية   ← واجهة-تايملاين.py waveform_peaks (من الواجهة)
+  تصدير مقسّم  ← تطوير-كابشن-وتصدير/وحدة-تصدير.py ChunkedExport (خيار
+                 تصدير: أجزاء متوازية ببصمة محتوى وmanifest واستئناف)
+  كابشن كلمة   ← تطوير-كابشن-وتصدير/كابشن-كلمة.py (خيار تصدير: مجموعات
+                 ≤4 كلمات وإبراز المنطوقة PNG+raqm على الرندر بلا كابشن،
+                 توقيت من ملف كلمات موقوتة أو بتناسب معلن من كليبات
+                 الكابشن عند غياب الملف)
+  حالة         ← نواة-البرنامج.pipeline_report + برنامج-المونتاج FEATURES_20
+  واجهة        ← تايملاين ويب محلي (127.0.0.1 فقط) من نفس هذا الملف:
+                 مسارات/كليبات/كابشن/بطاقات/ملاحظات + أزرار تصدير وproof
+                 وجودة تنفّذ فعليًا عبر HTTP على المشروع المفتوح، وتحرير
+                 كليبات بالسحب والقص (بداية/نهاية) والترتيب والحذف مع
+                 حفظ ذرّي + نسخة .bak وundo/redo، وتعدد مشاريع
+                 (قائمة/تبديل/إنشاء) في نفس الواجهة.
+
+لا نشر، لا إرسال، لا استهلاك مدفوع، لا ثري دي. الناتج مسودة مراجعة دائمًا.
+
+الأوامر:
+  python3 برنامج.py حالة
+  python3 برنامج.py فحص   مشروع.json
+  python3 برنامج.py تحويل قديم.json موحّد.json
+  python3 برنامج.py تشغيل مشروع.json --out مجلد-ناتج [--base مجلد-مصادر]
+  python3 برنامج.py تصدير مشروع.json --out مجلد-ناتج [--output نهائي.mp4]
+                 [--chunked [--chunk-seconds 6] [--workers 4]
+                  [--preset medium] [--crf 18]]
+                 [--word-captions [--words كلمات-موقوتة.json]]
+  python3 برنامج.py proof فيديو.mp4 [--outdir مجلد] [--expect 720x1280] [--fps 24]
+  python3 برنامج.py واجهة [--project مشروع.json] [--out مجلد] [--port 8770]
+(لكل أمر عربي بديل إنجليزي: status/check/convert/run/export/ui)
+رمز الخروج: 0 نجاح، 1 فشل بوابة/proof، 2 خطأ إدخال/استخدام.
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+import importlib.util
+import json
+import os
+import re
+import shutil
+import sys
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import urlparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STUDIO = os.path.dirname(HERE)                       # استوديو-الإنتاج/
+DMJ_A = os.path.join(STUDIO, "دمج-موحد", "أ")
+DMJ_B = os.path.join(STUDIO, "دمج-موحد", "ب")
+DEV_DIR = os.path.join(STUDIO, "تطوير-كابشن-وتصدير")   # كابشن كلمة + تصدير مقسّم
+RAW_NAME = "رندر-هرمي-بلا-كابشن.mp4"      # قاعدة كابشن الكلمة (لا كابشن مزدوج)
+DEFAULT_PROJECT = os.path.join(DMJ_A, "عينة", "مشروع-موحد-عينة.json")
+DEFAULT_OUT = os.path.join(HERE, "مخرجات")
+FINAL_NAME = "نهائي-بكابشن.mp4"                       # اسم ناتج المشغّل الموحّد
+
+_cache: dict = {}
+
+
+def _load(key: str, path: str):
+    """تحميل وحدة قائمة بمسارها (أسماء عربية لا تُستورد مباشرة)، مرة واحدة."""
+    if key not in _cache:
+        spec = importlib.util.spec_from_file_location(key, path)
+        if spec is None or spec.loader is None:
+            raise ImportError(f"تعذر تحميل وحدة قائمة: {path}")
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod          # dataclasses تحتاج الوحدة مسجّلة
+        spec.loader.exec_module(mod)
+        _cache[key] = mod
+    return _cache[key]
+
+
+def runner():
+    """مشغّل الخط الموحّد (دمج-موحد/أ) — ومعه schema/conv/core/engine."""
+    return _load("final_runner", os.path.join(DMJ_A, "مشغّل-موحد.py"))
+
+
+def proof_mod():
+    return _load("final_proof", os.path.join(STUDIO, "proof.py"))
+
+
+def quality_mod():
+    return _load("final_quality", os.path.join(DMJ_B, "جودة-Q1-Q7.py"))
+
+
+def old_timeline_mod():
+    return _load("final_old_timeline", os.path.join(STUDIO, "واجهة-تايملاين.py"))
+
+
+def old_program_mod():
+    return _load("final_old_program", os.path.join(STUDIO, "برنامج-المونتاج.py"))
+
+
+def chunked_export_mod():
+    """وحدة التصدير المقسّم القابلة للاستئناف (تطوير-كابشن-وتصدير)."""
+    return _load("final_chunked_export", os.path.join(DEV_DIR, "وحدة-تصدير.py"))
+
+
+def word_caption_mod():
+    """وحدة كابشن الكلمة (مجموعات/ASS/حالات PNG/مسار qtrle)."""
+    return _load("final_word_caption", os.path.join(DEV_DIR, "كابشن-كلمة.py"))
+
+
+# ------------------------------------------------------------------ المشروع
+def load_project(path: str):
+    """يقرأ أي مخطط معروف ويرجع (مشروع موحّد, نوع الأصل, تحذيرات التحويل)."""
+    path = os.path.abspath(path)
+    if not os.path.isfile(path):
+        raise FileNotFoundError(f"مشروع غير موجود: {path}")
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    r = runner()
+    if isinstance(data, dict) and data.get("schema") == r.schema.SCHEMA:
+        return r.schema.UnifiedProject.from_dict(data), "موحّد", []
+    result = r.conv.convert(data)       # 8 مخططات قديمة؛ المجهول خطأ صريح
+    if result["errors"]:
+        raise ValueError("تعذر تحويل المشروع: " + "؛ ".join(result["errors"]))
+    return result["project"], result["kind"], result["warnings"]
+
+
+def timeline_view(project) -> dict:
+    """عرض تايملاين JSON للواجهة والفحص: مسارات/كليبات/كابشن/بطاقات."""
+    tracks, captions, cards = [], [], []
+    for tr in project.timeline.sorted_tracks():
+        clips = []
+        for c in sorted(tr.clips, key=lambda x: (x.timeline_start, x.id)):
+            label = (c.text or os.path.basename(c.source or "") or c.id)
+            clips.append({
+                "id": c.id, "kind": c.kind, "track_id": tr.id,
+                "start": round(c.timeline_start, 3),
+                "end": round(c.timeline_start + c.length, 3),
+                "duration": round(c.length, 3),
+                "source_in": round(float(c.source_in or 0), 3),
+                "source_out": (round(float(c.source_out), 3)
+                               if c.source_out is not None else None),
+                "label": label, "source": c.source or "", "text": c.text or "",
+            })
+            if tr.kind == "caption" and c.kind == "text":
+                captions.append({"id": c.id, "start": round(c.timeline_start, 3),
+                                 "end": round(c.timeline_start + c.length, 3),
+                                 "text": c.text})
+            if c.kind in ("image", "graphics") or tr.kind in ("graphics", "broll"):
+                cards.append({"id": c.id, "kind": c.kind,
+                              "start": round(c.timeline_start, 3),
+                              "end": round(c.timeline_start + c.length, 3),
+                              "label": label})
+        tracks.append({"id": tr.id, "kind": tr.kind, "z_order": tr.z_order,
+                       "hidden": bool(tr.hidden), "muted": bool(tr.muted),
+                       "clips": clips})
+    for req in project.edit_requests or []:      # طلبات التعديل بطاقات مراجعة
+        cards.append({"id": "طلب-تعديل", "kind": "edit_request",
+                      "start": req.get("at_seconds", 0), "end": req.get("at_seconds", 0),
+                      "label": req.get("text", ""), "status": req.get("status", "open")})
+    return {
+        "schema": project.schema, "name": project.name,
+        "width": project.timeline.width, "height": project.timeline.height,
+        "fps": project.timeline.fps,
+        "duration": round(project.timeline.duration, 3),
+        "style": project.style, "export": project.export,
+        "approvals": project.approvals, "notes": project.notes,
+        "tracks": tracks, "captions": captions, "cards": cards,
+        "validation_errors": project.validate(),
+    }
+
+
+# ------------------------------------------------------------------ التشغيل
+def run_project_file(project_path: str, out_dir: str, base_dir: str | None = None) -> dict:
+    """تشغيل الخط الموحّد كاملًا على مشروع (أي مخطط معروف)."""
+    project, kind, warnings = load_project(project_path)
+    base = os.path.abspath(base_dir) if base_dir else \
+        os.path.dirname(os.path.abspath(project_path))
+    report = runner().run_project(project, os.path.abspath(out_dir), base_dir=base)
+    return {
+        "ok": bool(report.get("pipeline_ok")),
+        "project": project.name, "source_kind": kind, "convert_warnings": warnings,
+        "final": report.get("final"), "report_path": report.get("report_path"),
+        "stages": report.get("stages"),
+        "proof_gate": (report.get("gates") or {}).get("proof"),
+        "publish": report.get("publish"),
+        "_report": report,
+    }
+
+
+# ------------------------------------------------- خيارات تصدير مطوّرة
+# دمج تطوير-كابشن-وتصدير في التصدير دون كسر القائم: بلا خيارات يبقى
+# التصدير كما كان حرفيًا. مع كابشن الكلمة تُركَّب على «رندر-هرمي-بلا-
+# كابشن.mp4» حتى لا يتضاعف الكابشن، ومع التصدير المقسّم يُرمَّز الناتج
+# أجزاء ببصمة واستئناف؛ النسخة المطوّرة تُحفظ باسمها ثم تحل محل
+# نهائي-بكابشن.mp4 حتى تعمل المعاينة وproof والجودة عليها في الواجهة.
+_PRESETS = ("ultrafast", "superfast", "veryfast", "faster", "fast",
+            "medium", "slow", "slower", "veryslow")
+
+
+def normalize_export_options(chunked=False, word_captions=False,
+                             words_path=None, chunk_seconds=6.0, workers=4,
+                             preset="medium", crf=18) -> dict:
+    """تحقق صريح من خيارات التصدير المطوّرة (خطأ إدخال = ValueError)."""
+    if words_path:
+        word_captions = True            # ملف كلمات يعني طلب كابشن الكلمة
+    try:
+        chunk_seconds = float(chunk_seconds)
+        workers = int(workers)
+        crf = int(crf)
+    except (TypeError, ValueError):
+        raise ValueError("chunk_seconds/workers/crf يجب أن تكون أرقامًا")
+    if not 0.5 <= chunk_seconds <= 600:
+        raise ValueError("chunk_seconds بين 0.5 و600 ثانية")
+    if not 1 <= workers <= 16:
+        raise ValueError("workers بين 1 و16")
+    if preset not in _PRESETS:
+        raise ValueError(f"preset غير معروف: {preset!r}")
+    if not 0 <= crf <= 51:
+        raise ValueError("crf بين 0 و51")
+    return {"chunked": bool(chunked), "word_captions": bool(word_captions),
+            "words_path": os.path.abspath(words_path) if words_path else None,
+            "chunk_seconds": chunk_seconds, "workers": workers,
+            "preset": preset, "crf": crf}
+
+
+def _load_words(words_path, project):
+    """كلمات موقوتة لكابشن الكلمة + تصريح بمصدر التوقيت.
+
+    من ملف: {"words":[{word,start,end,sent?,source?}]} أو قائمة مباشرة
+    (توقيت 0022 الحقيقي من ASR بهذا الشكل). بلا ملف: تُشتق من كليبات
+    كابشن المشروع بتناسب طول الكلمة داخل كل كليب وتُعلَّم
+    source=proportional — لا ادعاء توقيت حقيقي عندها.
+    """
+    if words_path:
+        if not os.path.isfile(words_path):
+            raise FileNotFoundError(f"ملف كلمات غير موجود: {words_path}")
+        with open(words_path, encoding="utf-8") as f:
+            data = json.load(f)
+        raw = data.get("words") if isinstance(data, dict) else data
+        meta = data.get("meta") if isinstance(data, dict) else None
+        timing = "file"
+    else:
+        raw, meta, timing = [], None, "proportional_from_caption_clips"
+        clips = sorted(project.caption_clips(),
+                       key=lambda c: c.timeline_start)
+        if not clips:
+            raise ValueError("كابشن الكلمة بلا ملف كلمات يحتاج كليبات "
+                             "كابشن في المشروع، ولا يوجد أي منها")
+        for si, clip in enumerate(clips):
+            tokens = clip.text.replace("**", "").split()
+            weights = [max(len(t), 1) for t in tokens]
+            total = float(sum(weights)) or 1.0
+            cursor = float(clip.timeline_start)
+            for tok, w in zip(tokens, weights):
+                span = clip.length * w / total
+                raw.append({"word": tok, "start": round(cursor, 3),
+                            "end": round(cursor + span, 3), "sent": si,
+                            "source": "proportional"})
+                cursor += span
+    if not isinstance(raw, list) or not raw:
+        raise ValueError("قائمة الكلمات فارغة أو غير صالحة")
+    words, prev = [], -1.0
+    for i, w in enumerate(raw):
+        try:
+            word = str(w["word"]).strip()
+            start, end = float(w["start"]), float(w["end"])
+        except (KeyError, TypeError, ValueError):
+            raise ValueError(f"كلمة #{i} بلا word/start/end صالحة")
+        if not word or end <= start or start < prev:
+            raise ValueError(f"كلمة #{i} ({word!r}) توقيتها غير رتيب/صالح")
+        prev = start
+        words.append({"word": word, "start": start, "end": end,
+                      "sent": int(w.get("sent", 0)),
+                      "source": str(w.get("source", "file"))})
+    sources: dict = {}
+    for w in words:
+        sources[w["source"]] = sources.get(w["source"], 0) + 1
+    return words, {"count": len(words), "timing": timing, "sources": sources,
+                   "meta": meta, "words_path": words_path}
+
+
+def _word_caption_track(words, base_video: str, out_dir: str) -> dict:
+    """يبني مسار كابشن كلمة شفافًا (qtrle) + ASS جانبيًا فوق مقاس القاعدة."""
+    cap, exp = word_caption_mod(), chunked_export_mod()
+    info = exp.probe(base_video)
+    if words[-1]["end"] > info["duration"] + 0.5:
+        raise ValueError(
+            f"آخر كلمة تنتهي {words[-1]['end']}ث والقاعدة "
+            f"{info['duration']:.2f}ث — ملف الكلمات لا يطابق هذا المشروع")
+    chunks = cap.chunk_words(words)
+    cap_dir = os.path.join(out_dir, "كابشن-كلمة")
+    states_dir = os.path.join(cap_dir, "صور-حالات")
+    os.makedirs(cap_dir, exist_ok=True)
+    old_w, old_h = cap.W, cap.H          # الوحدة مضبوطة أصلًا على 720×1280
+    try:
+        cap.W, cap.H = info["width"], info["height"]
+        states = cap.render_states(
+            chunks, info["duration"], states_dir,
+            size=max(28, round(48 * info["width"] / 720)),
+            cy=round(info["height"] * 1046 / 1280))
+        ass_path = os.path.join(cap_dir, "كابشن-كلمة.ass")
+        cap.write_ass(chunks, ass_path)
+    finally:
+        cap.W, cap.H = old_w, old_h
+    track = os.path.join(cap_dir, "مسار-كابشن-كلمة.mov")
+    cap.caption_track(states, track, fps=max(1, round(info["fps"])))
+    return {"track": track, "ass": ass_path, "chunks": len(chunks),
+            "states": len(states), "width": info["width"],
+            "height": info["height"], "fps": info["fps"]}
+
+
+def _apply_export_options(project_path, out_dir, final, opts) -> dict:
+    """مرحلة ما بعد الخط: كابشن كلمة و/أو ترميز مقسّم، ثم إحلال النهائي."""
+    exp = chunked_export_mod()
+    overlay, word_info = None, None
+    if opts["word_captions"]:
+        base = os.path.join(out_dir, RAW_NAME)
+        if not os.path.isfile(base):
+            raise ValueError(f"قاعدة بلا كابشن غير موجودة: {base}")
+        project, _, _ = load_project(project_path)
+        words, word_info = _load_words(opts["words_path"], project)
+        word_info.update(_word_caption_track(words, base, out_dir))
+        overlay, src = word_info["track"], base
+    else:
+        src = final
+    variant_name = ("نهائي-مقسم-بكابشن-كلمة.mp4" if opts["chunked"]
+                    and opts["word_captions"] else
+                    "نهائي-مقسم.mp4" if opts["chunked"] else
+                    "نهائي-بكابشن-كلمة.mp4")
+    variant = os.path.join(out_dir, variant_name)
+    if opts["chunked"]:
+        workdir = os.path.join(out_dir, "أجزاء-تصدير-مقسم")
+        encode = exp.ChunkedExport(
+            src, variant, workdir, overlay=overlay,
+            chunk_s=opts["chunk_seconds"], workers=opts["workers"],
+            preset=opts["preset"], crf=opts["crf"]).run()
+        encode.update({"mode": "chunked", "workdir": workdir,
+                        "manifest": os.path.join(workdir, "manifest.json")})
+    else:
+        encode = exp.baseline_single_pass(
+            src, variant, overlay=overlay,
+            preset=opts["preset"], crf=opts["crf"])
+        encode["mode"] = "single_pass_word_caption"
+    if encode.get("interrupted"):
+        raise RuntimeError("التصدير المقسّم انقطع قبل الاكتمال")
+    tmp = final + ".tmp.mp4"             # إحلال ذرّي: المعاينة ترى المطوّر
+    shutil.copyfile(variant, tmp)
+    os.replace(tmp, final)
+    return {"export_options": opts, "variant": variant,
+            "encode": encode, "word_caption": word_info}
+
+
+def export_project_file(project_path: str, out_dir: str,
+                        base_dir: str | None = None,
+                        output: str | None = None,
+                        chunked: bool = False, word_captions: bool = False,
+                        words_path: str | None = None,
+                        chunk_seconds: float = 6.0, workers: int = 4,
+                        preset: str = "medium", crf: int = 18) -> dict:
+    """تصدير = تشغيل الخط + (كابشن كلمة/مقسّم اختياريًا) + proof كاملة."""
+    opts = normalize_export_options(chunked, word_captions, words_path,
+                                    chunk_seconds, workers, preset, crf)
+    out_dir = os.path.abspath(out_dir)
+    summary = run_project_file(project_path, out_dir, base_dir)
+    report = summary.pop("_report")
+    final = summary["final"]
+    if opts["chunked"] or opts["word_captions"]:
+        summary.update(_apply_export_options(project_path, out_dir,
+                                             final, opts))
+    full = proof_mod().proof(final, outdir=out_dir, contact=True, write=True)
+    summary["proof"] = {k: full.get(k) for k in (
+        "verdict", "حكم", "درجة_من_10", "مدة_ثانية", "علو", "كونتاكت",
+        "تقرير", "أسباب_الفشل", "تحذيرات")}
+    summary["ok"] = bool(summary["ok"] and full.get("verdict") == "pass")
+    if output:
+        output = os.path.abspath(output)
+        os.makedirs(os.path.dirname(output) or ".", exist_ok=True)
+        shutil.copyfile(final, output)
+        summary["output"] = output
+    summary["house_violations"] = \
+        [v["id"] for v in (report.get("house_consult") or {}).get("مخالفات", [])]
+    return summary
+
+
+def proof_file(path: str, outdir: str | None = None,
+               expect: dict | None = None) -> dict:
+    return proof_mod().proof(os.path.abspath(path), outdir=outdir,
+                             contact=True, write=True, expect=expect or None)
+
+
+def status() -> dict:
+    r = runner()
+    core_rep = r.core.pipeline_report()
+    try:
+        prog = old_program_mod()
+        features = [{"name": n, "state": s} for n, s in prog.FEATURES_20]
+        ui = list(prog.UI_20)
+    except Exception as e:                       # الحالة لا تسقط لغياب قائمة
+        features, ui = [], [f"تعذر قراءة قوائم برنامج-المونتاج: {e}"]
+    return {
+        "program": "برنامج المونتاج — نقطة الدخول النهائية الواحدة",
+        "schema": r.schema.SCHEMA,
+        "entry": os.path.join(HERE, "برنامج.py"),
+        "pipeline_stages": [{"key": s["key"], "title": s["title"],
+                             "owner": s["owner_title"]} for s in core_rep["stages"]],
+        "agents": [{"key": a["key"], "title": a["title"]} for a in core_rep["agents"]],
+        "rules": core_rep["rules"],
+        "features_20": features, "ui_20_count": len(ui),
+        "export_options": {
+            "chunked": "تصدير مقسّم ببصمة واستئناف (وحدة-تصدير.py)",
+            "word_captions": "كابشن كلمة على الرندر بلا كابشن "
+                             "(كابشن-كلمة.py؛ ملف كلمات أو تناسب معلن)"},
+        "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+    }
+
+
+# ------------------------------------------------------------------ الواجهة
+HTML = """<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>برنامج المونتاج — التايملاين</title><style>
+body{font-family:sans-serif;background:#14100c;color:#f2ead9;margin:0;padding:18px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:#b8a888;font-size:13px;margin-bottom:12px}
+.wrap{display:grid;grid-template-columns:320px 1fr;gap:16px}
+@media(max-width:850px){.wrap{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;background:#000;aspect-ratio:9/16;object-fit:contain}
+.card{background:#211a13;border:1px solid #3a2f22;border-radius:14px;padding:14px;margin-bottom:14px}
+button{background:#e86a10;color:#fff;border:0;border-radius:9px;padding:9px 16px;cursor:pointer;margin:2px}
+button:disabled{opacity:.5}button.alt{background:#3a2f22}
+input{box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #555;background:#14100c;color:#fff}
+.track{display:flex;align-items:center;gap:8px;margin:7px 0}.track b{width:86px;font-size:12px;text-align:left}
+.lane{position:relative;flex:1;height:34px;background:#2c2318;border-radius:8px;overflow:hidden;cursor:pointer}
+.clip{position:absolute;top:4px;height:26px;border-radius:6px;color:#fff;font-size:11px;
+ padding:4px 6px;box-sizing:border-box;overflow:hidden;white-space:nowrap}
+.video{background:#2b6cb0}.caption,.text{background:#7b4fd0}.audio{background:#2f9e44}
+.image,.graphics,.broll{background:#e86a10}.sfx{background:#c2255c}.cut{background:#c92a2a}
+#tl{position:relative}#playhead{position:absolute;top:0;bottom:0;width:2px;background:#ffd43b;z-index:5;pointer-events:none}
+.ruler{position:relative;height:18px;color:#b8a888;font-size:10px;margin-right:94px}
+.ruler span{position:absolute;transform:translateX(50%)}
+.row{border-bottom:1px solid #3a2f22;padding:6px 0;font-size:13px;cursor:pointer}
+pre{white-space:pre-wrap;word-break:break-word;font-size:12px;max-height:340px;overflow:auto}
+small{color:#b8a888}canvas{width:100%;height:56px;background:#2c2318;border-radius:8px}
+select{box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #555;background:#14100c;color:#fff;max-width:100%}
+.clip{cursor:grab;touch-action:none;user-select:none}.clip:active{cursor:grabbing}
+.clip.sel{outline:2px solid #ffd43b;z-index:3}
+.handle{position:absolute;top:0;bottom:0;width:9px;cursor:ew-resize;background:rgba(255,255,255,.35);z-index:2}
+.handle.hstart{right:0;border-radius:0 6px 6px 0}.handle.hend{left:0;border-radius:6px 0 0 6px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+</style></head><body>
+<h1>برنامج المونتاج <small id="pname"></small></h1>
+<div class="sub">تايملاين محلي واحد — مسودة مراجعة، لا نشر. اسحب الكليب لنقله، واسحب حافتيه للقص؛ كل تحرير يُحفظ ذرّيًا مع نسخة .bak. التصدير وproof ينفّذان فعليًا على المشروع المفتوح.</div>
+<div class="card bar"><b>المشاريع</b>
+ <select id="projSel" title="تبديل المشروع"></select>
+ <input id="newProjName" placeholder="اسم مشروع جديد" style="width:170px">
+ <label style="font-size:13px"><input type="checkbox" id="newProjCopy"> نسخة من الحالي</label>
+ <button id="bNewProj" class="alt">إنشاء مشروع</button>
+ <small id="projDir"></small></div>
+<div class="wrap"><div>
+ <div class="card"><video id="vid" controls preload="metadata"></video>
+  <div style="margin-top:10px">
+   <button id="bExport">تصدير</button>
+   <button id="bProof" class="alt">proof</button>
+   <button id="bQuality" class="alt">جودة Q1-Q7</button>
+  </div>
+  <div style="margin-top:8px;font-size:13px">
+   <label><input type="checkbox" id="optChunked"> تصدير مقسّم قابل للاستئناف</label>
+   <label>جزء <input id="optChunkSec" type="number" value="6" min="0.5" step="0.5" style="width:64px"> ث</label><br>
+   <label><input type="checkbox" id="optWordCap"> كابشن كلمة</label>
+   <input id="optWords" placeholder="مسار ملف كلمات موقوتة (اختياري)" style="width:100%;margin-top:4px">
+   <small>بلا ملف كلمات: توقيت بتناسب طول الكلمة من كليبات الكابشن (معلن في النتيجة).</small>
+  </div><small id="vstate"></small></div>
+ <div class="card"><b>موجة الصوت</b><canvas id="wave" width="600" height="56"></canvas></div>
+ <div class="card"><b>ملاحظة عند الوقت الحالي</b><br>
+  <input id="noteText" style="width:70%" placeholder="نص الملاحظة">
+  <button id="bNote" class="alt">إضافة</button><div id="notes"></div></div>
+</div><div>
+ <div class="card"><div class="bar" style="margin-bottom:8px">
+  <b>تحرير</b><small id="selInfo">اختر كليبًا (نقر) ثم اسحبه أو قصّ حافتيه</small>
+  <button id="bEarlier" class="alt">تقديم بالترتيب</button>
+  <button id="bLater" class="alt">تأخير بالترتيب</button>
+  <button id="bDelete" class="alt">حذف الكليب</button>
+  <button id="bUndo" class="alt">تراجع</button>
+  <button id="bRedo" class="alt">إعادة</button></div>
+  <div class="ruler" id="ruler"></div><div id="tl"><div id="playhead"></div></div></div>
+ <div class="card"><b>الكابشن</b><div id="caps"></div></div>
+ <div class="card"><b>البطاقات وطلبات التعديل</b><div id="cards"></div></div>
+ <div class="card"><b>النتيجة</b><pre id="out">جاهز.</pre></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);let TL=null,SEL=null;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(path,body){const r=await fetch(path,body?{method:'POST',
+ headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||r.status);return d}
+function show(o){$('out').textContent=typeof o==='string'?o:JSON.stringify(o,null,1)}
+function seek(t){const v=$('vid');if(v.src){v.currentTime=t;v.play().catch(()=>{})}}
+async function load(){
+ TL=await api('/api/timeline');
+ $('pname').textContent='— '+TL.name+' ('+TL.width+'×'+TL.height+'، '+TL.duration+'ث)';
+ $('projSel').innerHTML=(TL.projects||[]).map(p=>'<option value="'+esc(p.path)+'"'
+  +(p.active?' selected':'')+'>'+esc(p.name)+' ('+esc(p.file)+')</option>').join('');
+ $('projDir').textContent=TL.projects_dir||'';
+ $('bUndo').disabled=!TL.can_undo;$('bRedo').disabled=!TL.can_redo;
+ if(SEL){const f=TL.tracks.flatMap(t=>t.clips).find(c=>c.id===SEL.id);
+  SEL=f||null}
+ $('selInfo').textContent=SEL?('المحدد: '+SEL.id+' · '+SEL.start+'–'+SEL.end+'ث')
+  :'اختر كليبًا (نقر) ثم اسحبه أو قصّ حافتيه';
+ const dur=Math.max(TL.duration,0.1);
+ $('ruler').innerHTML=Array.from({length:11},(_,i)=>{const t=dur*i/10;
+  return '<span style="right:'+(i*10)+'%">'+t.toFixed(1)+'</span>'}).join('');
+ $('tl').querySelectorAll('.track').forEach(e=>e.remove());
+ for(const tr of TL.tracks){const row=document.createElement('div');row.className='track';
+  row.innerHTML='<b>'+esc(tr.id)+' · '+esc(tr.kind)+'</b>';
+  const lane=document.createElement('div');lane.className='lane';
+  for(const c of tr.clips){const el=document.createElement('div');
+   el.className='clip '+(tr.kind==='caption'?'caption':c.kind);
+   el.style.right=(c.start/dur*100)+'%';el.style.width=Math.max(c.duration/dur*100,1.5)+'%';
+   el.title=c.id+' '+c.start+'–'+c.end+'ث — اسحب للنقل، الحافتان للقص';
+   if(SEL&&SEL.id===c.id)el.classList.add('sel');
+   const hs=document.createElement('span');hs.className='handle hstart';
+   hs.title='قص بداية الكليب';const he=document.createElement('span');
+   he.className='handle hend';he.title='قص نهاية الكليب';
+   const tx=document.createElement('span');tx.textContent=c.label;
+   el.append(hs,tx,he);attachDrag(el,c,lane,dur);lane.appendChild(el)}
+  lane.onclick=e=>{const r=lane.getBoundingClientRect();
+   seek(dur*(1-(e.clientX-r.left)/r.width))};
+  row.appendChild(lane);$('tl').appendChild(row)}
+ $('caps').innerHTML=TL.captions.map(c=>'<div class="row" onclick="seek('+c.start+')">'
+  +c.start+'–'+c.end+'ث · '+esc(c.text)+'</div>').join('')||'<small>لا كابشن</small>';
+ $('cards').innerHTML=TL.cards.map(c=>'<div class="row" onclick="seek('+c.start+')">'
+  +c.start+'ث · '+esc(c.kind)+' · '+esc(c.label)+'</div>').join('')||'<small>لا بطاقات</small>';
+ if(TL.final_exists){$('vid').src='/media/final.mp4?t='+Date.now();
+  $('vstate').textContent='المعاينة: آخر تصدير نهائي'}else
+  $('vstate').textContent='لا تصدير بعد — اضغط «تصدير»';
+ loadNotes();loadWave();}
+async function loadNotes(){const ns=await api('/api/notes');
+ $('notes').innerHTML=ns.map(n=>'<div class="row" onclick="seek('+n.time+')">'
+  +n.time+'ث · '+esc(n.text)+'</div>').join('')}
+async function loadWave(){try{const w=await api('/api/waveform');
+ const cv=$('wave'),x=cv.getContext('2d');x.clearRect(0,0,cv.width,cv.height);
+ x.fillStyle='#e86a10';const p=w.peaks||[],bw=cv.width/Math.max(p.length,1);
+ p.forEach((v,i)=>{const h=Math.max(v*cv.height,1);
+  x.fillRect(cv.width-(i+1)*bw,(cv.height-h)/2,Math.max(bw-1,1),h)})}catch(e){}}
+$('vid').addEventListener('timeupdate',()=>{if(!TL)return;
+ const lanes=$('tl').querySelector('.lane');if(!lanes)return;
+ const r=lanes.getBoundingClientRect(),tr=$('tl').getBoundingClientRect();
+ const frac=Math.min($('vid').currentTime/Math.max(TL.duration,.1),1);
+ $('playhead').style.left=((r.left-tr.left)+r.width*(1-frac))+'px'});
+async function act(id,path,label,body){const b=$(id);b.disabled=true;show(label+'…');
+ try{show(await api(path,body||{}));await load()}catch(e){show('خطأ: '+e.message)}
+ b.disabled=false}
+$('bExport').onclick=()=>act('bExport','/api/export','جارٍ التصدير عبر الخط الموحّد',
+ {chunked:$('optChunked').checked,word_captions:$('optWordCap').checked,
+  chunk_seconds:parseFloat($('optChunkSec').value)||6,
+  words_path:$('optWords').value.trim()||null});
+$('bProof').onclick=()=>act('bProof','/api/proof','جارٍ proof');
+$('bQuality').onclick=()=>act('bQuality','/api/quality','جارٍ قياس Q1-Q7');
+$('bNote').onclick=async()=>{try{await api('/api/notes',
+ {time:Math.round(($('vid').currentTime||0)*100)/100,text:$('noteText').value});
+ $('noteText').value='';loadNotes()}catch(e){show('خطأ: '+e.message)}};
+async function editOp(body,label){try{const r=await api('/api/edit',body);
+ show(label+' — حُفظ في '+r.saved);await load()}catch(e){show('خطأ: '+e.message);await load()}}
+function attachDrag(el,c,lane,dur){el.addEventListener('pointerdown',e=>{
+ SEL=c;document.querySelectorAll('.clip.sel').forEach(x=>x.classList.remove('sel'));
+ el.classList.add('sel');
+ $('selInfo').textContent='المحدد: '+c.id+' · '+c.start+'–'+c.end+'ث';
+ const mode=e.target.classList.contains('hstart')?'trim-start'
+  :e.target.classList.contains('hend')?'trim-end':'move';
+ const x0=e.clientX,w=lane.getBoundingClientRect().width;let moved=false,dt=0;
+ try{el.setPointerCapture(e.pointerId)}catch(_){}
+ const mv=ev=>{const dx=ev.clientX-x0;if(Math.abs(dx)>3)moved=true;
+  dt=Math.round((-dx/w*dur)*20)/20;   // RTL: اليسار لاحقًا زمنيًا، لقط 0.05ث
+  if(mode==='move')el.style.right=Math.max(0,(c.start+dt)/dur*100)+'%';
+  else if(mode==='trim-start'){const ns=Math.max(0,c.start+dt);
+   el.style.right=(ns/dur*100)+'%';
+   el.style.width=(Math.max(.1,c.duration-(ns-c.start))/dur*100)+'%'}
+  else el.style.width=(Math.max(.1,c.duration+dt)/dur*100)+'%'};
+ const up=()=>{el.removeEventListener('pointermove',mv);
+  el.removeEventListener('pointerup',up);
+  if(!moved){seek(c.start);show(c);return}
+  if(mode==='move')editOp({op:'move',clip_id:c.id,
+   start:Math.max(0,Math.round((c.start+dt)*1000)/1000)},'نُقل '+c.id);
+  else editOp({op:'trim',clip_id:c.id,
+   edge:mode==='trim-start'?'start':'end',delta:dt},'قُصّ '+c.id)};
+ el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);
+ e.stopPropagation()})}
+function reorderSel(dir){if(!SEL)return show('اختر كليبًا أولًا');
+ const tr=TL.tracks.find(t=>t.id===SEL.track_id);if(!tr)return;
+ const ids=tr.clips.map(c=>c.id),i=ids.indexOf(SEL.id),j=i+dir;
+ if(j<0||j>=ids.length)return show('الكليب عند طرف الترتيب أصلًا');
+ editOp({op:'reorder',clip_id:SEL.id,to_index:j},'أُعيد ترتيب '+SEL.id)}
+$('bEarlier').onclick=()=>reorderSel(-1);
+$('bLater').onclick=()=>reorderSel(1);
+$('bDelete').onclick=()=>{if(!SEL)return show('اختر كليبًا أولًا');
+ if(confirm('حذف الكليب '+SEL.id+'؟ (يمكن التراجع)'))
+  editOp({op:'delete',clip_id:SEL.id},'حُذف '+SEL.id)};
+$('bUndo').onclick=()=>editOp({op:'undo'},'تراجع');
+$('bRedo').onclick=()=>editOp({op:'redo'},'إعادة');
+document.addEventListener('keydown',e=>{
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z')
+  editOp({op:e.shiftKey?'redo':'undo'},e.shiftKey?'إعادة':'تراجع')});
+$('projSel').onchange=async()=>{try{const r=await api('/api/projects/switch',
+ {path:$('projSel').value});SEL=null;show('المشروع النشط: '+r.name);
+ await load()}catch(e){show('خطأ: '+e.message);await load()}};
+$('bNewProj').onclick=async()=>{try{const r=await api('/api/projects',
+ {name:$('newProjName').value,
+  template:$('newProjCopy').checked?'copy':'blank'});
+ SEL=null;$('newProjName').value='';show('أُنشئ وفُتح: '+r.created);
+ await load()}catch(e){show('خطأ: '+e.message)}};
+load().catch(e=>show('خطأ: '+e.message));
+</script></body></html>"""
+
+
+MIN_CLIP = 0.1          # أقصر مدة كليب بعد القص (ثانية)
+UNDO_CAP = 50
+
+
+def _r3(v) -> float:
+    return round(float(v), 3)
+
+
+class _Entry:
+    """مشروع واحد في سجل الواجهة: مساره وناتجه ومصادره وتراجعه الخاص."""
+
+    def __init__(self, path, out_dir, base_dir):
+        self.path = os.path.abspath(path)
+        self.out_dir = os.path.abspath(out_dir)
+        self.base_dir = os.path.abspath(base_dir)
+        self.project = None
+        self.kind = ""
+        self.warnings: list = []
+        self.undo: list = []      # لقطات dict قبل كل تحرير ناجح
+        self.redo: list = []
+
+    def reload(self):
+        self.project, self.kind, self.warnings = load_project(self.path)
+        os.makedirs(self.out_dir, exist_ok=True)
+        return self
+
+
+class UiState:
+    """حالة الواجهة: سجل مشاريع (قائمة/تبديل/إنشاء) + تحرير كليبات محفوظ.
+
+    التوافق الخلفي: UiState(project, out[, base]) كما كان؛ خصائص
+    project/project_path/out_dir/base_dir/kind/warnings تعكس المشروع
+    النشط. المشروع الأول يحتفظ بمجلد الناتج المعطى حرفيًا، وبقية
+    المشاريع ناتجها <out>/مشاريع/<اسم-الملف>/ حتى لا تختلط الملاحظات
+    والتصديرات. projects_dir افتراضيًا مجلد المشروع الأول: تُكتشف فيه
+    ملفات *.json بمخطط story-nox-unified/2 فقط (لا تقارير/ملاحظات).
+    """
+
+    def __init__(self, project_path: str, out_dir: str,
+                 base_dir: str | None = None,
+                 projects_dir: str | None = None):
+        self.root_out = os.path.abspath(out_dir)
+        first = os.path.abspath(project_path)
+        self.projects_dir = os.path.abspath(projects_dir) if projects_dir \
+            else os.path.dirname(first)
+        self.lock = threading.Lock()          # تنفيذ/تحرير/تبديل: واحد فقط
+        self._entries: dict[str, _Entry] = {}
+        entry = _Entry(first, self.root_out,
+                       os.path.abspath(base_dir) if base_dir
+                       else os.path.dirname(first)).reload()
+        self._entries[first] = entry
+        self._active = first
+
+    # ------------------------------------------------ المشروع النشط
+    @property
+    def _e(self) -> _Entry:
+        return self._entries[self._active]
+
+    @property
+    def project(self):
+        return self._e.project
+
+    @property
+    def project_path(self) -> str:
+        return self._e.path
+
+    @property
+    def out_dir(self) -> str:
+        return self._e.out_dir
+
+    @property
+    def base_dir(self) -> str:
+        return self._e.base_dir
+
+    @property
+    def kind(self) -> str:
+        return self._e.kind
+
+    @property
+    def warnings(self) -> list:
+        return self._e.warnings
+
+    @property
+    def final_path(self) -> str:
+        return os.path.join(self.out_dir, FINAL_NAME)
+
+    @property
+    def notes_path(self) -> str:
+        return os.path.join(self.out_dir, "ملاحظات-الواجهة.json")
+
+    @property
+    def backup_path(self) -> str:
+        return self.project_path + ".bak"
+
+    # ------------------------------------------------ تعدد المشاريع
+    def _entry_for(self, path: str, base_dir: str | None = None) -> _Entry:
+        path = os.path.abspath(path)
+        if path not in self._entries:
+            stem = os.path.splitext(os.path.basename(path))[0]
+            out = os.path.join(self.root_out, "مشاريع", stem)
+            self._entries[path] = _Entry(
+                path, out, base_dir or os.path.dirname(path))
+        return self._entries[path]
+
+    def list_projects(self) -> list:
+        """المكتشفة في projects_dir (موحّدة فقط) + المسجلة (الأول/المنشأة)."""
+        found: dict[str, dict] = {}
+        try:
+            names = sorted(os.listdir(self.projects_dir))
+        except OSError:
+            names = []
+        schema = runner().schema.SCHEMA
+        for name in names:
+            if not name.endswith(".json"):
+                continue
+            path = os.path.join(self.projects_dir, name)
+            try:
+                with open(path, encoding="utf-8") as f:
+                    data = json.load(f)
+            except (OSError, ValueError):
+                continue
+            if not isinstance(data, dict) or data.get("schema") != schema:
+                continue
+            found[os.path.abspath(path)] = {
+                "path": os.path.abspath(path), "file": name,
+                "name": str(data.get("name") or name)}
+        for path, entry in self._entries.items():   # الأول قد يكون قديم المخطط
+            found.setdefault(path, {
+                "path": path, "file": os.path.basename(path),
+                "name": entry.project.name if entry.project else path})
+            if entry.project is not None:
+                found[path]["name"] = entry.project.name
+        out = []
+        for path in sorted(found):
+            item = dict(found[path])
+            item["active"] = path == self._active
+            out.append(item)
+        return out
+
+    def switch_project(self, path: str) -> dict:
+        """تبديل للمشروع النشط؛ يُعاد تحميله من القرص (يثبت الحفظ فعلًا)."""
+        path = os.path.abspath(str(path or ""))
+        known = {p["path"] for p in self.list_projects()}
+        if path not in known:
+            raise ValueError(f"مشروع غير معروف في القائمة: {path}")
+        entry = self._entry_for(path).reload()   # تراجع كل مشروع يبقى له
+        self._active = path
+        return {"ok": True, "switched_to": path, "name": entry.project.name,
+                "timeline": self.timeline()}
+
+    def create_project(self, name: str, template: str = "blank") -> dict:
+        """إنشاء مشروع موحّد جديد في projects_dir والتبديل إليه.
+
+        blank: مسار فيديو فارغ + كابشن بداية (صالح للتحقق من أول لحظة).
+        copy: نسخة عميقة من النشط باسم جديد، ومصادرها تبقى على base النشط.
+        """
+        name = str(name or "").strip()
+        if not name:
+            raise ValueError("اسم المشروع فارغ")
+        if template not in ("blank", "copy"):
+            raise ValueError(f"قالب غير معروف: {template!r} (blank/copy)")
+        safe = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', "-", name).strip(" .")
+        if not safe:
+            raise ValueError("اسم مشروع غير صالح لاسم ملف")
+        os.makedirs(self.projects_dir, exist_ok=True)
+        path = os.path.join(self.projects_dir, safe + ".json")
+        if os.path.exists(path):
+            raise ValueError(f"ملف مشروع موجود أصلًا: {os.path.basename(path)}")
+        schema_mod = runner().schema
+        hier = schema_mod.hier
+        if template == "copy":
+            data = copy.deepcopy(self.project.to_dict())
+            data["name"] = name
+            data.setdefault("provenance", {})["copied_in"] = "البرنامج-النهائي"
+            project = schema_mod.UnifiedProject.from_dict(data)
+            base = self.base_dir
+        else:
+            project = schema_mod.UnifiedProject(
+                name=name,
+                timeline=hier.Timeline(width=720, height=1280, fps=24, tracks=[
+                    hier.Track(id="رئيسي", kind="video", z_order=0),
+                    hier.Track(id="كابشن", kind="caption", z_order=20, clips=[
+                        hier.Clip(id="ك1", kind="text", timeline_start=0.0,
+                                  duration=2.0, text="بداية القصة")]),
+                ]),
+                provenance={"created_in": "البرنامج-النهائي"})
+            base = self.projects_dir
+        errors = project.validate()
+        if errors:
+            raise ValueError("مشروع جديد غير صالح: " + "؛ ".join(errors))
+        project.save(path)                       # ذرّي داخل المخطط نفسه
+        entry = self._entry_for(path, base_dir=base).reload()
+        self._active = path
+        return {"ok": True, "created": path, "name": entry.project.name,
+                "template": template, "timeline": self.timeline()}
+
+    # ------------------------------------------------ عرض/ملاحظات/موجة
+    def timeline(self) -> dict:
+        view = timeline_view(self.project)
+        view.update({"source_kind": self.kind, "convert_warnings": self.warnings,
+                     "project_path": self.project_path, "out_dir": self.out_dir,
+                     "projects_dir": self.projects_dir,
+                     "projects": self.list_projects(),
+                     "can_undo": bool(self._e.undo),
+                     "can_redo": bool(self._e.redo),
+                     "backup": self.backup_path
+                     if os.path.isfile(self.backup_path) else None,
+                     "final_exists": os.path.isfile(self.final_path),
+                     "final": self.final_path if os.path.isfile(self.final_path) else None})
+        return view
+
+    def notes(self) -> list:
+        try:
+            with open(self.notes_path, encoding="utf-8") as f:
+                data = json.load(f)
+            return data if isinstance(data, list) else []
+        except (OSError, ValueError):
+            return []
+
+    def add_note(self, time_s, text) -> dict:
+        text = str(text or "").strip()
+        if not text:
+            raise ValueError("نص الملاحظة فارغ")
+        note = {"time": round(float(time_s), 2), "text": text}
+        notes = self.notes() + [note]
+        tmp = self.notes_path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(notes, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, self.notes_path)
+        return note
+
+    def waveform(self) -> dict:
+        path = self.final_path if os.path.isfile(self.final_path) else None
+        if path is None:                    # قبل التصدير: أول مصدر فيديو
+            for tr in self.project.timeline.tracks:
+                for c in tr.clips:
+                    if c.kind == "video" and c.source:
+                        cand = c.source if os.path.isabs(c.source) else \
+                            os.path.join(self.base_dir, c.source)
+                        if os.path.isfile(cand):
+                            path = cand
+                            break
+                if path:
+                    break
+        if not path:
+            return {"peaks": [], "duration": 0, "note": "لا مصدر صوت بعد"}
+        return old_timeline_mod().waveform_peaks(path)
+
+    # ------------------------------------------------ تحرير الكليبات
+    def _find(self, clip_id: str):
+        found = self.project.timeline.find_clip(str(clip_id or ""))
+        if not found:
+            raise ValueError(f"كليب غير موجود: {clip_id!r}")
+        return found                       # (track, clip)
+
+    def _save_atomic(self) -> None:
+        """نسخة احتياطية .bak من الملف الحالي ثم حفظ ذرّي بالمخطط الموحّد.
+
+        UnifiedProject.save يتحقق ثم يكتب .tmp ويستبدل بـos.replace؛
+        مشروع قديم المخطط يُحفظ هنا موحّدًا story-nox-unified/2 وتبقى
+        نسخته الأصلية في .bak.
+        """
+        if os.path.isfile(self.project_path):
+            shutil.copyfile(self.project_path, self.backup_path)
+        self.project.save(self.project_path)
+
+    def _commit(self, before: dict, op: str, detail: dict) -> dict:
+        """تحقق + حفظ؛ عند أي فشل يُستعاد ما قبل التحرير في الذاكرة."""
+        errors = self.project.validate()
+        if errors:
+            self._restore(before)
+            raise ValueError("تحرير مرفوض (يبقى المشروع كما كان): "
+                             + "؛ ".join(errors))
+        try:
+            self._save_atomic()
+        except Exception:
+            self._restore(before)
+            raise
+        entry = self._e
+        entry.undo.append(before)
+        del entry.undo[:-UNDO_CAP]
+        entry.redo.clear()
+        entry.kind, entry.warnings = "موحّد", []
+        return {"ok": True, "op": op, **detail,
+                "saved": self.project_path, "backup": self.backup_path,
+                "can_undo": True, "can_redo": False,
+                "timeline": self.timeline()}
+
+    def _restore(self, snapshot: dict) -> None:
+        self._e.project = runner().schema.UnifiedProject.from_dict(
+            copy.deepcopy(snapshot))
+
+    def edit(self, body: dict) -> dict:
+        """عملية تحرير واحدة محفوظة: move/trim/reorder/delete/undo/redo.
+
+        move:    {clip_id, start, track_id?} سحب لبداية جديدة (≥0).
+        trim:    {clip_id, edge: start|end, delta} قص بالثواني؛ قص البداية
+                 يحرّك timeline_start وsource_in معًا ويقصّر المدة، وقص
+                 النهاية يعدّل duration/source_out. حد أدنى MIN_CLIP.
+        reorder: {clip_id, to_index} أو {track_id, order:[ids]} — ترتيب
+                 داخل المسار مع إعادة توقيت متلاصقة (ripple) من أول بداية.
+        delete:  {clip_id} — يُرفض إن ترك المشروع بلا أي كليب.
+        undo/redo: لقطات قبل كل تحرير ناجح، وتُحفظ نتيجتهما أيضًا.
+        """
+        if not isinstance(body, dict):
+            raise ValueError("جسم التحرير يجب أن يكون كائن JSON")
+        op = str(body.get("op") or "")
+        entry = self._e
+        if op in ("undo", "redo"):
+            stack, other = (entry.undo, entry.redo) if op == "undo" \
+                else (entry.redo, entry.undo)
+            if not stack:
+                raise ValueError("لا شيء للتراجع عنه" if op == "undo"
+                                 else "لا شيء لإعادته")
+            current = self.project.to_dict()
+            target = stack.pop()
+            self._restore(target)
+            errors = self.project.validate()
+            if errors:                       # لا يحدث عمليًا: لقطة صالحة
+                self._restore(current)
+                stack.append(target)
+                raise ValueError("؛ ".join(errors))
+            try:
+                self._save_atomic()
+            except Exception:
+                self._restore(current)
+                stack.append(target)
+                raise
+            other.append(current)
+            return {"ok": True, "op": op, "saved": self.project_path,
+                    "backup": self.backup_path,
+                    "can_undo": bool(entry.undo), "can_redo": bool(entry.redo),
+                    "timeline": self.timeline()}
+        if op not in ("move", "trim", "reorder", "delete"):
+            raise ValueError(f"عملية تحرير غير معروفة: {op!r}")
+        before = self.project.to_dict()
+        try:
+            detail = self._apply(op, body)
+        except ValueError:
+            self._restore(before)
+            raise
+        return self._commit(before, op, detail)
+
+    def _apply(self, op: str, body: dict) -> dict:
+        if op == "reorder" and body.get("order") is not None:
+            track_id = str(body.get("track_id") or "")
+            track = next((t for t in self.project.timeline.tracks
+                          if t.id == track_id), None)
+            if track is None:
+                raise ValueError(f"مسار غير موجود: {track_id!r}")
+            order = [str(x) for x in body["order"]]
+            return {"track_id": track_id,
+                    "order": self._reorder_track(track, order)}
+        track, clip = self._find(body.get("clip_id"))
+        if op == "delete":
+            track.clips.remove(clip)
+            return {"deleted": clip.id, "track_id": track.id}
+        if op == "move":
+            start = body.get("start")
+            if not isinstance(start, (int, float)) or isinstance(start, bool):
+                raise ValueError("move يحتاج start رقميًا بالثواني")
+            target_id = body.get("track_id")
+            if target_id and str(target_id) != track.id:
+                target = next((t for t in self.project.timeline.tracks
+                               if t.id == str(target_id)), None)
+                if target is None:
+                    raise ValueError(f"مسار غير موجود: {target_id!r}")
+                track.clips.remove(clip)
+                target.clips.append(clip)
+                track = target
+            clip.timeline_start = _r3(max(0.0, float(start)))
+            return {"clip_id": clip.id, "track_id": track.id,
+                    "start": clip.timeline_start}
+        if op == "trim":
+            edge, delta = str(body.get("edge") or ""), body.get("delta")
+            if edge not in ("start", "end"):
+                raise ValueError("trim يحتاج edge=start أو end")
+            if not isinstance(delta, (int, float)) or isinstance(delta, bool):
+                raise ValueError("trim يحتاج delta رقميًا بالثواني")
+            delta = float(delta)
+            length = clip.length           # يرفع إن المدة غير محسومة
+            if edge == "start":
+                # لا قبل الصفر زمنيًا ولا قبل بداية المصدر ولا أقصر من الحد
+                delta = max(delta, -clip.timeline_start, -float(clip.source_in or 0))
+                delta = min(delta, length - MIN_CLIP)
+                clip.timeline_start = _r3(clip.timeline_start + delta)
+                clip.source_in = _r3(float(clip.source_in or 0) + delta)
+                if clip.duration is not None:
+                    clip.duration = _r3(clip.duration - delta)
+                # source_out ثابت: المدة تنقص من source_in وحده إن بلا duration
+            else:
+                delta = max(delta, MIN_CLIP - length)
+                if clip.duration is None and clip.source_out is None:
+                    raise ValueError(f"كليب {clip.id} بلا duration/source_out"
+                                     " — قص النهاية غير محسوم")
+                if clip.duration is not None:
+                    clip.duration = _r3(clip.duration + delta)
+                if clip.source_out is not None:
+                    clip.source_out = _r3(clip.source_out + delta)
+            return {"clip_id": clip.id, "edge": edge, "applied_delta": _r3(delta),
+                    "start": _r3(clip.timeline_start),
+                    "duration": _r3(clip.length),
+                    "source_in": _r3(clip.source_in or 0),
+                    "source_out": clip.source_out}
+        # reorder بكليب وموضع هدف داخل مساره
+        to_index = body.get("to_index")
+        if not isinstance(to_index, int) or isinstance(to_index, bool):
+            raise ValueError("reorder يحتاج to_index صحيحًا أو order كاملة")
+        ordered = [c.id for c in sorted(
+            track.clips, key=lambda c: (c.timeline_start, c.id))]
+        ordered.remove(clip.id)
+        ordered.insert(max(0, min(to_index, len(ordered))), clip.id)
+        return {"clip_id": clip.id, "track_id": track.id,
+                "order": self._reorder_track(track, ordered)}
+
+    @staticmethod
+    def _reorder_track(track, order: list) -> list:
+        by_id = {c.id: c for c in track.clips}
+        if sorted(order) != sorted(by_id) or len(set(order)) != len(order):
+            raise ValueError("order يجب أن تضم كليبات المسار كلها مرة واحدة")
+        if not order:
+            return []
+        cursor = min(c.timeline_start for c in track.clips)
+        for clip_id in order:              # ripple متلاصق: لا تداخل ولا فجوات
+            clip = by_id[clip_id]
+            clip.timeline_start = _r3(cursor)
+            cursor += clip.length
+        track.clips = [by_id[i] for i in order]
+        return order
+
+
+def make_server(state: UiState, port: int = 8770) -> ThreadingHTTPServer:
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def _send(self, data: bytes, ctype="application/json; charset=utf-8",
+                  code=200, extra=None):
+            self.send_response(code)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", str(len(data)))
+            for k, v in (extra or {}).items():
+                self.send_header(k, v)
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(data)
+
+        def _json(self, obj, code=200):
+            self._send(json.dumps(obj, ensure_ascii=False, default=str).encode(),
+                       code=code)
+
+        def do_GET(self):
+            path = urlparse(self.path).path
+            try:
+                if path == "/":
+                    return self._send(HTML.encode(), "text/html; charset=utf-8")
+                if path == "/api/health":
+                    return self._json({"ok": True, "program": "البرنامج النهائي",
+                                       "schema": state.project.schema,
+                                       "project": state.project.name})
+                if path == "/api/timeline":
+                    return self._json(state.timeline())
+                if path == "/api/projects":
+                    return self._json({"projects": state.list_projects(),
+                                       "projects_dir": state.projects_dir,
+                                       "active": state.project_path})
+                if path == "/api/status":
+                    return self._json(status())
+                if path == "/api/notes":
+                    return self._json(state.notes())
+                if path == "/api/waveform":
+                    return self._json(state.waveform())
+                if path == "/media/final.mp4":
+                    return self._media(state.final_path)
+                return self._json({"error": "غير موجود"}, 404)
+            except Exception as e:
+                return self._json({"error": f"{type(e).__name__}: {e}"}, 500)
+
+        def _media(self, path):
+            if not os.path.isfile(path):
+                return self._json({"error": "لا تصدير نهائي بعد — صدّر أولًا"}, 404)
+            size = os.path.getsize(path)
+            m = re.fullmatch(r"bytes=(\d*)-(\d*)",
+                             self.headers.get("Range", "").strip())
+            if m and (m.group(1) or m.group(2)):
+                start = int(m.group(1)) if m.group(1) else \
+                    max(0, size - int(m.group(2)))
+                end = int(m.group(2)) if m.group(1) and m.group(2) else size - 1
+                end = min(end, size - 1)
+                if start > end:
+                    return self._send(b"", code=416,
+                                      extra={"Content-Range": f"bytes */{size}"})
+                with open(path, "rb") as f:
+                    f.seek(start)
+                    data = f.read(end - start + 1)
+                return self._send(data, "video/mp4", 206, extra={
+                    "Content-Range": f"bytes {start}-{end}/{size}",
+                    "Accept-Ranges": "bytes"})
+            with open(path, "rb") as f:
+                return self._send(f.read(), "video/mp4",
+                                  extra={"Accept-Ranges": "bytes"})
+
+        def do_POST(self):
+            path = urlparse(self.path).path
+            try:
+                body = json.loads(self.rfile.read(
+                    int(self.headers.get("Content-Length", 0))) or b"{}")
+                if path == "/api/notes":
+                    return self._json(state.add_note(body.get("time", 0),
+                                                     body.get("text")), 201)
+                if path not in ("/api/export", "/api/proof", "/api/quality",
+                                "/api/edit", "/api/projects",
+                                "/api/projects/switch"):
+                    return self._json({"error": "غير موجود"}, 404)
+                if not state.lock.acquire(blocking=False):
+                    return self._json({"error": "تنفيذ آخر جارٍ — انتظر انتهاءه"}, 409)
+                try:
+                    if path == "/api/edit":
+                        return self._json(state.edit(body))
+                    if path == "/api/projects/switch":
+                        return self._json(state.switch_project(body.get("path")))
+                    if path == "/api/projects":
+                        return self._json(state.create_project(
+                            body.get("name"),
+                            body.get("template", "blank")), 201)
+                    if path == "/api/export":
+                        words_path = body.get("words_path") or None
+                        if words_path:
+                            # محلي فقط: ملف الكلمات داخل الاستوديو أو
+                            # مجلد مصادر/ناتج المشروع المفتوح
+                            wp = os.path.abspath(str(words_path))
+                            roots = [os.path.abspath(r) for r in
+                                     (STUDIO, state.base_dir, state.out_dir)]
+                            if not any(wp == r or wp.startswith(r + os.sep)
+                                       for r in roots):
+                                raise ValueError(
+                                    "words_path خارج الاستوديو/المشروع مرفوض")
+                            words_path = wp
+                        return self._json(export_project_file(
+                            state.project_path, state.out_dir, state.base_dir,
+                            chunked=bool(body.get("chunked")),
+                            word_captions=bool(body.get("word_captions")),
+                            words_path=words_path,
+                            chunk_seconds=body.get("chunk_seconds", 6.0),
+                            workers=body.get("workers", 4),
+                            preset=str(body.get("preset", "medium")),
+                            crf=body.get("crf", 18)))
+                    if not os.path.isfile(state.final_path):
+                        return self._json(
+                            {"error": "لا تصدير نهائي بعد — صدّر أولًا"}, 400)
+                    if path == "/api/proof":
+                        rep = proof_file(state.final_path, outdir=state.out_dir)
+                        return self._json({k: rep.get(k) for k in (
+                            "verdict", "حكم", "درجة_من_10", "مدة_ثانية", "علو",
+                            "كونتاكت", "تقرير", "أسباب_الفشل", "تحذيرات")})
+                    return self._json(quality_mod().measure_quality(
+                        state.final_path, expect_caption=bool(state.project.caption_clips())))
+                finally:
+                    state.lock.release()
+            except ValueError as e:
+                return self._json({"error": str(e)}, 400)
+            except Exception as e:
+                return self._json({"error": f"{type(e).__name__}: {e}"}, 500)
+
+    return ThreadingHTTPServer(("127.0.0.1", port), Handler)
+
+
+# ------------------------------------------------------------------ CLI
+def _print(obj):
+    print(json.dumps(obj, ensure_ascii=False, indent=1, default=str))
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(
+        prog="برنامج.py", description="برنامج المونتاج — نقطة الدخول النهائية الواحدة")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    sub.add_parser("حالة", aliases=["status"], help="مراحل الخط والمكتب والقوائم")
+
+    p = sub.add_parser("فحص", aliases=["check"], help="تحقق + عرض التايملاين دون رندر")
+    p.add_argument("project")
+
+    p = sub.add_parser("تحويل", aliases=["convert"], help="أي مخطط قديم ← موحّد")
+    p.add_argument("src"); p.add_argument("dst")
+
+    for name, alias, help_ in (("تشغيل", "run", "تشغيل الخط الموحّد كاملًا"),
+                               ("تصدير", "export", "تشغيل + proof كاملة + نسخة نهائية")):
+        p = sub.add_parser(name, aliases=[alias], help=help_)
+        p.add_argument("project")
+        p.add_argument("--out", default=DEFAULT_OUT, help="مجلد الناتج")
+        p.add_argument("--base", default=None, help="مجلد مصادر المشروع")
+        if name == "تصدير":
+            p.add_argument("--output", default=None, help="نسخة النهائي بهذا المسار")
+            p.add_argument("--chunked", "--مقسم", action="store_true",
+                           help="ترميز مقسّم ببصمة واستئناف")
+            p.add_argument("--word-captions", "--كابشن-كلمة",
+                           action="store_true", help="كابشن بمستوى الكلمة")
+            p.add_argument("--words", default=None,
+                           help="ملف كلمات موقوتة JSON (يُفعّل كابشن الكلمة)")
+            p.add_argument("--chunk-seconds", type=float, default=6.0)
+            p.add_argument("--workers", type=int, default=4)
+            p.add_argument("--preset", default="medium")
+            p.add_argument("--crf", type=int, default=18)
+
+    p = sub.add_parser("proof", aliases=["برهان"], help="فحص proof.py على فيديو")
+    p.add_argument("video")
+    p.add_argument("--outdir", default=None)
+    p.add_argument("--expect", default=None, help="مقاس متوقع مثل 720x1280")
+    p.add_argument("--fps", type=float, default=None)
+
+    p = sub.add_parser("واجهة", aliases=["ui"], help="تايملاين ويب محلي")
+    p.add_argument("--project", default=DEFAULT_PROJECT)
+    p.add_argument("--out", default=DEFAULT_OUT)
+    p.add_argument("--base", default=None)
+    p.add_argument("--projects-dir", default=None,
+                   help="مجلد قائمة المشاريع (افتراضيًا مجلد المشروع)")
+    p.add_argument("--port", type=int, default=8770)
+
+    args = ap.parse_args(argv)
+    cmd = {"status": "حالة", "check": "فحص", "convert": "تحويل", "run": "تشغيل",
+           "export": "تصدير", "ui": "واجهة", "برهان": "proof"}.get(args.cmd, args.cmd)
+    try:
+        if cmd == "حالة":
+            _print(status()); return 0
+        if cmd == "فحص":
+            project, kind, warnings = load_project(args.project)
+            view = timeline_view(project)
+            view.update({"source_kind": kind, "convert_warnings": warnings})
+            _print(view)
+            return 1 if view["validation_errors"] else 0
+        if cmd == "تحويل":
+            project, kind, warnings = load_project(args.src)
+            errors = project.validate()
+            if not errors:
+                project.save(os.path.abspath(args.dst))
+            _print({"kind": kind, "warnings": warnings, "errors": errors,
+                    "saved": os.path.abspath(args.dst) if not errors else None})
+            return 1 if errors else 0
+        if cmd == "تشغيل":
+            summary = run_project_file(args.project, args.out, args.base)
+            summary.pop("_report", None)
+            _print(summary)
+            return 0 if summary["ok"] else 1
+        if cmd == "تصدير":
+            summary = export_project_file(
+                args.project, args.out, args.base, output=args.output,
+                chunked=args.chunked, word_captions=args.word_captions,
+                words_path=args.words, chunk_seconds=args.chunk_seconds,
+                workers=args.workers, preset=args.preset, crf=args.crf)
+            _print(summary)
+            return 0 if summary["ok"] else 1
+        if cmd == "proof":
+            expect = {}
+            if args.expect:
+                w, h = args.expect.lower().split("x")
+                expect.update(width=int(w), height=int(h))
+            if args.fps:
+                expect["fps"] = args.fps
+            rep = proof_file(args.video, outdir=args.outdir, expect=expect or None)
+            _print(rep)
+            return 0 if rep.get("verdict") == "pass" else 1
+        if cmd == "واجهة":
+            state = UiState(args.project, args.out, args.base,
+                            projects_dir=args.projects_dir)
+            server = make_server(state, args.port)
+            print(f"برنامج المونتاج يعمل: http://127.0.0.1:{args.port} "
+                  f"(المشروع: {state.project.name}) — Ctrl+C للإيقاف", flush=True)
+            try:
+                server.serve_forever()
+            except KeyboardInterrupt:
+                pass
+            return 0
+    except (FileNotFoundError, ValueError, ImportError) as e:
+        _print({"ok": False, "error": str(e)})
+        return 2
+    except Exception as e:                       # فشل مرحلة/بوابة أثناء التشغيل
+        _print({"ok": False, "error": f"{type(e).__name__}: {e}"})
+        return 1
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

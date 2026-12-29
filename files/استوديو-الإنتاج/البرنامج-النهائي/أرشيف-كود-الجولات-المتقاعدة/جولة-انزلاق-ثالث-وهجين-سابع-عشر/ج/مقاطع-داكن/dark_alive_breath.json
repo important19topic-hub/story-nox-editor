@@ -1,0 +1,75 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-انزلاق-ثالث-وهجين-سابع-عشر/ج/مقاطع-داكن/dark_alive_breath.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 5.0,
+      "frames": 60,
+      "mean_luma": 36.5,
+      "black_ratio": 0.0671,
+      "p95_luma": 53.58,
+      "structure_std": 12.384,
+      "structure_grad_p95": 15.011,
+      "chroma_mag": 73.088,
+      "noise_sigma": 3.5704,
+      "chroma_noise_sigma": 21.2068,
+      "chroma_noise_ratio": 5.94,
+      "dup_fraction": 0.0,
+      "baseline_return_fraction": 0.0,
+      "coherent_std_b4": 22.2776,
+      "coherent_std_b4_raw": 22.2776,
+      "coherent_std_b8": 16.9205,
+      "coherent_chroma_std": 43.4811,
+      "event_max_b4_excess": 45.0182,
+      "event_max_b4_raw": 45.0182,
+      "lag_block_max_excess": 50.5632,
+      "lag_chroma_max_excess": 144.8101,
+      "first_last_block_excess": 9.5647,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0254,
+      "global_luma_std": 1.7592,
+      "global_diff_autocorr": 0.651
+    },
+    "alive_score": 1.0,
+    "score_parts": {
+      "coherent_b4": 1.0,
+      "coherent_b8": 1.0,
+      "event_b4": 1.0,
+      "lag_block": 1.0,
+      "first_last": 1.0,
+      "global_breath": 1.0,
+      "chroma_motion": 1.0
+    },
+    "is_dark": true,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "reason": "حركة متماسكة فوق أرضية الضجيج (تنفس/شمعة/انجراف/لون)",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 5.0,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 5.0,
+    "duration_s": 5.0,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": null,
+    "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

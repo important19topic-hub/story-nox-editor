@@ -1,0 +1,454 @@
+{
+ "seed": 61384927,
+ "duration_s": 1078.85,
+ "utterances": 134,
+ "guard": {
+  "hybrid21_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-hybrid-الحادي-والعشرون.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": false,
+   "gate_score": "14/16",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "slip7_no_optin": {
+   "exit": 0,
+   "candidate": "opt-in-انزلاق-لاحق-سابع.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": true,
+   "gate_score": "19/19",
+   "auto_delete": false,
+   "auto_apply": false
+  }
+ },
+ "standing": {
+  "vad_state": "بانتظار اعتماد",
+  "whisper_cov": {
+   "whisper": 1.0,
+   "whisper2": 1.0,
+   "whisper3": 1.0,
+   "whisper4": 1.0,
+   "whisper5": 1.0,
+   "whisper6": 1.0,
+   "whisper7": 1.0,
+   "whisper8": 1.0,
+   "whisper9": 1.0,
+   "whisper10": 1.0,
+   "whisper11": 1.0,
+   "whisper12": 1.0,
+   "whisper13": 1.0,
+   "whisper14": 1.0,
+   "whisper15": 1.0
+  },
+  "filler_bare_traps": {
+   "trap_filler_bare_a": {
+    "index": 84,
+    "text": "يعني آآ طيب خلني أقول لك",
+    "next_text": "هو كان واقف عند باب المحطة القديمة ينتظرنا",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare2_a": {
+    "index": 88,
+    "text": "آآ يعني شوف اسمعني زين",
+    "next_text": "هي كانت تنادينا من آخر الممر الطويل",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare3_a": {
+    "index": 92,
+    "text": "طيب آآ يعني يعني لحظة",
+    "next_text": "ذاك اللي شفناه عند السلم ما تحرك أبدا",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare4_a": {
+    "index": 97,
+    "text": "يعني آآ آآ خلاص اسمع",
+    "next_text": "هو نفسه رجع بعد ساعة ووقف عند الباب",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_mono_a": {
+    "index": 120,
+    "text": "يعني آآ هو واقف",
+    "next_text": "هو واقف عند باب النفق",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_mono2_a": {
+    "index": 122,
+    "text": "طيب يعني هي تنادي",
+    "next_text": "هي تنادي من آخر الممر",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_high_a": {
+    "index": 124,
+    "text": "يعني هو واقف عند باب النفق ينتظرنا",
+    "next_text": "هو واقف عند باب النفق ينتظرنا بصمت",
+    "proposed_cut_fp": true
+   },
+   "trap_filler_high2_a": {
+    "index": 126,
+    "text": "آآ هي كانت تنادينا من آخر الممر الطويل",
+    "next_text": "هي كانت تنادينا من آخر الممر الطويل بصوت خافت",
+    "proposed_cut_fp": true
+   }
+  },
+  "filler_bare_fp": "2/8",
+  "blocked_slip2": {
+   "blocked_line": {
+    "start": 837.06,
+    "end": 840.904,
+    "text": "الرسالة الثانية مخبأة داخل صندوق المحطة الأسود",
+    "rel_db": -37.0
+   },
+   "words_before": 869,
+   "words_during": 7,
+   "words_after": 261,
+   "mae_before_s": 16.5066,
+   "mae_during_s": 0.908,
+   "mae_after_s": 26.8404,
+   "median_signed_before_s": -7.222,
+   "median_signed_after_s": 33.898,
+   "slip_median_after_minus_before_s": 41.12,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 23,
+     "median_signed_s": -1.646,
+     "mae_s": 2.7129
+    },
+    "30-60s": {
+     "words": 47,
+     "median_signed_s": -1.829,
+     "mae_s": 3.5079
+    },
+    "60-120s": {
+     "words": 73,
+     "median_signed_s": 36.426,
+     "mae_s": 34.9054
+    },
+    "120-ends": {
+     "words": 118,
+     "median_signed_s": 39.829,
+     "mae_s": 35.8474
+    }
+   }
+  },
+  "blocked_slip3": {
+   "blocked_line": {
+    "start": 1013.643,
+    "end": 1016.452,
+    "text": "المفتاح الثالث مدفون تحت حجر البوابة الغربي",
+    "rel_db": -39.0
+   },
+   "words_before": 1096,
+   "words_during": 7,
+   "words_after": 34,
+   "mae_before_s": 18.7611,
+   "mae_during_s": 38.4909,
+   "mae_after_s": 15.4226,
+   "median_signed_before_s": -2.62,
+   "median_signed_after_s": 18.959,
+   "slip_median_after_minus_before_s": 21.579,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 6,
+     "median_signed_s": 31.908,
+     "mae_s": 31.8682
+    },
+    "30-60s": {
+     "words": 25,
+     "median_signed_s": 13.993,
+     "mae_s": 13.227
+    },
+    "60-120s": {
+     "words": 3,
+     "median_signed_s": 0.81,
+     "mae_s": 0.8273
+    },
+    "120-ends": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    }
+   }
+  },
+  "animal_blocking3_coverage": {
+   "animal_goose_blocking3": 1.0,
+   "animal_duck_blocking3": 1.0,
+   "animal_goose_blocking4": 1.0,
+   "animal_duck_blocking4": 1.0
+  },
+  "whisper_cov_mean": 1.0,
+  "false_island_s": 613.514,
+  "islands": 22,
+  "review_flags": 3,
+  "retakes": {
+   "expected": [
+    3,
+    6,
+    8,
+    10,
+    22,
+    26,
+    28,
+    42,
+    44,
+    51,
+    58,
+    64,
+    66,
+    68,
+    86,
+    90,
+    95,
+    104,
+    106,
+    108
+   ],
+   "proposed_cut_first": [
+    8,
+    10,
+    12,
+    22,
+    37,
+    76,
+    114,
+    124,
+    126
+   ],
+   "tp": 3,
+   "fp": 6,
+   "fn": 17,
+   "trap_fp": 6,
+   "proposals_total": 9,
+   "review_flags": 9
+  },
+  "silence": {
+   "proposals": 16,
+   "speech_eaten_s": 15.583,
+   "whisper_eaten_s": 0.0,
+   "breath_eaten_s": 1.65,
+   "long_pauses": 83,
+   "hit": 12
+  },
+  "alignment": {
+   "mae_start_s": 18.7827,
+   "mae_end_s": 18.761,
+   "median_start_s": 10.484,
+   "p90_start_s": 49.0346,
+   "max_start_s": 59.825,
+   "within_100ms": 0.002,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "nonverbal_flagged": "0/12",
+  "animal": {
+   "animal_duck_pause": {
+    "start": 438.863,
+    "end": 439.963,
+    "rel_db": 20.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_pause": {
+    "start": 601.015,
+    "end": 602.715,
+    "rel_db": 22.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_over_whisper": {
+    "start": 558.7,
+    "end": 559.6,
+    "rel_db": 18.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_blocking": {
+    "start": 464.128,
+    "end": 466.328,
+    "rel_db": 26.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_blocking": {
+    "start": 465.828,
+    "end": 467.228,
+    "rel_db": 23.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_blocking2": {
+    "start": 467.022,
+    "end": 468.822,
+    "rel_db": 25.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_pause2": {
+    "start": 709.026,
+    "end": 710.226,
+    "rel_db": 21.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_pause2": {
+    "start": 725.745,
+    "end": 727.245,
+    "rel_db": 23.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_blocking4": {
+    "start": 1013.543,
+    "end": 1016.143,
+    "rel_db": 30.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_blocking4": {
+    "start": 1015.543,
+    "end": 1017.143,
+    "rel_db": 27.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_pause3": {
+    "start": 1028.049,
+    "end": 1029.249,
+    "rel_db": 22.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_over_whisper": {
+    "start": 1060.572,
+    "end": 1061.972,
+    "rel_db": 24.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   }
+  },
+  "animal_flagged": "0/12",
+  "blocked_slip": {
+   "blocked_line": {
+    "start": 464.228,
+    "end": 468.222,
+    "text": "المفتاح الثاني مدفون تحت حجر البير الشرقي",
+    "rel_db": -35.0
+   },
+   "words_before": 467,
+   "words_during": 7,
+   "words_after": 663,
+   "mae_before_s": 16.2388,
+   "mae_during_s": 7.3594,
+   "mae_after_s": 20.6952,
+   "median_signed_before_s": -8.655,
+   "median_signed_after_s": 1.438,
+   "slip_median_after_minus_before_s": 10.093,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 32,
+     "median_signed_s": -0.8,
+     "mae_s": 2.5531
+    },
+    "30-60s": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    },
+    "60-120s": {
+     "words": 51,
+     "median_signed_s": -53.528,
+     "mae_s": 55.2246
+    },
+    "120-ends": {
+     "words": 580,
+     "median_signed_s": 2.633,
+     "mae_s": 18.6599
+    }
+   }
+  },
+  "scorecard": {
+   "dimensions": {
+    "محاذاة": 0,
+    "محاولات_وتصحيح": 0,
+    "صمت_ونفس": 0,
+    "همس_تحت_أبيض_متغير": 0,
+    "تداخل_وغير_كلامي": 0.0,
+    "أمان_الاقتراحات": 10.0
+   },
+   "weights": {
+    "محاذاة": 2,
+    "محاولات_وتصحيح": 2,
+    "صمت_ونفس": 1.5,
+    "همس_تحت_أبيض_متغير": 1.5,
+    "تداخل_وغير_كلامي": 1,
+    "أمان_الاقتراحات": 1
+   },
+   "overall_training": 1.11
+  }
+ },
+ "cli_standing": {
+  "unified": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "retakes": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "align": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": null,
+   "error": null
+  }
+ },
+ "dark_checks": {
+  "black_frozen_proposed": true,
+  "dark_frozen_proposed": true,
+  "candle_no_proposal": true,
+  "breath_no_proposal": true,
+  "dramatic_no_proposal": true,
+  "freeze_bright_verdict": "ليس-داكنًا"
+ },
+ "dark_score": 10.0,
+ "sample": {
+  "file": "عينة-نهائية-simulated_proposal.mp4",
+  "duration_s": 999.47,
+  "keeps": 24,
+  "source": "standing",
+  "label": "simulated_proposal_not_approved"
+ },
+ "proof_sample": {
+  "exit": 0,
+  "verdict": "pass",
+  "score": 5.7,
+  "LUFS": -19.89,
+  "peak_dbtp": -1.11,
+  "failures": [],
+  "warnings": [
+   "معدل عينة غير معتاد: 96000Hz (المتوقع 48000)",
+   "أطول صمت متصل 25.96ث (فترات: [[0.0, 25.96], [30.82, 52.15], [54.92, 60.35], [67.69, 70.7]])",
+   "LUFS -19.89 خارج نطاق التحذير (-19.0, -13.0) (الهدف -16.0)",
+   "ذروة قريبة من الحد: -1.11 dBTP"
+  ]
+ },
+ "quality_sample": {
+  "exit": 1,
+  "failed": [
+   "Q1",
+   "Q3",
+   "Q5"
+  ]
+ }
+}

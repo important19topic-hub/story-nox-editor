@@ -1,0 +1,184 @@
+{
+ "fingerprint": "1a098cd89b756bb78f75ee16cf961deea7b2ec03d8c66efe477711519d428063",
+ "summary": {
+  "plans_retakes_twenty_sixth": {
+   "tp": 12,
+   "fp": 4,
+   "fn": 0,
+   "f1": 0.8571
+  },
+  "plans_retakes_twenty_seventh": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "f1": 1.0
+  },
+  "pairs_twenty_sixth": {
+   "tp": 18,
+   "fp": 12,
+   "fn": 0,
+   "tn": 6,
+   "severe_fp": 12,
+   "n": 36
+  },
+  "pairs_twenty_seventh": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "severe_fp": 0,
+   "n": 36
+  },
+  "sequences": [
+   {
+    "name": "خانة-فصل-أطول-تبقى",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "خانة-فعلان-تبقى",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "خانة-جمع-مفصول-تبقى",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "تصحيح-اسم-علم",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   },
+   {
+    "name": "محاولة-ناقصة",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   }
+  ],
+  "silence_plans_hit": 16,
+  "silence_plans_long": 16,
+  "silence_plans_eaten_max_s": 0.0,
+  "align_mae_twenty_sixth": [
+   0.0662,
+   0.0949,
+   0.0566,
+   0.0347
+  ],
+  "align_mae_twenty_seventh": [
+   0.0662,
+   0.0949,
+   0.0566,
+   0.0347
+  ],
+  "align_mae_twenty_seventh_worst_s": 0.0949,
+  "auto_delete_any": false,
+  "review_nonzero_cut_total": 0
+ },
+ "checks": [
+  {
+   "name": "خطط محاولات سابع وعشرون بلا FN",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط محاولات سابع وعشرون بلا FP",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط F1 سابع وعشرون >= سادس وعشرون",
+   "ok": true,
+   "detail": "[{'tp': 12, 'fp': 4, 'fn': 0, 'f1': 0.8571}, {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}]"
+  },
+  {
+   "name": "أزواج TP سابع وعشرون >= 16/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج FP سابع وعشرون <= 1/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج سلبية شديدة FP=0",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج TP سابع وعشرون >= سادس وعشرون",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 12, 'fn': 0, 'tn': 6, 'severe_fp': 12, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FP سابع وعشرون <= سادس وعشرون",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 12, 'fn': 0, 'tn': 6, 'severe_fp': 12, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FN سابع وعشرون <= سادس وعشرون",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 12, 'fn': 0, 'tn': 6, 'severe_fp': 12, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "تسلسلات كلها صحيحة",
+   "ok": true,
+   "detail": "[{'name': 'خانة-فصل-أطول-تبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'خانة-فعلان-تبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'خانة-جمع-مفصول-تبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تصحيح-اسم-علم', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'محاولة-ناقصة', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]"
+  },
+  {
+   "name": "صمت خطط يصيب كل الطويل",
+   "ok": true,
+   "detail": "[16, 16]"
+  },
+  {
+   "name": "صمت خطط أكل <= 0.05ث/خطة",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "محاذاة خطط MAE أسوأ <= 0.10ث",
+   "ok": true,
+   "detail": "0.0949"
+  },
+  {
+   "name": "محاذاة سابع وعشرون = سادس وعشرون حرفيًا (تفويض)",
+   "ok": true,
+   "detail": "[[0.0662, 0.0949, 0.0566, 0.0347], [0.0662, 0.0949, 0.0566, 0.0347]]"
+  },
+  {
+   "name": "لا حذف آلي",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "name": "مراجعة بقص صفري دائمًا",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "passed": 16,
+ "total": 16,
+ "verdict_pass": true,
+ "pair_errors": []
+}

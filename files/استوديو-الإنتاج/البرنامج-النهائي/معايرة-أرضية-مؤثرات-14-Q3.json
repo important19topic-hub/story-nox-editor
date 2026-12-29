@@ -1,0 +1,2782 @@
+{
+  "schema": "story-nox-sfx-floor-calibration-14-q3/1",
+  "applied": false,
+  "thresholds_status": "proposed_unconfirmed_awaiting_user_confirmation",
+  "current_constants_unchanged": {
+    "sfx_audible_floor_lufs": -38.0,
+    "sfx_ceiling_lufs": -28.0,
+    "sfx_below_dialogue_db": 12.0,
+    "sfx_max_gap_db": 18.0,
+    "sfx_max_raise_db": 6.0,
+    "q3_dialogue_to_bed_min_db": 12.0,
+    "q3_center_balance_max_db": 1.5,
+    "q3_center_side_to_mid_max_db": -12.0
+  },
+  "proposal": {
+    "applied": false,
+    "pending_user_confirmation": true,
+    "effective_floor_formula": "min(sfx_ceiling, dialogue-12, max(-38, dialogue-18))",
+    "effective_floor_at_dialogue_minus16_lufs": -34.0,
+    "effective_floor_by_dialogue_lufs": {
+      "-24.0": -38.0,
+      "-20.0": -38.0,
+      "-16.0": -34.0,
+      "-14.0": -32.0
+    },
+    "keep_absolute_component_lufs": -38.0,
+    "q3_dialogue_to_bed_min_db_keep_proposed": 12.0,
+    "combined_gap_window_db": [
+      12.0,
+      18.0
+    ],
+    "note": "مقترح معايرة موثق فقط؛ لا تغيير افتراضي ولا فرض عتبة حتى يؤكد المستخدم، والرفع يبقى اقتراحًا applied=False لكل مؤثر."
+  },
+  "signals": {
+    "dialogue_target_lufs": -16.0,
+    "dialogue_measured": {
+      "lufs": -15.99,
+      "true_peak_dbtp": -8.24
+    },
+    "dialogue_pause_measured": {
+      "lufs": -16.22,
+      "true_peak_dbtp": -8.24
+    },
+    "room_tone_target_lufs": -55.0,
+    "room_tone_measured": {
+      "lufs": -55.0,
+      "true_peak_dbtp": -44.67
+    },
+    "sfx_kinds": [
+      "thump",
+      "noise",
+      "tick"
+    ],
+    "sfx_levels_lufs": [
+      -46.0,
+      -42.0,
+      -38.0,
+      -34.0,
+      -30.0,
+      -28.0
+    ],
+    "seeds": {
+      "dialogue": 7,
+      "sfx_noise": 11,
+      "bed": 3,
+      "room": 5
+    }
+  },
+  "suggestion_grid_summary": {
+    "constants": {
+      "sfx_audible_floor_lufs": {
+        "value": -38.0,
+        "source": "مقترح معلن بانتظار تأكيد المستخدم"
+      },
+      "sfx_ceiling_lufs": {
+        "value": -28.0,
+        "source": "مقترح معلن بانتظار تأكيد المستخدم"
+      },
+      "sfx_below_dialogue_db": {
+        "value": 12.0,
+        "source": "مقترح معلن بانتظار تأكيد المستخدم"
+      },
+      "sfx_max_gap_db": {
+        "value": 18.0,
+        "source": "مقترح معلن بانتظار تأكيد المستخدم"
+      },
+      "sfx_max_raise_db": {
+        "value": 6.0,
+        "source": "مقترح معلن بانتظار تأكيد المستخدم"
+      }
+    },
+    "current_too_quiet_with_nonpositive_gain": [
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -38.0,
+        "gap_db": 22.0,
+        "suggested_gain_db": 0.0
+      },
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -36.0,
+        "gap_db": 20.0,
+        "suggested_gain_db": -2.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -38.0,
+        "gap_db": 24.0,
+        "suggested_gain_db": 0.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -36.0,
+        "gap_db": 22.0,
+        "suggested_gain_db": -2.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -34.0,
+        "gap_db": 20.0,
+        "suggested_gain_db": -4.0
+      }
+    ],
+    "current_reaches_floor_but_gap_still_above_max": [
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -44.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 22.0
+      },
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -42.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 22.0
+      },
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -40.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 22.0
+      },
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -38.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 22.0
+      },
+      {
+        "dialogue_lufs": -16.0,
+        "sfx_lufs": -36.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 22.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -44.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -42.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -40.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -38.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -36.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      },
+      {
+        "dialogue_lufs": -14.0,
+        "sfx_lufs": -34.0,
+        "resulting_lufs_if_applied": -38.0,
+        "resulting_gap_db": 24.0
+      }
+    ],
+    "proposed_too_quiet_with_nonpositive_gain_count": 0,
+    "proposed_floor_by_dialogue_lufs": {
+      "-24.0": -38.0,
+      "-20.0": -38.0,
+      "-16.0": -34.0,
+      "-14.0": -32.0
+    }
+  },
+  "mix_rows": [
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -45.95,
+      "sfx_true_peak_dbtp": -30.63,
+      "crest_peak_minus_lufs_db": 15.32,
+      "dialogue_lufs": -15.99,
+      "gap_db": 29.96,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -34.66,
+        "band_snr_db_by_placement": [
+          -34.5,
+          -36.75,
+          -34.66
+        ],
+        "band_energy_increment_db_median": 0.0,
+        "broadband_window_snr_db_median": -26.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -45.95,
+        "gap_db": 29.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 1.95,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -39.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -45.95,
+        "gap_db": 29.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 5.96,
+        "resulting_lufs_if_applied": -39.95,
+        "resulting_gap_db_if_applied": 23.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -45.95,
+      "sfx_true_peak_dbtp": -30.63,
+      "crest_peak_minus_lufs_db": 15.32,
+      "dialogue_lufs": -16.22,
+      "gap_db": 29.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 16.0,
+        "band_snr_db_by_placement": [
+          16.0
+        ],
+        "band_energy_increment_db_median": 16.11,
+        "broadband_window_snr_db_median": 13.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -45.95,
+        "gap_db": 29.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 1.95,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -39.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -45.95,
+        "gap_db": 29.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 5.73,
+        "resulting_lufs_if_applied": -39.95,
+        "resulting_gap_db_if_applied": 23.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -41.95,
+      "sfx_true_peak_dbtp": -26.63,
+      "crest_peak_minus_lufs_db": 15.32,
+      "dialogue_lufs": -15.99,
+      "gap_db": 25.96,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -30.66,
+        "band_snr_db_by_placement": [
+          -30.5,
+          -32.75,
+          -30.66
+        ],
+        "band_energy_increment_db_median": 0.0,
+        "broadband_window_snr_db_median": -22.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -41.95,
+        "gap_db": 25.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.95,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -41.95,
+        "gap_db": 25.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 1.96,
+        "resulting_lufs_if_applied": -35.95,
+        "resulting_gap_db_if_applied": 19.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -41.95,
+      "sfx_true_peak_dbtp": -26.63,
+      "crest_peak_minus_lufs_db": 15.32,
+      "dialogue_lufs": -16.22,
+      "gap_db": 25.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 20.0,
+        "band_snr_db_by_placement": [
+          20.0
+        ],
+        "band_energy_increment_db_median": 20.05,
+        "broadband_window_snr_db_median": 17.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -41.95,
+        "gap_db": 25.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.95,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -41.95,
+        "gap_db": 25.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 1.73,
+        "resulting_lufs_if_applied": -35.95,
+        "resulting_gap_db_if_applied": 19.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -37.95,
+      "sfx_true_peak_dbtp": -22.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -15.99,
+      "gap_db": 21.96,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.19,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -26.66,
+        "band_snr_db_by_placement": [
+          -26.5,
+          -28.75,
+          -26.66
+        ],
+        "band_energy_increment_db_median": 0.01,
+        "broadband_window_snr_db_median": -18.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.96,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.99,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -37.95,
+      "sfx_true_peak_dbtp": -22.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -16.22,
+      "gap_db": 21.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 24.0,
+        "band_snr_db_by_placement": [
+          24.0
+        ],
+        "band_energy_increment_db_median": 24.02,
+        "broadband_window_snr_db_median": 21.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.73,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -34.22,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -33.95,
+      "sfx_true_peak_dbtp": -18.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -15.99,
+      "gap_db": 17.96,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -7.64,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -22.66,
+        "band_snr_db_by_placement": [
+          -22.5,
+          -24.75,
+          -22.66
+        ],
+        "band_energy_increment_db_median": 0.02,
+        "broadband_window_snr_db_median": -14.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.95,
+        "resulting_gap_db_if_applied": 17.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -33.95,
+      "sfx_true_peak_dbtp": -18.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -16.22,
+      "gap_db": 17.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 28.0,
+        "band_snr_db_by_placement": [
+          28.0
+        ],
+        "band_energy_increment_db_median": 28.01,
+        "broadband_window_snr_db_median": 25.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.95,
+        "resulting_gap_db_if_applied": 17.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -29.95,
+      "sfx_true_peak_dbtp": -14.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -15.99,
+      "gap_db": 13.96,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -6.85,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -18.66,
+        "band_snr_db_by_placement": [
+          -18.5,
+          -20.75,
+          -18.66
+        ],
+        "band_energy_increment_db_median": 0.06,
+        "broadband_window_snr_db_median": -10.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -29.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -29.95,
+        "resulting_gap_db_if_applied": 13.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -29.95,
+      "sfx_true_peak_dbtp": -14.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -16.22,
+      "gap_db": 13.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 32.0,
+        "band_snr_db_by_placement": [
+          32.0
+        ],
+        "band_energy_increment_db_median": 32.01,
+        "broadband_window_snr_db_median": 29.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -29.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -29.95,
+        "resulting_gap_db_if_applied": 13.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "overlap",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -27.95,
+      "sfx_true_peak_dbtp": -12.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -15.99,
+      "gap_db": 11.96,
+      "mix_lufs": -15.97,
+      "mix_true_peak_dbtp": -6.33,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": -16.66,
+        "band_snr_db_by_placement": [
+          -16.5,
+          -18.75,
+          -16.66
+        ],
+        "band_energy_increment_db_median": 0.09,
+        "broadband_window_snr_db_median": -8.52,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.05,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.05,
+        "resulting_lufs_if_applied": -28.0,
+        "resulting_gap_db_if_applied": 12.01
+      },
+      "applied": false
+    },
+    {
+      "kind": "thump",
+      "context": "pause",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -27.95,
+      "sfx_true_peak_dbtp": -12.62,
+      "crest_peak_minus_lufs_db": 15.33,
+      "dialogue_lufs": -16.22,
+      "gap_db": 11.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          30,
+          140
+        ],
+        "band_snr_db_median": 34.0,
+        "band_snr_db_by_placement": [
+          34.0
+        ],
+        "band_energy_increment_db_median": 34.0,
+        "broadband_window_snr_db_median": 31.5,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.27,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.22
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.27,
+        "resulting_lufs_if_applied": -28.22,
+        "resulting_gap_db_if_applied": 12.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -46.05,
+      "sfx_true_peak_dbtp": -33.88,
+      "crest_peak_minus_lufs_db": 12.17,
+      "dialogue_lufs": -15.99,
+      "gap_db": 30.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -23.9,
+        "band_snr_db_by_placement": [
+          -23.76,
+          -26.13,
+          -23.9
+        ],
+        "band_energy_increment_db_median": 0.02,
+        "broadband_window_snr_db_median": -32.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -46.05,
+        "gap_db": 30.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 2.05,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -40.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -46.05,
+        "gap_db": 30.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 6.06,
+        "resulting_lufs_if_applied": -40.05,
+        "resulting_gap_db_if_applied": 24.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -46.05,
+      "sfx_true_peak_dbtp": -33.88,
+      "crest_peak_minus_lufs_db": 12.17,
+      "dialogue_lufs": -16.22,
+      "gap_db": 29.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 6.36,
+        "band_snr_db_by_placement": [
+          6.36
+        ],
+        "band_energy_increment_db_median": 7.26,
+        "broadband_window_snr_db_median": 7.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -46.05,
+        "gap_db": 29.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 2.05,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -40.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -46.05,
+        "gap_db": 29.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 5.83,
+        "resulting_lufs_if_applied": -40.05,
+        "resulting_gap_db_if_applied": 23.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -42.05,
+      "sfx_true_peak_dbtp": -29.88,
+      "crest_peak_minus_lufs_db": 12.17,
+      "dialogue_lufs": -15.99,
+      "gap_db": 26.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -19.9,
+        "band_snr_db_by_placement": [
+          -19.76,
+          -22.13,
+          -19.9
+        ],
+        "band_energy_increment_db_median": 0.04,
+        "broadband_window_snr_db_median": -28.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -42.05,
+        "gap_db": 26.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 4.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -42.05,
+        "gap_db": 26.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 2.06,
+        "resulting_lufs_if_applied": -36.05,
+        "resulting_gap_db_if_applied": 20.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -42.05,
+      "sfx_true_peak_dbtp": -29.88,
+      "crest_peak_minus_lufs_db": 12.17,
+      "dialogue_lufs": -16.22,
+      "gap_db": 25.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 10.36,
+        "band_snr_db_by_placement": [
+          10.36
+        ],
+        "band_energy_increment_db_median": 10.74,
+        "broadband_window_snr_db_median": 11.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -42.05,
+        "gap_db": 25.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 4.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -42.05,
+        "gap_db": 25.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 1.83,
+        "resulting_lufs_if_applied": -36.05,
+        "resulting_gap_db_if_applied": 19.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -37.95,
+      "sfx_true_peak_dbtp": -25.88,
+      "crest_peak_minus_lufs_db": 12.07,
+      "dialogue_lufs": -15.99,
+      "gap_db": 21.96,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -15.9,
+        "band_snr_db_by_placement": [
+          -15.76,
+          -18.13,
+          -15.9
+        ],
+        "band_energy_increment_db_median": 0.11,
+        "broadband_window_snr_db_median": -24.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.96,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.99,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -37.95,
+      "sfx_true_peak_dbtp": -25.88,
+      "crest_peak_minus_lufs_db": 12.07,
+      "dialogue_lufs": -16.22,
+      "gap_db": 21.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 14.36,
+        "band_snr_db_by_placement": [
+          14.36
+        ],
+        "band_energy_increment_db_median": 14.52,
+        "broadband_window_snr_db_median": 15.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -37.95,
+        "gap_db": 21.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.73,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -34.22,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -33.95,
+      "sfx_true_peak_dbtp": -21.88,
+      "crest_peak_minus_lufs_db": 12.07,
+      "dialogue_lufs": -15.99,
+      "gap_db": 17.96,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -11.9,
+        "band_snr_db_by_placement": [
+          -11.76,
+          -14.13,
+          -11.9
+        ],
+        "band_energy_increment_db_median": 0.27,
+        "broadband_window_snr_db_median": -20.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.95,
+        "resulting_gap_db_if_applied": 17.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -33.95,
+      "sfx_true_peak_dbtp": -21.88,
+      "crest_peak_minus_lufs_db": 12.07,
+      "dialogue_lufs": -16.22,
+      "gap_db": 17.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 18.36,
+        "band_snr_db_by_placement": [
+          18.36
+        ],
+        "band_energy_increment_db_median": 18.42,
+        "broadband_window_snr_db_median": 19.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.95,
+        "resulting_gap_db_if_applied": 17.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -29.95,
+      "sfx_true_peak_dbtp": -17.87,
+      "crest_peak_minus_lufs_db": 12.08,
+      "dialogue_lufs": -15.99,
+      "gap_db": 13.96,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -7.9,
+        "band_snr_db_by_placement": [
+          -7.76,
+          -10.13,
+          -7.9
+        ],
+        "band_energy_increment_db_median": 0.65,
+        "broadband_window_snr_db_median": -16.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -29.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -29.95,
+        "resulting_gap_db_if_applied": 13.96
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -29.95,
+      "sfx_true_peak_dbtp": -17.87,
+      "crest_peak_minus_lufs_db": 12.08,
+      "dialogue_lufs": -16.22,
+      "gap_db": 13.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 22.36,
+        "band_snr_db_by_placement": [
+          22.36
+        ],
+        "band_energy_increment_db_median": 22.38,
+        "broadband_window_snr_db_median": 23.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -29.95
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -29.95,
+        "gap_db": 13.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -29.95,
+        "resulting_gap_db_if_applied": 13.73
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "overlap",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -27.95,
+      "sfx_true_peak_dbtp": -15.87,
+      "crest_peak_minus_lufs_db": 12.08,
+      "dialogue_lufs": -15.99,
+      "gap_db": 11.96,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -8.2,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": -5.9,
+        "band_snr_db_by_placement": [
+          -5.76,
+          -8.13,
+          -5.9
+        ],
+        "band_energy_increment_db_median": 0.99,
+        "broadband_window_snr_db_median": -14.53,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.05,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.96,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.05,
+        "resulting_lufs_if_applied": -28.0,
+        "resulting_gap_db_if_applied": 12.01
+      },
+      "applied": false
+    },
+    {
+      "kind": "noise",
+      "context": "pause",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -27.95,
+      "sfx_true_peak_dbtp": -15.87,
+      "crest_peak_minus_lufs_db": 12.08,
+      "dialogue_lufs": -16.22,
+      "gap_db": 11.73,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          500,
+          6000
+        ],
+        "band_snr_db_median": 24.36,
+        "band_snr_db_by_placement": [
+          24.36
+        ],
+        "band_energy_increment_db_median": 24.37,
+        "broadband_window_snr_db_median": 25.48,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.73,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.27,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.22
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -27.95,
+        "gap_db": 11.73,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.27,
+        "resulting_lufs_if_applied": -28.22,
+        "resulting_gap_db_if_applied": 12.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -46.05,
+      "sfx_true_peak_dbtp": -37.5,
+      "crest_peak_minus_lufs_db": 8.55,
+      "dialogue_lufs": -15.99,
+      "gap_db": 30.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": -2.56,
+        "band_snr_db_by_placement": [
+          -2.56,
+          -4.24,
+          -2.06
+        ],
+        "band_energy_increment_db_median": 1.92,
+        "broadband_window_snr_db_median": -33.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -46.05,
+        "gap_db": 30.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 2.05,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -40.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -46.05,
+        "gap_db": 30.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 6.06,
+        "resulting_lufs_if_applied": -40.05,
+        "resulting_gap_db_if_applied": 24.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -46.0,
+      "measured_sfx_lufs": -46.05,
+      "sfx_true_peak_dbtp": -37.5,
+      "crest_peak_minus_lufs_db": 8.55,
+      "dialogue_lufs": -16.22,
+      "gap_db": 29.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 7.75,
+        "band_snr_db_by_placement": [
+          7.75
+        ],
+        "band_energy_increment_db_median": 8.42,
+        "broadband_window_snr_db_median": 6.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -46.05,
+        "gap_db": 29.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 2.05,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -40.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -46.05,
+        "gap_db": 29.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 5.83,
+        "resulting_lufs_if_applied": -40.05,
+        "resulting_gap_db_if_applied": 23.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -42.05,
+      "sfx_true_peak_dbtp": -33.5,
+      "crest_peak_minus_lufs_db": 8.55,
+      "dialogue_lufs": -15.99,
+      "gap_db": 26.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 1.44,
+        "band_snr_db_by_placement": [
+          1.44,
+          -0.24,
+          1.94
+        ],
+        "band_energy_increment_db_median": 3.79,
+        "broadband_window_snr_db_median": -29.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -42.05,
+        "gap_db": 26.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 4.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -42.05,
+        "gap_db": 26.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 2.06,
+        "resulting_lufs_if_applied": -36.05,
+        "resulting_gap_db_if_applied": 20.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -42.0,
+      "measured_sfx_lufs": -42.05,
+      "sfx_true_peak_dbtp": -33.5,
+      "crest_peak_minus_lufs_db": 8.55,
+      "dialogue_lufs": -16.22,
+      "gap_db": 25.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 11.75,
+        "band_snr_db_by_placement": [
+          11.75
+        ],
+        "band_energy_increment_db_median": 12.03,
+        "broadband_window_snr_db_median": 10.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -42.05,
+        "gap_db": 25.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 4.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -42.05,
+        "gap_db": 25.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_proposed_floor": false,
+        "shortfall_db": 1.83,
+        "resulting_lufs_if_applied": -36.05,
+        "resulting_gap_db_if_applied": 19.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -38.05,
+      "sfx_true_peak_dbtp": -29.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -15.99,
+      "gap_db": 22.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 5.44,
+        "band_snr_db_by_placement": [
+          5.44,
+          3.76,
+          5.94
+        ],
+        "band_energy_increment_db_median": 6.53,
+        "broadband_window_snr_db_median": -25.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -38.05,
+        "gap_db": 22.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -38.05,
+        "gap_db": 22.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 4.06,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.99,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -38.0,
+      "measured_sfx_lufs": -38.05,
+      "sfx_true_peak_dbtp": -29.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -16.22,
+      "gap_db": 21.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 15.75,
+        "band_snr_db_by_placement": [
+          15.75
+        ],
+        "band_energy_increment_db_median": 15.86,
+        "broadband_window_snr_db_median": 14.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -38.05,
+        "gap_db": 21.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 0.05,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -38.05,
+        "gap_db": 21.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 3.83,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -34.22,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -34.05,
+      "sfx_true_peak_dbtp": -25.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -15.99,
+      "gap_db": 18.06,
+      "mix_lufs": -15.99,
+      "mix_true_peak_dbtp": -8.11,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 9.44,
+        "band_snr_db_by_placement": [
+          9.44,
+          7.76,
+          9.94
+        ],
+        "band_energy_increment_db_median": 9.91,
+        "broadband_window_snr_db_median": -21.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -34.05,
+        "gap_db": 18.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -3.95,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -34.05,
+        "gap_db": 18.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 0.06,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -33.99,
+        "resulting_gap_db_if_applied": 18.0
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -34.0,
+      "measured_sfx_lufs": -34.05,
+      "sfx_true_peak_dbtp": -25.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -16.22,
+      "gap_db": 17.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 19.75,
+        "band_snr_db_by_placement": [
+          19.75
+        ],
+        "band_energy_increment_db_median": 19.8,
+        "broadband_window_snr_db_median": 18.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -34.05,
+        "gap_db": 17.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -34.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -34.05,
+        "gap_db": 17.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -34.05,
+        "resulting_gap_db_if_applied": 17.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -30.05,
+      "sfx_true_peak_dbtp": -21.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -15.99,
+      "gap_db": 14.06,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -7.47,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 13.44,
+        "band_snr_db_by_placement": [
+          13.44,
+          11.76,
+          13.94
+        ],
+        "band_energy_increment_db_median": 13.63,
+        "broadband_window_snr_db_median": -17.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -30.05,
+        "gap_db": 14.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -30.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -30.05,
+        "gap_db": 14.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -30.05,
+        "resulting_gap_db_if_applied": 14.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -30.0,
+      "measured_sfx_lufs": -30.05,
+      "sfx_true_peak_dbtp": -21.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -16.22,
+      "gap_db": 13.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 23.75,
+        "band_snr_db_by_placement": [
+          23.75
+        ],
+        "band_energy_increment_db_median": 23.77,
+        "broadband_window_snr_db_median": 22.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -30.05,
+        "gap_db": 13.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -30.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -30.05,
+        "gap_db": 13.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -30.05,
+        "resulting_gap_db_if_applied": 13.83
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "overlap",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -28.05,
+      "sfx_true_peak_dbtp": -19.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -15.99,
+      "gap_db": 12.06,
+      "mix_lufs": -15.98,
+      "mix_true_peak_dbtp": -7.04,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 15.44,
+        "band_snr_db_by_placement": [
+          15.44,
+          13.76,
+          15.94
+        ],
+        "band_energy_increment_db_median": 15.56,
+        "broadband_window_snr_db_median": -15.76,
+        "placements_s": [
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -28.05,
+        "gap_db": 12.06,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -28.05
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -28.05,
+        "gap_db": 12.06,
+        "proposed_effective_floor_lufs": -33.99,
+        "ceiling_lufs": -28.0,
+        "applied": false,
+        "pending_review": true,
+        "status": "within_proposed_floor_and_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_proposed_floor": true,
+        "shortfall_db": 0.0,
+        "resulting_lufs_if_applied": -28.05,
+        "resulting_gap_db_if_applied": 12.06
+      },
+      "applied": false
+    },
+    {
+      "kind": "tick",
+      "context": "pause",
+      "target_sfx_lufs": -28.0,
+      "measured_sfx_lufs": -28.05,
+      "sfx_true_peak_dbtp": -19.49,
+      "crest_peak_minus_lufs_db": 8.56,
+      "dialogue_lufs": -16.22,
+      "gap_db": 11.83,
+      "mix_lufs": -16.22,
+      "mix_true_peak_dbtp": -8.24,
+      "masking_proxy": {
+        "band_hz": [
+          2500,
+          5000
+        ],
+        "band_snr_db_median": 25.75,
+        "band_snr_db_by_placement": [
+          25.75
+        ],
+        "band_energy_increment_db_median": 25.76,
+        "broadband_window_snr_db_median": 24.25,
+        "placements_s": [
+          3.0
+        ]
+      },
+      "current_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -28.05,
+        "gap_db": 11.83,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.22,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.17,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.22
+      },
+      "proposed_suggestion": {
+        "dialogue_lufs": -16.22,
+        "sfx_lufs": -28.05,
+        "gap_db": 11.83,
+        "proposed_effective_floor_lufs": -34.22,
+        "ceiling_lufs": -28.22,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -0.17,
+        "resulting_lufs_if_applied": -28.22,
+        "resulting_gap_db_if_applied": 12.0
+      },
+      "applied": false
+    }
+  ],
+  "stem_rows": [
+    {
+      "timeline_duration_s": 6.0,
+      "per_clip_dialogue_lufs": -15.99,
+      "per_clip_sfx_lufs": -33.95,
+      "per_clip_gap_db": 17.96,
+      "stem_dialogue_lufs": -15.99,
+      "stem_sfx_lufs": -35.77,
+      "stem_gap_db": 19.78,
+      "stem_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -35.77,
+        "gap_db": 19.78,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -2.23,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "اقتراح على فجوة مسارين مرندرين — بانتظار اعتماد، لم يُطبق؛ التحذير العامل per-clip كما كان",
+        "resulting_lufs_if_applied": -38.0,
+        "basis": "stem_integrated_full_timeline"
+      },
+      "combined_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "applied": false
+    },
+    {
+      "timeline_duration_s": 30.0,
+      "per_clip_dialogue_lufs": -15.99,
+      "per_clip_sfx_lufs": -33.95,
+      "per_clip_gap_db": 17.96,
+      "stem_dialogue_lufs": -15.99,
+      "stem_sfx_lufs": -35.77,
+      "stem_gap_db": 19.78,
+      "stem_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -35.77,
+        "gap_db": 19.78,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -2.23,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "اقتراح على فجوة مسارين مرندرين — بانتظار اعتماد، لم يُطبق؛ التحذير العامل per-clip كما كان",
+        "resulting_lufs_if_applied": -38.0,
+        "basis": "stem_integrated_full_timeline"
+      },
+      "combined_suggestion": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -33.95,
+        "gap_db": 17.96,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -33.95
+      },
+      "applied": false
+    }
+  ],
+  "q3_bed_gap_rows": [
+    {
+      "target_gap_db": 6.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -21.99,
+      "final_lufs": -15.01,
+      "final_minus_dialogue_db": 0.98,
+      "ratio_db": 6.0,
+      "q3_verdict": "blocked",
+      "q3_ratio_check_pass": false,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -21.99,
+        "gap_db": 6.0,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -6.01,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 9.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -24.99,
+      "final_lufs": -15.47,
+      "final_minus_dialogue_db": 0.52,
+      "ratio_db": 9.0,
+      "q3_verdict": "blocked",
+      "q3_ratio_check_pass": false,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -24.99,
+        "gap_db": 9.0,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_loud_masks_dialogue_risk",
+        "suggested_gain_db": -3.01,
+        "note": "المؤثر فوق سقف حجب الحوار — اقتراح خفض فقط، لا تطبيق آلي",
+        "resulting_lufs_if_applied": -28.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 12.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -28.0,
+      "final_lufs": -15.72,
+      "final_minus_dialogue_db": 0.27,
+      "ratio_db": 12.01,
+      "q3_verdict": "pass",
+      "q3_ratio_check_pass": true,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -28.0,
+        "gap_db": 12.01,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -28.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 15.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -31.0,
+      "final_lufs": -15.85,
+      "final_minus_dialogue_db": 0.14,
+      "ratio_db": 15.01,
+      "q3_verdict": "pass",
+      "q3_ratio_check_pass": true,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -31.0,
+        "gap_db": 15.01,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "audible_within_ceiling",
+        "suggested_gain_db": 0.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "المؤثر مسموع وتحت سقف الحجب",
+        "resulting_lufs_if_applied": -31.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 18.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -34.0,
+      "final_lufs": -15.92,
+      "final_minus_dialogue_db": 0.07,
+      "ratio_db": 18.01,
+      "q3_verdict": "pass",
+      "q3_ratio_check_pass": true,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -34.0,
+        "gap_db": 18.01,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": -4.0,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 24.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -40.01,
+      "final_lufs": -15.98,
+      "final_minus_dialogue_db": 0.01,
+      "ratio_db": 24.02,
+      "q3_verdict": "pass",
+      "q3_ratio_check_pass": true,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -40.01,
+        "gap_db": 24.02,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 2.01,
+        "reaches_floor": true,
+        "shortfall_db": 0.0,
+        "note": "رفع مقترح لأرضية مسموعة دون سقف الحجب — بانتظار اعتماد، لا تطبيق صامت",
+        "resulting_lufs_if_applied": -38.0
+      },
+      "applied": false
+    },
+    {
+      "target_gap_db": 30.0,
+      "dialogue_lufs": -15.99,
+      "bed_lufs": -46.02,
+      "final_lufs": -15.99,
+      "final_minus_dialogue_db": 0.0,
+      "ratio_db": 30.03,
+      "q3_verdict": "pass",
+      "q3_ratio_check_pass": true,
+      "gate14_suggestion_for_same_bed": {
+        "dialogue_lufs": -15.99,
+        "sfx_lufs": -46.02,
+        "gap_db": 30.03,
+        "audible_floor_lufs": -38.0,
+        "effective_floor_lufs": -38.0,
+        "ceiling_lufs": -28.0,
+        "floor_capped_by_ceiling": false,
+        "applied": false,
+        "pending_review": true,
+        "status": "too_quiet",
+        "suggested_gain_db": 6.0,
+        "reaches_floor": false,
+        "shortfall_db": 2.02,
+        "note": "حد الرفع الواحد +6.0dB لا يبلغ الأرضية؛ النقص يبقى معلنًا ويحتاج اعتمادًا/مصدرًا أعلى لا رفعًا أعمى",
+        "resulting_lufs_if_applied": -40.02
+      },
+      "applied": false
+    }
+  ],
+  "q3_centering_rows": [
+    {
+      "target_balance_db": 0.0,
+      "measured": {
+        "channels": 2,
+        "mono": false,
+        "balance_db": 0.0,
+        "side_to_mid_db": null,
+        "side_silent": true,
+        "decoded_s": 6.0
+      },
+      "q3_balance_max_db": 1.5,
+      "q3_side_to_mid_max_db": -12.0
+    },
+    {
+      "target_balance_db": 1.5,
+      "measured": {
+        "channels": 2,
+        "mono": false,
+        "balance_db": 1.5,
+        "side_to_mid_db": -21.3,
+        "side_silent": false,
+        "decoded_s": 6.0
+      },
+      "q3_balance_max_db": 1.5,
+      "q3_side_to_mid_max_db": -12.0
+    },
+    {
+      "target_balance_db": 3.0,
+      "measured": {
+        "channels": 2,
+        "mono": false,
+        "balance_db": 3.0,
+        "side_to_mid_db": -15.34,
+        "side_silent": false,
+        "decoded_s": 6.0
+      },
+      "q3_balance_max_db": 1.5,
+      "q3_side_to_mid_max_db": -12.0
+    },
+    {
+      "target_balance_db": 4.46,
+      "measured": {
+        "channels": 2,
+        "mono": false,
+        "balance_db": 4.46,
+        "side_to_mid_db": -12.0,
+        "side_silent": false,
+        "decoded_s": 6.0
+      },
+      "q3_balance_max_db": 1.5,
+      "q3_side_to_mid_max_db": -12.0
+    },
+    {
+      "target_balance_db": 6.0,
+      "measured": {
+        "channels": 2,
+        "mono": false,
+        "balance_db": 6.0,
+        "side_to_mid_db": -9.57,
+        "side_silent": false,
+        "decoded_s": 6.0
+      },
+      "q3_balance_max_db": 1.5,
+      "q3_side_to_mid_max_db": -12.0
+    }
+  ],
+  "findings": [
+    "تعارض داخلي مقاس بالمنطق exact: عند حوار أعلى من -20 تصير الأرضية -38 أخفض من حد الفجوة القصوى (dialogue-18)، فيحكم الاقتراح الحالي too_quiet باقتراح رفع صفر أو سالب في 5 حالة من الشبكة، ويبلغ الأرضية وتبقى الفجوة فوق 18 في 11 حالة. مثال حرفي: حوار -16 ومؤثر -36 => too_quiet وكسب مقترح -2.0dB؛ ومؤثر -38 => too_quiet وكسب 0.0dB.",
+    "الأرضية الفعالة المقترحة min(ceiling, max(-38, dialogue-18)) تعطي عند حوار -16 قيمة -34.0 LUFS، وتبقى -38.0 عند حوار -20 و-24، ولا حالة too_quiet بكسب غير موجب في الشبكة المقترحة (العدد 0).",
+    "السماع لا يتبع LUFS وحده في الخلطات المولّدة: عند مؤثر -38 فوق حوار -16 كانت زيادة طاقة النطاق الوسيطة thump=0.01dB وnoise=0.11dB وtick=6.53dB؛ وعند -34 المقترحة thump=0.02dB وnoise=0.27dB وtick=9.91dB. فـ-34 أرضية اتساق مع الفجوة القصوى لا ضمان سماع فوق الحوار للمؤثرات المنخفضة/العريضة؛ موضعها في وقفة الراوي أو فحص لحظي/نطاقي لكل مؤثر أنفع من رفع عام حتى السقف.",
+    "في وقفة الراوي مع نغمة غرفة مولّدة -55 LUFS كان band SNR لمؤثر noise عند -38 هو 14.36dB، أي إن -38 ليست خافتة بذاتها في الوقفة على هذه العينات؛ الخفوت المقاس سياقي (حجب الحوار) لا مطلق.",
+    "LUFS الـstem المتكامل لم يتخفف بمدة التايملاين في هذه العينات بسبب بوابات loudnorm: مؤثر noise ‏0.4ث عند -33.95 LUFS للكليب قيس stem=-35.77 LUFS على 6ث و-35.77 LUFS على 30ث. فلا يُبرَّر تجاهل فجوة الـstem بحجة التخفيف، لكن اقتراحه الحالي ورث تعارض الأرضية/الفجوة نفسه.",
+    "Q3 حد النسبة 12 سقف حجب لا أرضية سماع: سرير بفجوة 30dB يجتاز فحص نسبة Q3، بينما اقتراح 14 على السرير نفسه too_quiet. النافذة المشتركة المقترحة للسرير/المؤثر المستمر هي فجوة 12..18dB (عند حوار -16: ‏-28..-34 LUFS)، ورفع السرير من فجوة 12 إلى 6 رفع النهائي المقاس من 0.27dB فوق الحوار إلى 0.98dB",
+    "تمركز Q3: توازن L/R عند حد 1.5dB أعطى side/mid=-21.3dB (أشد بكثير من حد -12)، وside/mid=-12 لم يتحقق إلا عند توازن 4.46dB لحوار مترابط؛ فالحدان غير مكررين: التوازن يحرس الانحراف، وside/mid يحرس فك الارتباط/الصدى."
+  ],
+  "limits": [
+    "عينات مولّدة معلومة (حوار اصطناعي ومؤثرات اصطناعية) لا صوت راوٍ حقيقي ولا مؤثرات إنتاج فعلية",
+    "لا سماع بشري ولا فحص هاتف ولا مستوى تشغيل/سماعة معروف؛ band SNR وكيل حجب حسابي لا إثبات سماع",
+    "نغمة الغرفة -55 LUFS افتراض مولّد معلن لسياق الوقفة، لا قياس غرفة الراوي",
+    "لا عتبة فُرضت ولا افتراضي تغيّر: المقترح applied=False بانتظار تأكيد المستخدم"
+  ]
+}

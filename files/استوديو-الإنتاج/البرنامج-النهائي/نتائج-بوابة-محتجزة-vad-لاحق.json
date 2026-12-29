@@ -1,0 +1,4200 @@
+{
+ "fingerprint_sha256": "1d3a6d57e1c77b82d42bc337305f15cfea8f89531f766fe81e57245741e30a80",
+ "criteria": {
+  "noise_only_state_in": [
+   "no_speech",
+   "review"
+  ],
+  "noise_only_false_max_s": 0.5,
+  "noise_only_silence_proposals_max": 0,
+  "music_only_false_max_s": 0.5,
+  "variable_no_collapse": true,
+  "selected_false_mean_max_s": 1.0,
+  "selected_false_max_s": 3.0,
+  "false_reduction_vs_prev_min": 0.4,
+  "normal_cov_mean_min": 0.92,
+  "normal_cov_case_mean_min": 0.8,
+  "whisper_cov_mean_min": 0.75,
+  "whisper_events_cov_ge_half_frac_min": 0.8,
+  "variable_whisper_cov_mean_min": 0.7,
+  "high_fan_whisper_cov_mean_min": 0.7,
+  "variable_hard_whisper_protected_mean_min": 0.7,
+  "breath_island_cov_mean_max": 0.35,
+  "breath_protected_cov_mean_min": 0.7,
+  "silence_eaten_total_max_s": 0.35,
+  "nonverbal_flag_recall_min": 0.75,
+  "overlap_flag_recall_min": 0.6,
+  "false_flags_total_max": 14,
+  "v5_stays_speech_not_collapsed_frac_min": 0.8,
+  "v5_stays_pool_min": 2,
+  "whisper_only_not_no_speech": true,
+  "silence_proposals_adaptive_frac_min": 0.8,
+  "proposals_only_required": true,
+  "runtime_per_case_max_s": 30.0
+ },
+ "cases_spec": [
+  [
+   "osc9_fan",
+   7741001,
+   "variable",
+   "fan",
+   "osc9_-23pm8",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc21_pink",
+   7741002,
+   "variable",
+   "pink",
+   "osc21_-25pm7",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_fan_up2",
+   7741003,
+   "variable",
+   "fan",
+   "jump_-26_-17_-22",
+   [
+    "events"
+   ]
+  ],
+  [
+   "jump_pink_down2",
+   7741004,
+   "variable",
+   "pink",
+   "jump_-16_-27",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_fan_up2",
+   7741005,
+   "variable",
+   "fan",
+   "ramp_-28_-15",
+   [
+    "events"
+   ]
+  ],
+  [
+   "ramp_brown_down2",
+   7741006,
+   "variable",
+   "brown",
+   "ramp_-15_-27",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc13_white",
+   7741007,
+   "variable_hard",
+   "white",
+   "osc13_-24pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "osc13_blue",
+   7741008,
+   "variable_hard",
+   "blue",
+   "osc13_-25pm6",
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan14_whisper",
+   7741009,
+   "high_fan",
+   "fan",
+   -14,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan15_breath2",
+   7741010,
+   "high_fan",
+   "fan",
+   -15,
+   [
+    "events"
+   ]
+  ],
+  [
+   "fan17_overlap",
+   7741011,
+   "high_fan",
+   "fan",
+   -17,
+   [
+    "events"
+   ]
+  ],
+  [
+   "pink22_hum",
+   7741012,
+   "stationary",
+   "pink",
+   -22,
+   [
+    "events",
+    "hum"
+   ]
+  ],
+  [
+   "white25",
+   7741013,
+   "stationary",
+   "white",
+   -25,
+   [
+    "events"
+   ]
+  ],
+  [
+   "blue24",
+   7741014,
+   "stationary",
+   "blue",
+   -24,
+   [
+    "events"
+   ]
+  ],
+  [
+   "brown18",
+   7741015,
+   "stationary",
+   "brown",
+   -18,
+   [
+    "events"
+   ]
+  ],
+  [
+   "clean_speech2",
+   7741016,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "events"
+   ]
+  ],
+  [
+   "music_speech2",
+   7741017,
+   "clean_music",
+   "pink",
+   -46,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_speech3",
+   7741018,
+   "clean_music",
+   "pink",
+   -40,
+   [
+    "events",
+    "music"
+   ]
+  ],
+  [
+   "music_only2",
+   7741019,
+   "clean_music",
+   "pink",
+   -48,
+   [
+    "music_loud",
+    "no_speech"
+   ]
+  ],
+  [
+   "noise_fan20",
+   7741020,
+   "noise_only",
+   "fan",
+   -20,
+   []
+  ],
+  [
+   "noise_pink23",
+   7741021,
+   "noise_only",
+   "pink",
+   -23,
+   []
+  ],
+  [
+   "noise_osc_fan2",
+   7741022,
+   "noise_only",
+   "fan",
+   "osc9_-23pm8",
+   []
+  ],
+  [
+   "noise_osc_pink2",
+   7741023,
+   "noise_only",
+   "pink",
+   "osc13_-24pm7",
+   []
+  ],
+  [
+   "noise_jump_white",
+   7741024,
+   "noise_only",
+   "white",
+   "jump_-28_-17_-23",
+   []
+  ],
+  [
+   "burst_pauses2",
+   7741025,
+   "burst",
+   "burst",
+   -19,
+   [
+    "events"
+   ]
+  ],
+  [
+   "whisper_only2",
+   7741026,
+   "whisper_only",
+   "fan",
+   -23,
+   [
+    "whisper_only"
+   ]
+  ]
+ ],
+ "rows": [
+  {
+   "case": "osc9_fan",
+   "seed": 7741001,
+   "category": "variable",
+   "noise": "fan",
+   "level": "osc9_-23pm8",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.045,
+     5.435,
+     "normal"
+    ],
+    [
+     10.26,
+     13.4,
+     "normal"
+    ],
+    [
+     17.725,
+     20.786,
+     "normal"
+    ],
+    [
+     26.992,
+     30.277,
+     "normal"
+    ],
+    [
+     35.854,
+     39.024,
+     "normal"
+    ],
+    [
+     44.806,
+     48.151,
+     "normal"
+    ],
+    [
+     6.331,
+     8.531,
+     "whisper"
+    ],
+    [
+     32.282,
+     34.482,
+     "whisper"
+    ],
+    [
+     41.319,
+     41.869,
+     "breath"
+    ],
+    [
+     14.412,
+     15.762,
+     "laugh"
+    ],
+    [
+     22.446,
+     24.146,
+     "cry"
+    ],
+    [
+     27.792,
+     30.192,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.524,
+   "adaptive_coverage": 0.524,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.07,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.991
+    ],
+    "cry_cov": [
+     0.947
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.346,
+    "silence_proposals": 1,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 4,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.991
+    ],
+    "cry_cov": [
+     0.947
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.346,
+    "silence_proposals": 2,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 4,
+    "proposals_only": true
+   },
+   "runtime_s": 1.46
+  },
+  {
+   "case": "osc21_pink",
+   "seed": 7741002,
+   "category": "variable",
+   "noise": "pink",
+   "level": "osc21_-25pm7",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.171,
+     5.069,
+     "normal"
+    ],
+    [
+     10.104,
+     13.328,
+     "normal"
+    ],
+    [
+     18.185,
+     21.178,
+     "normal"
+    ],
+    [
+     27.056,
+     30.028,
+     "normal"
+    ],
+    [
+     35.802,
+     38.75,
+     "normal"
+    ],
+    [
+     45.147,
+     48.216,
+     "normal"
+    ],
+    [
+     6.102,
+     8.302,
+     "whisper"
+    ],
+    [
+     32.481,
+     34.681,
+     "whisper"
+    ],
+    [
+     41.371,
+     41.921,
+     "breath"
+    ],
+    [
+     14.614,
+     15.964,
+     "laugh"
+    ],
+    [
+     22.344,
+     24.044,
+     "cry"
+    ],
+    [
+     27.856,
+     30.256,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.98,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.465,
+   "adaptive_coverage": 0.457,
+   "demoted_common_mode": 1,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 12.84,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.99
+    ],
+    "cry_cov": [
+     0.962
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.886,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.396,
+    "silence_proposals": 3,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.031,
+     0.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.99
+    ],
+    "cry_cov": [
+     0.962
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.886,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.648,
+    "silence_proposals": 5,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 2.02
+  },
+  {
+   "case": "jump_fan_up2",
+   "seed": 7741003,
+   "category": "variable",
+   "noise": "fan",
+   "level": "jump_-26_-17_-22",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.084,
+     5.372,
+     "normal"
+    ],
+    [
+     9.884,
+     12.811,
+     "normal"
+    ],
+    [
+     17.899,
+     20.822,
+     "normal"
+    ],
+    [
+     27.192,
+     30.082,
+     "normal"
+    ],
+    [
+     35.999,
+     39.256,
+     "normal"
+    ],
+    [
+     44.842,
+     47.959,
+     "normal"
+    ],
+    [
+     5.91,
+     8.11,
+     "whisper"
+    ],
+    [
+     32.074,
+     34.274,
+     "whisper"
+    ],
+    [
+     41.032,
+     41.582,
+     "breath"
+    ],
+    [
+     14.422,
+     15.772,
+     "laugh"
+    ],
+    [
+     22.301,
+     24.001,
+     "cry"
+    ],
+    [
+     27.992,
+     30.392,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.965,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.517,
+   "adaptive_coverage": 0.499,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 8.94,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.996,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.941,
+     0.964
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.978
+    ],
+    "cry_cov": [
+     0.9
+    ],
+    "overlap_cov": [
+     0.995
+    ],
+    "whisper_protected_cov": [
+     0.941,
+     0.964
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.17,
+    "silence_proposals": 8,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.996,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.941,
+     0.964
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.978
+    ],
+    "cry_cov": [
+     0.9
+    ],
+    "overlap_cov": [
+     0.995
+    ],
+    "whisper_protected_cov": [
+     0.941,
+     0.964
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.17,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 1.78
+  },
+  {
+   "case": "jump_pink_down2",
+   "seed": 7741004,
+   "category": "variable",
+   "noise": "pink",
+   "level": "jump_-16_-27",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.811,
+     4.676,
+     "normal"
+    ],
+    [
+     9.885,
+     12.824,
+     "normal"
+    ],
+    [
+     17.898,
+     21.007,
+     "normal"
+    ],
+    [
+     27.153,
+     30.229,
+     "normal"
+    ],
+    [
+     35.724,
+     38.614,
+     "normal"
+    ],
+    [
+     44.8,
+     48.003,
+     "normal"
+    ],
+    [
+     6.032,
+     8.232,
+     "whisper"
+    ],
+    [
+     32.129,
+     34.329,
+     "whisper"
+    ],
+    [
+     41.386,
+     41.936,
+     "breath"
+    ],
+    [
+     14.262,
+     15.612,
+     "laugh"
+    ],
+    [
+     22.523,
+     24.223,
+     "cry"
+    ],
+    [
+     27.953,
+     30.353,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.458,
+   "adaptive_coverage": 0.458,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 3,
+   "floor_spread_db": 11.3,
+   "after": {
+    "normal_cov": [
+     1.0,
+     0.999,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.951
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.5,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.542,
+    "silence_proposals": 6,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     false
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 3,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     0.999,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.951
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.5,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.542,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.772,
+    "nonverbal_flagged": [
+     true,
+     false
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 3,
+    "proposals_only": true
+   },
+   "runtime_s": 1.96
+  },
+  {
+   "case": "ramp_fan_up2",
+   "seed": 7741005,
+   "category": "variable",
+   "noise": "fan",
+   "level": "ramp_-28_-15",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.229,
+     5.509,
+     "normal"
+    ],
+    [
+     9.871,
+     13.239,
+     "normal"
+    ],
+    [
+     18.226,
+     21.437,
+     "normal"
+    ],
+    [
+     27.198,
+     30.204,
+     "normal"
+    ],
+    [
+     35.868,
+     39.194,
+     "normal"
+    ],
+    [
+     45.145,
+     48.124,
+     "normal"
+    ],
+    [
+     6.085,
+     8.285,
+     "whisper"
+    ],
+    [
+     31.909,
+     34.109,
+     "whisper"
+    ],
+    [
+     41.223,
+     41.773,
+     "breath"
+    ],
+    [
+     14.697,
+     16.047,
+     "laugh"
+    ],
+    [
+     22.234,
+     23.934,
+     "cry"
+    ],
+    [
+     27.998,
+     30.398,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.514,
+   "adaptive_coverage": 0.514,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 6.83,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.999,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.912
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.21,
+    "silence_proposals": 6,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.999,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.912
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.21,
+    "silence_proposals": 6,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.88
+  },
+  {
+   "case": "ramp_brown_down2",
+   "seed": 7741006,
+   "category": "variable",
+   "noise": "brown",
+   "level": "ramp_-15_-27",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.232,
+     5.135,
+     "normal"
+    ],
+    [
+     10.037,
+     13.424,
+     "normal"
+    ],
+    [
+     18.201,
+     21.431,
+     "normal"
+    ],
+    [
+     26.803,
+     29.704,
+     "normal"
+    ],
+    [
+     35.815,
+     38.73,
+     "normal"
+    ],
+    [
+     45.052,
+     48.337,
+     "normal"
+    ],
+    [
+     6.332,
+     8.532,
+     "whisper"
+    ],
+    [
+     32.235,
+     34.435,
+     "whisper"
+    ],
+    [
+     41.18,
+     41.73,
+     "breath"
+    ],
+    [
+     14.262,
+     15.612,
+     "laugh"
+    ],
+    [
+     22.609,
+     24.309,
+     "cry"
+    ],
+    [
+     27.603,
+     30.003,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.877,
+   "v5_collapsed": false,
+   "v5_corroborated_frac": 0.583,
+   "adaptive_coverage": 0.512,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 8.4,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.982,
+     0.993
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.991
+    ],
+    "cry_cov": [
+     0.977
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.982,
+     0.993
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.276,
+    "silence_proposals": 8,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.982,
+     0.993
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.991
+    ],
+    "cry_cov": [
+     0.977
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.982,
+     0.993
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.276,
+    "silence_proposals": 8,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 2.13
+  },
+  {
+   "case": "osc13_white",
+   "seed": 7741007,
+   "category": "variable_hard",
+   "noise": "white",
+   "level": "osc13_-24pm6",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.782,
+     4.601,
+     "normal"
+    ],
+    [
+     10.143,
+     13.207,
+     "normal"
+    ],
+    [
+     18.016,
+     21.293,
+     "normal"
+    ],
+    [
+     26.936,
+     29.827,
+     "normal"
+    ],
+    [
+     36.18,
+     39.429,
+     "normal"
+    ],
+    [
+     44.871,
+     48.109,
+     "normal"
+    ],
+    [
+     6.453,
+     8.653,
+     "whisper"
+    ],
+    [
+     31.857,
+     34.057,
+     "whisper"
+    ],
+    [
+     41.432,
+     41.982,
+     "breath"
+    ],
+    [
+     14.416,
+     15.766,
+     "laugh"
+    ],
+    [
+     22.442,
+     24.142,
+     "cry"
+    ],
+    [
+     27.736,
+     30.136,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.68,
+   "v5_collapsed": false,
+   "v5_corroborated_frac": 0.619,
+   "adaptive_coverage": 0.47,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.14,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.978
+    ],
+    "laugh_cov": [
+     0.988
+    ],
+    "cry_cov": [
+     0.953
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_protected_cov": [
+     0.978
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.569,
+    "silence_proposals": 4,
+    "silence_eaten_s": 4.4,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.978
+    ],
+    "laugh_cov": [
+     0.988
+    ],
+    "cry_cov": [
+     0.953
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_protected_cov": [
+     0.978
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.569,
+    "silence_proposals": 5,
+    "silence_eaten_s": 4.4,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 1.31
+  },
+  {
+   "case": "osc13_blue",
+   "seed": 7741008,
+   "category": "variable_hard",
+   "noise": "blue",
+   "level": "osc13_-25pm6",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.853,
+     4.976,
+     "normal"
+    ],
+    [
+     10.3,
+     13.166,
+     "normal"
+    ],
+    [
+     17.84,
+     20.736,
+     "normal"
+    ],
+    [
+     26.859,
+     30.066,
+     "normal"
+    ],
+    [
+     36.059,
+     39.415,
+     "normal"
+    ],
+    [
+     45.113,
+     48.194,
+     "normal"
+    ],
+    [
+     5.928,
+     8.128,
+     "whisper"
+    ],
+    [
+     32.244,
+     34.444,
+     "whisper"
+    ],
+    [
+     41.328,
+     41.878,
+     "breath"
+    ],
+    [
+     14.457,
+     15.807,
+     "laugh"
+    ],
+    [
+     22.322,
+     24.022,
+     "cry"
+    ],
+    [
+     27.659,
+     30.059,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.706,
+   "v5_collapsed": false,
+   "v5_corroborated_frac": 0.588,
+   "adaptive_coverage": 0.421,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 1,
+   "floor_spread_db": 4.37,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.995
+    ],
+    "cry_cov": [
+     0.981
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.663,
+     0.829
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.297,
+    "silence_proposals": 4,
+    "silence_eaten_s": 0.192,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 4,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     0.998,
+     0.998,
+     0.994,
+     0.998,
+     0.996,
+     0.993
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.983
+    ],
+    "cry_cov": [
+     0.989
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.663,
+     1.829
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "v5",
+    "false_island_s": 8.453,
+    "silence_proposals": 6,
+    "silence_eaten_s": 11.829,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 4,
+    "proposals_only": true
+   },
+   "runtime_s": 1.93
+  },
+  {
+   "case": "fan14_whisper",
+   "seed": 7741009,
+   "category": "high_fan",
+   "noise": "fan",
+   "level": "-14",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.22,
+     5.587,
+     "normal"
+    ],
+    [
+     10.055,
+     13.112,
+     "normal"
+    ],
+    [
+     17.959,
+     21.205,
+     "normal"
+    ],
+    [
+     27.123,
+     30.214,
+     "normal"
+    ],
+    [
+     36.152,
+     39.366,
+     "normal"
+    ],
+    [
+     45.198,
+     48.352,
+     "normal"
+    ],
+    [
+     6.339,
+     8.539,
+     "whisper"
+    ],
+    [
+     32.345,
+     34.545,
+     "whisper"
+    ],
+    [
+     41.385,
+     41.935,
+     "breath"
+    ],
+    [
+     14.218,
+     15.568,
+     "laugh"
+    ],
+    [
+     22.397,
+     24.097,
+     "cry"
+    ],
+    [
+     27.923,
+     30.323,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.509,
+   "adaptive_coverage": 0.509,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.19,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.998,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.99,
+     0.991
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     0.999
+    ],
+    "whisper_protected_cov": [
+     0.99,
+     0.991
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.158,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.998,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.99,
+     0.991
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     0.999
+    ],
+    "whisper_protected_cov": [
+     0.99,
+     0.991
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.158,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.23
+  },
+  {
+   "case": "fan15_breath2",
+   "seed": 7741010,
+   "category": "high_fan",
+   "noise": "fan",
+   "level": "-15",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.154,
+     5.308,
+     "normal"
+    ],
+    [
+     9.741,
+     13.096,
+     "normal"
+    ],
+    [
+     17.828,
+     20.829,
+     "normal"
+    ],
+    [
+     27.019,
+     30.112,
+     "normal"
+    ],
+    [
+     35.927,
+     39.091,
+     "normal"
+    ],
+    [
+     45.057,
+     48.118,
+     "normal"
+    ],
+    [
+     6.16,
+     8.36,
+     "whisper"
+    ],
+    [
+     32.586,
+     34.786,
+     "whisper"
+    ],
+    [
+     41.035,
+     41.585,
+     "breath"
+    ],
+    [
+     14.554,
+     15.904,
+     "laugh"
+    ],
+    [
+     22.596,
+     24.296,
+     "cry"
+    ],
+    [
+     27.819,
+     30.219,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.503,
+   "adaptive_coverage": 0.503,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.23,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.995,
+     0.982
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     0.992
+    ],
+    "whisper_protected_cov": [
+     0.995,
+     0.982
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.195,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.995,
+     0.982
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     0.992
+    ],
+    "whisper_protected_cov": [
+     0.995,
+     0.982
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.195,
+    "silence_proposals": 10,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.3
+  },
+  {
+   "case": "fan17_overlap",
+   "seed": 7741011,
+   "category": "high_fan",
+   "noise": "fan",
+   "level": "-17",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.014,
+     5.293,
+     "normal"
+    ],
+    [
+     9.822,
+     12.805,
+     "normal"
+    ],
+    [
+     17.865,
+     21.201,
+     "normal"
+    ],
+    [
+     26.722,
+     29.831,
+     "normal"
+    ],
+    [
+     36.239,
+     39.227,
+     "normal"
+    ],
+    [
+     45.177,
+     48.09,
+     "normal"
+    ],
+    [
+     5.996,
+     8.196,
+     "whisper"
+    ],
+    [
+     32.113,
+     34.313,
+     "whisper"
+    ],
+    [
+     41.133,
+     41.683,
+     "breath"
+    ],
+    [
+     14.313,
+     15.663,
+     "laugh"
+    ],
+    [
+     22.309,
+     24.009,
+     "cry"
+    ],
+    [
+     27.522,
+     29.922,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.5,
+   "adaptive_coverage": 0.499,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.17,
+   "after": {
+    "normal_cov": [
+     0.996,
+     1.0,
+     1.0,
+     1.0,
+     0.994,
+     1.0
+    ],
+    "whisper_cov": [
+     0.998,
+     0.991
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.998,
+     0.991
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.205,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     0.996,
+     1.0,
+     1.0,
+     1.0,
+     0.994,
+     1.0
+    ],
+    "whisper_cov": [
+     0.998,
+     0.991
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.867
+    ],
+    "cry_cov": [
+     0.894
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.998,
+     0.991
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.205,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.31
+  },
+  {
+   "case": "pink22_hum",
+   "seed": 7741012,
+   "category": "stationary",
+   "noise": "pink",
+   "level": "-22",
+   "extras": [
+    "events",
+    "hum"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.767,
+     5.031,
+     "normal"
+    ],
+    [
+     9.869,
+     12.714,
+     "normal"
+    ],
+    [
+     17.989,
+     20.803,
+     "normal"
+    ],
+    [
+     26.789,
+     30.067,
+     "normal"
+    ],
+    [
+     36.213,
+     39.223,
+     "normal"
+    ],
+    [
+     44.889,
+     47.988,
+     "normal"
+    ],
+    [
+     5.809,
+     8.009,
+     "whisper"
+    ],
+    [
+     32.425,
+     34.625,
+     "whisper"
+    ],
+    [
+     41.443,
+     41.993,
+     "breath"
+    ],
+    [
+     14.507,
+     15.857,
+     "laugh"
+    ],
+    [
+     22.646,
+     24.346,
+     "cry"
+    ],
+    [
+     27.589,
+     29.989,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.478,
+   "adaptive_coverage": 0.477,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.31,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.964,
+     0.627
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.929
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.964,
+     0.884
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.208,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.964,
+     0.627
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.881
+    ],
+    "cry_cov": [
+     0.929
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.964,
+     0.884
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.208,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.32
+  },
+  {
+   "case": "white25",
+   "seed": 7741013,
+   "category": "stationary",
+   "noise": "white",
+   "level": "-25",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.188,
+     4.998,
+     "normal"
+    ],
+    [
+     9.791,
+     12.666,
+     "normal"
+    ],
+    [
+     18.05,
+     21.052,
+     "normal"
+    ],
+    [
+     26.804,
+     29.872,
+     "normal"
+    ],
+    [
+     35.933,
+     39.161,
+     "normal"
+    ],
+    [
+     44.844,
+     47.958,
+     "normal"
+    ],
+    [
+     6.509,
+     8.709,
+     "whisper"
+    ],
+    [
+     32.573,
+     34.773,
+     "whisper"
+    ],
+    [
+     41.49,
+     42.04,
+     "breath"
+    ],
+    [
+     14.658,
+     16.008,
+     "laugh"
+    ],
+    [
+     22.34,
+     24.04,
+     "cry"
+    ],
+    [
+     27.604,
+     30.004,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.967,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.427,
+   "adaptive_coverage": 0.412,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.0,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.985
+    ],
+    "cry_cov": [
+     0.947
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.996,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.241,
+    "silence_proposals": 10,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.985
+    ],
+    "cry_cov": [
+     0.947
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.996,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.241,
+    "silence_proposals": 12,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.29
+  },
+  {
+   "case": "blue24",
+   "seed": 7741014,
+   "category": "stationary",
+   "noise": "blue",
+   "level": "-24",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.941,
+     5.257,
+     "normal"
+    ],
+    [
+     10.214,
+     13.172,
+     "normal"
+    ],
+    [
+     18.023,
+     20.87,
+     "normal"
+    ],
+    [
+     27.026,
+     29.942,
+     "normal"
+    ],
+    [
+     36.082,
+     39.176,
+     "normal"
+    ],
+    [
+     44.93,
+     47.767,
+     "normal"
+    ],
+    [
+     6.045,
+     8.245,
+     "whisper"
+    ],
+    [
+     31.906,
+     34.106,
+     "whisper"
+    ],
+    [
+     41.3,
+     41.85,
+     "breath"
+    ],
+    [
+     14.493,
+     15.843,
+     "laugh"
+    ],
+    [
+     22.643,
+     24.343,
+     "cry"
+    ],
+    [
+     27.826,
+     30.226,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.98,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.466,
+   "adaptive_coverage": 0.457,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.09,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.973
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.998
+    ],
+    "cry_cov": [
+     0.975
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.998,
+     0.973
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.304,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.0,
+     0.973
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.998
+    ],
+    "cry_cov": [
+     0.975
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.998,
+     0.973
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.304,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 1.29
+  },
+  {
+   "case": "brown18",
+   "seed": 7741015,
+   "category": "stationary",
+   "noise": "brown",
+   "level": "-18",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     2.087,
+     5.472,
+     "normal"
+    ],
+    [
+     9.848,
+     12.993,
+     "normal"
+    ],
+    [
+     18.239,
+     21.536,
+     "normal"
+    ],
+    [
+     27.269,
+     30.305,
+     "normal"
+    ],
+    [
+     35.859,
+     38.817,
+     "normal"
+    ],
+    [
+     44.92,
+     47.79,
+     "normal"
+    ],
+    [
+     6.029,
+     8.229,
+     "whisper"
+    ],
+    [
+     32.286,
+     34.486,
+     "whisper"
+    ],
+    [
+     41.368,
+     41.918,
+     "breath"
+    ],
+    [
+     14.263,
+     15.613,
+     "laugh"
+    ],
+    [
+     22.312,
+     24.012,
+     "cry"
+    ],
+    [
+     28.069,
+     30.469,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.951,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.537,
+   "adaptive_coverage": 0.51,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.44,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.99
+    ],
+    "cry_cov": [
+     0.964
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.271,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.99
+    ],
+    "cry_cov": [
+     0.964
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     0.995
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.271,
+    "silence_proposals": 10,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 1,
+    "proposals_only": true
+   },
+   "runtime_s": 1.38
+  },
+  {
+   "case": "clean_speech2",
+   "seed": 7741016,
+   "category": "clean_music",
+   "noise": "pink",
+   "level": "-48",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.926,
+     5.19,
+     "normal"
+    ],
+    [
+     9.805,
+     13.06,
+     "normal"
+    ],
+    [
+     17.715,
+     20.831,
+     "normal"
+    ],
+    [
+     26.733,
+     29.743,
+     "normal"
+    ],
+    [
+     36.261,
+     39.364,
+     "normal"
+    ],
+    [
+     45.056,
+     48.111,
+     "normal"
+    ],
+    [
+     5.943,
+     8.143,
+     "whisper"
+    ],
+    [
+     32.537,
+     34.737,
+     "whisper"
+    ],
+    [
+     41.597,
+     42.147,
+     "breath"
+    ],
+    [
+     14.662,
+     16.012,
+     "laugh"
+    ],
+    [
+     22.45,
+     24.15,
+     "cry"
+    ],
+    [
+     27.533,
+     29.933,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.518,
+   "adaptive_coverage": 0.517,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.41,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     1.0
+    ],
+    "cry_cov": [
+     0.994
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.407,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     1.0
+    ],
+    "cry_cov": [
+     0.994
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.407,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.36
+  },
+  {
+   "case": "music_speech2",
+   "seed": 7741017,
+   "category": "clean_music",
+   "noise": "pink",
+   "level": "-46",
+   "extras": [
+    "events",
+    "music"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.819,
+     4.684,
+     "normal"
+    ],
+    [
+     10.289,
+     13.561,
+     "normal"
+    ],
+    [
+     17.757,
+     20.664,
+     "normal"
+    ],
+    [
+     26.93,
+     30.202,
+     "normal"
+    ],
+    [
+     35.828,
+     38.677,
+     "normal"
+    ],
+    [
+     45.051,
+     48.256,
+     "normal"
+    ],
+    [
+     5.826,
+     8.026,
+     "whisper"
+    ],
+    [
+     32.573,
+     34.773,
+     "whisper"
+    ],
+    [
+     41.394,
+     41.944,
+     "breath"
+    ],
+    [
+     14.675,
+     16.025,
+     "laugh"
+    ],
+    [
+     22.433,
+     24.133,
+     "cry"
+    ],
+    [
+     27.73,
+     30.13,
+     "overlap"
+    ]
+   ],
+   "state": "v5",
+   "needs_review": false,
+   "v5_coverage": 0.51,
+   "v5_collapsed": false,
+   "v5_corroborated_frac": 0.979,
+   "adaptive_coverage": 0.505,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 2.23,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.999,
+     0.999,
+     0.994,
+     0.995
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.993
+    ],
+    "cry_cov": [
+     0.981
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "v5",
+    "false_island_s": 0.752,
+    "silence_proposals": 9,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     0.999,
+     0.999,
+     0.994,
+     0.995
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.993
+    ],
+    "cry_cov": [
+     0.981
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "v5",
+    "false_island_s": 0.752,
+    "silence_proposals": 12,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.41
+  },
+  {
+   "case": "music_speech3",
+   "seed": 7741018,
+   "category": "clean_music",
+   "noise": "pink",
+   "level": "-40",
+   "extras": [
+    "events",
+    "music"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.723,
+     5.029,
+     "normal"
+    ],
+    [
+     10.128,
+     13.438,
+     "normal"
+    ],
+    [
+     17.948,
+     21.119,
+     "normal"
+    ],
+    [
+     26.823,
+     30.058,
+     "normal"
+    ],
+    [
+     36.121,
+     39.356,
+     "normal"
+    ],
+    [
+     44.789,
+     47.957,
+     "normal"
+    ],
+    [
+     6.416,
+     8.616,
+     "whisper"
+    ],
+    [
+     32.478,
+     34.678,
+     "whisper"
+    ],
+    [
+     41.411,
+     41.961,
+     "breath"
+    ],
+    [
+     14.472,
+     15.822,
+     "laugh"
+    ],
+    [
+     22.535,
+     24.235,
+     "cry"
+    ],
+    [
+     27.623,
+     30.023,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.946,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.554,
+   "adaptive_coverage": 0.524,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 2.53,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.999
+    ],
+    "cry_cov": [
+     0.985
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.347,
+    "silence_proposals": 11,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.999
+    ],
+    "cry_cov": [
+     0.985
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 0.347,
+    "silence_proposals": 12,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.4
+  },
+  {
+   "case": "music_only2",
+   "seed": 7741019,
+   "category": "clean_music",
+   "noise": "pink",
+   "level": "-48",
+   "extras": [
+    "music_loud",
+    "no_speech"
+   ],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "no_speech",
+   "needs_review": false,
+   "v5_coverage": 0.18,
+   "v5_collapsed": false,
+   "v5_corroborated_frac": 0.0,
+   "adaptive_coverage": 0.0,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 3.05,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "review",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.35
+  },
+  {
+   "case": "noise_fan20",
+   "seed": 7741020,
+   "category": "noise_only",
+   "noise": "fan",
+   "level": "-20",
+   "extras": [],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "no_speech",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.0,
+   "adaptive_coverage": 0.0,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.15,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.19
+  },
+  {
+   "case": "noise_pink23",
+   "seed": 7741021,
+   "category": "noise_only",
+   "noise": "pink",
+   "level": "-23",
+   "extras": [],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "no_speech",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.0,
+   "adaptive_coverage": 0.0,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.33,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.41
+  },
+  {
+   "case": "noise_osc_fan2",
+   "seed": 7741022,
+   "category": "noise_only",
+   "noise": "fan",
+   "level": "osc9_-23pm8",
+   "extras": [],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "no_speech",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.0,
+   "adaptive_coverage": 0.0,
+   "demoted_common_mode": 4,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 5.49,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "no_speech",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "adaptive",
+    "false_island_s": 8.79,
+    "silence_proposals": 12,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.31
+  },
+  {
+   "case": "noise_osc_pink2",
+   "seed": 7741023,
+   "category": "noise_only",
+   "noise": "pink",
+   "level": "osc13_-24pm7",
+   "extras": [],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "review",
+   "needs_review": true,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.008,
+   "adaptive_coverage": 0.008,
+   "demoted_common_mode": 6,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 3.07,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "review",
+    "false_island_s": 0.41,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "adaptive",
+    "false_island_s": 18.44,
+    "silence_proposals": 5,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.36
+  },
+  {
+   "case": "noise_jump_white",
+   "seed": 7741024,
+   "category": "noise_only",
+   "noise": "white",
+   "level": "jump_-28_-17_-23",
+   "extras": [],
+   "duration_s": 52.0,
+   "truth": [],
+   "state": "review",
+   "needs_review": true,
+   "v5_coverage": 0.953,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.0,
+   "adaptive_coverage": 0.0,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.0,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "review",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [],
+    "breath_protected_cov": [],
+    "state": "review",
+    "false_island_s": 0.0,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.22
+  },
+  {
+   "case": "burst_pauses2",
+   "seed": 7741025,
+   "category": "burst",
+   "noise": "burst",
+   "level": "-19",
+   "extras": [
+    "events"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     1.871,
+     4.69,
+     "normal"
+    ],
+    [
+     10.0,
+     12.91,
+     "normal"
+    ],
+    [
+     18.127,
+     21.107,
+     "normal"
+    ],
+    [
+     27.131,
+     30.512,
+     "normal"
+    ],
+    [
+     36.019,
+     39.116,
+     "normal"
+    ],
+    [
+     45.194,
+     48.477,
+     "normal"
+    ],
+    [
+     6.556,
+     8.756,
+     "whisper"
+    ],
+    [
+     32.161,
+     34.361,
+     "whisper"
+    ],
+    [
+     41.117,
+     41.667,
+     "breath"
+    ],
+    [
+     14.744,
+     16.094,
+     "laugh"
+    ],
+    [
+     22.255,
+     23.955,
+     "cry"
+    ],
+    [
+     27.931,
+     30.331,
+     "overlap"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 0.905,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.608,
+   "adaptive_coverage": 0.552,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 17.68,
+   "after": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.968,
+     0.986
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.993
+    ],
+    "cry_cov": [
+     0.918
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.968,
+     0.986
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.961,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     true
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "whisper_cov": [
+     0.968,
+     0.986
+    ],
+    "breath_cov": [
+     0.0
+    ],
+    "laugh_cov": [
+     0.993
+    ],
+    "cry_cov": [
+     0.918
+    ],
+    "overlap_cov": [
+     1.0
+    ],
+    "whisper_protected_cov": [
+     0.968,
+     0.986
+    ],
+    "breath_protected_cov": [
+     1.0
+    ],
+    "state": "adaptive",
+    "false_island_s": 2.961,
+    "silence_proposals": 0,
+    "silence_eaten_s": 0,
+    "nonverbal_flagged": [
+     true,
+     true
+    ],
+    "overlap_flagged": [
+     false
+    ],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.87
+  },
+  {
+   "case": "whisper_only2",
+   "seed": 7741026,
+   "category": "whisper_only",
+   "noise": "fan",
+   "level": "-23",
+   "extras": [
+    "whisper_only"
+   ],
+   "duration_s": 52.0,
+   "truth": [
+    [
+     4.032,
+     6.232,
+     "whisper"
+    ],
+    [
+     14.296,
+     16.496,
+     "whisper"
+    ],
+    [
+     23.865,
+     26.065,
+     "whisper"
+    ],
+    [
+     34.284,
+     36.484,
+     "whisper"
+    ]
+   ],
+   "state": "adaptive",
+   "needs_review": false,
+   "v5_coverage": 1.0,
+   "v5_collapsed": true,
+   "v5_corroborated_frac": 0.17,
+   "adaptive_coverage": 0.17,
+   "demoted_common_mode": 0,
+   "low_sensitivity_gaps": 0,
+   "floor_spread_db": 0.13,
+   "after": {
+    "normal_cov": [],
+    "whisper_cov": [
+     0.995,
+     0.997,
+     1.0,
+     1.0
+    ],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [
+     0.995,
+     0.997,
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [],
+    "state": "adaptive",
+    "false_island_s": 0.048,
+    "silence_proposals": 6,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "before_prev_candidate": {
+    "normal_cov": [],
+    "whisper_cov": [
+     0.995,
+     0.997,
+     1.0,
+     1.0
+    ],
+    "breath_cov": [],
+    "laugh_cov": [],
+    "cry_cov": [],
+    "overlap_cov": [],
+    "whisper_protected_cov": [
+     0.995,
+     0.997,
+     1.0,
+     1.0
+    ],
+    "breath_protected_cov": [],
+    "state": "adaptive",
+    "false_island_s": 0.048,
+    "silence_proposals": 6,
+    "silence_eaten_s": 0.0,
+    "nonverbal_flagged": [],
+    "overlap_flagged": [],
+    "false_flags": 0,
+    "proposals_only": true
+   },
+   "runtime_s": 1.3
+  }
+ ],
+ "verdict": {
+  "passed": 22,
+  "total": 26,
+  "gate_pass": false,
+  "checks": [
+   {
+    "name": "noise_only_state",
+    "pass": true,
+    "detail": "['no_speech', 'no_speech', 'no_speech', 'review', 'review']"
+   },
+   {
+    "name": "noise_only_false",
+    "pass": true,
+    "detail": "[0.0, 0.0, 0.0, 0.41, 0.0]"
+   },
+   {
+    "name": "noise_only_no_silence_proposals",
+    "pass": true,
+    "detail": "[0, 0, 0, 0, 0]"
+   },
+   {
+    "name": "music_only_safe",
+    "pass": true,
+    "detail": "[('no_speech', 0.0, 0)]"
+   },
+   {
+    "name": "variable_no_collapse",
+    "pass": true,
+    "detail": "[('adaptive', 0.524), ('adaptive', 0.457), ('adaptive', 0.499), ('adaptive', 0.458), ('adaptive', 0.514), ('adaptive', 0.512), ('adaptive', 0.47), ('adaptive', 0.421)]"
+   },
+   {
+    "name": "selected_false_mean",
+    "pass": true,
+    "detail": "mean=0.645"
+   },
+   {
+    "name": "selected_false_max",
+    "pass": true,
+    "detail": "max=2.961"
+   },
+   {
+    "name": "false_reduction_vs_prev",
+    "pass": true,
+    "detail": "before=48.54 after=13.31 reduction=0.726"
+   },
+   {
+    "name": "normal_cov_mean",
+    "pass": true,
+    "detail": "mean=1.000"
+   },
+   {
+    "name": "normal_cov_case_min",
+    "pass": true,
+    "detail": "min=0.998"
+   },
+   {
+    "name": "whisper_cov_mean",
+    "pass": true,
+    "detail": "mean=0.824 n=38 values=[1.0, 1.0, 0.0, 0.0, 0.941, 0.964, 0.0, 0.995, 1.0, 0.995, 0.982, 0.993, 0.99, 0.991, 0.995, 0.982, 0.998, 0.991, 0.964, 0.627, 0.0, 0.0, 0.0, 0.973, 1.0, 0.995, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.968, 0.986, 0.995, 0.997, 1.0, 1.0]"
+   },
+   {
+    "name": "whisper_events_ge_half_frac",
+    "pass": true,
+    "detail": "frac=0.842"
+   },
+   {
+    "name": "variable_whisper_cov_mean",
+    "pass": true,
+    "detail": "mean=0.739 values=[1.0, 1.0, 0.0, 0.0, 0.941, 0.964, 0.0, 0.995, 1.0, 0.995, 0.982, 0.993]"
+   },
+   {
+    "name": "high_fan_whisper_cov_mean",
+    "pass": true,
+    "detail": "mean=0.991 values=[0.99, 0.991, 0.995, 0.982, 0.998, 0.991]"
+   },
+   {
+    "name": "variable_hard_whisper_protected",
+    "pass": false,
+    "detail": "mean=0.373 values=[0.0, 0.0, 0.663, 0.829]"
+   },
+   {
+    "name": "breath_not_island",
+    "pass": true,
+    "detail": "mean=0.051 values=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.978, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]"
+   },
+   {
+    "name": "breath_protected",
+    "pass": true,
+    "detail": "mean=0.999"
+   },
+   {
+    "name": "silence_eaten_total",
+    "pass": false,
+    "detail": "eaten=4.592 per_case=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.4, 0.192, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0, 0, 0, 0, 0, 0.0]"
+   },
+   {
+    "name": "nonverbal_flag_recall",
+    "pass": true,
+    "detail": "recall=0.974 n=38"
+   },
+   {
+    "name": "overlap_flag_recall",
+    "pass": true,
+    "detail": "recall=0.895 n=19"
+   },
+   {
+    "name": "false_flags_total",
+    "pass": false,
+    "detail": "false_flags=17"
+   },
+   {
+    "name": "v5_stays_speech_not_collapsed",
+    "pass": false,
+    "detail": "frac=0.333 pool=3 cases=[('osc13_white', 'adaptive', 0.68), ('osc13_blue', 'adaptive', 0.706), ('music_speech2', 'v5', 0.51)]"
+   },
+   {
+    "name": "whisper_only_not_no_speech",
+    "pass": true,
+    "detail": "['adaptive']"
+   },
+   {
+    "name": "silence_proposals_adaptive",
+    "pass": true,
+    "detail": "frac=0.895 n=19"
+   },
+   {
+    "name": "proposals_only",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "runtime",
+    "pass": true,
+    "detail": "max=2.13s"
+   }
+  ],
+  "totals_false_s": {
+   "before_prev_candidate": 48.541,
+   "after_later": 13.313
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "passed": 17,
+ "failed": 0,
+ "results": [
+  {
+   "name": "CLI حالة: مراحل ومكتب وقوائم",
+   "ok": true,
+   "detail": "{'program': 'برنامج المونتاج — نقطة الدخول النهائية الواحدة', 'schema': 'story-nox-unified/2', 'entry': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/برنامج.py', 'pipeline_stages': [{'key': 'ingest', 'title': 'استلام الخام وتسجيل المشروع', 'owner': 'مدير الإنتاج'}, "
+  },
+  {
+   "name": "CLI فحص: مسارات وكابشن وبطاقات بلا أخطاء",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "CLI تحويل: مخطط قديم ← موحّد محفوظ",
+   "ok": true,
+   "detail": "{'kind': 'scenes-text', 'warnings': ['مشاهد بلا خام: التايملاين قماش أسود + كابشن حتى يُرفق خام'], 'errors': [], 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/محول-من-سكربت.json'}"
+  },
+  {
+   "name": "CLI فحص مفقود: خروج 2 وخطأ صريح",
+   "ok": true,
+   "detail": "{'ok': False, 'error': 'مشروع غير موجود: /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/غير-موجود.json'}"
+  },
+  {
+   "name": "HTTP /: واجهة عربية RTL بأزرار تصدير وproof",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "HTTP health",
+   "ok": true,
+   "detail": "{'ok': True, 'program': 'البرنامج النهائي', 'schema': 'story-nox-unified/2', 'project': 'عينة-البرنامج-النهائي', 'diagnostic_schema': 'story-nox/timeline@1', 'diagnostic_sources': ['sample', 'script', 'cards', 'transcript'], 'legacy_notes_file': '/home/hatch/workspace/goals/story-nox-2/files/استوديو"
+  },
+  {
+   "name": "HTTP timeline: 3 مسارات/2 كابشن/بطاقات/مدة",
+   "ok": true,
+   "detail": "4.0"
+  },
+  {
+   "name": "HTTP waveform: قمم من موجة-صوتية.py القانوني (F4)",
+   "ok": true,
+   "detail": "4.0"
+  },
+  {
+   "name": "HTTP notes POST",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "HTTP notes GET محفوظة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "HTTP notes فارغة تُرفض 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "HTTP export: خط موحّد + proof كاملة ناجحة",
+   "ok": true,
+   "detail": "{'verdict': 'pass', 'حكم': 'ناجح', 'درجة_من_10': 10.0, 'مدة_ثانية': 4.0, 'علو': {'LUFS': -15.45, 'ذروة_dBTP': -11.21, 'LRA': 0.1}, 'كونتاكت': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن-كونتاكت.jpg', 'تقرير': '/home/hatch/workspace/goals/sto"
+  },
+  {
+   "name": "HTTP media Range 206",
+   "ok": true,
+   "detail": "206"
+  },
+  {
+   "name": "HTTP proof: حكم ودرجة وكونتاكت",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "HTTP quality Q1-Q7 من دمج-موحد/ب",
+   "ok": true,
+   "detail": "['file', 'duration', 'width', 'height', 'gates', 'passed', 'failed', 'overall_pass']"
+  },
+  {
+   "name": "HTTP مجهول 404",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "name": "CLI proof بمقاس متوقع",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}

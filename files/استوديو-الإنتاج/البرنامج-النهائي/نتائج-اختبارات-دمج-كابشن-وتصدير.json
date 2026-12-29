@@ -1,0 +1,66 @@
+{
+ "passed": 12,
+ "failed": 0,
+ "results": [
+  {
+   "name": "CLI مقسّم+كلمة: نجاح وproof pass",
+   "ok": true,
+   "detail": "{'ok': True, 'preflight': {'mode': 'fix', 'ok': True, 'before': {'narration_drop_risk': False, 'sfx_only_trap': False, 'audio_unlinked': [], 'active_audio_tracks': [], 'audio_clips': 0, 'video_clips': 1, 'uncovered_narration_seconds': 0.0, 'uncovered_video_clips': [], 'per_clip': [{'clip_id': 'خام-1"
+  },
+  {
+   "name": "CLI: نسخة مطوّرة + نهائي محدّث + manifest",
+   "ok": true,
+   "detail": "{'fingerprint': '5821e8334268f8b0', 'chunks_total': 2, 'encoded_this_run': [0, 1], 'skipped_valid': [], 'interrupted': False, 'elapsed_s': 1.2, 'out': '/tmp/دمج-كابشن-تصدير-q31k4kbc/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4', 'out_size': 252042, 'out_duration': 4.0, 'out_frames': 96, 'fps_effective': 80.1, 'm"
+  },
+  {
+   "name": "CLI: أجزاء ≥2 رُمّزت وبصمة موجودة",
+   "ok": true,
+   "detail": "{'fingerprint': '5821e8334268f8b0', 'chunks_total': 2, 'encoded_this_run': [0, 1], 'skipped_valid': [], 'interrupted': False, 'elapsed_s': 1.2, 'out': '/tmp/دمج-كابشن-تصدير-q31k4kbc/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4', 'out_size': 252042, 'out_duration': 4.0, 'out_frames': 96, 'fps_effective': 80.1, 'm"
+  },
+  {
+   "name": "CLI: كابشن كلمة من ملف (6 كلمات، مصادر معلّمة، ASS ومسار)",
+   "ok": true,
+   "detail": "{'count': 6, 'timing': 'file', 'sources': {'asr': 5, 'interpolated': 1}, 'meta': {'المصدر': 'اختبار دمج'}, 'words_path': '/tmp/دمج-كابشن-تصدير-q31k4kbc/كلمات.json', 'timing_repair': {'before': {'count': 6, 'overlaps': 0, 'glued_lt_20ms': 4, 'nonmonotonic_starts': 0, 'min_gap_s': 0.0, 'min_dur_s': 0."
+  },
+  {
+   "name": "استئناف كامل الصلاحية: صفر ترميز وتخطي الكل",
+   "ok": true,
+   "detail": "{'fingerprint': '5821e8334268f8b0', 'chunks_total': 2, 'encoded_this_run': [], 'skipped_valid': [0, 1], 'interrupted': False, 'elapsed_s': 0.29, 'out': '/tmp/دمج-كابشن-تصدير-q31k4kbc/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4', 'out_size': 252042, 'out_duration': 4.0, 'out_frames': 96, 'fps_effective': 333.1}"
+  },
+  {
+   "name": "CLI كلمات لا تطابق المشروع: رفض صريح لا كابشن صامت",
+   "ok": true,
+   "detail": "{'ok': False, 'error': 'آخر كلمة تنتهي 91.0ث والقاعدة 4.00ث — ملف الكلمات لا يطابق هذا المشروع'}"
+  },
+  {
+   "name": "CLI preset غير معروف: خروج 2",
+   "ok": true,
+   "detail": "{'ok': False, 'error': \"preset غير معروف: 'خارق'\"}"
+  },
+  {
+   "name": "HTTP /: خانتا مقسّم وكابشن كلمة في الواجهة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "HTTP export مقسّم+كلمة: نجاح وproof pass",
+   "ok": true,
+   "detail": "{'ok': True, 'preflight': {'mode': 'fix', 'ok': True, 'before': {'narration_drop_risk': False, 'sfx_only_trap': False, 'audio_unlinked': [], 'active_audio_tracks': [], 'audio_clips': 0, 'video_clips': 1, 'uncovered_narration_seconds': 0.0, 'uncovered_video_clips': [], 'per_clip': [{'clip_id': 'خام-1"
+  },
+  {
+   "name": "HTTP: بلا ملف كلمات التوقيت تناسبي معلن لا مدّعى",
+   "ok": true,
+   "detail": "{'count': 6, 'timing': 'proportional_from_caption_clips', 'sources': {'proportional': 6}, 'meta': None, 'words_path': None, 'timing_repair': {'before': {'count': 6, 'overlaps': 0, 'glued_lt_20ms': 4, 'nonmonotonic_starts': 0, 'min_gap_s': 0.0, 'min_dur_s': 0.309}, 'after': {'count': 6, 'overlaps': 0"
+  },
+  {
+   "name": "HTTP words_path خارج الاستوديو/المشروع: 400",
+   "ok": true,
+   "detail": "b'{\"error\": \"words_path \\xd8\\xae\\xd8\\xa7\\xd8\\xb1\\xd8\\xac \\xd8\\xa7\\xd9\\x84\\xd8\\xa7\\xd8\\xb3\\xd8\\xaa\\xd9\\x88\\xd8\\xaf\\xd9\\x8a\\xd9\\x88/\\xd8\\xa7\\xd9\\x84\\xd9\\x85\\xd8\\xb4\\xd8\\xb1\\xd9\\x88\\xd8\\xb9 \\xd9\\x85\\xd8\\xb1\\xd9\\x81\\xd9\\x88\\xd8\\xb6\"}'"
+  },
+  {
+   "name": "HTTP workers غير صالح: 400",
+   "ok": true,
+   "detail": "b'{\"error\": \"workers \\xd8\\xa8\\xd9\\x8a\\xd9\\x86 1 \\xd9\\x8816\"}'"
+  }
+ ]
+}

@@ -1,0 +1,1487 @@
+{
+ "gate": "بوابة محتجزة جديدة تمامًا للمرشح الخامس",
+ "fingerprint_sha256": "8e76267e154ed554ee5c60eeb2609ec46081a2d9e1b3f306a24081f0254fff62",
+ "fingerprint_frozen_before_run": true,
+ "criteria_declared": {
+  "plans_retakes_after_fn_max": 0,
+  "plans_retakes_after_fp_max": 0,
+  "plans_retakes_after_f1_gte_hybrid": true,
+  "pairs_after_tp_min_of_18": 16,
+  "pairs_after_fp_max_of_18": 1,
+  "pairs_severe_fp_max": 0,
+  "pairs_after_tp_gte_hybrid": true,
+  "pairs_after_fp_lte_hybrid": true,
+  "pairs_after_fn_lte_hybrid": true,
+  "silence_after_all_long_hit": true,
+  "silence_after_speech_eaten_per_plan_max_s": 0.05,
+  "align_after_mae_per_plan_max_s": 0.1,
+  "align_after_mae_mean_lte_hybrid_plus_s": 0.001,
+  "align_after_within100_mean_gte_hybrid_minus": 0.001,
+  "align_anchored_after_mae_per_plan_max_s": 0.09,
+  "align_anchored_after_mae_mean_lte_hybrid_plus_s": 0.001,
+  "align_anchored_no_fallback": true,
+  "auto_delete_any": false
+ },
+ "seeds": {
+  "ورشة-النجار": 20290803,
+  "مزرعة-الجد": 20290817,
+  "محطة-الليل": 20290831,
+  "بيت-الطين": 20290914
+ },
+ "leads": {
+  "ورشة-النجار": 1.35,
+  "مزرعة-الجد": 1.3,
+  "محطة-الليل": 1.45,
+  "بيت-الطين": 1.25
+ },
+ "plans": {
+  "ورشة-النجار": {
+   "label": "ورشة-النجار",
+   "seed": 20290803,
+   "duration_s": 43.57,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 1.026,
+     "end": 1.4,
+     "rel_db": -11.1,
+     "overlaps_speech_s": 0.05
+    },
+    {
+     "type": "mouth_click",
+     "start": 0.389,
+     "end": 0.424,
+     "rel_db": -14.7
+    },
+    {
+     "type": "breath",
+     "start": 3.706,
+     "end": 4.121,
+     "rel_db": -9.5,
+     "overlaps_speech_s": 0.019
+    },
+    {
+     "type": "mouth_click",
+     "start": 3.61,
+     "end": 3.645,
+     "rel_db": -12.0
+    },
+    {
+     "type": "breath",
+     "start": 7.191,
+     "end": 7.665,
+     "rel_db": -10.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 12.852,
+     "end": 13.162,
+     "rel_db": -14.1,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 18.901,
+     "end": 19.121,
+     "rel_db": -14.3,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 24.378,
+     "end": 24.786,
+     "rel_db": -11.6,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "mouth_click",
+     "start": 22.793,
+     "end": 22.828,
+     "rel_db": -13.2
+    },
+    {
+     "type": "breath",
+     "start": 27.212,
+     "end": 27.706,
+     "rel_db": -10.2,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 29.953,
+     "end": 30.214,
+     "rel_db": -10.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 35.441,
+     "end": 35.661,
+     "rel_db": -11.1
+    },
+    {
+     "type": "breath",
+     "start": 38.524,
+     "end": 38.91,
+     "rel_db": -10.0,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 40.586,
+     "end": 40.938,
+     "rel_db": -12.4,
+     "overlaps_speech_s": 0.0
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7,
+     8,
+     10
+    ],
+    "tp": 2,
+    "fp": 2,
+    "fn": 1
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.0578,
+    "mae_end_s": 0.0668,
+    "median_start_s": 0.0105,
+    "p90_start_s": 0.185,
+    "max_start_s": 0.358,
+    "within_100ms": 0.789,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0564,
+    "mae_end_s": 0.0649,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.189,
+    "max_start_s": 0.355,
+    "within_100ms": 0.789,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false,
+   "retakes_hybrid": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7,
+     8,
+     10
+    ],
+    "tp": 2,
+    "fp": 2,
+    "fn": 1
+   },
+   "retakes_prev_candidate": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7,
+     10
+    ],
+    "tp": 3,
+    "fp": 1,
+    "fn": 0
+   },
+   "alignment_hybrid": {
+    "mae_start_s": 0.0564,
+    "mae_end_s": 0.0649,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.189,
+    "max_start_s": 0.355,
+    "within_100ms": 0.789,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after_method": "hybrid_guard_v3_unanchored",
+   "alignment_anchored_hybrid": {
+    "mae_start_s": 0.0647,
+    "mae_end_s": 0.0729,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1915,
+    "max_start_s": 0.357,
+    "within_100ms": 0.724,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after": {
+    "mae_start_s": 0.0647,
+    "mae_end_s": 0.0729,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1915,
+    "max_start_s": 0.357,
+    "within_100ms": 0.724,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after_method": "hybrid_guard_v3_anchored",
+   "alignment_anchored_fallback": false,
+   "auto_delete_after": false
+  },
+  "مزرعة-الجد": {
+   "label": "مزرعة-الجد",
+   "seed": 20290817,
+   "duration_s": 46.37,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 0.921,
+     "end": 1.337,
+     "rel_db": -9.1,
+     "overlaps_speech_s": 0.037
+    },
+    {
+     "type": "swallow",
+     "start": 0.48,
+     "end": 0.7,
+     "rel_db": -10.9
+    },
+    {
+     "type": "breath",
+     "start": 3.681,
+     "end": 4.056,
+     "rel_db": -12.7,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 8.461,
+     "end": 8.782,
+     "rel_db": -13.5,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 13.148,
+     "end": 13.605,
+     "rel_db": -14.3,
+     "overlaps_speech_s": 0.029
+    },
+    {
+     "type": "breath",
+     "start": 15.848,
+     "end": 16.077,
+     "rel_db": -9.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 17.916,
+     "end": 18.221,
+     "rel_db": -13.1,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 20.52,
+     "end": 20.74,
+     "rel_db": -11.8
+    },
+    {
+     "type": "mouth_click",
+     "start": 23.476,
+     "end": 23.511,
+     "rel_db": -15.4
+    },
+    {
+     "type": "breath",
+     "start": 29.054,
+     "end": 29.536,
+     "rel_db": -12.4,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 37.15,
+     "end": 37.37,
+     "rel_db": -13.2
+    },
+    {
+     "type": "breath",
+     "start": 41.267,
+     "end": 41.648,
+     "rel_db": -10.3,
+     "overlaps_speech_s": 0.0
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7,
+     8,
+     10
+    ],
+    "tp": 2,
+    "fp": 2,
+    "fn": 1
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 4,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.1148,
+    "mae_end_s": 0.1093,
+    "median_start_s": 0.014,
+    "p90_start_s": 0.3016,
+    "max_start_s": 0.85,
+    "within_100ms": 0.646,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0549,
+    "mae_end_s": 0.0627,
+    "median_start_s": 0.013,
+    "p90_start_s": 0.1846,
+    "max_start_s": 0.236,
+    "within_100ms": 0.747,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false,
+   "retakes_hybrid": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7,
+     8
+    ],
+    "tp": 2,
+    "fp": 1,
+    "fn": 1
+   },
+   "retakes_prev_candidate": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   },
+   "alignment_hybrid": {
+    "mae_start_s": 0.0549,
+    "mae_end_s": 0.0627,
+    "median_start_s": 0.013,
+    "p90_start_s": 0.1846,
+    "max_start_s": 0.236,
+    "within_100ms": 0.747,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after_method": "hybrid_guard_v3_unanchored",
+   "alignment_anchored_hybrid": {
+    "mae_start_s": 0.0621,
+    "mae_end_s": 0.0756,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.231,
+    "max_start_s": 0.313,
+    "within_100ms": 0.747,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after": {
+    "mae_start_s": 0.0621,
+    "mae_end_s": 0.0756,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.231,
+    "max_start_s": 0.313,
+    "within_100ms": 0.747,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after_method": "hybrid_guard_v3_anchored",
+   "alignment_anchored_fallback": false,
+   "auto_delete_after": false
+  },
+  "محطة-الليل": {
+   "label": "محطة-الليل",
+   "seed": 20290831,
+   "duration_s": 44.41,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 1.115,
+     "end": 1.426,
+     "rel_db": -11.1,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 7.77,
+     "end": 8.014,
+     "rel_db": -13.6,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 12.819,
+     "end": 13.153,
+     "rel_db": -11.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 15.462,
+     "end": 15.79,
+     "rel_db": -10.1,
+     "overlaps_speech_s": 0.048
+    },
+    {
+     "type": "breath",
+     "start": 16.826,
+     "end": 17.082,
+     "rel_db": -9.2,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 19.138,
+     "end": 19.489,
+     "rel_db": -10.3,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 24.646,
+     "end": 25.106,
+     "rel_db": -13.5,
+     "overlaps_speech_s": 0.031
+    },
+    {
+     "type": "swallow",
+     "start": 22.679,
+     "end": 22.899,
+     "rel_db": -11.3
+    },
+    {
+     "type": "breath",
+     "start": 29.529,
+     "end": 29.814,
+     "rel_db": -13.9,
+     "overlaps_speech_s": 0.031
+    },
+    {
+     "type": "breath",
+     "start": 35.065,
+     "end": 35.342,
+     "rel_db": -14.3,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "mouth_click",
+     "start": 34.51,
+     "end": 34.545,
+     "rel_db": -12.2
+    },
+    {
+     "type": "breath",
+     "start": 37.754,
+     "end": 37.989,
+     "rel_db": -12.0,
+     "overlaps_speech_s": 0.0
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     8
+    ],
+    "tp": 1,
+    "fp": 1,
+    "fn": 2
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.0536,
+    "mae_end_s": 0.0634,
+    "median_start_s": 0.008,
+    "p90_start_s": 0.1788,
+    "max_start_s": 0.471,
+    "within_100ms": 0.792,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0513,
+    "mae_end_s": 0.0597,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1734,
+    "max_start_s": 0.249,
+    "within_100ms": 0.779,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false,
+   "retakes_hybrid": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     8
+    ],
+    "tp": 2,
+    "fp": 1,
+    "fn": 1
+   },
+   "retakes_prev_candidate": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   },
+   "alignment_hybrid": {
+    "mae_start_s": 0.0513,
+    "mae_end_s": 0.0597,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1734,
+    "max_start_s": 0.249,
+    "within_100ms": 0.779,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after_method": "hybrid_guard_v3_unanchored",
+   "alignment_anchored_hybrid": {
+    "mae_start_s": 0.054,
+    "mae_end_s": 0.064,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1842,
+    "max_start_s": 0.395,
+    "within_100ms": 0.805,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after": {
+    "mae_start_s": 0.054,
+    "mae_end_s": 0.064,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1842,
+    "max_start_s": 0.395,
+    "within_100ms": 0.805,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after_method": "hybrid_guard_v3_anchored",
+   "alignment_anchored_fallback": false,
+   "auto_delete_after": false
+  },
+  "بيت-الطين": {
+   "label": "بيت-الطين",
+   "seed": 20290914,
+   "duration_s": 43.89,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 0.99,
+     "end": 1.301,
+     "rel_db": -13.1,
+     "overlaps_speech_s": 0.051
+    },
+    {
+     "type": "breath",
+     "start": 2.613,
+     "end": 2.901,
+     "rel_db": -9.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "mouth_click",
+     "start": 2.454,
+     "end": 2.489,
+     "rel_db": -13.5
+    },
+    {
+     "type": "breath",
+     "start": 6.312,
+     "end": 6.546,
+     "rel_db": -10.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 12.174,
+     "end": 12.432,
+     "rel_db": -9.9,
+     "overlaps_speech_s": 0.038
+    },
+    {
+     "type": "breath",
+     "start": 14.013,
+     "end": 14.358,
+     "rel_db": -10.9,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 26.063,
+     "end": 26.283,
+     "rel_db": -13.1
+    },
+    {
+     "type": "breath",
+     "start": 38.037,
+     "end": 38.421,
+     "rel_db": -11.5,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 40.671,
+     "end": 40.996,
+     "rel_db": -10.3,
+     "overlaps_speech_s": 0.0
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     8
+    ],
+    "tp": 1,
+    "fp": 1,
+    "fn": 2
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 7,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.0597,
+    "mae_end_s": 0.0673,
+    "median_start_s": 0.0105,
+    "p90_start_s": 0.1987,
+    "max_start_s": 0.513,
+    "within_100ms": 0.861,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0338,
+    "mae_end_s": 0.0414,
+    "median_start_s": 0.008,
+    "p90_start_s": 0.142,
+    "max_start_s": 0.252,
+    "within_100ms": 0.875,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false,
+   "retakes_hybrid": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     8
+    ],
+    "tp": 1,
+    "fp": 1,
+    "fn": 2
+   },
+   "retakes_prev_candidate": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     7
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   },
+   "alignment_hybrid": {
+    "mae_start_s": 0.0338,
+    "mae_end_s": 0.0414,
+    "median_start_s": 0.008,
+    "p90_start_s": 0.142,
+    "max_start_s": 0.252,
+    "within_100ms": 0.875,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after_method": "hybrid_guard_v3_unanchored",
+   "alignment_anchored_hybrid": {
+    "mae_start_s": 0.044,
+    "mae_end_s": 0.0509,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1882,
+    "max_start_s": 0.26,
+    "within_100ms": 0.833,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after": {
+    "mae_start_s": 0.044,
+    "mae_end_s": 0.0509,
+    "median_start_s": 0.01,
+    "p90_start_s": 0.1882,
+    "max_start_s": 0.26,
+    "within_100ms": 0.833,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_anchored_after_method": "hybrid_guard_v3_anchored",
+   "alignment_anchored_fallback": false,
+   "auto_delete_after": false
+  }
+ },
+ "pairs_rows_after": [
+  {
+   "a": "فتحت خزانة الملابس وشفت",
+   "b": "فتحت خزانة الملابس ولمحت ثوبا غريبا",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9273,
+   "pred": true
+  },
+  {
+   "a": "سكرت شباك الغرفة ورجعت السرير",
+   "b": "أغلقت نافذة الحجرة وعدت إلى السرير",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8751,
+   "pred": true
+  },
+  {
+   "a": "شلت الصندوق من عند الخزانة",
+   "b": "رفعت العلبة من قرب الخزانة",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9505,
+   "pred": true
+  },
+  {
+   "a": "قعدت جنب الباب أستنى أخوي",
+   "b": "جلست قرب الباب أنتظر أخي",
+   "retake": true,
+   "severe_negative": false,
+   "score": 1.0,
+   "pred": true
+  },
+  {
+   "a": "سمعت طرقا قويا على باب الشقة",
+   "b": "وصلني خبط قوي على باب الشقة",
+   "retake": true,
+   "severe_negative": false,
+   "score": 1.0,
+   "pred": true
+  },
+  {
+   "a": "حطيت جوالي في جيبي وطلعت",
+   "b": "وضعت هاتفي داخل جيبي وخرجت",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8533,
+   "pred": true
+  },
+  {
+   "a": "ركضت صوب البئر وأنا خايف",
+   "b": "جريت نحو البئر وأنا خايف",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9887,
+   "pred": true
+  },
+  {
+   "a": "وقفت ورا السيارة أطالع الطريق",
+   "b": "توقفت خلف العربية أنظر إلى الطريق",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8502,
+   "pred": true
+  },
+  {
+   "a": "مشيت لين وصلت الدكان",
+   "b": "سرت حتى وصلت المحل",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.92,
+   "pred": true
+  },
+  {
+   "a": "قعدت في المقهى جنب الشباك",
+   "b": "جلست في الكوفي قرب النافذة",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8343,
+   "pred": true
+  },
+  {
+   "a": "طفيت لمبة الصالة وقعدت",
+   "b": "أطفأت نور المجلس وجلست",
+   "retake": true,
+   "severe_negative": false,
+   "score": 1.0,
+   "pred": true
+  },
+  {
+   "a": "لقيت مفتاحا قديما في الدرج",
+   "b": "وجدت مفتاحا قديما داخل الدرج",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9356,
+   "pred": true
+  },
+  {
+   "a": "فتحت باب الثلاجة ولمحت",
+   "b": "فتحت باب الثلاجة وشفت علبة سوداء",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9256,
+   "pred": true
+  },
+  {
+   "a": "قفلت باب السطح ونزلت الدرج",
+   "b": "سكرت باب السطح وهبطت السلم",
+   "retake": true,
+   "severe_negative": false,
+   "score": 1.0,
+   "pred": true
+  },
+  {
+   "a": "شفت رجلا يعبر عند باب السوق",
+   "b": "لمحت رجلا يمر قرب بوابة السوق",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8938,
+   "pred": true
+  },
+  {
+   "a": "حطيت الكاميرا على الطاولة وجلست",
+   "b": "وضعت كاميرا فوق الميز وقعدت",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.8533,
+   "pred": true
+  },
+  {
+   "a": "وقفت قدام باب المدرسة أنتظر",
+   "b": "توقفت أمام باب المدرسة أنتظر",
+   "retake": true,
+   "severe_negative": false,
+   "score": 1.0,
+   "pred": true
+  },
+  {
+   "a": "نزلت من الباص ومشيت صوب البيت",
+   "b": "هبطت من الباص وسرت نحو المنزل",
+   "retake": true,
+   "severe_negative": false,
+   "score": 0.9221,
+   "pred": true
+  },
+  {
+   "a": "شفت حصانا أبيض عند البئر",
+   "b": "شفت حمارا أبيض عند البئر",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.845,
+   "pred": true
+  },
+  {
+   "a": "شفت قطة سوداء عند البركة",
+   "b": "شفت بطة سوداء عند البركة",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "كان لون سيارتي أبيض",
+   "b": "كان لون سيارتي أسود",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "دقيت باب الجيران أربع مرات",
+   "b": "دقيت باب الجيران تسع مرات",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.3811,
+   "pred": false
+  },
+  {
+   "a": "ما دخلت غرفة الضيوف ذيك الليلة",
+   "b": "دخلت غرفة الضيوف ذيك الليلة وقعدت",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.4063,
+   "pred": false
+  },
+  {
+   "a": "سمعت صوت خالتي تناديني من المطبخ",
+   "b": "سمعت صوت أختي تناديني من المطبخ",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "وقفت عند الجامعة أنتظر الباص",
+   "b": "وقفت عند الجامع أنتظر الباص",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "شربت قهوة ساخنة مع الفطور",
+   "b": "شربت شايا ساخنا مع الفطور",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "لقيت جوالا جديدا في الحقيبة",
+   "b": "لقيت كاميرا جديدة في الحقيبة",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "كان الجو غيم والهواء بارد",
+   "b": "كان الجو صحو والهواء حار",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "حطيت المقعد قدام الباب وجلست",
+   "b": "حطيت المقعد ورا الباب وجلست",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "سافرنا إلى القرية يوم الاثنين",
+   "b": "سافرنا إلى القرية يوم الأحد",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.3766,
+   "pred": false
+  },
+  {
+   "a": "وقفت عند الكنيسة أنتظر أخوي",
+   "b": "وقفت عند المسجد أنتظر أخوي",
+   "retake": false,
+   "severe_negative": true,
+   "score": 0.5,
+   "pred": false
+  },
+  {
+   "a": "جلست في الحوش وطفيت اللمبة",
+   "b": "جلست في الحوش وطفيت اللمبة ثم سمعت صوتا عند البوابة",
+   "retake": false,
+   "severe_negative": false,
+   "score": 0.4525,
+   "pred": false
+  },
+  {
+   "a": "وصلت البيت وحطيت حقيبتي عند الدرج",
+   "b": "وصلت البيت وحطيت حقيبتي عند الدرج بعدها دخلت المطبخ وسخنت العشاء",
+   "retake": false,
+   "severe_negative": false,
+   "score": 0.4648,
+   "pred": false
+  },
+  {
+   "a": "قفلت باب الغرفة ورجعت سريري",
+   "b": "قفلت باب الغرفة ورجعت سريري بعدين ناديت أخوي وسألته عن الصوت",
+   "retake": false,
+   "severe_negative": false,
+   "score": 0.4505,
+   "pred": false
+  },
+  {
+   "a": "وقفت عند شباك المجلس أطالع الحوش",
+   "b": "وقفت عند شباك المجلس أطالع الحوش ثم لمحت ظلا يعبر قرب البئر",
+   "retake": false,
+   "severe_negative": false,
+   "score": 0.4741,
+   "pred": false
+  },
+  {
+   "a": "فتحت باب المخزن ودخلت بهدوء",
+   "b": "فتحت باب المخزن ودخلت بهدوء وحطيت الصندوق على الرف وناديت أمي",
+   "retake": false,
+   "severe_negative": false,
+   "score": 0.4502,
+   "pred": false
+  }
+ ],
+ "summary": {
+  "plans_retakes_hybrid": {
+   "tp": 7,
+   "fp": 5,
+   "fn": 5,
+   "f1": 0.5833
+  },
+  "plans_retakes_after": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "f1": 1.0
+  },
+  "pairs_hybrid": {
+   "tp": 15,
+   "fp": 5,
+   "fn": 3,
+   "tn": 13,
+   "severe_fp": 5,
+   "n": 36
+  },
+  "pairs_after": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 0,
+   "tn": 17,
+   "severe_fp": 1,
+   "n": 36
+  },
+  "pairs_prev_candidate": {
+   "tp": 18,
+   "fp": 4,
+   "fn": 0,
+   "tn": 14,
+   "severe_fp": 4,
+   "n": 36
+  },
+  "silence_after_hit": 16,
+  "silence_long_total": 16,
+  "silence_after_speech_eaten_max_s": 0.0,
+  "align_mae_hybrid_mean_s": 0.0491,
+  "align_mae_after_mean_s": 0.0491,
+  "align_mae_after_worst_s": 0.0564,
+  "align_within100_hybrid_mean": 0.7975,
+  "align_within100_after_mean": 0.7975,
+  "align_anchored_mae_hybrid_mean_s": 0.0562,
+  "align_anchored_mae_after_mean_s": 0.0562,
+  "align_anchored_mae_after_worst_s": 0.0647,
+  "align_anchored_fallbacks": 0,
+  "auto_delete_any": false
+ },
+ "checks": [
+  {
+   "name": "خطط محاولات المرشح الخامس بلا FN",
+   "pass": true,
+   "detail": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   }
+  },
+  {
+   "name": "خطط محاولات المرشح الخامس بلا FP",
+   "pass": true,
+   "detail": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   }
+  },
+  {
+   "name": "خطط محاولات F1 المرشح >= hybrid",
+   "pass": true,
+   "detail": [
+    0.5833,
+    1.0
+   ]
+  },
+  {
+   "name": "أزواج TP المرشح >= 16/18",
+   "pass": true,
+   "detail": {
+    "tp": 18,
+    "fp": 1,
+    "fn": 0,
+    "tn": 17,
+    "severe_fp": 1,
+    "n": 36
+   }
+  },
+  {
+   "name": "أزواج FP المرشح <= 1/18",
+   "pass": true,
+   "detail": {
+    "tp": 18,
+    "fp": 1,
+    "fn": 0,
+    "tn": 17,
+    "severe_fp": 1,
+    "n": 36
+   }
+  },
+  {
+   "name": "أزواج سلبية شديدة FP=0",
+   "pass": false,
+   "detail": {
+    "tp": 18,
+    "fp": 1,
+    "fn": 0,
+    "tn": 17,
+    "severe_fp": 1,
+    "n": 36
+   }
+  },
+  {
+   "name": "أزواج TP المرشح >= hybrid",
+   "pass": true,
+   "detail": [
+    {
+     "tp": 15,
+     "fp": 5,
+     "fn": 3,
+     "tn": 13,
+     "severe_fp": 5,
+     "n": 36
+    },
+    {
+     "tp": 18,
+     "fp": 1,
+     "fn": 0,
+     "tn": 17,
+     "severe_fp": 1,
+     "n": 36
+    }
+   ]
+  },
+  {
+   "name": "أزواج FP المرشح <= hybrid",
+   "pass": true,
+   "detail": [
+    {
+     "tp": 15,
+     "fp": 5,
+     "fn": 3,
+     "tn": 13,
+     "severe_fp": 5,
+     "n": 36
+    },
+    {
+     "tp": 18,
+     "fp": 1,
+     "fn": 0,
+     "tn": 17,
+     "severe_fp": 1,
+     "n": 36
+    }
+   ]
+  },
+  {
+   "name": "أزواج FN المرشح <= hybrid",
+   "pass": true,
+   "detail": [
+    {
+     "tp": 15,
+     "fp": 5,
+     "fn": 3,
+     "tn": 13,
+     "severe_fp": 5,
+     "n": 36
+    },
+    {
+     "tp": 18,
+     "fp": 1,
+     "fn": 0,
+     "tn": 17,
+     "severe_fp": 1,
+     "n": 36
+    }
+   ]
+  },
+  {
+   "name": "صمت المرشح يصيب كل الطويل",
+   "pass": true,
+   "detail": [
+    16,
+    16
+   ]
+  },
+  {
+   "name": "صمت المرشح أكل كلام <= 0.05ث/خطة",
+   "pass": true,
+   "detail": 0.0
+  },
+  {
+   "name": "محاذاة MAE المرشح <= 0.10ث/خطة",
+   "pass": true,
+   "detail": 0.0564
+  },
+  {
+   "name": "محاذاة MAE متوسط المرشح <= hybrid+0.001",
+   "pass": true,
+   "detail": [
+    0.0491,
+    0.0491
+   ]
+  },
+  {
+   "name": "محاذاة within100 المرشح >= hybrid-0.001",
+   "pass": true,
+   "detail": [
+    0.7975,
+    0.7975
+   ]
+  },
+  {
+   "name": "محاذاة مراسٍ MAE المرشح <= 0.09ث/خطة",
+   "pass": true,
+   "detail": 0.0647
+  },
+  {
+   "name": "محاذاة مراسٍ متوسط المرشح <= hybrid+0.001",
+   "pass": true,
+   "detail": [
+    0.0562,
+    0.0562
+   ]
+  },
+  {
+   "name": "محاذاة مراسٍ بلا رجوع",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "لا حذف آلي",
+   "pass": true,
+   "detail": false
+  }
+ ],
+ "passed": false,
+ "decision": "لا فرض ولا دمج افتراضي: بقي القائم افتراضيًا وhybrid/بعد اللاحق/الخامس اختياريين؛ الفشل موثّق بالأرقام أعلاه",
+ "limits": "فورمانت مركّب لا راوٍ بشري، معجم يدوي بلا تضمين دلالي، محاذاة بلا نموذج فونيمي، لا سماع بشري ولا فحص هاتف، غير جاهز لاعتماد نشر؛ اقتراحات قص فقط auto_delete=False باعتماد بشري."
+}

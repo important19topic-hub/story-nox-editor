@@ -1,0 +1,2174 @@
+{
+ "generated_at_riyadh": "2026-12-21T09:51:24+03:00",
+ "root": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي",
+ "py_files_scanned": 367,
+ "canonical_modules": 87,
+ "unclassified": [],
+ "no_paired_test": [],
+ "loads_program_violations": [],
+ "missing_refs": [],
+ "modules": [
+  {
+   "module": "benchmark-minterpolate-Q5.py",
+   "layer": "جودة/قياس",
+   "boundary": "مشاهد مولّدة بفريمات محتجزة -> PSNR/SSIM/فريمات/كلفة minterpolate Q5",
+   "never": "applied=False؛ الافتراضي fps filter ولا فرض من مولّد",
+   "lines": 285,
+   "defs": 11,
+   "doc_first": "Benchmark Q5: جودة/كلفة minterpolate الاختياري بفريمات محتجزة معلومة.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "ربط-انتقالات-Q5.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-minterpolate-Q5.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-بان-بكسل-Q6.py",
+   "layer": "جودة/قياس",
+   "boundary": "مشاهد مولّدة موسومة -> قياس بان phase correlation وحكم Q6",
+   "never": "applied=False؛ مولّد لا خام راوٍ ولا حكم بصري بشري مدّعى",
+   "lines": 377,
+   "defs": 12,
+   "doc_first": "Benchmark بند Q6 «بان من البكسل» — فيديوهات مولّدة موسومة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "فحص-زوم-بكسل-Q6.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-بان-بكسل-Q6.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-تعويض-drift-05.py",
+   "layer": "جودة/قياس",
+   "boundary": "حالات drift مولّدة موسومة -> خطأ ppm/نهاية قبل وبعد وحجب fp/fn بند 05",
+   "never": "applied=False؛ مولّد لا خام كاميرتين حقيقيتين ولا فرض افتراضي",
+   "lines": 325,
+   "defs": 10,
+   "doc_first": "Benchmark بند 05 «تعويض drift» — مولّد موسوم حتمي ببذرة ثابتة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "تعويض-drift-مزامنة-05.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-05.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-تعويض-drift-غير-خطي-05.py",
+   "layer": "جودة/قياس",
+   "boundary": "drift غير خطي مولّد موسوم -> حجب fail-closed أو خطة ضمن تسامح معلن، fp/fn بند 05",
+   "never": "applied=False؛ مولّد لا خام كاميرتين حقيقيتين، المسار الخطي الافتراضي",
+   "lines": 314,
+   "defs": 8,
+   "doc_first": "Benchmark بند 05 «drift غير خطي» — مولّد موسوم حتمي ببذرة ثابتة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "benchmark-تعويض-drift-05.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-غير-خطي-05.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-تعويض-drift-قطعي-05.py",
+   "layer": "جودة/قياس",
+   "boundary": "drift غير خطي مولّد موسوم -> خطة قطعية opt-in وخطأ قبل/بعد وحجب قفزة، fp/fn بند 05",
+   "never": "applied=False؛ مولّد لا خام كاميرتين حقيقيتين ولا رندر منفذ للخطة",
+   "lines": 303,
+   "defs": 6,
+   "doc_first": "Benchmark بند 05 «تعويض drift غير خطي قطعي» — مولّد موسوم حتمي",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "benchmark-تعويض-drift-غير-خطي-05.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-قطعي-05.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-تمريرة-واحدة-Deliver.py",
+   "layer": "جودة/قياس",
+   "boundary": "غراف مولّد موسوم -> PSNR/زمن/استدعاءات مواصفة Deliver تمريرة واحدة مقابل ثنائي",
+   "never": "مولّد لا خام راوٍ؛ عتبات معلنة قبل التشغيل ولا حكم نشر مدّعى",
+   "lines": 160,
+   "defs": 2,
+   "doc_first": "Benchmark موسوم: مواصفة Deliver بتمريرة واحدة مقابل المسار القائم",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "أدوات-صوت-ومهام.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تمريرة-واحدة-Deliver.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-دوران-بكسل-Q6.py",
+   "layer": "جودة/قياس",
+   "boundary": "مشاهد مولّدة موسومة -> قياس دوران log-polar وحكم Q6",
+   "never": "applied=False؛ حد 5°/ث مقترح بانتظار تأكيد ولا حجب اعتماد قبل التأكيد",
+   "lines": 450,
+   "defs": 12,
+   "doc_first": "Benchmark بند Q6 «دوران من البكسل» — فيديوهات مولّدة موسومة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "فحص-زوم-بكسل-Q6.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-دوران-بكسل-Q6.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "benchmark-ظلمة-جرافيك-15.py",
+   "layer": "جودة/قياس",
+   "boundary": "15 مشهدًا مولّدًا موسومًا -> قياس تباين/حجب/رفع/banding بند 15",
+   "never": "applied=False؛ لا فرض ولا حكم بصري بشري مدّعى",
+   "lines": 457,
+   "defs": 13,
+   "doc_first": "Benchmark بند 15 «ظلمة + جرافيك معًا» — مشاهد مظلمة مولّدة موسومة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "فحص-باندينج-Q1.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-ظلمة-جرافيك-15.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "color-node-graph-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec Color Node Graph Serial opt-in -> تمريرة lutrgb/colorchannelmixer ذرية",
+   "never": "محايد/الكل Bypass بلا ملفات؛ لا تطبيق بلا opt-in؛ تعارض عجلات/منحنيات مفردة مرفوض؛ عجلة جزئية مرفوضة",
+   "lines": 886,
+   "defs": 41,
+   "doc_first": "Color Node Graph للتصدير — عقد Serial لبرنامج مونتاج Story Nox:",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-color-node-graph-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "fairlight-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec Fairlight EQ/Dynamics/Mixer opt-in -> تمريرة مرشحات صوت ذرية وفيديو منسوخ",
+   "never": "محايد بلا ملفات؛ لا تطبيق بلا opt-in؛ limiter افتراضي الواجهة مشغّل ومعلن؛ لا عزل stems",
+   "lines": 665,
+   "defs": 24,
+   "doc_first": "Fairlight للتصدير — EQ ستة نطاقات + Compressor/Gate/Limiter +",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-fairlight-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "fusion-تصدير.py",
+   "layer": "رندر",
+   "boundary": "spec عقد Fusion opt-in -> تمريرة Blur/Glow/Color/Transform/Background/Text ذرية",
+   "never": "محايد/الكل Bypass بلا ملفات؛ لا تطبيق بلا opt-in؛ تركيب معاينة بتقريبات معلنة وخلفية مكشوف سوداء",
+   "lines": 634,
+   "defs": 22,
+   "doc_first": "Fusion Node Inspector للتصدير — opt-in صريح، بنفس عقد بقية",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-fusion-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "photo-develop-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec Photo Develop WB/Tone/Presence opt-in -> تمريرة colorchannelmixer/lutrgb/convolution ذرية",
+   "never": "محايد/مطفأ بلا ملفات؛ لا تطبيق بلا opt-in؛ حالة كليب محدد على البرنامج كاملًا؛ تشبع فعّال >2 geq بطيء",
+   "lines": 791,
+   "defs": 35,
+   "doc_first": "Photo Develop للتصدير — وحدة backend مستقلة تطبّق حالة Photo",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-photo-develop-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "power-window-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec Power Window opt-in -> تمريرة geq ذرية",
+   "never": "محايد بلا ملفات؛ لا تطبيق بلا opt-in؛ highlight مرفوض؛ geq بطيء جدًا قصير فقط",
+   "lines": 970,
+   "defs": 44,
+   "doc_first": "Power Window للتصدير — وحدة backend مستقلة تطبّق حالة PowerWindow",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-power-window-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "qualifier-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec Qualifier HSL opt-in -> تمريرة geq ذرية",
+   "never": "محايد بلا ملفات؛ لا تطبيق بلا opt-in؛ geq بطيء قصير فقط",
+   "lines": 688,
+   "defs": 28,
+   "doc_first": "Qualifier HSL للتصدير — وحدة backend مستقلة تطبّق حالة Qualifier",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-qualifier-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "stems-حوار-سرير.py",
+   "layer": "صوت",
+   "boundary": "مسارات مشروع -> stems حوار/سرير/مؤثرات مرندرة",
+   "never": "لا تخمين دور؛ غير المصنف معلن ويحجب الاعتماد",
+   "lines": 786,
+   "defs": 16,
+   "doc_first": "استخراج stems حوار/سرير من مسارات المشروع — قياس Q3/14 كاملًا",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-stems-حوار-سرير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "transform-تصدير.py",
+   "layer": "رندر",
+   "boundary": "spec Transform/Crop/كي فريم opt-in -> تمريرة هندسة overlay ذرية بمقاس البرنامج",
+   "never": "محايد بلا ملفات؛ لا تطبيق بلا opt-in؛ Mode غير normal مرفوض؛ هندسة كليب محدد على البرنامج كاملًا؛ شفافية متحركة geq بطيء",
+   "lines": 383,
+   "defs": 10,
+   "doc_first": "Transform/Crop/Keyframe للتصدير (opt-in، مطفأ افتراضيًا).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-transform-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أدوات-صوت-ومهام.py",
+   "layer": "صوت/مهام",
+   "boundary": "إضافات ffmpeg محلية + مزامنة Multicam اقتراحية + قائمة Render دائمة + مواصفة Deliver مشتقة/بتمريرة واحدة opt-in -> نتائج مقاسة",
+   "never": "قطع Multicam pending_approval وapplied=False؛ مواصفة بلا opt-in لا شيء وvp9 لا single-pass؛ لا كتابة فوق قائم ولا حذف ولا shell",
+   "lines": 2739,
+   "defs": 49,
+   "doc_first": "أدوات صوت ومهام — وحدة مستقلة للدمج في برنامج.py (لا تعدّله).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "proof.py",
+    "بوابات-تصدير-08-14-15.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-أدوات-صوت-ومهام.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أدوات-صورة-متقدمة.py",
+   "layer": "صورة",
+   "boundary": "Clone متحقق SHA-256 + تثبيت vidstab/deshake + تصحيح عدسة -> ناتج مقاس قبل/بعد",
+   "never": "الوجهة القائمة لا تُمس؛ لا حذف آلي ولا نشر",
+   "lines": 625,
+   "defs": 19,
+   "doc_first": "أدوات صورة متقدمة — Story Nox (وحدة مستقلة للدمج من المنسّق).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-أدوات-صورة-متقدمة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "إصلاح-صوت-وكابشن.py",
+   "layer": "صوت/كابشن",
+   "boundary": "خام+نص -> صوت منظف وكابشن ASS/SRT/VTT",
+   "never": "لا نشر",
+   "lines": 895,
+   "defs": 35,
+   "doc_first": "إصلاح-صوت-وكابشن — وحدة قابلة للدمج في برنامج.py (جولة إصلاح كل المشاكل، وحدة ب)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-تصميم-Q2.py",
+    "اختبارات-مقترنة-رؤية-وصوت-ومميزات-رؤية.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "إعدادات-موشن-Q4.py",
+   "layer": "جودة",
+   "boundary": "motion-config.json -> مدد/easing محسومة",
+   "never": "لا مدة مخترعة؛ null يُحسم مركزيًا أو يُرفض",
+   "lines": 196,
+   "defs": 7,
+   "doc_first": "Q4 — motion-config: ملف واحد (motion-config.json) لمدد/easing كل",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-إعدادات-موشن-Q4.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "استلام-وتجهيز-فيديو.py",
+   "layer": "استلام",
+   "boundary": "خام+نوع/عنوان -> فحص قبول ومسار طويل/شورت",
+   "never": "لا مونتاج ولا نشر؛ الأصل لا يُمس",
+   "lines": 325,
+   "defs": 12,
+   "doc_first": "استلام خام Story Nox وتجهيز مساري الفيديو الطويل والشورت.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "طبقة-موصلات-03.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-استلام-وتجهيز.py",
+    "اختبارات-موصلات-واعتماد-03-12.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "استمرار-محدود-13.py",
+   "layer": "فريق",
+   "boundary": "معايير+حد جولات -> وقف معلن بسجل برهان",
+   "never": "وقف الحد ليس نجاحًا",
+   "lines": 138,
+   "defs": 4,
+   "doc_first": "استمرار-محدود-13.py — Prompt 13: keep-going محدود بسجل برهان كل جولة.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-09-11-13.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "اعتماد-جماعي-12.py",
+   "layer": "اعتماد",
+   "boundary": "دفعة جاهزة -> اعتماد واحد + تدقيق JSONL",
+   "never": "غير الجاهز يُرفض كله؛ لا نشر مستنتج",
+   "lines": 963,
+   "defs": 24,
+   "doc_first": "Prompt 12 — اعتماد جماعي: الجاهز فقط كدفعة واحدة، بتأكيد واحد.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-اعتماد-هاتف-12.py",
+    "اختبارات-جلسات-TLS-اعتماد-12.py",
+    "اختبارات-موصلات-واعتماد-03-12.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "انتقالات-Q5.py",
+   "layer": "جودة",
+   "boundary": "قطع معلنة -> قرار انتقال/conform/إيقاع",
+   "never": "لا بناء قطع من مشروع وحده",
+   "lines": 384,
+   "defs": 11,
+   "doc_first": "انتقالات Q5 — قاعدة قرار صريحة + conform fps + انعكاس حركة + قفل إيقاع",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-minterpolate-Q5.py",
+    "اختبارات-انتقالات-Q5.py",
+    "اختبارات-ربط-انتقالات-Q5.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "برنامج.py",
+   "layer": "نواة/واجهة",
+   "boundary": "طلب HTTP/CLI ومشروع -> رندر/حالة محفوظة",
+   "never": "لا منطق جودة خاص؛ يحمّل الوحدات ولا يُستورد منها",
+   "lines": 29006,
+   "defs": 280,
+   "doc_first": "برنامج المونتاج — نقطة الدخول النهائية الواحدة (Story Nox)",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "color-node-graph-تصدير.py",
+    "fairlight-تصدير.py",
+    "fusion-تصدير.py",
+    "house_rules.py",
+    "hybrid-محاذاة-وكشف.py",
+    "opt-in-انزلاق-لاحق-ثامن.py",
+    "opt-in-انزلاق-لاحق-حادي-عشر.py",
+    "opt-in-انزلاق-لاحق-سابع.py",
+    "photo-develop-تصدير.py",
+    "power-window-تصدير.py",
+    "proof.py",
+    "qualifier-تصدير.py",
+    "stems-حوار-سرير.py",
+    "transform-تصدير.py",
+    "vad-متكيف-ضجيج.py",
+    "أدوات-صوت-ومهام.py",
+    "أدوات-صورة-متقدمة.py",
+    "إصلاح-fp-fn.py",
+    "إصلاح-صوت-وكابشن.py",
+    "إعدادات-موشن-Q4.py",
+    "استلام-وتجهيز-فيديو.py",
+    "استمرار-محدود-13.py",
+    "اعتماد-جماعي-12.py",
+    "برنامج-المونتاج.py",
+    "برومبتات-12-16.py",
+    "بوابات-تصدير-08-14-15.py",
+    "بوابة-Q7-وتم-02-مفروضة.py",
+    "بوابة-جودة.py",
+    "بوابة-دمج-جودة-Q7.py",
+    "تتبع-وبيرول-دلالي.py",
+    "تحرير-دقيق-وحفظ.py",
+    "تحسين-جودة.py",
+    "تحسين-رؤية-وصوت.py",
+    "تحسين-كابشن-محاذاة.py",
+    "تحسين-موشن-وكاش.py",
+    "تدريب-ديناميكية-أوسع.py",
+    "تدريب-ديناميكية-حادة.py",
+    "تدريب-واقعي-أصعب.py",
+    "تراكب-غراف-كليبات.py",
+    "تشخيص-مصادر.py",
+    "تصنيف-داكن-حي.py",
+    "تقرير-علو-Q3.py",
+    "تلوين-حر-وسكوب.py",
+    "تلوين-وميكس.py",
+    "تمديد-وجلد.py",
+    "توكنات-تصميم-Q2.py",
+    "جودة-Q1-Q7.py",
+    "خط-لون-Q1.py",
+    "خطة-بطاقات-مرجع-06.py",
+    "ربط-انتقالات-Q5.py",
+    "رندر-جرافيك-Q2.py",
+    "رندر-غراف-وسرعة.py",
+    "روبريك-موشن-09.py",
+    "زوم-وكاميرا-Q6.py",
+    "ستايل-موشن-عمودي.py",
+    "سجل-تغيير-وبوابة-تم-02.py",
+    "سحب-قص-وغراف.py",
+    "طبقة-موصلات-03.py",
+    "عجلات-تلوين-تصدير.py",
+    "غراف-لكل-كليب.py",
+    "فحص-باندينج-Q1.py",
+    "فحص-زوم-بكسل-Q6.py",
+    "قدرات-محلية.py",
+    "قناع-وتتبع-وبيرول.py",
+    "قواعد-منزل-10.py",
+    "قياس-روبريك-فريمات.py",
+    "كابشن-كلمة.py",
+    "محاذاة-بلا-فجوات.py",
+    "محاذاة-راوي-واقعي.py",
+    "محاذاة-نهائي-ملتصق.py",
+    "محاولات-وغراف-معزول.py",
+    "مرشح-hybrid-التاسع-عشر.py",
+    "مرشح-hybrid-التاسع.py",
+    "مرشح-hybrid-الثالث-عشر.py",
+    "مرشح-hybrid-الثالث-والعشرون.py",
+    "مرشح-hybrid-الثامن-عشر.py",
+    "مرشح-hybrid-الثامن-والعشرون.py",
+    "مرشح-hybrid-الثامن.py",
+    "مرشح-hybrid-الثاني-عشر.py",
+    "مرشح-hybrid-الثاني-والعشرون.py",
+    "مرشح-hybrid-الحادي-عشر.py",
+    "مرشح-hybrid-الحادي-والعشرون.py",
+    "مرشح-hybrid-الخامس-عشر.py",
+    "مرشح-hybrid-الخامس-والعشرون.py",
+    "مرشح-hybrid-الخامس.py",
+    "مرشح-hybrid-الرابع-عشر.py",
+    "مرشح-hybrid-الرابع-والعشرون.py",
+    "مرشح-hybrid-السابع-عشر.py",
+    "مرشح-hybrid-السابع-والعشرون.py",
+    "مرشح-hybrid-السادس-عشر.py",
+    "مرشح-hybrid-السادس-والعشرون.py",
+    "مرشح-hybrid-السادس.py",
+    "مرشح-hybrid-العاشر.py",
+    "مرشح-hybrid-العشرون.py",
+    "مرشح-hybrid-بعد-اللاحق.py",
+    "مرشح-hybrid-لاحق.py",
+    "مرشح-vad-ثمن-حماية.py",
+    "مرشح-vad-لاحق.py",
+    "مرشح-vad-مراجعة-تالٍ.py",
+    "مرشح-انزلاق-لاحق-ثالث.py",
+    "مرشح-انزلاق-لاحق-ثاني.py",
+    "مرشح-انزلاق-لاحق-خامس.py",
+    "مرشح-انزلاق-لاحق-رابع.py",
+    "مرشح-انزلاق-لاحق-سادس.py",
+    "مرشح-انزلاق-لاحق.py",
+    "مرشح-انهيار-أعمق-لاحق.py",
+    "مرشح-انهيار-قائم-لاحق.py",
+    "مرشح-حيوان-لاحق.py",
+    "مرشح-ذروة-احتفاظ-آمن.py",
+    "مرشح-ذروة-ضجيج-لاحق.py",
+    "مرشح-ذروة-ضجيج-وهمس.py",
+    "مرشح-محاذاة-شاملة-وهمس-أخفت.py",
+    "مرشح-محاذاة-مرساة-زائدة.py",
+    "مزامنة-كاميرات-05.py",
+    "مسار-موحد-محاولات-وديناميكية.py",
+    "مسح-سواد-طويل.py",
+    "مشغل-فريق-11.py",
+    "مشغّل-موحد.py",
+    "معالجة-تجميد-سواد.py",
+    "مميزات-تحرير.py",
+    "مميزات-رؤية.py",
+    "منتقي-قائمتين-16.py",
+    "موجة-صوتية.py",
+    "واجهة-prompt07.py",
+    "واجهة-دمج-vad-منتقى-محروسة.py",
+    "وحدة-تحرير-متقدم.py",
+    "وحدة-تصدير.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-09-11-13.py",
+    "اختبارات-color-node-graph-تصدير.py",
+    "اختبارات-fairlight-تصدير.py",
+    "اختبارات-overlay-سحب-كابشن.py",
+    "اختبارات-photo-develop-تصدير.py",
+    "اختبارات-power-window-تصدير.py",
+    "اختبارات-prompt07-واجهة.py",
+    "اختبارات-qualifier-تصدير.py",
+    "اختبارات-stems-حوار-سرير.py",
+    "اختبارات-transform-تصدير.py",
+    "اختبارات-أدوات-صورة-متقدمة.py",
+    "اختبارات-إصلاح-fp-fn-محتجزة2.py",
+    "اختبارات-إصلاح-fp-fn.py",
+    "اختبارات-اعتماد-هاتف-12.py",
+    "اختبارات-التحرير-والمشاريع.py",
+    "اختبارات-النهائي.py",
+    "اختبارات-باندينج-وجرافيك-ودمج-Q1-Q2-Q7.py",
+    "اختبارات-بوابات-run-project.py",
+    "اختبارات-بوابات-تصدير-08-14-15.py",
+    "اختبارات-بوابة-Q7-وتم-02-مفروضة.py",
+    "اختبارات-تايملاين-كل-الصفحات.py",
+    "اختبارات-تايملاين-مزدوج.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-جلسات-TLS-اعتماد-12.py",
+    "اختبارات-خطة-بطاقات-06.py",
+    "اختبارات-دمج-خط-لون-Q1.py",
+    "اختبارات-دمج-كابشن-وتصدير.py",
+    "اختبارات-ربط-09-11-13-16.py",
+    "اختبارات-ربط-drift-مشروع-05.py",
+    "اختبارات-ربط-موضع-كابشن-ass.py",
+    "اختبارات-ستايل-موشن-عمودي.py",
+    "اختبارات-عجلات-تلوين-تصدير.py",
+    "اختبارات-فحص-زوم-بكسل-Q6.py",
+    "اختبارات-فصل-صوت.py",
+    "اختبارات-فهرس-تايملاين-وmutations-دائمة.py",
+    "اختبارات-قواعد-منزل-10.py",
+    "اختبارات-كاش-كابشن-وخام-طويل.py",
+    "اختبارات-مرشح-hybrid-التاسع.py",
+    "اختبارات-مرشح-hybrid-الثامن.py",
+    "اختبارات-مرشح-hybrid-الخامس.py",
+    "اختبارات-مرشح-hybrid-السابع.py",
+    "اختبارات-مرشح-hybrid-السادس.py",
+    "اختبارات-مرشح-hybrid-بعد-اللاحق.py",
+    "اختبارات-مرشح-hybrid-تالٍ.py",
+    "اختبارات-مرشح-hybrid-لاحق.py",
+    "اختبارات-مزامنة-تايملاين.py",
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py",
+    "اختبارات-مسار-موحد-محاولات-وديناميكية.py",
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py",
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py",
+    "اختبارات-موصلات-واعتماد-03-12.py",
+    "اختبارات-واجهة-احترافية-مدمجة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "بوابات-تصدير-08-14-15.py",
+   "layer": "جودة",
+   "boundary": "ناتج مصدّر -> تقرير بوابات بعد التصدير",
+   "never": "اقتراح رفع مؤثرات فقط؛ لا تطبيق آلي",
+   "lines": 754,
+   "defs": 20,
+   "doc_first": "بوابات تصدير آلية 08/14/15 — تعمل بعد كل تصدير قانوني",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-ظلمة-جرافيك-15.py",
+    "اختبارات-stems-حوار-سرير.py",
+    "اختبارات-بوابات-تصدير-08-14-15.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "بوابة-Q7-وتم-02-مفروضة.py",
+   "layer": "عملية/قياس",
+   "boundary": "حزمة جودة -> بوابة دمج/تم وbenchmark كليب",
+   "never": "أداة قياس تحمّل القانوني للbenchmark فقط؛ لا مسار إنتاج",
+   "lines": 1410,
+   "defs": 35,
+   "doc_first": "بوابة Q7 المفروضة + كشف الفشل غير المسجل 02 — وحدة معزولة",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "proof.py",
+    "برنامج.py",
+    "بوابة-دمج-جودة-Q7.py",
+    "تشغيل-كل-الاختبارات.py",
+    "سجل-تغيير-وبوابة-تم-02.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": "benchmark نفس الكليب عبر المسار القانوني",
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-بوابة-Q7-وتم-02-مفروضة.py",
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py",
+    "اختبارات-مقترنة-تشغيل-كل-الاختبارات.py"
+   ],
+   "swappable": false
+  },
+  {
+   "module": "بوابة-دمج-جودة-Q7.py",
+   "layer": "جودة",
+   "boundary": "حزمة تغيير جودة -> سماح/حجب دمج ببرهان",
+   "never": "لا دمج فعلي؛ حكم بوابة فقط",
+   "lines": 340,
+   "defs": 7,
+   "doc_first": "بوابة دمج جودة Q7 — benchmark على نفس الكليب + تقرير تعارضات Q1–Q6",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-باندينج-وجرافيك-ودمج-Q1-Q2-Q7.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تتبع-وبيرول-دلالي.py",
+   "layer": "رؤية",
+   "boundary": "مشروع -> تتبع دلالي مقترح",
+   "never": "لا إدراج آلي",
+   "lines": 932,
+   "defs": 21,
+   "doc_first": "تتبع-وبيرول-دلالي.py — وحدة جديدة مستقلة لبرنامج مونتاج Story Nox",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "قناع-وتتبع-وبيرول.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-قناع-وتتبع-دلالي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تحرير-دقيق-وحفظ.py",
+   "layer": "تحرير",
+   "boundary": "عمليات تحرير -> مشروع محفوظ ذريًا/undo",
+   "never": "لا تصدير",
+   "lines": 2113,
+   "defs": 44,
+   "doc_first": "تحرير دقيق وحفظ تلقائي واسترداد — وحدة قابلة للدمج في برنامج.py",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "تحسين-مكتبة/أ/نموذج-متعدد-المسارات.py",
+    "توكنات-تصميم-Q2.py",
+    "نموذج-متعدد-المسارات.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تحسين-جودة.py",
+   "layer": "جودة",
+   "boundary": "مشروع -> إصلاحات Q مقاسة",
+   "never": "لا فرض افتراضي",
+   "lines": 782,
+   "defs": 21,
+   "doc_first": "تحسين-جودة.py — عامل ب (جولة مميزات تحسين): تصحيح Q1/Q2/Q7 دون تعديل",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "جودة-Q1-Q7.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-جودة-وكابشن-محاذاة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تحسين-رؤية-وصوت.py",
+   "layer": "رؤية",
+   "boundary": "مشروع -> تحسينات رؤية/صوت مقاسة",
+   "never": "لا فرض افتراضي",
+   "lines": 806,
+   "defs": 21,
+   "doc_first": "تحسين-رؤية-وصوت.py — عامل ب، جولة أعلى التحسينات (19 ديسمبر 2026).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "مميزات-رؤية.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-رؤية-وصوت-ومميزات-رؤية.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تحسين-كابشن-محاذاة.py",
+   "layer": "صوت/كابشن",
+   "boundary": "كابشن -> محاذاة محسنة",
+   "never": "لا نشر",
+   "lines": 780,
+   "defs": 19,
+   "doc_first": "تحسين-كابشن-محاذاة.py — عامل أ (جولة أعلى التحسينات): إصلاح Q7 الهامشية",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إصلاح-صوت-وكابشن.py",
+    "تحسين-جودة.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-جودة-وكابشن-محاذاة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تحسين-موشن-وكاش.py",
+   "layer": "رندر",
+   "boundary": "موشن -> كي فريمات easing وكاش",
+   "never": "linear بلا تبرير مرفوض",
+   "lines": 868,
+   "defs": 35,
+   "doc_first": "تحسين موشن وكاش — وحدة ج (جولة أعلى التحسينات)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-إعدادات-موشن-Q4.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تراكب-غراف-كليبات.py",
+   "layer": "رندر",
+   "boundary": "كليبات متراكبة -> تركيب بلا ترميز مزدوج",
+   "never": "لا قرار قص",
+   "lines": 1011,
+   "defs": 20,
+   "doc_first": "تراكب غراف كليبات بلا ترميز مزدوج — وحدة جديدة مستقلة",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "رندر-غراف-وسرعة.py",
+    "غراف-لكل-كليب.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تشخيص-مصادر.py",
+   "layer": "نواة/واجهة",
+   "boundary": "مصدر -> تشخيص قدرات",
+   "never": "لا تعديل مصدر",
+   "lines": 155,
+   "defs": 6,
+   "doc_first": "تشخيص-مصادر.py — قدرات التشخيص المنقولة في F4 من الخادم المتقاعد",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "جودة-Q1-Q7.py",
+    "قياس-روبريك-فريمات.py",
+    "مخطط-موحد.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تشغيل-كل-الاختبارات.py",
+   "layer": "عملية",
+   "boundary": "مجموعات قائمة -> نتيجة regression",
+   "never": "لا إخفاء فشل مجموعة",
+   "lines": 138,
+   "defs": 3,
+   "doc_first": "يشغّل كل مجموعات اختبارات استوديو-الإنتاج القائمة ذات الصلة بالبرنامج",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "اختبارات-الأساس.py",
+    "اختبارات-التحرير-والمشاريع.py",
+    "اختبارات-النهائي.py",
+    "اختبارات-النواة.py",
+    "اختبارات-تحسين-أ.py",
+    "اختبارات-تحسين-ب.py",
+    "اختبارات-ج.py",
+    "اختبارات-جودة-Q.py",
+    "اختبارات-جولة-أقوى-أ.py",
+    "اختبارات-جولة-تالية-أ.py",
+    "اختبارات-دمج-أ.py",
+    "اختبارات-دمج-كابشن-وتصدير.py",
+    "اختبارات-شامل-ج.py",
+    "اختبارات-طبقة-نظام-البرومبتات.py",
+    "اختبارات-مراحل-0-3.py",
+    "اختبارات-مراحل-4-7.py",
+    "اختبارات-واجهة.py",
+    "اختبارات.py",
+    "برنامج.py",
+    "بوابة-Q7-وتم-02-مفروضة.py",
+    "بوابة-دمج-جودة-Q7.py",
+    "سجل-تغيير-وبوابة-تم-02.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-تشغيل-كل-الاختبارات.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تصنيف-داكن-حي.py",
+   "layer": "رؤية",
+   "boundary": "فريمات -> داكن حي/سواد كاقتراح",
+   "never": "اقتراح باعتماد بشري فقط",
+   "lines": 671,
+   "defs": 19,
+   "doc_first": "تصنيف-داكن-حي.py — تصنيف أدق: داكن حي مقابل سواد/داكن مجمّد (مسار ب).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "معالجة-تجميد-سواد.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-تصنيف-داكن-حي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تعويض-drift-مزامنة-05.py",
+   "layer": "مزامنة",
+   "boundary": "كاميرتان + opt-in صريح -> drift ppm من نوافذ عبر الزمن وخطة تعويض pending؛ opt-in ثانٍ -> منحنى قطعي غير خطي",
+   "never": "applied=False؛ بلا opt-in لا تقدير ولا لمس ملفات؛ ثقة منخفضة/متطرف/قفزة محجوب",
+   "lines": 1619,
+   "defs": 34,
+   "doc_first": "تعويض drift مزامنة 05 — قدرة opt-in صريحة فوق إزاحة عالمية واحدة",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "مزامنة-صوتية.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-05.py",
+    "اختبارات-ربط-drift-مشروع-05.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تقرير-علو-Q3.py",
+   "layer": "جودة",
+   "boundary": "ناتج+حوار+سرير -> حكم قبول loudness وتقرير",
+   "never": "لا تطبيع ولا تعديل صوت",
+   "lines": 668,
+   "defs": 12,
+   "doc_first": "تقرير علو Q3 — بوابة قبول واحدة مرفقة بكل تصدير (Story Nox)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-stems-حوار-سرير.py",
+    "اختبارات-تقرير-علو-Q3.py",
+    "اختبارات-ربط-علو-Q3-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تلوين-حر-وسكوب.py",
+   "layer": "صوت/لون",
+   "boundary": "فريم -> سكوب/تلوين حر",
+   "never": "لا تصدير",
+   "lines": 895,
+   "defs": 27,
+   "doc_first": "تلوين حر وسكوب — وحدة مستقلة لبرنامج مونتاج Story Nox",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "تمديد-وجلد.py",
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تلوين-وميكس.py",
+   "layer": "صوت/لون",
+   "boundary": "مشروع -> تلوين وميكسر",
+   "never": "لا قص محتوى",
+   "lines": 977,
+   "defs": 36,
+   "doc_first": "تلوين وميكس — وحدة مستقلة لبرنامج مونتاج Story Nox",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "تمديد-وجلد.py",
+   "layer": "تحرير",
+   "boundary": "كليب -> تمديد/حماية جلد",
+   "never": "لا حذف آلي",
+   "lines": 956,
+   "defs": 22,
+   "doc_first": "تمديد التايملاين بسحب القص + حماية جلد أدق — وحدة جديدة مستقلة (عامل ب)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "تلوين-حر-وسكوب.py",
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "توكنات-تصميم-Q2.py",
+   "layer": "جودة",
+   "boundary": "design-tokens.json -> قيم جرافيك موحدة",
+   "never": "لا قيم مخترعة خارج الملف",
+   "lines": 374,
+   "defs": 8,
+   "doc_first": "Q2 — design tokens: ملف واحد (design-tokens.json) للألوان والفونتات",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-تصميم-Q2.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "حدود-توسع-prompt04.py",
+   "layer": "عملية/قياس",
+   "boundary": "أحجام مشروع -> قياس زمن تحرير/undo/redo",
+   "never": "أداة قياس تحمّل القانوني في مجلد مؤقت؛ لا تعديل إنتاج",
+   "lines": 458,
+   "defs": 11,
+   "doc_first": "حدود-توسع-prompt04.py — Prompt 04: حد توسع مقاس برقم لا ادعاء.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "برنامج.py",
+    "وحدة-تحرير-متقدم.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": "قياس حدود التوسع على النموذج القانوني",
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-تاريخ-دلتا-prompt04.py",
+    "اختبارات-حدود-توسع-prompt04.py",
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py"
+   ],
+   "swappable": false
+  },
+  {
+   "module": "خطة-بطاقات-مرجع-06.py",
+   "layer": "تخطيط",
+   "boundary": "مقاطع/تفريغ مرجع -> بطاقات مشهد باعتماد بشري",
+   "never": "لا جلب رابط ولا تطبيق آلي ولا B-roll مُدرج",
+   "lines": 351,
+   "defs": 11,
+   "doc_first": "خطة بطاقات مشهد من مرجع معلوم محلي — بند 06-05.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-خطة-بطاقات-06.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "ربط-انتقالات-Q5.py",
+   "layer": "جودة",
+   "boundary": "مشروع -> ربط انتقالات Q5 بالرندر",
+   "never": "لا قطع بلا سبب مسجل",
+   "lines": 745,
+   "defs": 20,
+   "doc_first": "ربط انتقالات Q5 بالمشروع والرندر — إكمال الباقي المعلن في التدقيق",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "انتقالات-Q5.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-minterpolate-Q5.py",
+    "اختبارات-ربط-انتقالات-Q5.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "رندر-جرافيك-Q2.py",
+   "layer": "جرافيك",
+   "boundary": "نص/توكنات -> رندر supersample مقاس",
+   "never": "لا قص نص خارج منطقة الأمان صامتًا",
+   "lines": 461,
+   "defs": 17,
+   "doc_first": "رندر جرافيك SVG/supersample Q2 من design tokens واحد",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-باندينج-وجرافيك-ودمج-Q1-Q2-Q7.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "رندر-غراف-وسرعة.py",
+   "layer": "رندر",
+   "boundary": "منحنى غراف -> فريمات مرندرة",
+   "never": "لا تحرير",
+   "lines": 977,
+   "defs": 23,
+   "doc_first": "رندر منحنيات Graph Editor فعليًا في التصدير — وحدة جديدة مستقلة",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "سحب-قص-وغراف.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-ربط-drift-مشروع-05.py",
+    "اختبارات-رندر-غراف-وسرعة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "روبريك-موشن-09.py",
+   "layer": "جودة",
+   "boundary": "درجات معايير -> حكم إعادة تحت 6",
+   "never": "معايير بشرية غائبة تحجب؛ لا حكم بصري آلي",
+   "lines": 882,
+   "defs": 19,
+   "doc_first": "روبريك-موشن-09.py — Prompt 09: روبريك موشن موثق بمراجع مهنية مسماة.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "senior_motion.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-09-11-13.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "ستايل-موشن-عمودي.py",
+   "layer": "جرافيك",
+   "boundary": "مشروع/كلمات -> preset موشن عمودي بهوية Story Nox",
+   "never": "لا هوية مرجع منسوخة ولا حذف/تطبيق آلي",
+   "lines": 941,
+   "defs": 25,
+   "doc_first": "Preset «موشن عمودي» — ستايل ريل مرجعي محلل فريم بفريم، قابل للتنفيذ.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-ستايل-موشن-عمودي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "سجل-تغيير-وبوابة-تم-02.py",
+   "layer": "عملية",
+   "boundary": "تسليم/بند -> سطر سجل ملزم/حكم «تم»",
+   "never": "لا حذف/تعديل تاريخ؛ فشل مفتوح يحجب «تم»",
+   "lines": 278,
+   "defs": 11,
+   "doc_first": "سجل تغيير واحد ملزم + بوابة «تم» 02 — جاهز للربط بسطر واحد",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "سحب-قص-وغراف.py",
+   "layer": "تحرير",
+   "boundary": "سحب مؤشر/كي فريم -> خطة قص/غراف",
+   "never": "لا رندر نهائي",
+   "lines": 1228,
+   "defs": 30,
+   "doc_first": "سحب قص بالمؤشر + Graph Editor للكي فريمات — وحدة جديدة مستقلة",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py",
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-إعدادات-موشن-Q4.py",
+    "اختبارات-توكنات-تصميم-Q2.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-ربط-drift-مشروع-05.py",
+    "اختبارات-رندر-غراف-وسرعة.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "طبقة-موصلات-03.py",
+   "layer": "موصلات",
+   "boundary": "طلب موصل -> نتيجة/فشل منظم",
+   "never": "مدفوع محجوب بلا إذن يسمي الكلفة والمأذِن",
+   "lines": 668,
+   "defs": 16,
+   "doc_first": "Prompt 03 — طبقة موصلات أدوات/خدمات (MCP-equivalent) محلية مجانية.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-موصلات-واعتماد-03-12.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "عجلات-تلوين-تصدير.py",
+   "layer": "صوت/لون",
+   "boundary": "spec عجلات opt-in -> تمريرة lutrgb ذرية",
+   "never": "محايد بلا ملفات؛ لا تطبيق بلا opt-in",
+   "lines": 572,
+   "defs": 24,
+   "doc_first": "عجلات تلوين التصدير — Color Wheels (Lift/Gamma/Gain/Offset) لبرنامج",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-عجلات-تلوين-تصدير.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "غراف-لكل-كليب.py",
+   "layer": "رندر",
+   "boundary": "كليب+غراف -> طبقة مرندرة",
+   "never": "لا تجميع نهائي",
+   "lines": 545,
+   "defs": 19,
+   "doc_first": "غراف لكل كليب قبل التركيب — وحدة جديدة مستقلة",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py",
+    "رندر-غراف-وسرعة.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-تراكب-غراف-وتلوين-وميكس.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "فحص-باندينج-Q1.py",
+   "layer": "جودة",
+   "boundary": "فريم -> قياس banding/مقارنة تدهور",
+   "never": "عتبات مقترحة لا حكم بشري",
+   "lines": 252,
+   "defs": 9,
+   "doc_first": "فحص banding ومقارنة مصدر/تصدير Q1 — فريم بفريم",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-باندينج-وجرافيك-ودمج-Q1-Q2-Q7.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "فحص-زوم-بكسل-Q6.py",
+   "layer": "جودة",
+   "boundary": "ناتج+خطة زوم -> قياس بكسل بعد التصدير",
+   "never": "حجب اعتماد عند تجاوز؛ لا حذف ناتج",
+   "lines": 1033,
+   "defs": 25,
+   "doc_first": "فحص-زوم-بكسل-Q6.py — Q6 من البكسل لا من الخطة المعلنة.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "زوم-وكاميرا-Q6.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-بان-بكسل-Q6.py",
+    "اختبارات-benchmark-دوران-بكسل-Q6.py",
+    "اختبارات-فحص-زوم-بكسل-Q6.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "قدرات-محلية.py",
+   "layer": "نواة/واجهة",
+   "boundary": "طلب -> قدرة محلية مجانية",
+   "never": "لا مدفوع",
+   "lines": 418,
+   "defs": 12,
+   "doc_first": "قدرات-محلية.py — قدرات واجهة-تايملاين.py (8766) المنقولة في F4 إلى",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "proof.py",
+    "بصري.py",
+    "حلول-العوائق.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "قناع-وتتبع-وبيرول.py",
+   "layer": "رؤية",
+   "boundary": "مشروع -> قناع/تتبع/B-roll مقترح",
+   "never": "لا إدراج B-roll آلي",
+   "lines": 1122,
+   "defs": 34,
+   "doc_first": "قناع-وتتبع-وبيرول.py — وحدة جديدة مستقلة لبرنامج مونتاج Story Nox",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "تحسين-رؤية-وصوت.py",
+    "مميزات-رؤية.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-قناع-وتتبع-دلالي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "قواعد-منزل-10.py",
+   "layer": "اعتماد",
+   "boundary": "مشروع مفتوح -> حجب/اقتراحات pending_review",
+   "never": "لا اعتماد آلي لقاعدة جديدة",
+   "lines": 841,
+   "defs": 22,
+   "doc_first": "قواعد-منزل-10.py — Prompt 10 مرجعية فعليًا لا مخزنة فقط (مسار ج).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-قواعد-منزل-10.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "محاذاة-بلا-فجوات.py",
+   "layer": "محاذاة",
+   "boundary": "كلام متصل -> محاذاة بلا فجوات",
+   "never": "اقتراحات فقط",
+   "lines": 527,
+   "defs": 14,
+   "doc_first": "محاذاة-بلا-فجوات.py — محاذاة كلام متصل بلا فجوات صمت بين الكلمات.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إصلاح-صوت-وكابشن.py",
+    "تحسين-كابشن-محاذاة.py",
+    "محاذاة-نهائي-ملتصق.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-محاذاة-بلا-فجوات.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "محاذاة-راوي-واقعي.py",
+   "layer": "محاذاة",
+   "boundary": "خام+نص -> محاذاة كلمات/اقتراحات قص",
+   "never": "اقتراحات فقط؛ لا قص آلي",
+   "lines": 2132,
+   "defs": 51,
+   "doc_first": "محاذاة-راوي-واقعي.py — محاذاة على صوت أقرب للراوي الحقيقي + خام أصعب.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إصلاح-صوت-وكابشن.py",
+    "محاذاة-بلا-فجوات.py",
+    "محاولات-وغراف-معزول.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-محاذاة-بلا-فجوات.py",
+    "اختبارات-مقترنة-محاذاة-راوي-ونهائي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "محاذاة-نهائي-ملتصق.py",
+   "layer": "محاذاة",
+   "boundary": "نهائي ملتصق -> إصلاح محاذاة كلمات",
+   "never": "اقتراحات فقط",
+   "lines": 448,
+   "defs": 12,
+   "doc_first": "محاذاة-نهائي-ملتصق.py — إصلاح ضعف محاذاة الكلمات على النهائي الملتصق.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إصلاح-صوت-وكابشن.py",
+    "تحسين-كابشن-محاذاة.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-محاذاة-راوي-ونهائي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "محاولات-وغراف-معزول.py",
+   "layer": "محاذاة",
+   "boundary": "خام -> كشف محاولات معادة مقترح",
+   "never": "لا حذف آلي",
+   "lines": 1284,
+   "defs": 27,
+   "doc_first": "كاشف محاولات معادة بالفهم + رندر غراف/موشن كطبقة معزولة — عامل ج",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py",
+    "توكنات-تصميم-Q2.py",
+    "سحب-قص-وغراف.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-محاذاة-راوي-ونهائي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مذكرة-معمارية-01.py",
+   "layer": "عملية",
+   "boundary": "شجرة كود -> مذكرة حدود/اقتران/مخاطر",
+   "never": "لا تعديل كود؛ مسح وتوليد فقط",
+   "lines": 435,
+   "defs": 4,
+   "doc_first": "مذكرة معمارية محدثة 01 — مولّدة من الكود الفعلي، لا مكتوبة يدويًا",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "benchmark-minterpolate-Q5.py",
+    "benchmark-بان-بكسل-Q6.py",
+    "benchmark-تعويض-drift-05.py",
+    "benchmark-تعويض-drift-غير-خطي-05.py",
+    "benchmark-تعويض-drift-قطعي-05.py",
+    "benchmark-تمريرة-واحدة-Deliver.py",
+    "benchmark-دوران-بكسل-Q6.py",
+    "benchmark-ظلمة-جرافيك-15.py",
+    "color-node-graph-تصدير.py",
+    "fairlight-تصدير.py",
+    "fusion-تصدير.py",
+    "photo-develop-تصدير.py",
+    "power-window-تصدير.py",
+    "qualifier-تصدير.py",
+    "stems-حوار-سرير.py",
+    "transform-تصدير.py",
+    "أدوات-صوت-ومهام.py",
+    "أدوات-صورة-متقدمة.py",
+    "أساس-R/manifest-تراخيص.py",
+    "أساس-R/بوابة-تصدير-أصول.py",
+    "أساس-R/بوابة-دمج.py",
+    "أساس-R/بوابة-نشر.py",
+    "أساس-R/تحقق-verify.py",
+    "أساس-R/حالة-STATE.py",
+    "أساس-R/خط-لون-Q1.py",
+    "أساس-R/زوم-وكاميرا-Q6.py",
+    "أساس-R/قفل-جلسة.py",
+    "إصلاح-صوت-وكابشن.py",
+    "إعدادات-موشن-Q4.py",
+    "استلام-وتجهيز-فيديو.py",
+    "استمرار-محدود-13.py",
+    "اعتماد-جماعي-12.py",
+    "انتقالات-Q5.py",
+    "برنامج.py",
+    "بوابات-تصدير-08-14-15.py",
+    "بوابة-Q7-وتم-02-مفروضة.py",
+    "بوابة-دمج-جودة-Q7.py",
+    "تتبع-وبيرول-دلالي.py",
+    "تحرير-دقيق-وحفظ.py",
+    "تحسين-جودة.py",
+    "تحسين-رؤية-وصوت.py",
+    "تحسين-كابشن-محاذاة.py",
+    "تحسين-موشن-وكاش.py",
+    "تراكب-غراف-كليبات.py",
+    "تشخيص-مصادر.py",
+    "تشغيل-كل-الاختبارات.py",
+    "تصنيف-داكن-حي.py",
+    "تعويض-drift-مزامنة-05.py",
+    "تقرير-علو-Q3.py",
+    "تلوين-حر-وسكوب.py",
+    "تلوين-وميكس.py",
+    "تمديد-وجلد.py",
+    "توكنات-تصميم-Q2.py",
+    "حدود-توسع-prompt04.py",
+    "خطة-بطاقات-مرجع-06.py",
+    "ربط-انتقالات-Q5.py",
+    "رندر-جرافيك-Q2.py",
+    "رندر-غراف-وسرعة.py",
+    "روبريك-موشن-09.py",
+    "ستايل-موشن-عمودي.py",
+    "سجل-تغيير-وبوابة-تم-02.py",
+    "سحب-قص-وغراف.py",
+    "طبقة-موصلات-03.py",
+    "عجلات-تلوين-تصدير.py",
+    "غراف-لكل-كليب.py",
+    "فحص-باندينج-Q1.py",
+    "فحص-زوم-بكسل-Q6.py",
+    "قدرات-محلية.py",
+    "قناع-وتتبع-وبيرول.py",
+    "قواعد-منزل-10.py",
+    "محاذاة-بلا-فجوات.py",
+    "محاذاة-راوي-واقعي.py",
+    "محاذاة-نهائي-ملتصق.py",
+    "محاولات-وغراف-معزول.py",
+    "مزامنة-كاميرات-05.py",
+    "مسار-موحد-محاولات-وديناميكية.py",
+    "مسح-سواد-طويل.py",
+    "مشغل-فريق-11.py",
+    "معالجة-تجميد-سواد.py",
+    "معايرة-أرضية-مؤثرات-14-Q3.py",
+    "مميزات-تحرير.py",
+    "مميزات-رؤية.py",
+    "منتقي-قائمتين-16.py",
+    "موجة-صوتية.py",
+    "واجهة-prompt07.py",
+    "وحدة-تحرير-متقدم.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-05.py",
+    "اختبارات-benchmark-تعويض-drift-قطعي-05.py",
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مزامنة-كاميرات-05.py",
+   "layer": "مزامنة",
+   "boundary": "كاميرات -> إزاحات بثقة وخطة وضع اقتراحية",
+   "never": "applied=False؛ ثقة منخفضة محجوبة لا مخمّنة",
+   "lines": 241,
+   "defs": 6,
+   "doc_first": "مزامنة كاميرات 05 — أمر جاهز للربط بسطر واحد (Story Nox)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "تعويض-drift-مزامنة-05.py",
+    "مزامنة-صوتية.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-تعويض-drift-05.py",
+    "اختبارات-مزامنة-benchmark-05.py",
+    "اختبارات-مزامنة-وسجل-ومعمارية-05-02-01.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مسار-موحد-محاولات-وديناميكية.py",
+   "layer": "محاذاة",
+   "boundary": "خام -> محاولات/ديناميكية مقترحة",
+   "never": "لا حذف آلي",
+   "lines": 772,
+   "defs": 14,
+   "doc_first": "مسار-موحد-محاولات-وديناميكية.py — وحدة واحدة تنسّق:",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إصلاح-fp-fn.py",
+    "تدريب-ديناميكية-أوسع.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مسار-موحد-محاولات-وديناميكية.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مسح-سواد-طويل.py",
+   "layer": "رؤية",
+   "boundary": "فيديو طويل -> مسح سواد هرمي مقترح",
+   "never": "اقتراح باعتماد",
+   "lines": 498,
+   "defs": 12,
+   "doc_first": "مسح-سواد-طويل.py — مسح سواد هرمي/تكيفي للفيديو الطويل لا يفوت القصير جدًا.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "معالجة-تجميد-سواد.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-تجميد-سواد-ومسح-طويل.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مشغل-فريق-11.py",
+   "layer": "فريق",
+   "boundary": "مهمة -> تسليم محرر->QA ببصمة",
+   "never": "ready_for_human_approval فقط؛ لا اعتماد ذاتي",
+   "lines": 1101,
+   "defs": 18,
+   "doc_first": "مشغل-فريق-11.py — Prompt 11: مشغّل فريق كودي فوق مكتب الإيجنتس القائم.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "برنامج.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-09-11-13.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "معالجة-تجميد-سواد.py",
+   "layer": "رؤية",
+   "boundary": "سواد مجمد -> معالجة مقترحة",
+   "never": "اقتراح باعتماد",
+   "lines": 1142,
+   "defs": 27,
+   "doc_first": "معالجة-تجميد-سواد.py — معالجة تجميد السواد الذي يُفشل Q4، باقتراح واعتماد فقط.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "جودة-Q1-Q7.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-تجميد-سواد-ومسح-طويل.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "معايرة-أرضية-مؤثرات-14-Q3.py",
+   "layer": "جودة/قياس",
+   "boundary": "36 خلطة مولدة معلومة -> مقترح أرضية مؤثرات 14 وفجوة Q3 موثق",
+   "never": "applied=False بانتظار تأكيد المستخدم؛ لا تغيير افتراضي ولا سماع بشري مدّعى",
+   "lines": 696,
+   "defs": 17,
+   "doc_first": "معايرة مقاسة لأرضية مؤثرات 14 وعتبات فجوة Q3 — مقترح فقط applied=False",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "stems-حوار-سرير.py",
+    "بوابات-تصدير-08-14-15.py",
+    "تقرير-علو-Q3.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-معايرة-أرضية-مؤثرات-14-Q3.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مميزات-تحرير.py",
+   "layer": "تحرير",
+   "boundary": "مشروع -> مميزات تحرير",
+   "never": "لا نشر",
+   "lines": 564,
+   "defs": 16,
+   "doc_first": "مميزات تحرير — وحدة ج (جولة مميزات تحسين)",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "مميزات-رؤية.py",
+   "layer": "رؤية",
+   "boundary": "فريم -> وجه/موضوع خوارزمي محلي",
+   "never": "ليس نموذج وجوه؛ ثقة منخفضة fallback آمن",
+   "lines": 480,
+   "defs": 14,
+   "doc_first": "مميزات-رؤية.py — كشف وجه/موضوع محلي بلا تنزيل وبلا مدفوع.",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-مقترنة-رؤية-وصوت-ومميزات-رؤية.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "منتقي-قائمتين-16.py",
+   "layer": "تخطيط",
+   "boundary": "اختيار+سبب لماذا-الآن -> قبول/رفض",
+   "never": "خارج القائمتين مرفوض بلا استبدال",
+   "lines": 133,
+   "defs": 4,
+   "doc_first": "منتقي Prompt 16 — اختيار من قائمتي العشرين فقط (06 و07 المحدثتين).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-منتقي-قائمتين-16.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "موجة-صوتية.py",
+   "layer": "صوت/كابشن",
+   "boundary": "صوت -> قمم موجة للواجهة",
+   "never": "لا تعديل صوت",
+   "lines": 36,
+   "defs": 1,
+   "doc_first": "موجة-صوتية.py — الموديول القانوني لقمم الموجة الصوتية (F4).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-النهائي.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "واجهة-prompt07.py",
+   "layer": "نواة/واجهة",
+   "boundary": "حالة مشروع -> عناصر واجهة 07",
+   "never": "لا رندر ولا حفظ مباشر",
+   "lines": 2142,
+   "defs": 32,
+   "doc_first": "Prompt 07 — بنود واجهة ناقصة/جزئية فوق الواجهة القانونية (برنامج.py:8770).",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py",
+    "تحسين-كابشن-محاذاة.py",
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-prompt07-واجهة.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "وحدة-تحرير-متقدم.py",
+   "layer": "تحرير",
+   "boundary": "مشروع -> عمليات متقدمة",
+   "never": "لا واجهة",
+   "lines": 840,
+   "defs": 21,
+   "doc_first": "وحدة تحرير متقدم قابلة للدمج في البرنامج-النهائي/برنامج.py — وحدة أ",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "إعدادات-موشن-Q4.py",
+    "توكنات-تصميم-Q2.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-تاريخ-دلتا-prompt04.py",
+    "اختبارات-توكنات-وموشن-إكمال-Q2-Q4.py",
+    "اختبارات-مقترنة-قدرات-محلية-وتشخيص-مصادر.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/manifest-تراخيص.py",
+   "layer": "اعتماد",
+   "boundary": "مكتبة ملحقات -> manifest تراخيص",
+   "never": "لا أصل بلا مصدر/ترخيص",
+   "lines": 209,
+   "defs": 3,
+   "doc_first": "R9 — manifest تراخيص من مكتبة الملحقات.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-أساس-R.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/بوابة-تصدير-أصول.py",
+   "layer": "اعتماد",
+   "boundary": "أصول -> سماح/حجب بترخيص موثق",
+   "never": "غير الموثق محجوب",
+   "lines": 83,
+   "defs": 3,
+   "doc_first": "بوابة أصول آلية للنشر والتصدير (R5/R9).",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-أساس-R.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/بوابة-دمج.py",
+   "layer": "عملية",
+   "boundary": "regression -> سماح/حجب دمج",
+   "never": "opt-in فقط للمرشحين",
+   "lines": 71,
+   "defs": 3,
+   "doc_first": "R8 — بوابة دمج: regression 19/19 قبل أي دمج + feature flags opt-in فقط.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "برنامج.py",
+    "تشغيل-كل-الاختبارات.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": true,
+   "paired_tests": [
+    "أساس-R/اختبارات-مقترنة-بوابة-دمج-وتحقق-verify.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/بوابة-نشر.py",
+   "layer": "اعتماد",
+   "boundary": "علامات مراجعة -> سماح/حجب نشر",
+   "never": "لا اعتماد نشر من مركّب",
+   "lines": 69,
+   "defs": 2,
+   "doc_first": "R5 — بوابة نشر آلية: لا اعتماد نشر بلا ثلاث علامات صريحة.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "بوابة-تصدير-أصول.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-أساس-R.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/تحقق-verify.py",
+   "layer": "عملية",
+   "boundary": "STATE+ملفات -> حكم verify",
+   "never": "لا إعادة تجميد لقطة",
+   "lines": 67,
+   "defs": 2,
+   "doc_first": "R2 — verify واحد: ملفات أساسية + 19 مجموعة + STATE.json + اختبارات الأساس.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "manifest-تراخيص.py",
+    "اختبار-واجهة-headless.py",
+    "اختبارات-أساس-R.py",
+    "برنامج.py",
+    "بوابة-تصدير-أصول.py",
+    "بوابة-دمج.py",
+    "بوابة-نشر.py",
+    "تحسين-رؤية-وصوت.py",
+    "تدقيق-كاش-وبروكسي.py",
+    "تدقيق-وجه.py",
+    "تشغيل-كل-الاختبارات.py",
+    "حالة-STATE.py",
+    "قفل-جلسة.py",
+    "مميزات-رؤية.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-مقترنة-بوابة-دمج-وتحقق-verify.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/حالة-STATE.py",
+   "layer": "عملية",
+   "boundary": "حالة بنود -> STATE.json/check",
+   "never": "مصدر حقيقة واحد لا يُكتب من وحدات جانبية",
+   "lines": 98,
+   "defs": 4,
+   "doc_first": "R1 — STATE.json مصدر حقيقة واحد.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [
+    "اختبارات-أساس-R.py",
+    "بوابة-تصدير-أصول.py",
+    "بوابة-دمج.py",
+    "بوابة-نشر.py",
+    "تحقق-verify.py",
+    "قفل-جلسة.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-أساس-R.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/خط-لون-Q1.py",
+   "layer": "جودة",
+   "boundary": "وسوم مصدر -> خطة تحويل لون/حجب مجهول",
+   "never": "لا رندر وحده؛ يقرر ويحوّل بأمر المستدعي",
+   "lines": 307,
+   "defs": 8,
+   "doc_first": "خط-لون-Q1.py — وحدة معزولة لسدّ فجوة Q1 في مكتبة البرومبتات:",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-دمج-خط-لون-Q1.py",
+    "أساس-R/اختبارات-خط-لون-Q1.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/زوم-وكاميرا-Q6.py",
+   "layer": "جودة",
+   "boundary": "خطة زوم بسبب -> قبول/رفض قبل الرندر",
+   "never": "لا حركة بلا سبب معلن",
+   "lines": 685,
+   "defs": 26,
+   "doc_first": "زوم-وكاميرا-Q6.py — وحدة معزولة لسدّ فجوة Q6 في مكتبة البرومبتات:",
+   "parse_error": "",
+   "loaded_by_program": true,
+   "loads": [
+    "سحب-قص-وغراف.py"
+   ],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "اختبارات-benchmark-بان-بكسل-Q6.py",
+    "اختبارات-benchmark-دوران-بكسل-Q6.py",
+    "أساس-R/اختبارات-زوم-وكاميرا-Q6.py"
+   ],
+   "swappable": true
+  },
+  {
+   "module": "أساس-R/قفل-جلسة.py",
+   "layer": "عملية",
+   "boundary": "جلسة/وحدة -> قفل/رفض تعارض",
+   "never": "لا كسر قفل حي صامت",
+   "lines": 79,
+   "defs": 6,
+   "doc_first": "R3 — قفل ملف ضد الجلسات المتوازية.",
+   "parse_error": "",
+   "loaded_by_program": false,
+   "loads": [],
+   "loads_program_violation": false,
+   "loads_program_declared": null,
+   "invokes_program_cli": false,
+   "paired_tests": [
+    "أساس-R/اختبارات-أساس-R.py"
+   ],
+   "swappable": true
+  }
+ ],
+ "risks": [
+  {
+   "risk": "نواة أحادية: برنامج.py ‏29006 سطرًا و280 تعريفًا يجمع واجهة وتصديرًا وتحريرًا؛ أي تعديل فيه يهدد الكل",
+   "mitigation": "كل قدرة جديدة وحدة معزولة بسطر ربط واحد (كما 05/02/01)؛ لا منطق جديد داخل النواة إلا ربطًا، وregression قبل/بعد"
+  },
+  {
+   "risk": "وحدات غير مصنفة في سجل الحدود: 0 (لا شيء) — حدودها غير معلنة فقابلية تبديلها غير مثبتة",
+   "mitigation": "تسجيل كل وحدة قانونية في REGISTRY عند إنشائها؛ المذكرة المولدة تُظهر غير المصنف ولا تخفيه"
+  },
+  {
+   "risk": "وحدات قانونية بلا اختبار مقترن يذكرها: 0 — تبديلها بلا شبكة أمان",
+   "mitigation": "اختبار مستقل لكل وحدة قبل ربطها (Q7)؛ القائمة في المذكرة هي قائمة العمل مرتبة بالأكبر حجمًا"
+  },
+  {
+   "risk": "اقتران بالتحميل بالمسار (importlib + أسماء ملفات عربية حرفية): إعادة تسمية ملف تكسر المحمّل صامتًا حتى وقت التشغيل",
+   "mitigation": "فحص المذكرة: كل ref في برنامج.py يجب أن يوجد ملفه؛ الكسر يظهر في missing_refs قبل أي دمج"
+  }
+ ],
+ "limits": [
+  "الاقتران مقاس من أسماء ملفات حرفية في المصدر؛ تحميل ديناميكي محسوب الاسم قد لا يظهر",
+  "اختبار مقترن = يذكر اسم الوحدة؛ لا يثبت تغطية كاملة",
+  "المذكرة تصف البنية لا جودة المونتاج البصرية"
+ ]
+}

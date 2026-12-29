@@ -1,0 +1,78 @@
+معايرة أرضية مؤثرات 14 وفجوة Q3 — Story Nox
+====================================================
+الحالة: proposed_unconfirmed_awaiting_user_confirmation | مطبق: False
+الأرضية الحالية غير المغيّرة: -38.0 LUFS
+المقترح: أرضية فعالة min(sfx_ceiling, dialogue-12, max(-38, dialogue-18)) = -34.0 LUFS عند حوار -16 (مقترح فقط applied=False)
+
+النتائج المقاسة:
+- تعارض داخلي مقاس بالمنطق exact: عند حوار أعلى من -20 تصير الأرضية -38 أخفض من حد الفجوة القصوى (dialogue-18)، فيحكم الاقتراح الحالي too_quiet باقتراح رفع صفر أو سالب في 5 حالة من الشبكة، ويبلغ الأرضية وتبقى الفجوة فوق 18 في 11 حالة. مثال حرفي: حوار -16 ومؤثر -36 => too_quiet وكسب مقترح -2.0dB؛ ومؤثر -38 => too_quiet وكسب 0.0dB.
+- الأرضية الفعالة المقترحة min(ceiling, max(-38, dialogue-18)) تعطي عند حوار -16 قيمة -34.0 LUFS، وتبقى -38.0 عند حوار -20 و-24، ولا حالة too_quiet بكسب غير موجب في الشبكة المقترحة (العدد 0).
+- السماع لا يتبع LUFS وحده في الخلطات المولّدة: عند مؤثر -38 فوق حوار -16 كانت زيادة طاقة النطاق الوسيطة thump=0.01dB وnoise=0.11dB وtick=6.53dB؛ وعند -34 المقترحة thump=0.02dB وnoise=0.27dB وtick=9.91dB. فـ-34 أرضية اتساق مع الفجوة القصوى لا ضمان سماع فوق الحوار للمؤثرات المنخفضة/العريضة؛ موضعها في وقفة الراوي أو فحص لحظي/نطاقي لكل مؤثر أنفع من رفع عام حتى السقف.
+- في وقفة الراوي مع نغمة غرفة مولّدة -55 LUFS كان band SNR لمؤثر noise عند -38 هو 14.36dB، أي إن -38 ليست خافتة بذاتها في الوقفة على هذه العينات؛ الخفوت المقاس سياقي (حجب الحوار) لا مطلق.
+- LUFS الـstem المتكامل لم يتخفف بمدة التايملاين في هذه العينات بسبب بوابات loudnorm: مؤثر noise ‏0.4ث عند -33.95 LUFS للكليب قيس stem=-35.77 LUFS على 6ث و-35.77 LUFS على 30ث. فلا يُبرَّر تجاهل فجوة الـstem بحجة التخفيف، لكن اقتراحه الحالي ورث تعارض الأرضية/الفجوة نفسه.
+- Q3 حد النسبة 12 سقف حجب لا أرضية سماع: سرير بفجوة 30dB يجتاز فحص نسبة Q3، بينما اقتراح 14 على السرير نفسه too_quiet. النافذة المشتركة المقترحة للسرير/المؤثر المستمر هي فجوة 12..18dB (عند حوار -16: ‏-28..-34 LUFS)، ورفع السرير من فجوة 12 إلى 6 رفع النهائي المقاس من 0.27dB فوق الحوار إلى 0.98dB
+- تمركز Q3: توازن L/R عند حد 1.5dB أعطى side/mid=-21.3dB (أشد بكثير من حد -12)، وside/mid=-12 لم يتحقق إلا عند توازن 4.46dB لحوار مترابط؛ فالحدان غير مكررين: التوازن يحرس الانحراف، وside/mid يحرس فك الارتباط/الصدى.
+
+خلطات مولّدة (kind/context/هدف/مقاس/فجوة/bandSNR/زيادة نطاق/حكم حالي/كسب حالي/كسب مقترح):
+- thump/overlap هدف=-46.0 مقاس=-45.95 LUFS ذروة=-30.63 dBTP فجوة=29.96dB bandSNR=-34.66dB زيادة=0.0dB مكس=-15.99 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- thump/pause هدف=-46.0 مقاس=-45.95 LUFS ذروة=-30.63 dBTP فجوة=29.73dB bandSNR=16.0dB زيادة=16.11dB مكس=-16.22 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- thump/overlap هدف=-42.0 مقاس=-41.95 LUFS ذروة=-26.63 dBTP فجوة=25.96dB bandSNR=-30.66dB زيادة=0.0dB مكس=-15.99 LUFS حالي=too_quiet/+3.95dB مقترح=too_quiet/+6.0dB
+- thump/pause هدف=-42.0 مقاس=-41.95 LUFS ذروة=-26.63 dBTP فجوة=25.73dB bandSNR=20.0dB زيادة=20.05dB مكس=-16.22 LUFS حالي=too_quiet/+3.95dB مقترح=too_quiet/+6.0dB
+- thump/overlap هدف=-38.0 مقاس=-37.95 LUFS ذروة=-22.62 dBTP فجوة=21.96dB bandSNR=-26.66dB زيادة=0.01dB مكس=-15.99 LUFS حالي=too_quiet/-0.05dB مقترح=too_quiet/+3.96dB
+- thump/pause هدف=-38.0 مقاس=-37.95 LUFS ذروة=-22.62 dBTP فجوة=21.73dB bandSNR=24.0dB زيادة=24.02dB مكس=-16.22 LUFS حالي=too_quiet/-0.05dB مقترح=too_quiet/+3.73dB
+- thump/overlap هدف=-34.0 مقاس=-33.95 LUFS ذروة=-18.62 dBTP فجوة=17.96dB bandSNR=-22.66dB زيادة=0.02dB مكس=-15.99 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- thump/pause هدف=-34.0 مقاس=-33.95 LUFS ذروة=-18.62 dBTP فجوة=17.73dB bandSNR=28.0dB زيادة=28.01dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- thump/overlap هدف=-30.0 مقاس=-29.95 LUFS ذروة=-14.62 dBTP فجوة=13.96dB bandSNR=-18.66dB زيادة=0.06dB مكس=-15.98 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- thump/pause هدف=-30.0 مقاس=-29.95 LUFS ذروة=-14.62 dBTP فجوة=13.73dB bandSNR=32.0dB زيادة=32.01dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- thump/overlap هدف=-28.0 مقاس=-27.95 LUFS ذروة=-12.62 dBTP فجوة=11.96dB bandSNR=-16.66dB زيادة=0.09dB مكس=-15.97 LUFS حالي=too_loud_masks_dialogue_risk/-0.05dB مقترح=too_loud_masks_dialogue_risk/-0.05dB
+- thump/pause هدف=-28.0 مقاس=-27.95 LUFS ذروة=-12.62 dBTP فجوة=11.73dB bandSNR=34.0dB زيادة=34.0dB مكس=-16.22 LUFS حالي=too_loud_masks_dialogue_risk/-0.27dB مقترح=too_loud_masks_dialogue_risk/-0.27dB
+- noise/overlap هدف=-46.0 مقاس=-46.05 LUFS ذروة=-33.88 dBTP فجوة=30.06dB bandSNR=-23.9dB زيادة=0.02dB مكس=-15.99 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- noise/pause هدف=-46.0 مقاس=-46.05 LUFS ذروة=-33.88 dBTP فجوة=29.83dB bandSNR=6.36dB زيادة=7.26dB مكس=-16.22 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- noise/overlap هدف=-42.0 مقاس=-42.05 LUFS ذروة=-29.88 dBTP فجوة=26.06dB bandSNR=-19.9dB زيادة=0.04dB مكس=-15.99 LUFS حالي=too_quiet/+4.05dB مقترح=too_quiet/+6.0dB
+- noise/pause هدف=-42.0 مقاس=-42.05 LUFS ذروة=-29.88 dBTP فجوة=25.83dB bandSNR=10.36dB زيادة=10.74dB مكس=-16.22 LUFS حالي=too_quiet/+4.05dB مقترح=too_quiet/+6.0dB
+- noise/overlap هدف=-38.0 مقاس=-37.95 LUFS ذروة=-25.88 dBTP فجوة=21.96dB bandSNR=-15.9dB زيادة=0.11dB مكس=-15.99 LUFS حالي=too_quiet/-0.05dB مقترح=too_quiet/+3.96dB
+- noise/pause هدف=-38.0 مقاس=-37.95 LUFS ذروة=-25.88 dBTP فجوة=21.73dB bandSNR=14.36dB زيادة=14.52dB مكس=-16.22 LUFS حالي=too_quiet/-0.05dB مقترح=too_quiet/+3.73dB
+- noise/overlap هدف=-34.0 مقاس=-33.95 LUFS ذروة=-21.88 dBTP فجوة=17.96dB bandSNR=-11.9dB زيادة=0.27dB مكس=-15.98 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- noise/pause هدف=-34.0 مقاس=-33.95 LUFS ذروة=-21.88 dBTP فجوة=17.73dB bandSNR=18.36dB زيادة=18.42dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- noise/overlap هدف=-30.0 مقاس=-29.95 LUFS ذروة=-17.87 dBTP فجوة=13.96dB bandSNR=-7.9dB زيادة=0.65dB مكس=-15.98 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- noise/pause هدف=-30.0 مقاس=-29.95 LUFS ذروة=-17.87 dBTP فجوة=13.73dB bandSNR=22.36dB زيادة=22.38dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- noise/overlap هدف=-28.0 مقاس=-27.95 LUFS ذروة=-15.87 dBTP فجوة=11.96dB bandSNR=-5.9dB زيادة=0.99dB مكس=-15.98 LUFS حالي=too_loud_masks_dialogue_risk/-0.05dB مقترح=too_loud_masks_dialogue_risk/-0.05dB
+- noise/pause هدف=-28.0 مقاس=-27.95 LUFS ذروة=-15.87 dBTP فجوة=11.73dB bandSNR=24.36dB زيادة=24.37dB مكس=-16.22 LUFS حالي=too_loud_masks_dialogue_risk/-0.27dB مقترح=too_loud_masks_dialogue_risk/-0.27dB
+- tick/overlap هدف=-46.0 مقاس=-46.05 LUFS ذروة=-37.5 dBTP فجوة=30.06dB bandSNR=-2.56dB زيادة=1.92dB مكس=-15.99 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- tick/pause هدف=-46.0 مقاس=-46.05 LUFS ذروة=-37.5 dBTP فجوة=29.83dB bandSNR=7.75dB زيادة=8.42dB مكس=-16.22 LUFS حالي=too_quiet/+6.0dB مقترح=too_quiet/+6.0dB
+- tick/overlap هدف=-42.0 مقاس=-42.05 LUFS ذروة=-33.5 dBTP فجوة=26.06dB bandSNR=1.44dB زيادة=3.79dB مكس=-15.99 LUFS حالي=too_quiet/+4.05dB مقترح=too_quiet/+6.0dB
+- tick/pause هدف=-42.0 مقاس=-42.05 LUFS ذروة=-33.5 dBTP فجوة=25.83dB bandSNR=11.75dB زيادة=12.03dB مكس=-16.22 LUFS حالي=too_quiet/+4.05dB مقترح=too_quiet/+6.0dB
+- tick/overlap هدف=-38.0 مقاس=-38.05 LUFS ذروة=-29.49 dBTP فجوة=22.06dB bandSNR=5.44dB زيادة=6.53dB مكس=-15.99 LUFS حالي=too_quiet/+0.05dB مقترح=too_quiet/+4.06dB
+- tick/pause هدف=-38.0 مقاس=-38.05 LUFS ذروة=-29.49 dBTP فجوة=21.83dB bandSNR=15.75dB زيادة=15.86dB مكس=-16.22 LUFS حالي=too_quiet/+0.05dB مقترح=too_quiet/+3.83dB
+- tick/overlap هدف=-34.0 مقاس=-34.05 LUFS ذروة=-25.49 dBTP فجوة=18.06dB bandSNR=9.44dB زيادة=9.91dB مكس=-15.99 LUFS حالي=too_quiet/-3.95dB مقترح=too_quiet/+0.06dB
+- tick/pause هدف=-34.0 مقاس=-34.05 LUFS ذروة=-25.49 dBTP فجوة=17.83dB bandSNR=19.75dB زيادة=19.8dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- tick/overlap هدف=-30.0 مقاس=-30.05 LUFS ذروة=-21.49 dBTP فجوة=14.06dB bandSNR=13.44dB زيادة=13.63dB مكس=-15.98 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- tick/pause هدف=-30.0 مقاس=-30.05 LUFS ذروة=-21.49 dBTP فجوة=13.83dB bandSNR=23.75dB زيادة=23.77dB مكس=-16.22 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- tick/overlap هدف=-28.0 مقاس=-28.05 LUFS ذروة=-19.49 dBTP فجوة=12.06dB bandSNR=15.44dB زيادة=15.56dB مكس=-15.98 LUFS حالي=audible_within_ceiling/+0.0dB مقترح=within_proposed_floor_and_ceiling/+0.0dB
+- tick/pause هدف=-28.0 مقاس=-28.05 LUFS ذروة=-19.49 dBTP فجوة=11.83dB bandSNR=25.75dB زيادة=25.76dB مكس=-16.22 LUFS حالي=too_loud_masks_dialogue_risk/-0.17dB مقترح=too_loud_masks_dialogue_risk/-0.17dB
+
+stems (مدة/كليب/‏stem/فجوة stem/كسب stem الحالي):
+- 6.0ث كليب=-33.95 LUFS stem=-35.77 LUFS فجوة=19.78dB كسب مقترح حاليًا=-2.23dB (applied=False)
+- 30.0ث كليب=-33.95 LUFS stem=-35.77 LUFS فجوة=19.78dB كسب مقترح حاليًا=-2.23dB (applied=False)
+
+Q3 سرير (فجوة هدف/نسبة مقاسة/حكم/فحص نسبة/نهائي-حوار/حكم 14):
+- فجوة=6.0dB نسبة=6.0dB Q3=blocked فحص=False نهائي-حوار=0.98dB ‏14=too_loud_masks_dialogue_risk
+- فجوة=9.0dB نسبة=9.0dB Q3=blocked فحص=False نهائي-حوار=0.52dB ‏14=too_loud_masks_dialogue_risk
+- فجوة=12.0dB نسبة=12.01dB Q3=pass فحص=True نهائي-حوار=0.27dB ‏14=audible_within_ceiling
+- فجوة=15.0dB نسبة=15.01dB Q3=pass فحص=True نهائي-حوار=0.14dB ‏14=audible_within_ceiling
+- فجوة=18.0dB نسبة=18.01dB Q3=pass فحص=True نهائي-حوار=0.07dB ‏14=too_quiet
+- فجوة=24.0dB نسبة=24.02dB Q3=pass فحص=True نهائي-حوار=0.01dB ‏14=too_quiet
+- فجوة=30.0dB نسبة=30.03dB Q3=pass فحص=True نهائي-حوار=0.0dB ‏14=too_quiet
+
+Q3 تمركز (توازن هدف/مقاس/side-mid):
+- 0.0dB مقاس=0.0dB side/mid=NonedB
+- 1.5dB مقاس=1.5dB side/mid=-21.3dB
+- 3.0dB مقاس=3.0dB side/mid=-15.34dB
+- 4.46dB مقاس=4.46dB side/mid=-12.0dB
+- 6.0dB مقاس=6.0dB side/mid=-9.57dB
+
+حدود صادقة:
+- عينات مولّدة معلومة (حوار اصطناعي ومؤثرات اصطناعية) لا صوت راوٍ حقيقي ولا مؤثرات إنتاج فعلية
+- لا سماع بشري ولا فحص هاتف ولا مستوى تشغيل/سماعة معروف؛ band SNR وكيل حجب حسابي لا إثبات سماع
+- نغمة الغرفة -55 LUFS افتراض مولّد معلن لسياق الوقفة، لا قياس غرفة الراوي
+- لا عتبة فُرضت ولا افتراضي تغيّر: المقترح applied=False بانتظار تأكيد المستخدم

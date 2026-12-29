@@ -1,0 +1,184 @@
+{
+ "fingerprint": "1ca188c96d97c8d479f4ea5c6c05f1048a583cc03a6ff81a1f09bfbedab3ec4b",
+ "summary": {
+  "plans_retakes_seventeenth": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 0,
+   "f1": 0.9231
+  },
+  "plans_retakes_eighteenth": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "f1": 1.0
+  },
+  "pairs_seventeenth": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 0,
+   "tn": 17,
+   "severe_fp": 1,
+   "n": 36
+  },
+  "pairs_eighteenth": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "severe_fp": 0,
+   "n": 36
+  },
+  "sequences": [
+   {
+    "name": "حشو-قبل-مرجع-يبقى",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 2,
+    "auto_delete": false
+   },
+   {
+    "name": "مرجع-عارٍ-يبقى",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "تصحيح-اسم-علم",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   },
+   {
+    "name": "كشف-قصصي",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "محاولة-ناقصة",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   }
+  ],
+  "silence_plans_hit": 16,
+  "silence_plans_long": 16,
+  "silence_plans_eaten_max_s": 0.0,
+  "align_mae_seventeenth": [
+   0.0497,
+   0.0664,
+   0.0447,
+   0.032
+  ],
+  "align_mae_eighteenth": [
+   0.0497,
+   0.0664,
+   0.0447,
+   0.032
+  ],
+  "align_mae_eighteenth_worst_s": 0.0664,
+  "auto_delete_any": false,
+  "review_nonzero_cut_total": 0
+ },
+ "checks": [
+  {
+   "name": "خطط محاولات ثامن عشر بلا FN",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط محاولات ثامن عشر بلا FP",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط F1 ثامن عشر >= سابع عشر",
+   "ok": true,
+   "detail": "[{'tp': 12, 'fp': 2, 'fn': 0, 'f1': 0.9231}, {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}]"
+  },
+  {
+   "name": "أزواج TP ثامن عشر >= 16/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج FP ثامن عشر <= 1/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج سلبية شديدة FP=0",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج TP ثامن عشر >= سابع عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 1, 'fn': 0, 'tn': 17, 'severe_fp': 1, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FP ثامن عشر <= سابع عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 1, 'fn': 0, 'tn': 17, 'severe_fp': 1, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FN ثامن عشر <= سابع عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 1, 'fn': 0, 'tn': 17, 'severe_fp': 1, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "تسلسلات كلها صحيحة",
+   "ok": true,
+   "detail": "[{'name': 'حشو-قبل-مرجع-يبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 2, 'auto_delete': False}, {'name': 'مرجع-عارٍ-يبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تصحيح-اسم-علم', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'كشف-قصصي', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'محاولة-ناقصة', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]"
+  },
+  {
+   "name": "صمت خطط يصيب كل الطويل",
+   "ok": true,
+   "detail": "[16, 16]"
+  },
+  {
+   "name": "صمت خطط أكل <= 0.05ث/خطة",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "محاذاة خطط MAE أسوأ <= 0.10ث",
+   "ok": true,
+   "detail": "0.0664"
+  },
+  {
+   "name": "محاذاة ثامن عشر = سابع عشر حرفيًا (تفويض)",
+   "ok": true,
+   "detail": "[[0.0497, 0.0664, 0.0447, 0.032], [0.0497, 0.0664, 0.0447, 0.032]]"
+  },
+  {
+   "name": "لا حذف آلي",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "name": "مراجعة بقص صفري دائمًا",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "passed": 16,
+ "total": 16,
+ "verdict_pass": true,
+ "pair_errors": []
+}

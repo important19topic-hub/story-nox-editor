@@ -1,0 +1,957 @@
+{
+ "fingerprint_sha256": "51dfc9a0a2ca71cb3a9e98109f003c756d6596f4c6cf7ae25d78ee960ecf10f3",
+ "criteria": {
+  "severe_fp_v4_max": 0,
+  "fn_v4_lte_fn_v3": true,
+  "fp_v4_lte_fp_v3": true,
+  "tp_v4_gte_tp_v3": true,
+  "f1_v4_gte_f1_v3": true,
+  "auto_delete_any": false,
+  "heldout_must_be_new": true,
+  "no_tuning_on_heldout": true
+ },
+ "heldout_new2": {
+  "before_v3": {
+   "tp": 16,
+   "fp": 7,
+   "fn": 2,
+   "tn": 11,
+   "severe_fp": 6,
+   "n": 36,
+   "f1": 0.7805
+  },
+  "after_v4": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "severe_fp": 0,
+   "n": 36,
+   "f1": 1.0
+  },
+  "abstains": 10,
+  "reviews": 13,
+  "rows_before": [
+   {
+    "a": "رجعت الشقة ولقيت الباب مقفلا",
+    "b": "عدت الشقة فوجدت الباب مسكرا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.6502,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "سمعت دقا على الشباك في الليل",
+    "b": "وصلني خبط على النافذة بالليل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.475,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "حملت المصباح ونزلت الدرج",
+    "b": "حملت الفانوس وهبطت السلم",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.7967,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "قعدت على الفراش جنب الباب",
+    "b": "جلست على السرير قرب الباب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.6463,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "شفت وميضا يلمع خلف الستارة",
+    "b": "لمحت بريقا يتوهج ورا الستارة",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.6664,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "ناديت الحارس عند البوابة فما جاوب",
+    "b": "ناديت الحارس عند الباب فلم يجب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.9244,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "فتحت الخزانة وشفت",
+    "b": "فتحت الدولاب وشفت ثوبا قديما معلقا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.5135,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "مشيت وحدي صوب الوادي قبل الفجر",
+    "b": "لا لحظة توجهت وحدي نحو الوادي قبل الفجر",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.928,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "حاولت أشغل المصباح فما اشتغل",
+    "b": "حاولت تشغيل السراج فلم يعمل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.5864,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "وقفت أمام الشباك وطالعت الشارع",
+    "b": "وقفت قدام النافذة ونظرت إلى الطريق",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "صحيت بدري على صوت الأذان",
+    "b": "استيقظت مبكرا على صوت الأذان",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.8365,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "فتحت الشنطة ولقيت المحفظة",
+    "b": "فتحت الحقيبة فوجدت المحفظة",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.5696,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "توجهت نحو السطح وحدي بعد العشاء",
+    "b": "مشيت صوب السطح وحدي بعد العشاء",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "سمعت صياحا من الحوش بالليل",
+    "b": "وصلني صراخ من الفناء في الليل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.7436,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "سقطت الصورة من الجدار على الأرض",
+    "b": "طاحت الصورة من الحائط على التراب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "كان الممر مظلما والبيت هادئا",
+    "b": "كان البيت هادئا والممر مظلما",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.9529,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "جريت هاربا صوب السيارة",
+    "b": "ركضت أهرب نحو العربية",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.5817,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "رجعت الغرفة ولقيت الكتاب مفتوحا",
+    "b": "عدت الحجرة فوجدت الكتاب مفتوحا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.655,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "وجدت ظرفا أصفر تحت الوسادة",
+    "b": "وجدت علبة صفراء تحت الوسادة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.7254,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "فتحت الدرج ولقيت ساعة قديمة",
+    "b": "فتحت الدرج ولقيت نظارة قديمة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.9287,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "أمسكت الحبل ووقفت عند البير",
+    "b": "أمسكت العصا ووقفت عند البير",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.9171,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "كان الجو غائما والمطر غزيرا",
+    "b": "كان الجو صافيا والشمس مشرقة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.2767,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "نزل الضباب على القرية بالليل",
+    "b": "طلع القمر على القرية بالليل",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.524,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "نادتني عمتي من المطبخ",
+    "b": "نادتني خالتي من المطبخ",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.734,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "نمت في الخيمة ذيك الليلة",
+    "b": "نمت في المخزن ذيك الليلة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.7333,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "طرق الباب مرتين ورا بعض",
+    "b": "طرق الباب خمس مرات ورا بعض",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4514,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "دخلت الغرفة قبل الفجر",
+    "b": "ما دخلت الغرفة قبل الفجر",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4476,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "كان باب الحوش مفتوحا طول الليل",
+    "b": "كان باب الحوش مقفلا طول الليل",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4046,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "سافرنا يوم الاثنين قبل المغرب",
+    "b": "سافرنا يوم الثلاثاء قبل المغرب",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4183,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "هو اللي ناداني من السطح",
+    "b": "هي اللي نادتني من السطح",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4469,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "كان يبكي عند الباب",
+    "b": "كان يضحك عند الباب",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.6844,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "وصلت البير ووقفت عنده",
+    "b": "وصلت البير ثم نزلت الدرج وركضت صوب الحوش",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.4066,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "فتحت باب المجلس ودخلت",
+    "b": "فتحت باب المجلس ودخلت أنادي أمي وأركض صوب المطبخ",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.4344,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "هل نادى أحد اسمي قبل شوي",
+    "b": "نادى أحد اسمي قبل شوي ثم سكت الصوت فجأة",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.4738,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "حكيت له القصة",
+    "b": "أعدتها عليه وحكيت له القصة مرة ثانية",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.7491,
+    "pred": true,
+    "decision": null,
+    "abstain": false
+   },
+   {
+    "a": "مشيت في الشارع ووقفت عند السوق",
+    "b": "مشيت في الشارع ثم دخلت المسجد وسمعت صراخا من برا",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.3783,
+    "pred": false,
+    "decision": null,
+    "abstain": false
+   }
+  ],
+  "rows_after": [
+   {
+    "a": "رجعت الشقة ولقيت الباب مقفلا",
+    "b": "عدت الشقة فوجدت الباب مسكرا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.8142,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "سمعت دقا على الشباك في الليل",
+    "b": "وصلني خبط على النافذة بالليل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.79,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "حملت المصباح ونزلت الدرج",
+    "b": "حملت الفانوس وهبطت السلم",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "قعدت على الفراش جنب الباب",
+    "b": "جلست على السرير قرب الباب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.928,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "شفت وميضا يلمع خلف الستارة",
+    "b": "لمحت بريقا يتوهج ورا الستارة",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "ناديت الحارس عند البوابة فما جاوب",
+    "b": "ناديت الحارس عند الباب فلم يجب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "فتحت الخزانة وشفت",
+    "b": "فتحت الدولاب وشفت ثوبا قديما معلقا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.8152,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "مشيت وحدي صوب الوادي قبل الفجر",
+    "b": "لا لحظة توجهت وحدي نحو الوادي قبل الفجر",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.928,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "حاولت أشغل المصباح فما اشتغل",
+    "b": "حاولت تشغيل السراج فلم يعمل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "وقفت أمام الشباك وطالعت الشارع",
+    "b": "وقفت قدام النافذة ونظرت إلى الطريق",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "صحيت بدري على صوت الأذان",
+    "b": "استيقظت مبكرا على صوت الأذان",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "فتحت الشنطة ولقيت المحفظة",
+    "b": "فتحت الحقيبة فوجدت المحفظة",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "توجهت نحو السطح وحدي بعد العشاء",
+    "b": "مشيت صوب السطح وحدي بعد العشاء",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "سمعت صياحا من الحوش بالليل",
+    "b": "وصلني صراخ من الفناء في الليل",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "سقطت الصورة من الجدار على الأرض",
+    "b": "طاحت الصورة من الحائط على التراب",
+    "retake": true,
+    "severe_negative": false,
+    "score": 1.0,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "كان الممر مظلما والبيت هادئا",
+    "b": "كان البيت هادئا والممر مظلما",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.9529,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "جريت هاربا صوب السيارة",
+    "b": "ركضت أهرب نحو العربية",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.7084,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "رجعت الغرفة ولقيت الكتاب مفتوحا",
+    "b": "عدت الحجرة فوجدت الكتاب مفتوحا",
+    "retake": true,
+    "severe_negative": false,
+    "score": 0.819,
+    "pred": true,
+    "decision": "اقتراح-قص",
+    "abstain": false
+   },
+   {
+    "a": "وجدت ظرفا أصفر تحت الوسادة",
+    "b": "وجدت علبة صفراء تحت الوسادة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "فتحت الدرج ولقيت ساعة قديمة",
+    "b": "فتحت الدرج ولقيت نظارة قديمة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "أمسكت الحبل ووقفت عند البير",
+    "b": "أمسكت العصا ووقفت عند البير",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "كان الجو غائما والمطر غزيرا",
+    "b": "كان الجو صافيا والشمس مشرقة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.1247,
+    "pred": false,
+    "decision": "لا-اقتراح",
+    "abstain": true
+   },
+   {
+    "a": "نزل الضباب على القرية بالليل",
+    "b": "طلع القمر على القرية بالليل",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "نادتني عمتي من المطبخ",
+    "b": "نادتني خالتي من المطبخ",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "نمت في الخيمة ذيك الليلة",
+    "b": "نمت في المخزن ذيك الليلة",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.5,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "طرق الباب مرتين ورا بعض",
+    "b": "طرق الباب خمس مرات ورا بعض",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4514,
+    "pred": false,
+    "decision": "مراجعة",
+    "abstain": false
+   },
+   {
+    "a": "دخلت الغرفة قبل الفجر",
+    "b": "ما دخلت الغرفة قبل الفجر",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4476,
+    "pred": false,
+    "decision": "مراجعة",
+    "abstain": false
+   },
+   {
+    "a": "كان باب الحوش مفتوحا طول الليل",
+    "b": "كان باب الحوش مقفلا طول الليل",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4451,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "سافرنا يوم الاثنين قبل المغرب",
+    "b": "سافرنا يوم الثلاثاء قبل المغرب",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4183,
+    "pred": false,
+    "decision": "لا-اقتراح",
+    "abstain": false
+   },
+   {
+    "a": "هو اللي ناداني من السطح",
+    "b": "هي اللي نادتني من السطح",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.4469,
+    "pred": false,
+    "decision": "مراجعة",
+    "abstain": false
+   },
+   {
+    "a": "كان يبكي عند الباب",
+    "b": "كان يضحك عند الباب",
+    "retake": false,
+    "severe_negative": true,
+    "score": 0.3764,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "وصلت البير ووقفت عنده",
+    "b": "وصلت البير ثم نزلت الدرج وركضت صوب الحوش",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.4066,
+    "pred": false,
+    "decision": "لا-اقتراح",
+    "abstain": false
+   },
+   {
+    "a": "فتحت باب المجلس ودخلت",
+    "b": "فتحت باب المجلس ودخلت أنادي أمي وأركض صوب المطبخ",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.4344,
+    "pred": false,
+    "decision": "مراجعة",
+    "abstain": false
+   },
+   {
+    "a": "هل نادى أحد اسمي قبل شوي",
+    "b": "نادى أحد اسمي قبل شوي ثم سكت الصوت فجأة",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.336,
+    "pred": false,
+    "decision": "مراجعة-امتناع",
+    "abstain": true
+   },
+   {
+    "a": "حكيت له القصة",
+    "b": "أعدتها عليه وحكيت له القصة مرة ثانية",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.3896,
+    "pred": false,
+    "decision": "لا-اقتراح",
+    "abstain": false
+   },
+   {
+    "a": "مشيت في الشارع ووقفت عند السوق",
+    "b": "مشيت في الشارع ثم دخلت المسجد وسمعت صراخا من برا",
+    "retake": false,
+    "severe_negative": false,
+    "score": 0.3783,
+    "pred": false,
+    "decision": "لا-اقتراح",
+    "abstain": false
+   }
+  ]
+ },
+ "sequences_new2": [
+  {
+   "name": "اعتراض-وذيل-منفي-2",
+   "expect_first_proposed": true,
+   "first_proposed": true,
+   "ok": true,
+   "proposals": 1,
+   "review_flags": 0,
+   "auto_delete": false
+  },
+  {
+   "name": "استبدال-شيء-2",
+   "expect_first_proposed": false,
+   "first_proposed": false,
+   "ok": true,
+   "proposals": 0,
+   "review_flags": 1,
+   "auto_delete": false
+  },
+  {
+   "name": "تكملة-أحداث-2",
+   "expect_first_proposed": false,
+   "first_proposed": false,
+   "ok": true,
+   "proposals": 0,
+   "review_flags": 1,
+   "auto_delete": false
+  },
+  {
+   "name": "طقس-قطبي-2",
+   "expect_first_proposed": false,
+   "first_proposed": false,
+   "ok": true,
+   "proposals": 0,
+   "review_flags": 0,
+   "auto_delete": false
+  },
+  {
+   "name": "حدثان-مختلفان-2",
+   "expect_first_proposed": false,
+   "first_proposed": false,
+   "ok": true,
+   "proposals": 0,
+   "review_flags": 0,
+   "auto_delete": false
+  }
+ ],
+ "checks": [
+  {
+   "name": "FP شديدة v4 = 0",
+   "ok": true,
+   "detail": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0,
+    "n": 36,
+    "f1": 1.0
+   }
+  },
+  {
+   "name": "FN v4 <= FN v3",
+   "ok": true,
+   "detail": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "FP v4 <= FP v3",
+   "ok": true,
+   "detail": [
+    7,
+    0
+   ]
+  },
+  {
+   "name": "TP v4 >= TP v3",
+   "ok": true,
+   "detail": [
+    16,
+    18
+   ]
+  },
+  {
+   "name": "F1 v4 >= F1 v3",
+   "ok": true,
+   "detail": [
+    0.7805,
+    1.0
+   ]
+  },
+  {
+   "name": "تسلسلات الكاشف كلها صحيحة",
+   "ok": true,
+   "detail": [
+    {
+     "name": "اعتراض-وذيل-منفي-2",
+     "expect_first_proposed": true,
+     "first_proposed": true,
+     "ok": true,
+     "proposals": 1,
+     "review_flags": 0,
+     "auto_delete": false
+    },
+    {
+     "name": "استبدال-شيء-2",
+     "expect_first_proposed": false,
+     "first_proposed": false,
+     "ok": true,
+     "proposals": 0,
+     "review_flags": 1,
+     "auto_delete": false
+    },
+    {
+     "name": "تكملة-أحداث-2",
+     "expect_first_proposed": false,
+     "first_proposed": false,
+     "ok": true,
+     "proposals": 0,
+     "review_flags": 1,
+     "auto_delete": false
+    },
+    {
+     "name": "طقس-قطبي-2",
+     "expect_first_proposed": false,
+     "first_proposed": false,
+     "ok": true,
+     "proposals": 0,
+     "review_flags": 0,
+     "auto_delete": false
+    },
+    {
+     "name": "حدثان-مختلفان-2",
+     "expect_first_proposed": false,
+     "first_proposed": false,
+     "ok": true,
+     "proposals": 0,
+     "review_flags": 0,
+     "auto_delete": false
+    }
+   ]
+  },
+  {
+   "name": "لا حذف آلي",
+   "ok": true,
+   "detail": false
+  }
+ ],
+ "passed": true,
+ "decision": "مرشّح ناجح على المحتجزة الثانية؛ الدمج في برنامج.py قرار منفصل باعتماد، واقتراحات فقط",
+ "context_not_in_verdict": {
+  "round1_heldout_now_development": {
+   "before_v3": {
+    "tp": 15,
+    "fp": 6,
+    "fn": 3,
+    "tn": 12,
+    "severe_fp": 5,
+    "n": 36,
+    "f1": 0.7692
+   },
+   "after_first_candidate": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 4,
+    "tn": 17,
+    "severe_fp": 0,
+    "n": 36,
+    "f1": 0.8485
+   },
+   "passed": false
+  },
+  "gate_v3_pairs_regression": {
+   "before": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 1,
+    "tn": 10,
+    "severe_fp": 2,
+    "n": 24,
+    "f1": 0.88
+   },
+   "after": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "severe_fp": 0,
+    "n": 24,
+    "f1": 1.0
+   }
+  },
+  "fn_plan_sequence_first_proposed": true
+ },
+ "auto_delete_any": false,
+ "limits": "محتجزة من تأليفنا لا خام موسوم بشريًا؛ معجمي بلا تضمين؛ مرادف مرجع مجهول يُمتنع عنه لمراجعة بشرية؛ لا سماع/مشاهدة بشرية ولا فحص هاتف؛ غير جاهز لاعتماد نشر"
+}

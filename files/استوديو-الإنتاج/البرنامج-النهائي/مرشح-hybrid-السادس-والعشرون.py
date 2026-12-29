@@ -1,0 +1,495 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+مرشح-hybrid-السادس-والعشرون.py — فوق الخامس والعشرين
+(بوابته المحتجزة نجحت 16/16 opt-in). اختيار الفئة من
+حدود مكشوفة موثقة فقط: حدّا الرابع والعشرين والخامس
+والعشرين المعلنان «فصل أطول من 6 كلمات قد يمر FP».
+مقاس مكشوفًا على الخامس والعشرين بلا أي حارس: «وصلت
+لمصنع في آخر القرية ورا السوق الكبير بالليل أبيض/لمدرسة
+... بيضاء» (7 كلمات مطابقة بين القيمة والصفة) 0.8981،
+وبفصل 10 كلمات مطابقة 0.9366، وبصفة ة قياسية وفصل 7
+«... متهدم/متهدمة» 1.0، ومختلطة كبير/كبيرة + أبيض/بيضاء
+بفصل 7 مطابقة 0.9013، وعكس مؤنث←مذكر بفصل 8 ‏0.9181.
+كلها سلبية شديدة: قيمة مكان مختلفة في إطار مشترك
+وصفة لاحقة ينقلب جنسها مطابقًا لقيمة طرفها بلا علامة
+تصحيح؛ الفرق الوحيد عن فئات 24/25 المحروسة طول
+المادة المطابقة الفاصلة.
+
+المبدأ (امتناع اتفاق جنس مفصول طويلًا): دليل اتفاق
+الجنس لا ينتهي عند 6 كلمات مطابقة. الصفة اللاحقة التي
+ينقلب جنسها متتبعًا جنس قيمة المكان في كل طرف لا
+تصف اسمًا فاصلًا مطابقًا (جنس الفاصل ثابت في الطرفين
+فلا ينقلب معها) ولا حال راوٍ ثابت الجنس؛ تتبّعها
+للقيمة هو الدليل مهما طالت المادة المطابقة ضمن حد
+جملة معلن. يكفي بنيويًا بلا معجم ولا حفظ أمثلة: فرق
+أول قيمة مكان في إطار مكان صريح (أطر الحادي والعشرين
+أو ل/ب ملتصقة)، وكل فرق لاحق صورة جنس لنفس الجذر —
+قياسية بـة (قراءة الثالث والعشرين) أو غير قياسية
+أفعل/فعلاء وفعلى (قالب الخامس والعشرين) — وجنسها
+مطابق لجنس القيمة في طرفه (قراءات الثالث والعشرين
+تشمل ضمير الملكية)، والمادة المطابقة الفاصلة بين
+القيمة وآخر فرق لاحق من 7 إلى 12 كلمة (ما دون ذلك
+شأن 24/25 ولا يُمس، وما فوق 12 حد معلن باقٍ)، وبلا
+تصحيح صريح ولا «مو/مش» ولا نفي في مادة الفصل ولا
+prefix_incomplete ولا أي حارس قائم ولا سياق اسم علم
+ولا تبادل سكن عام (مفردًا أو جمعًا يبقى) ولا نفس نوع
+حيوان. السقف 0.50 ومراجعة بشرية بقص صفري؛ لا رفع
+درجة أبدًا. فرق لاحق واحد ليس صورة جنس (ضمير فيه/فيها
+مثلًا) يبقي الزوج قابلًا للفصل، فلا يُمتنع.
+
+لا يُمسّ ما حسمه الخامس والعشرون فما دونه: مو X
+وكشفه، مرجع عارٍ، حشو، حيوان، قرابة/لون/طقس، سكن
+عام، مرادف مدمج، محاولة ناقصة حقيقية، حال عارية
+بسرعة/بهدوء، خانة مجاورة/مفصولة <=6 بـة أو غير
+قياسية وجمع غير عاقل مجاور. الصمت/المحاذاة/VAD
+تفويض حرفي للخامس والعشرين فلا تراجع. اقتراحات
+الخامس والعشرين المضروبة تُنزَّل review بقص صفري.
+
+كل النواتج اقتراحات فقط auto_delete/auto_apply=False
+وباعتماد بشري؛ لا حذف آلي ولا B-roll ولا ثري دي ولا
+نشر ولا مدفوع، ولا فرض افتراضي أبدًا حتى لو نجحت
+بوابته (بيانات مركبة). الواجهة opt-in صريحة: دوال
+*_twenty_sixth وCLI لا ينفّذ إلا بـ--opt-in (بدونه
+candidate_ran=False ولا قراءة ملف). لا دمج في
+برنامج.py في هذه الجولة.
+حدود: فصل أطول من 12 كلمة مطابقة أو أطوال مختلفة
+بذيل غير مطابق أو قيمة بلا إطار مكان صريح أو صفة
+فعلان/فعلى أو جمع غير عاقل مفصول بصفة مؤنثة مطابقة
+قد يمر FP؛ حال أو اسم علم ملتصق بل/ب مع صفة متفقة
+مفصولة طويلًا يُمتنع عنهما فيصيران FN مراجعة لا قصًا
+(ثمن معلن كسابقيه)؛ فورمانت/نص مركب لا راوٍ بشري
+موسوم، لا سماع/مشاهدة بشرية ولا فحص هاتف، غير جاهز
+لاعتماد نشر.
+واجهة: pair_similarity_twenty_sixth /
+detect_retakes_twenty_sixth /
+propose_silence_twenty_sixth / align_twenty_sixth /
+select_vad_twenty_sixth / analyze_twenty_sixth /
+run_tests.
+CLI: اختبار | محاولات <تفريغ.json> --opt-in |
+     صمت <wav> --opt-in   (بدون --opt-in لا تشغيل)
+"""
+from __future__ import annotations
+
+import importlib.util
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SR = 16000
+MIN_LONG_SEPARATION = 7
+MAX_LONG_SEPARATION = 12
+__all__ = ["pair_similarity_twenty_sixth",
+           "detect_retakes_twenty_sixth",
+           "propose_silence_twenty_sixth",
+           "align_twenty_sixth",
+           "select_vad_twenty_sixth",
+           "analyze_twenty_sixth", "run_tests", "main"]
+_CACHE = {}
+
+
+def _load(key, filename):
+    if key not in _CACHE:
+        spec = importlib.util.spec_from_file_location(
+            key, os.path.join(HERE, filename))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod
+        spec.loader.exec_module(mod)
+        _CACHE[key] = mod
+    return _CACHE[key]
+
+
+def _twenty_fifth():
+    return _load("twenty_sixth_twenty_fifth",
+                 "مرشح-hybrid-الخامس-والعشرون.py")
+
+
+def _long_separation_guard(text_a, text_b, base):
+    """(سقف, سبب, نوع) أو None. لا يرفع درجة أبدًا."""
+    c25 = _twenty_fifth()
+    c24 = c25._twenty_fourth()
+    c23 = c24._twenty_third()
+    c22 = c23._twenty_second()
+    c21 = c22._twenty_first()
+    if base["score"] < 0.55:
+        return None
+    if base.get("correction") \
+            or base.get("prefix_incomplete"):
+        return None
+    if any(k.endswith("_guard") and v
+           for k, v in base.items()):
+        return None  # حارس قائم حسم الزوج، لا مساس
+    if not (base.get("diff_a") or base.get("diff_b")):
+        return None  # مرادف مدمج مفاهيميًا
+    ta, tb = c21._norm_toks(text_a), c21._norm_toks(text_b)
+    if len(ta) != len(tb) or len(ta) < 3:
+        return None
+    if "مو" in ta or "مو" in tb or "مش" in ta or "مش" in tb:
+        return None
+    if set(ta) & set(tb) & c21._NAME_CTX:
+        return None
+    spots = [i for i in range(len(ta)) if ta[i] != tb[i]]
+    if len(spots) < 2 or spots[0] == 0:
+        return None
+    i = spots[0]
+    later = spots[1:]
+    # مادة مطابقة فاصلة فقط: طول الامتداد ناقص الفروق
+    identical_between = (later[-1] - i - 1) \
+        - (len(later) - 1)
+    if not (MIN_LONG_SEPARATION <= identical_between
+            <= MAX_LONG_SEPARATION):
+        return None  # <=6 شأن 24/25، و>12 حد معلن باقٍ
+    between = ta[i + 1:later[-1]]
+    if set(between) & c21._NEG:
+        return None
+    x, y = ta[i], tb[i]
+    rx, ry = c23._value_readings(x, c21), \
+        c23._value_readings(y, c21)
+    if not (c23._value_like(x, rx, c21)
+            and c23._value_like(y, ry, c21)):
+        return None
+    stems_x = {s for s, _f in rx}
+    stems_y = {s for s, _f in ry}
+    if stems_x & c21._DWELLING and stems_y & c21._DWELLING:
+        return None  # تبادل سكن عام مفرد
+    if stems_x & c23._DWELLING_PLURAL \
+            and stems_y & c23._DWELLING_PLURAL:
+        return None  # تبادل سكن عام جمع
+    sixteenth = c21._twentieth()._nineteenth() \
+        ._eighteenth()._seventeenth()._sixteenth()
+    sx = sixteenth._species_of(x)
+    sy = sixteenth._species_of(y)
+    if sx and sx == sy:
+        return None  # نفس نوع الحيوان
+    frame = c21._place_frame(ta, tb, i)
+    if not frame and x[0] == y[0] and x[0] in "لب" \
+            and len(x) > 3 and len(y) > 3:
+        frame = "«%s» ملتصقة بقيمة مكان" % x[0]
+    if not frame:
+        return None
+    # كل فرق لاحق صورة جنس لنفس الجذر مطابقة لقيمته:
+    # قياسية بـة أو غير قياسية بقالب الخامس والعشرين
+    for j in later:
+        ax, ay = ta[j], tb[j]
+        irr = c25._irregular_gender_pair(ax, ay, c21)
+        if irr is not None:
+            _root, fem_ax, fem_ay = irr
+        elif c23._modifier_gender_pair(ax, ay, c21) \
+                is not None:
+            fem_ax = c21._bare(ax).endswith("ه")
+            fem_ay = c21._bare(ay).endswith("ه")
+            if fem_ax == fem_ay:
+                return None
+        else:
+            return None
+        if not any(f == fem_ax for _s, f in rx) \
+                or not any(f == fem_ay for _s, f in ry):
+            return None
+    j = later[-1]
+    return (0.50,
+            "امتناع خانة مكان باتفاق جنس مفصول طويلًا "
+            "(سادس وعشرون): «%s ... %s» مقابل «%s ... %s» "
+            "صفة متفقة الجنس بعد %d كلمات مطابقة فاصلة "
+            "في %s بلا علامة تصحيح — قيمة مكان مختلفة "
+            "حدث قصصي أو تصحيح صامت لا دليل يفصل، "
+            "مراجعة بشرية بقص صفري لا اقتراح قص"
+            % (x, ta[j], y, tb[j], identical_between,
+               frame),
+            "place_long_separation_gender_agreement_abstain")
+
+
+def pair_similarity_twenty_sixth(text_a, text_b):
+    base = _twenty_fifth().pair_similarity_twenty_fifth(
+        text_a, text_b)
+    out = {**base, "twenty_sixth_candidate": True,
+           "component": "pair_similarity_twenty_fifth"
+                        "+place_long_separation_gender_"
+                        "agreement_abstain",
+           "auto_delete": False, "auto_apply": False}
+    found = _long_separation_guard(text_a, text_b, base)
+    if found:
+        cap, reason, kind = found
+        out["score_twenty_fifth"] = base["score"]
+        out["score"] = min(float(base["score"]), cap)
+        out["twenty_sixth_guard"] = reason
+        out["twenty_sixth_guard_kind"] = kind
+        if base.get("incomplete_first"):
+            out["incomplete_first_spurious"] = True
+        out["severe_penalty"] = True
+        out["guards"] = list(base.get("guards") or []) \
+            + [reason]
+        out["notes"] = list(base.get("notes") or []) \
+            + [reason]
+    return out
+
+
+def detect_retakes_twenty_sixth(sentences, max_gap=6.0,
+                                likely=0.55, review=0.42):
+    det = _twenty_fifth().detect_retakes_twenty_fifth(
+        sentences, max_gap=max_gap, likely=likely,
+        review=review)
+    kept, demoted = [], []
+    for p in det["proposals"]:
+        sim = pair_similarity_twenty_sixth(
+            p["first"]["text"], p["second"]["text"])
+        p = {**p, "twenty_sixth_candidate": True,
+             "auto_delete": False, "auto_apply": False,
+             "needs_human_approval": True}
+        if sim.get("twenty_sixth_guard") \
+                and sim["score"] < likely:
+            demoted.append({
+                **p, "action": "review",
+                "type": "مراجعة امتناع خانة مكان باتفاق "
+                        "جنس مفصول طويلًا (لا قص)",
+                "cut": {"start": p["cut"]["start"],
+                        "end": p["cut"]["start"]},
+                "similarity": sim,
+                "reason": sim["twenty_sixth_guard"],
+                "twenty_sixth_guard_kind":
+                    sim["twenty_sixth_guard_kind"]})
+        else:
+            kept.append(p)
+    reviews = [{**r, "twenty_sixth_candidate": True,
+                "auto_delete": False, "auto_apply": False}
+               for r in det["review_flags"]] + demoted
+    return {**det, "proposals": kept,
+            "review_flags": reviews,
+            "twenty_sixth_candidate": True,
+            "component": "detect_retakes_twenty_fifth"
+                         "+place_long_separation_demotion",
+            "twenty_sixth_demoted_proposals": len(demoted),
+            "auto_delete": False, "auto_apply": False,
+            "needs_human_approval": True}
+
+
+def propose_silence_twenty_sixth(samples, sr=SR,
+                                 min_silence=0.9, keep=0.25):
+    spans, meta = _twenty_fifth() \
+        .propose_silence_twenty_fifth(
+            samples, sr=sr, min_silence=min_silence,
+            keep=keep)
+    out = [{**s, "twenty_sixth_candidate": True,
+            "auto_delete": False, "auto_apply": False}
+           for s in spans]
+    return out, {**meta, "twenty_sixth_candidate": True,
+                 "component": "propose_silence_twenty_fifth"
+                              "_delegated",
+                 "auto_delete": False, "auto_apply": False}
+
+
+def align_twenty_sixth(script, samples, sr=SR, anchors=None):
+    words, meta = _twenty_fifth().align_twenty_fifth(
+        script, samples, sr=sr, anchors=anchors)
+    return words, {**meta, "twenty_sixth_candidate": True,
+                   "component": "align_twenty_fifth_delegated",
+                   "auto_delete": False, "auto_apply": False}
+
+
+def analyze_twenty_sixth(samples, sr=SR):
+    info = dict(_twenty_fifth().analyze_twenty_fifth(
+        samples, sr))
+    info["twenty_sixth_candidate"] = True
+    return info
+
+
+def select_vad_twenty_sixth(samples, sr=SR):
+    sel = dict(_twenty_fifth().select_vad_twenty_fifth(
+        samples, sr))
+    sel["candidate"] = "hybrid_twenty_sixth"
+    sel["twenty_sixth_candidate"] = True
+    sel["auto_delete"] = sel["auto_apply"] = False
+    sel["needs_human_approval"] = True
+    return sel
+
+
+def run_tests():
+    checks = []
+
+    def chk(name, ok, detail=""):
+        checks.append({"name": name, "ok": bool(ok),
+                       "detail": str(detail)})
+
+    # فئة فصل طويل مكشوفة: كانت FP عند الخامس والعشرين
+    for name, a, b in [
+            ("أبيض/بيضاء فصل7 يُمتنع",
+             "وصلت لمصنع في آخر القرية ورا السوق الكبير "
+             "بالليل أبيض",
+             "وصلت لمدرسة في آخر القرية ورا السوق الكبير "
+             "بالليل بيضاء"),
+            ("أبيض/بيضاء فصل10 يُمتنع",
+             "وصلت لمصنع في آخر القرية ورا السوق الكبير "
+             "بالليل بعد العشاء أبيض",
+             "وصلت لمدرسة في آخر القرية ورا السوق الكبير "
+             "بالليل بعد العشاء بيضاء"),
+            ("متهدم/متهدمة ة فصل7 يُمتنع",
+             "وصلت لمصنع في آخر القرية ورا السوق الكبير "
+             "بالليل متهدم",
+             "وصلت لمدرسة في آخر القرية ورا السوق الكبير "
+             "بالليل متهدمة"),
+            ("مختلطة كبير/كبيرة + أبيض/بيضاء فصل7 يُمتنع",
+             "وصلت لمصنع كبير في آخر القرية ورا السوق "
+             "الكبير بالليل أبيض",
+             "وصلت لمدرسة كبيرة في آخر القرية ورا السوق "
+             "الكبير بالليل بيضاء"),
+            ("عكس مؤنث←مذكر فصل8 يُمتنع",
+             "رجعت لورشة ورا السوق في آخر الحي بالليل "
+             "بعد العشاء سوداء",
+             "رجعت لمخزن ورا السوق في آخر الحي بالليل "
+             "بعد العشاء أسود"),
+            ("معرفة الأزرق/الزرقاء فصل7 يُمتنع",
+             "دخلت المصنع في آخر القرية ورا السوق الكبير "
+             "بالليل الأزرق",
+             "دخلت المدرسة في آخر القرية ورا السوق الكبير "
+             "بالليل الزرقاء")]:
+        r = pair_similarity_twenty_sixth(a, b)
+        chk(name, r["score"] <= 0.50
+            and r.get("twenty_sixth_guard"), r["score"])
+    # محاولات قابلة للفصل تبقى مقترحة
+    for name, a, b in [
+            ("سكن عام أبيض/بيضاء فصل7 لا يُمتنع",
+             "رجعت لبيت في آخر القرية ورا السوق الكبير "
+             "بالليل أبيض",
+             "رجعت لدار في آخر القرية ورا السوق الكبير "
+             "بالليل بيضاء"),
+            ("تصحيح لون مو X يبقى",
+             "شفت مصنع أبيض",
+             "لا شفت مصنع أسود مو أبيض"),
+            ("ضمير فيه/فيها مع لون فصل طويل يبقى",
+             "دخلت مصنع شفت فيه باب في آخر الحي بالليل "
+             "أبيض",
+             "دخلت مدرسة شفت فيها باب في آخر الحي بالليل "
+             "بيضاء"),
+            ("مرادف مسجد/جامع يبقى",
+             "وصلت المسجد في آخر القرية قبل الفجر",
+             "وصلت الجامع في آخر القرية قبل الفجر"),
+            ("قيمة واحدة وحال تبقى",
+             "رجعت للبيت في الليل ماشيا بسرعة",
+             "رجعت للبيت في الليل ماشية بسرعة"),
+            ("اسم علم معي لا يُمتنع",
+             "كان معي ناصر عند باب الضيعة",
+             "كان معي فهد عند باب الضيعة"),
+            ("حال ب بسرعة/بهدوء لا يُمتنع",
+             "مشيت بسرعة نحو مدخل النفق",
+             "مشيت بهدوء نحو مدخل النفق"),
+            ("محاولة ناقصة حقيقية تبقى",
+             "فتحت الباب وشفت", "فتحت الباب وشفت ظلا واقفا"),
+            ("مرادف فعل سكرت/أغلقت يبقى",
+             "سكرت باب المخزن ورقدت",
+             "أغلقت بوابة المخزن ونمت")]:
+        r = pair_similarity_twenty_sixth(a, b)
+        chk(name, r["score"] >= 0.55
+            and not r.get("twenty_sixth_guard"), r["score"])
+    # حراس القائمة تبقى بسقفها (لا رفع درجة أبدًا)
+    for name, a, b in [
+            ("خانة مجاورة بـة تبقى محروسة",
+             "وصلت لمصنع متهدم", "وصلت لمدرسة متهدمة"),
+            ("خانة مفصولة <=6 بـة تبقى محروسة",
+             "وصلت لمصنع في آخر القرية متهدم",
+             "وصلت لمدرسة في آخر القرية متهدمة"),
+            ("خانة غير قياسية مفصولة <=6 تبقى محروسة",
+             "وصلت لمصنع في آخر القرية أبيض",
+             "وصلت لمدرسة في آخر القرية بيضاء"),
+            ("جمع غير عاقل مجاور يبقى محروسًا",
+             "مررت بالبيوت القديمة", "مررت بالشقق القديمة"),
+            ("حشو إدراكي يبقى محروسًا",
+             "وقفت عند الباب",
+             "شفت قطا واقفا عند الباب"),
+            ("حيوان بطة/بجعة يبقى محروسًا",
+             "شفت بطة رمادية عند الساقية",
+             "شفت بجعة رمادية عند الساقية"),
+            ("كشف مو X قصصي يبقى محروسًا",
+             "كنت أظنها بطة عند البئر",
+             "طلعت بجعة عند البئر مو بطة")]:
+        r = pair_similarity_twenty_sixth(a, b)
+        chk(name, r["score"] <= 0.50, r["score"])
+    sents = [
+        {"start": 0.0, "end": 2.0,
+         "text": "وصلت لمصنع في آخر القرية ورا السوق "
+                 "الكبير بالليل أبيض"},
+        {"start": 2.5, "end": 4.5,
+         "text": "وصلت لمدرسة في آخر القرية ورا السوق "
+                 "الكبير بالليل بيضاء"},
+        {"start": 5.0, "end": 7.0,
+         "text": "فتحت الباب وشفت"},
+        {"start": 7.5, "end": 9.5,
+         "text": "فتحت الباب وشفت ظلا واقفا"}]
+    det = detect_retakes_twenty_sixth(sents)
+    chk("تسلسل: خانة فصل طويل مراجعة بقص صفري",
+        det["twenty_sixth_demoted_proposals"] == 1
+        and all(p["first_index"] != 0
+                for p in det["proposals"])
+        and any(r.get("first_index") == 0
+                and r["action"] == "review"
+                and r["cut"]["end"] == r["cut"]["start"]
+                for r in det["review_flags"]),
+        det["twenty_sixth_demoted_proposals"])
+    chk("تسلسل: محاولة ناقصة حقيقية تبقى مقترحة",
+        any(p["first_index"] == 2
+            for p in det["proposals"]),
+        [p["first_index"] for p in det["proposals"]])
+    chk("لا حذف/تطبيق آلي",
+        det["auto_delete"] is False
+        and det["auto_apply"] is False)
+    return {"all_pass": all(c["ok"] for c in checks),
+            "passed": sum(c["ok"] for c in checks),
+            "total": len(checks), "checks": checks,
+            "auto_delete": False, "auto_apply": False}
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] in ("اختبار", "test"):
+        res = run_tests()
+        print(json.dumps(res, ensure_ascii=False, indent=1))
+        return 0 if res["all_pass"] else 1
+    if argv[0] in ("محاولات", "retakes", "صمت", "silence"):
+        if "--opt-in" not in argv:
+            print(json.dumps(
+                {"candidate_ran": False,
+                 "candidate": "hybrid_twenty_sixth",
+                 "reason": "مرشح hybrid السادس والعشرون "
+                           "اختياري صريح فقط: أضف --opt-in "
+                           "لتشغيله؛ بدونه لا قراءة ملف ولا "
+                           "تشغيل ولا فرض افتراضي",
+                 "auto_delete": False, "auto_apply": False},
+                ensure_ascii=False, indent=1))
+            return 0
+        argv = [a for a in argv if a != "--opt-in"]
+        if argv[0] in ("محاولات", "retakes") \
+                and len(argv) >= 2:
+            with open(argv[1], encoding="utf-8") as f:
+                sents = json.load(f)
+            if isinstance(sents, dict):
+                sents = sents.get("sentences") \
+                    or sents.get("utterances") or []
+            print(json.dumps(
+                {**detect_retakes_twenty_sixth(sents),
+                 "candidate_ran": True},
+                ensure_ascii=False, indent=1))
+            return 0
+        if argv[0] in ("صمت", "silence") and len(argv) >= 2:
+            base = _twenty_fifth()._twenty_fourth() \
+                ._twenty_third()._twenty_second() \
+                ._twenty_first()._twentieth()._nineteenth() \
+                ._eighteenth()._seventeenth()._sixteenth() \
+                ._animal()._fifteenth()._fourteenth() \
+                ._thirteenth()._twelfth()._eleventh() \
+                ._tenth()._peak()._adaptivemod()
+            x, sr = base.read_wav(argv[1])
+            spans, meta = propose_silence_twenty_sixth(x, sr)
+            print(json.dumps(
+                {"candidate_ran": True, "spans": spans,
+                 "blocked": meta.get(
+                     "silence_proposals_blocked"),
+                 "review_zero_cut": meta.get(
+                     "review_zero_cut")},
+                ensure_ascii=False, indent=1, default=str))
+            return 0
+    print("استخدام: اختبار | محاولات <تفريغ.json> --opt-in"
+          " | صمت <wav> --opt-in")
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

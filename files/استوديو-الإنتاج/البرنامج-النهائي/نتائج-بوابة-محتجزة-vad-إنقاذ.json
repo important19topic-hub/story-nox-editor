@@ -1,0 +1,1539 @@
+{
+ "fingerprint_sha256": "f88e3eebbe07fea9f3c2408360516443e5977047ac4a6fe19920c5d4fa257d60",
+ "criteria": {
+  "min_actually_collapsed_cases": 6,
+  "collapsed_must_select_adaptive_frac": 1.0,
+  "no_collapse_must_stay_v5_frac": 1.0,
+  "selected_false_mean_max_s": 1.5,
+  "selected_false_max_s": 3.0,
+  "collapsed_false_reduction_vs_v5_min": 0.7,
+  "normal_cov_mean_min": 0.9,
+  "normal_cov_min_min": 0.75,
+  "whisper33_cases_min": 8,
+  "whisper33_cov_mean_min": 0.65,
+  "whisper33_cov_min_min": 0.4,
+  "silence_eaten_total_max_s": 0.05,
+  "silence_proposals_collapsed_frac_min": 0.8,
+  "noise_only_selected_false_max_s": 1.0,
+  "breath_island_cov_mean_max": 0.35,
+  "overlap_cov_mean_min": 0.7,
+  "selected_false_vs_best_total_slack_s": 2.0,
+  "proposals_only_required": true,
+  "runtime_per_case_max_s": 60.0
+ },
+ "cases_spec": [
+  [
+   "fan21_whisper",
+   8811001,
+   "collapse",
+   "fan",
+   -21,
+   [
+    "whisper",
+    "breath"
+   ]
+  ],
+  [
+   "pink24_hum_whisper",
+   8811002,
+   "collapse",
+   "pink",
+   -24,
+   [
+    "whisper",
+    "hum"
+   ]
+  ],
+  [
+   "brown18_whisper",
+   8811003,
+   "collapse",
+   "brown",
+   -18,
+   [
+    "whisper"
+   ]
+  ],
+  [
+   "white27_whisper",
+   8811004,
+   "collapse",
+   "white",
+   -27,
+   [
+    "whisper"
+   ]
+  ],
+  [
+   "fan15_whisper",
+   8811005,
+   "collapse",
+   "fan",
+   -15,
+   [
+    "whisper",
+    "breath"
+   ]
+  ],
+  [
+   "drift_pink_whisper",
+   8811006,
+   "collapse",
+   "drift",
+   -28,
+   [
+    "whisper"
+   ]
+  ],
+  [
+   "fan22_reverb_whisper",
+   8811007,
+   "collapse",
+   "fan",
+   -22,
+   [
+    "whisper",
+    "reverb"
+   ]
+  ],
+  [
+   "pink23_music_whisper",
+   8811008,
+   "collapse",
+   "pink",
+   -23,
+   [
+    "whisper",
+    "music"
+   ]
+  ],
+  [
+   "fan20_overlap_whisper",
+   8811009,
+   "collapse",
+   "fan",
+   -20,
+   [
+    "whisper",
+    "overlap",
+    "breath"
+   ]
+  ],
+  [
+   "blue26_whisper",
+   8811010,
+   "collapse",
+   "blue",
+   -26,
+   [
+    "whisper"
+   ]
+  ],
+  [
+   "quiet_room",
+   8811011,
+   "clean",
+   "pink",
+   -45,
+   [
+    "whisper",
+    "breath"
+   ]
+  ],
+  [
+   "music_bed_only",
+   8811012,
+   "clean",
+   "pink",
+   -48,
+   [
+    "music_loud"
+   ]
+  ],
+  [
+   "reverb_clean",
+   8811013,
+   "clean",
+   "pink",
+   -46,
+   [
+    "reverb",
+    "breath"
+   ]
+  ],
+  [
+   "light_noise_overlap",
+   8811014,
+   "clean",
+   "fan",
+   -36,
+   [
+    "overlap"
+   ]
+  ],
+  [
+   "burst_noise_pauses",
+   8811015,
+   "clean",
+   "burst",
+   -20,
+   []
+  ],
+  [
+   "noise_only_fan21",
+   8811016,
+   "noise_only",
+   "fan",
+   -21,
+   []
+  ],
+  [
+   "noise_only_pink24",
+   8811017,
+   "noise_only",
+   "pink",
+   -24,
+   []
+  ]
+ ],
+ "rows": [
+  {
+   "case": "fan21_whisper",
+   "seed": 8811001,
+   "kind": "collapse",
+   "noise": "fan",
+   "level_db": -21,
+   "extras": [
+    "whisper",
+    "breath"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 7,
+    "adaptive_coverage": 0.414,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 11.77,
+     "dynamic_range_db": 23.21,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 26.501,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 7,
+     "coverage": 0.414,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.982,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 0.791,
+     "silence_proposals": 9,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 7,
+     "coverage": 0.414,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.982,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 0.791,
+     "silence_proposals": 9,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 3.78
+  },
+  {
+   "case": "pink24_hum_whisper",
+   "seed": 8811002,
+   "kind": "collapse",
+   "noise": "pink",
+   "level_db": -24,
+   "extras": [
+    "whisper",
+    "hum"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.403,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 6.08,
+     "dynamic_range_db": 28.08,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 26.397,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.403,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.982,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.197,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.403,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.982,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.197,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 3.14
+  },
+  {
+   "case": "brown18_whisper",
+   "seed": 8811003,
+   "kind": "collapse",
+   "noise": "brown",
+   "level_db": -18,
+   "extras": [
+    "whisper"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 3,
+    "v5_coverage": 0.927,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.419,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 3.11,
+     "dynamic_range_db": 31.51,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 3,
+     "coverage": 0.927,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.664,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 23.313,
+     "silence_proposals": 2,
+     "silence_eaten_s": 0.39,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.419,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.986,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.243,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.419,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.986,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.243,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 3.03
+  },
+  {
+   "case": "white27_whisper",
+   "seed": 8811004,
+   "kind": "collapse",
+   "noise": "white",
+   "level_db": -27,
+   "extras": [
+    "whisper"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 3,
+    "v5_coverage": 0.968,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.419,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 4.01,
+     "dynamic_range_db": 30.99,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 3,
+     "coverage": 0.968,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 24.38,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.419,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.977,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.278,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.419,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.977,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.278,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 3.8
+  },
+  {
+   "case": "fan15_whisper",
+   "seed": 8811005,
+   "kind": "collapse",
+   "noise": "fan",
+   "level_db": -15,
+   "extras": [
+    "whisper",
+    "breath"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.352,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 17.76,
+     "dynamic_range_db": 16.9,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 26.981,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.352,
+     "normal_cov": 0.998,
+     "whisper33_cov": 0.0,
+     "breath_island_cov": 0.982,
+     "overlap_cov": null,
+     "false_island_s": 0.717,
+     "silence_proposals": 9,
+     "silence_eaten_s": 1.61,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.352,
+     "normal_cov": 0.998,
+     "whisper33_cov": 0.0,
+     "breath_island_cov": 0.982,
+     "overlap_cov": null,
+     "false_island_s": 0.717,
+     "silence_proposals": 9,
+     "silence_eaten_s": 1.61,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 5.22
+  },
+  {
+   "case": "drift_pink_whisper",
+   "seed": 8811006,
+   "kind": "collapse",
+   "noise": "drift",
+   "level_db": -28,
+   "extras": [
+    "whisper"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 3,
+    "v5_coverage": 0.979,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.403,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 8.93,
+     "dynamic_range_db": 25.78,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 3,
+     "coverage": 0.979,
+     "normal_cov": 0.999,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 25.524,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.403,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.986,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.205,
+     "silence_proposals": 6,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.403,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.986,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.205,
+     "silence_proposals": 6,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 5.53
+  },
+  {
+   "case": "fan22_reverb_whisper",
+   "seed": 8811007,
+   "kind": "collapse",
+   "noise": "fan",
+   "level_db": -22,
+   "extras": [
+    "whisper",
+    "reverb"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 0.954,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.412,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 8.1,
+     "dynamic_range_db": 24.16,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 0.954,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 24.356,
+     "silence_proposals": 1,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.412,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.973,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.576,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.412,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.973,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.576,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.66
+  },
+  {
+   "case": "pink23_music_whisper",
+   "seed": 8811008,
+   "kind": "collapse",
+   "noise": "pink",
+   "level_db": -23,
+   "extras": [
+    "whisper",
+    "music"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 7,
+    "adaptive_coverage": 0.416,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 8.58,
+     "dynamic_range_db": 26.19,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 26.586,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 7,
+     "coverage": 0.416,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.941,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 1.026,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 7,
+     "coverage": 0.416,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.941,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 1.026,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.22
+  },
+  {
+   "case": "fan20_overlap_whisper",
+   "seed": 8811009,
+   "kind": "collapse",
+   "noise": "fan",
+   "level_db": -20,
+   "extras": [
+    "whisper",
+    "overlap",
+    "breath"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 8,
+    "adaptive_coverage": 0.439,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 12.77,
+     "dynamic_range_db": 22.21,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": 1.0,
+     "false_island_s": 24.416,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 8,
+     "coverage": 0.439,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.523,
+     "breath_island_cov": 1.0,
+     "overlap_cov": 1.0,
+     "false_island_s": 0.816,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 8,
+     "coverage": 0.439,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.523,
+     "breath_island_cov": 1.0,
+     "overlap_cov": 1.0,
+     "false_island_s": 0.816,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.24
+  },
+  {
+   "case": "blue26_whisper",
+   "seed": 8811010,
+   "kind": "collapse",
+   "noise": "blue",
+   "level_db": -26,
+   "extras": [
+    "whisper"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 3,
+    "v5_coverage": 0.956,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.413,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 5.32,
+     "dynamic_range_db": 29.27,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 3,
+     "coverage": 0.956,
+     "normal_cov": 0.999,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 24.141,
+     "silence_proposals": 1,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.413,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.955,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.305,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.413,
+     "normal_cov": 1.0,
+     "whisper33_cov": 0.955,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.305,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.55
+  },
+  {
+   "case": "quiet_room",
+   "seed": 8811011,
+   "kind": "clean",
+   "noise": "pink",
+   "level_db": -45,
+   "extras": [
+    "whisper",
+    "breath"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 7,
+    "adaptive_coverage": 0.41,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": -14.9,
+     "dynamic_range_db": 49.52,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 26.866,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 7,
+     "coverage": 0.41,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 0.926,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 7,
+     "coverage": 0.41,
+     "normal_cov": 1.0,
+     "whisper33_cov": 1.0,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 0.926,
+     "silence_proposals": 8,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.12
+  },
+  {
+   "case": "music_bed_only",
+   "seed": 8811012,
+   "kind": "clean",
+   "noise": "pink",
+   "level_db": -48,
+   "extras": [
+    "music_loud"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "v5",
+   "v5_collapsed": false,
+   "selector": {
+    "mode": "v5",
+    "v5_islands": 5,
+    "v5_coverage": 0.341,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.422,
+    "v5_collapsed": false,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 8.12,
+     "dynamic_range_db": 26.54,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 5,
+     "coverage": 0.341,
+     "normal_cov": 0.998,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.083,
+     "silence_proposals": 6,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.422,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 3.601,
+     "silence_proposals": 5,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 5,
+     "coverage": 0.341,
+     "normal_cov": 0.998,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.083,
+     "silence_proposals": 6,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.51
+  },
+  {
+   "case": "reverb_clean",
+   "seed": 8811013,
+   "kind": "clean",
+   "noise": "pink",
+   "level_db": -46,
+   "extras": [
+    "reverb",
+    "breath"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.425,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": -16.98,
+     "dynamic_range_db": 51.0,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 29.161,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.425,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 3.861,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.425,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": 1.0,
+     "overlap_cov": null,
+     "false_island_s": 3.861,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.05
+  },
+  {
+   "case": "light_noise_overlap",
+   "seed": 8811014,
+   "kind": "clean",
+   "noise": "fan",
+   "level_db": -36,
+   "extras": [
+    "overlap"
+   ],
+   "duration_s": 44.0,
+   "selected_mode": "adaptive",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "adaptive",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 6,
+    "adaptive_coverage": 0.423,
+    "v5_collapsed": true,
+    "adaptive_plausible": true,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": -3.25,
+     "dynamic_range_db": 38.07,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": 1.0,
+     "false_island_s": 25.698,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 6,
+     "coverage": 0.423,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": 1.0,
+     "false_island_s": 0.348,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 6,
+     "coverage": 0.423,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": 1.0,
+     "false_island_s": 0.348,
+     "silence_proposals": 7,
+     "silence_eaten_s": 0.0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.37
+  },
+  {
+   "case": "burst_noise_pauses",
+   "seed": 8811015,
+   "kind": "clean",
+   "noise": "burst",
+   "level_db": -20,
+   "extras": [],
+   "duration_s": 44.0,
+   "selected_mode": "v5",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "v5",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 11,
+    "adaptive_coverage": 0.933,
+    "v5_collapsed": true,
+    "adaptive_plausible": false,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 9.69,
+     "dynamic_range_db": 24.79,
+     "warnings": []
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 29.071,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 11,
+     "coverage": 0.933,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 26.161,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": 1.0,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 29.071,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 5.38
+  },
+  {
+   "case": "noise_only_fan21",
+   "seed": 8811016,
+   "kind": "noise_only",
+   "noise": "fan",
+   "level_db": -21,
+   "extras": [],
+   "duration_s": 44.0,
+   "selected_mode": "v5",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "v5",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 0,
+    "adaptive_coverage": 0.0,
+    "v5_collapsed": true,
+    "adaptive_plausible": false,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 11.53,
+     "dynamic_range_db": 2.11,
+     "warnings": [
+      "مدى ديناميكي ضيق (2.1dB): أرضية قد تكون ملوثة بكلام متصل بلا وقفات أو لا كلام أصلًا — ثقة أقل"
+     ]
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 43.98,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 0,
+     "coverage": 0.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.0,
+     "silence_proposals": 1,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 43.98,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 5.69
+  },
+  {
+   "case": "noise_only_pink24",
+   "seed": 8811017,
+   "kind": "noise_only",
+   "noise": "pink",
+   "level_db": -24,
+   "extras": [],
+   "duration_s": 44.0,
+   "selected_mode": "v5",
+   "v5_collapsed": true,
+   "selector": {
+    "mode": "v5",
+    "v5_islands": 1,
+    "v5_coverage": 1.0,
+    "adaptive_islands": 0,
+    "adaptive_coverage": 0.0,
+    "v5_collapsed": true,
+    "adaptive_plausible": false,
+    "floor": {
+     "method": "rolling_lowest_frames_psd",
+     "window_s": 24.0,
+     "step_s": 4.0,
+     "low_frac": 0.15,
+     "windows": 6,
+     "floor_broadband_db_median": 5.9,
+     "dynamic_range_db": 2.19,
+     "warnings": [
+      "مدى ديناميكي ضيق (2.2dB): أرضية قد تكون ملوثة بكلام متصل بلا وقفات أو لا كلام أصلًا — ثقة أقل"
+     ]
+    },
+    "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+   },
+   "modes": {
+    "v5": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 43.98,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "adaptive": {
+     "islands": 0,
+     "coverage": 0.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 0.0,
+     "silence_proposals": 1,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    },
+    "selected": {
+     "islands": 1,
+     "coverage": 1.0,
+     "normal_cov": null,
+     "whisper33_cov": null,
+     "breath_island_cov": null,
+     "overlap_cov": null,
+     "false_island_s": 43.98,
+     "silence_proposals": 0,
+     "silence_eaten_s": 0,
+     "proposals_only": true
+    }
+   },
+   "runtime_s": 4.48
+  }
+ ],
+ "verdict": {
+  "passed": 12,
+  "total": 19,
+  "gate_pass": false,
+  "checks": [
+   {
+    "name": "enough_actually_collapsed",
+    "pass": true,
+    "detail": "collapsed=10/10"
+   },
+   {
+    "name": "collapsed_selects_adaptive",
+    "pass": true,
+    "detail": "frac=1.00"
+   },
+   {
+    "name": "no_collapse_stays_v5",
+    "pass": false,
+    "detail": "frac=0.40 modes=['adaptive', 'v5', 'adaptive', 'adaptive', 'v5']"
+   },
+   {
+    "name": "selected_false_mean",
+    "pass": false,
+    "detail": "mean=2.630"
+   },
+   {
+    "name": "selected_false_max",
+    "pass": false,
+    "detail": "max=29.071"
+   },
+   {
+    "name": "collapsed_false_reduction",
+    "pass": true,
+    "detail": "v5=252.59 selected=5.15 reduction=0.980"
+   },
+   {
+    "name": "normal_cov_mean",
+    "pass": true,
+    "detail": "mean=1.000"
+   },
+   {
+    "name": "normal_cov_min",
+    "pass": true,
+    "detail": "min=0.998"
+   },
+   {
+    "name": "whisper33_cases",
+    "pass": true,
+    "detail": "n=10"
+   },
+   {
+    "name": "whisper33_cov_mean",
+    "pass": true,
+    "detail": "mean=0.831 values=[0.982, 0.982, 0.986, 0.977, 0.0, 0.986, 0.973, 0.941, 0.523, 0.955]"
+   },
+   {
+    "name": "whisper33_cov_min",
+    "pass": false,
+    "detail": "min=0.0"
+   },
+   {
+    "name": "silence_eaten_total",
+    "pass": false,
+    "detail": "eaten=1.610"
+   },
+   {
+    "name": "silence_proposals_collapsed",
+    "pass": true,
+    "detail": "frac=1.00"
+   },
+   {
+    "name": "noise_only_selected_false",
+    "pass": false,
+    "detail": "values=[43.98, 43.98] modes=['v5', 'v5']"
+   },
+   {
+    "name": "breath_not_island",
+    "pass": false,
+    "detail": "mean=0.996 values=[1.0, 0.982, 1.0, 1.0, 1.0]"
+   },
+   {
+    "name": "overlap_cov",
+    "pass": true,
+    "detail": "mean=1.0 values=[1.0, 1.0]"
+   },
+   {
+    "name": "selected_vs_best_false",
+    "pass": true,
+    "detail": "totals={'v5': 363.47, 'adaptive': 40.05, 'selected': 39.44}"
+   },
+   {
+    "name": "proposals_only",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "runtime",
+    "pass": true,
+    "detail": "max=5.69s"
+   }
+  ],
+  "totals_false_s": {
+   "v5": 363.474,
+   "adaptive": 40.051,
+   "selected": 39.443
+  }
+ }
+}

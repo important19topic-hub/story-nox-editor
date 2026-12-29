@@ -1,0 +1,126 @@
+{
+ "passed": 24,
+ "failed": 0,
+ "results": [
+  {
+   "name": "واجهة: شريط مشاريع + سحب/قص/تراجع في نفس الصفحة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "قائمة مشاريع: أ/ب والنشط أ",
+   "ok": true,
+   "detail": "{'projects': [{'path': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-أ.json', 'file': 'مشروع-أ.json', 'name': 'مشروع-أ', 'active': True}, {'path': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-ا"
+  },
+  {
+   "name": "timeline: حقول تحرير (track/source_in) وقائمة مشاريع",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "سحب باب 0.3←0.6 محفوظ في الملف + .bak موجود",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'move', 'clip_id': 'باب', 'track_id': 'تراكب', 'start': 0.6, 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-أ.json', 'backup': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-ا"
+  },
+  {
+   "name": "قص بداية خام-1 +0.5: start/source_in=0.5 والمدة 3.5",
+   "ok": true,
+   "detail": "{'duration': 3.5, 'gain_db': 0.0, 'id': 'خام-1', 'kind': 'video', 'opacity': 1.0, 'scale': 1.0, 'source': 'خام-صغير.mp4', 'source_in': 0.5, 'source_out': 4.0, 'text': '', 'timeline_start': 0.5}"
+  },
+  {
+   "name": "قص نهاية ك2 -0.4: المدة 1.3",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'trim', 'clip_id': 'ك2', 'edge': 'end', 'applied_delta': -0.4, 'start': 2.1, 'duration': 1.3, 'source_in': 0.0, 'source_out': None, 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-أ.json', 'backup': '/home/hatch/wo"
+  },
+  {
+   "name": "قص مفرط يُلجم عند 0.1ث",
+   "ok": true,
+   "detail": "{'ok': True, 'op': 'trim', 'clip_id': 'ك2', 'edge': 'end', 'applied_delta': -1.2, 'start': 2.1, 'duration': 0.1, 'source_in': 0.0, 'source_out': None, 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-أ.json', 'backup': '/home/hatch/wo"
+  },
+  {
+   "name": "undo يعيد مدة ك2 إلى 1.3 على القرص",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "redo يعيد القص إلى 0.1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ترتيب: ك2 قبل ك1 متلاصقين من 0.2 بلا تداخل",
+   "ok": true,
+   "detail": "({'duration': 1.7, 'gain_db': 0.0, 'id': 'ك1', 'kind': 'text', 'opacity': 1.0, 'scale': 1.0, 'source': '', 'source_in': 0.0, 'source_out': None, 'text': 'لا تفتح **الباب**', 'timeline_start': 1.5}, {'duration': 1.3, 'gain_db': 0.0, 'id': 'ك2', 'kind': 'text', 'opacity': 1.0, 'scale': 1.0, 'source': "
+  },
+  {
+   "name": "حذف باب محفوظ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "undo يعيد باب عند 0.6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "تحرير مجهول/ترتيب ناقص/عملية مجهولة: 400 والملف لم يتغير",
+   "ok": true,
+   "detail": "(400, 400, 400)"
+  },
+  {
+   "name": "أثناء تنفيذ آخر: التحرير 409",
+   "ok": true,
+   "detail": "409"
+  },
+  {
+   "name": "إعادة تحميل UiState جديد: كل التعديلات باقية + مخطط موحّد",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "تبديل إلى ب: قيمه الأصلية وناتجه الخاص",
+   "ok": true,
+   "detail": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/ناتج/مشاريع/مشروع-ب"
+  },
+  {
+   "name": "تحرير في ب لا يمسّ أ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "عودة إلى أ من القرص: تعديلاته باقية وملاحظة ب ليست عنده",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "تبديل لمسار خارج القائمة يُرفض 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "إنشاء فارغ ج وفُتح نشطًا بمخطط موحّد صالح",
+   "ok": true,
+   "detail": "{'ok': True, 'created': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-ج.json', 'name': 'مشروع-ج', 'template': 'blank', 'house_rules10': {'consulted': True, 'phase': 'open', 'rules_path': '/home/hatch/workspace/goals/story-nox-2/files/استودي"
+  },
+  {
+   "name": "إنشاء باسم مكرر يُرفض 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "إنشاء نسخة من أ تحمل تعديلاته واسمها الجديد",
+   "ok": true,
+   "detail": "{'ok': True, 'created': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/نسخة-أ.json', 'name': 'نسخة-أ', 'template': 'copy', 'house_rules10': {'consulted': True, 'phase': 'open', 'rules_path': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-ا"
+  },
+  {
+   "name": "القائمة الآن 4 مشاريع والنشط نسخة-أ",
+   "ok": true,
+   "detail": "{'projects': [{'path': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-التحرير/مشروع-أ.json', 'file': 'مشروع-أ.json', 'name': 'مشروع-أ', 'active': False}, {'path': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/مؤقت-اختبار-"
+  },
+  {
+   "name": "حذف آخر كليب يُرفض ويبقى الكليب",
+   "ok": true,
+   "detail": "400"
+  }
+ ]
+}

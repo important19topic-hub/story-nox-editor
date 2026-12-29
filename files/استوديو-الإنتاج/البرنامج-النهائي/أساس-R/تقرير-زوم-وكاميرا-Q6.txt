@@ -1,0 +1,119 @@
+تقرير Q6 — زوم وكاميرا (وحدة معزولة) — عامل ج
+================================================
+التاريخ: 20 ديسمبر 2026 (بتوقيت الرياض). المصدر: مكتبة البرومبتات
+Prompt Q6 + تدقيق-Q-و01-16.txt (فجوة Q6: لا سجل سبب ولا سقف معدل
+قبل الرندر وقاعدة Ken Burns غير مفحوصة).
+لم يُلمس برنامج.py ولا أي وحدة قائمة ولا لقطة المراجعة المجمدة؛
+لا مجلد جولة جديد ولا مرشحون ولا regression كامل (المنسق).
+
+الملفات:
+- أساس-R/زوم-وكاميرا-Q6.py (الوحدة + محوّلات المسارات + CLI)
+- أساس-R/اختبارات-زوم-وكاميرا-Q6.py (35 فحصًا)
+- أساس-R/تقرير-زوم-وكاميرا-Q6.txt (هذا الملف)
+
+ما نُفّذ:
+1. سبب صريح إلزامي لكل زوم/بان/إعادة تأطير/Ken Burns:
+   reason_code من مفردات مضبوطة (emphasize_face إبراز وجه /
+   follow_action تتبع حدث / vertical_crop قص عمودي /
+   emphasize_subject / follow_subject / reframe_composition /
+   reveal_context / build_tension / hook / revive_freeze /
+   title_card / ken_burns_still / other بتفصيل ≥10 أحرف؛
+   تقبل الصيغ العربية) + reason_detail نصي. غياب أيٍّ منهما أو
+   كود خارج المفردات = رفض قبل الرندر (assert_pre_render يرفع
+   Q6Rejected يحمل التقرير).
+2. easing إلزامي: linear/snap/hold-مع-تغيّر/مدة صفرية مع تغيّر
+   مرفوضة إلا exceptions.easing بنص مبرر ≥8 أحرف يُسجل في السجل.
+3. سقف سرعة قابل للضبط Q6Config: ذروة معدل مقياس ≤10%/ث افتراضيًا
+   (متوسط لوغاريتمي ln(scale_to/scale_from)/المدة × معامل ذروة
+   المنحنى: smootherstep 1.875، cubic 3.0، smoothstep 1.5،
+   bezier تقدير معلن 2.0) وذروة بان ≤12% إطار/ث. التجاوز مرفوض
+   إلا exceptions.speed={stylistic:true, note:"..."} طلبًا أسلوبيًا
+   صريحًا موثقًا؛ النص الحر وحده لا يكفي.
+4. قاعدة Ken Burns موحدة مفحوصة: نحو الموضوع لا بعيدًا عنه —
+   scale_to>scale_from ومسافة المركز عن subject لا تزيد؛ بلا
+   subject مرفوضة؛ العكس إلا exceptions.ken_burns_reverse موثق.
+   ken_burns_move يبنيها صحيحة الاتجاه بالبناء.
+5. سجل قابل للقراءة: format_log عربي (سبب/مقياس/بان/easing/
+   متوسط وذروة المعدلات/حكم/استثناءات مستخدمة) وwrite_log
+   يكتب .txt + .json. CLI: python3 زوم-وكاميرا-Q6.py moves.json
+   [--max-scale-rate N] [--log سجل.txt] — خروج 0 قبول / 2 رفض
+   (مُتحقق: حركة خطاف مقبولة ذروة 6.551%/ث + حركة بلا سبب خطية
+   مرفوضة بأربع مخالفات، exit=2، وكُتب سجل txt+json).
+
+ربط المسارات القائمة خارج برنامج.py (محوّلات + بوابات، بلا تعديلها):
+- تحسين-موشن-وكاش كي فريمات [{t,x,y,scale,ease}]:
+  validate_motion_keyframes_pre_render(kfs, width=, height=,
+  reason_code=, reason_detail=) — كل مقطع متغير حركة بسببها.
+- رندر-غراف-وسرعة منحنيات {scale/x/y:{points interp}}:
+  validate_graph_curves_pre_render(curves, width=, height=, ...)
+  تقييم/سرعة من سحب-قص-وغراف نفسه وذروة مقاسة بعينات كثيفة؛
+  interp=linear مرفوض وhold مع تغيّر = snap مرفوض.
+- مميزات-رؤية Auto Frame plan_follow_path [{t,cx}] /
+  autoframe_subjects: validate_autoframe_pre_render(path, ...)
+  بان تتبع smoothed_follow بذروة مقاسة من العينات؛ مسار ثابت =
+  لا حركة؛ قفزة cx سريعة تُرفض بسقف البان.
+- معالجة-تجميد-سواد push_last/title_card: اكتشاف — الدفع القائم
+  خطي z='1+0.15*on/frames' بلا easing ولا سجل سبب، فيُرفض Q6
+  كما هو (مثبت باختبار). validate_push_last_pre_render(duration,
+  eased=True, reason_detail=...) يقبله بعد استبدال التعبير بـ
+  eased_zoompan_expr(duration, fps) (smootherstep) إن كانت المدة
+  كافية للسقف (4ث ذروة 6.551%/ث مقبول؛ 1ث ذروة 26.205%/ث مرفوض).
+
+يحتاج برنامج.py (يدمجه المنسق، لم يُلمس هنا):
+- استدعاء البوابات قبل كل رندر/تصدير فيه حركة: جمع حركات الكليبات
+  (graph_curves من house_spec + كي فريمات موشن + Auto Frame +
+  push_last المعتمد) وتمريرها assert_pre_render، وكتابة السجل
+  بجانب الناتج، ورفض التصدير عند Q6Rejected بدل الرندر.
+- واجهة إدخال reason_code/reason_detail لكل حركة ينشئها المستخدم
+  أو الإيجنت المحرر، وحقل طلب أسلوبي صريح عند تجاوز السقف.
+- استبدال تعبير zoompan الخطي في معالجة-تجميد-سواد بالميسّر
+  (أو تمريره عبر البوابة فيُرفض حتى يُستبدل).
+- قرار المنسق: هل سقف 10%/ث ذروة مناسب لخطاف Story Nox أم يُضبط
+  أعلى بطلب أسلوبي موثق لكل خطاف.
+
+حدود صريحة: الفحص على خطة الحركة المعلنة قبل الرندر لا قياس بكسل
+بعده؛ حركة تدخل من مسار لا يمر بالبوابة لا تُكشف؛ ذروة bezier
+العامة تقدير بمعامل 2.0 (محوّل الغراف يقيس فعليًا)؛ smoothed_follow
+تصنيف لتنعيم plan_follow_path القائم لا ease-in/out حرفي وذروته
+المقاسة هي الحارس؛ لا مشاهدة بشرية ولا فحص هاتف — غير جاهز
+لاعتماد نشر بهذا وحده.
+
+ناتج الاختبارات حرفيًا (python3 اختبارات-زوم-وكاميرا-Q6.py):
+✓ مسبب ضمن الحد مقبول 6.551
+✓ ذروة المعدل محسوبة لا متوسط فقط avg=3.494 peak=6.551
+✓ رفض بلا reason_code ['missing_reason_code']
+✓ رفض بلا reason_detail ['missing_reason_detail']
+✓ رفض سبب خارج المفردات ['unknown_reason_code']
+✓ assert_pre_render يرفع بلا سبب Q6 رفض قبل الرندر (2 مخالفة): m1:missing_reason_code; m1:missing_reason_detail
+✓ reason_code عربي يُطبع 
+✓ whip-zoom مرفوض بالسقف peak=259.93%/ث
+✓ استثناء سرعة نصي غير مهيكل لا يكفي 
+✓ طلب أسلوبي موثق يقبل التجاوز ويُسجل 
+✓ السقف قابل للضبط 
+✓ بان سريع مرفوض peak=112.5%/ث
+✓ easing=linear مرفوض ['forbidden_easing']
+✓ easing=snap مرفوض ['forbidden_easing']
+✓ easing=hold مرفوض ['forbidden_easing']
+✓ easing=None مرفوض ['missing_easing']
+✓ linear باستثناء موثق مقبول ومسجل 
+✓ مدة صفرية مع تغيّر = snap مرفوض 
+✓ Ken Burns نحو الموضوع مقبول []
+✓ Ken Burns بعيدًا عن الموضوع مرفوض 
+✓ عكس Ken Burns موثق مقبول 
+✓ Ken Burns بلا subject مرفوض 
+✓ سجل نصي فيه السبب والمعدل والحكم 
+✓ write_log يكتب txt+json قابلين للقراءة 
+✓ كي فريمات موشن مسببة ضمن الحد مقبولة 6.551
+✓ كي فريمات موشن بلا سبب مرفوضة 
+✓ منحنى غراف bezier مسبب مقبول بذروة مقاسة 6.988
+✓ منحنى غراف linear مرفوض 
+✓ Auto Frame منعم مسبب مقبول peak_pan=5.0%/ث
+✓ Auto Frame قافز مرفوض بسقف البان 
+✓ مسار Auto Frame ثابت = لا حركة 
+✓ push_last الخطي القائم مرفوض Q6 
+✓ push_last ميسّرًا مقبول ضمن الحد peak=6.551%/ث
+✓ تعبير zoompan الميسّر smootherstep لا خطي 1+0.15*((on/120)*(on/120)*(on/120)*((on/120)*((on/120)*6-15)+10))
+✓ push_last قصير ميسّر لكن فوق السقف مرفوض peak=26.205%/ث
+
+35/35
+exit=0

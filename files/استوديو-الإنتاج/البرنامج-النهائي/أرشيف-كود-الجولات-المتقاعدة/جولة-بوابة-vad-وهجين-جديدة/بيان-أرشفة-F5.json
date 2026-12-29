@@ -1,0 +1,74 @@
+{
+ "folder": "جولة-بوابة-vad-وهجين-جديدة",
+ "original_location": "جولة-بوابة-vad-وهجين-جديدة",
+ "canonical_module": "البرنامج-النهائي/بوابة-محتجزة-vad-إنقاذ.py + البرنامج-النهائي/مرشح-hybrid-بعد-اللاحق.py",
+ "archived_at_utc": "2026-12-20T14:34:15.216227+00:00",
+ "files": [
+  {
+   "rel": "ج/بطاقة-تقييم.txt",
+   "sha256": "b500e106fae59b56c23b82b842e3a293a71f57f27338e3035cd3c53a941d70f8",
+   "bytes": 757
+  },
+  {
+   "rel": "ج/بيان-خام-أقسى-جديد.json",
+   "sha256": "3a965c1eea7e4950ba5cb07ab36a36a3f18dc3d5a1e367c29ddb7dd1f29cb137",
+   "bytes": 25940
+  },
+  {
+   "rel": "ج/تدريب-أقسى-جديد.py",
+   "sha256": "0887da2bf9d4b0caf26fa88f41b918bfb913f3b7a34ba432029bfb1b168a0d8e",
+   "bytes": 31187
+  },
+  {
+   "rel": "ج/جمل-التفريغ.json",
+   "sha256": "8061f0367e7f7c7aa33e5d7035347705277d336c0a87fbf542c3a247e6cc75b8",
+   "bytes": 3572
+  },
+  {
+   "rel": "ج/سكربت-المحاذاة.txt",
+   "sha256": "b07de07ecda4a07985dcc5f4457fda2ff9ebac4be3bccb8fdd76dd885a50bfb3",
+   "bytes": 2110
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "5488adeff7c11d64b4153b89aa73a33f6093130c9a468e536d9f268303a2989c",
+   "bytes": 2411
+  },
+  {
+   "rel": "ج/مقاطع-داكن/black_frozen.json",
+   "sha256": "4a5482d63f342122126d494dfa4eab7be3b062b90a87f50f9347f39e1018962f",
+   "bytes": 2388
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_breath.json",
+   "sha256": "0ccccd35014b4add68fcf4acbbfcc5ec6b5b47e36ef12fca9767f07b52947a62",
+   "bytes": 2155
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_candle.json",
+   "sha256": "bb23d5a56005a7925924ed2ecea2e51b98819eccd441f5590015438d2549e47a",
+   "bytes": 2164
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_frozen.json",
+   "sha256": "319b33d490f58d8890b0f121c38bae7656ff1e0bc1de4421998c73baa7c8142b",
+   "bytes": 2381
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dramatic_black.json",
+   "sha256": "d577c03b9fe22e1711d531157ea3dc825d46bb54eafbf680c75b477ab029e1bd",
+   "bytes": 2140
+  },
+  {
+   "rel": "ج/مقاطع-داكن/freeze_bright.json",
+   "sha256": "d6684afdfdb8430ffb10bfdbb11380289d4b3dfc792a31093ba37208d2059862",
+   "bytes": 2169
+  },
+  {
+   "rel": "ج/نتائج-تدريب-أقسى-جديد.json",
+   "sha256": "1d712db77ee84f54f49dafbf02cbb7307c5c906b86c9050b8284ec5b8de68063",
+   "bytes": 26488
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

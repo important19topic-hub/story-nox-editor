@@ -1,0 +1,197 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "جولة-أ-خام-صعب-جديد",
+  "prompt_layer": {
+    "prompts": 16,
+    "agents": 16,
+    "playbook_steps": 10,
+    "skills": 10,
+    "job": "إيجنت محرر فيديو"
+  },
+  "house_consult": {
+    "نسخة_القواعد": 2,
+    "قواعد_منطبقة": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13"
+    ],
+    "مخالفات": [
+      {
+        "id": "R12",
+        "قاعدة": "لا نشر دون إذن صريح من المستخدم"
+      }
+    ],
+    "مسموح_بالبدء": false
+  },
+  "core_pipeline": {
+    "stages": 11,
+    "agents": 11,
+    "errors": []
+  },
+  "captions": {
+    "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-مكسور/كابشن-هرمي.ass",
+    "events": 2,
+    "bytes": 681,
+    "caption_gate": {
+      "ok": true,
+      "reasons": []
+    }
+  },
+  "render": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-مكسور/رندر-هرمي-بلا-كابشن.mp4",
+    "expected_duration_s": 3.95,
+    "actual_duration_s": 3.958,
+    "tracks": 4,
+    "clips": 5,
+    "z_order": [
+      [
+        "رئيسي",
+        0
+      ],
+      [
+        "صوت",
+        0
+      ],
+      [
+        "تراكب",
+        10
+      ],
+      [
+        "كابشن",
+        20
+      ]
+    ],
+    "embedded_audio_mirrored": 0
+  },
+  "burn": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-مكسور/نهائي-بكابشن.mp4",
+    "bytes": 48007,
+    "burned": true,
+    "zone_diff": {
+      "at_s": 0.95,
+      "zone": [
+        0,
+        793,
+        720,
+        1280
+      ],
+      "changed_px": 6776,
+      "changed_ratio": 0.01932,
+      "visible": true
+    }
+  },
+  "gates": {
+    "quality_gate_b": {
+      "حكم": "warn",
+      "أسباب_الفشل": [],
+      "تحذيرات": [
+        "LUFS -34.94 خارج (-19.0, -13.0) (الهدف -16.0)"
+      ],
+      "علو": {
+        "LUFS": -34.94,
+        "ذروة_dBTP": -14.96
+      },
+      "تجميد_ثانية": 0
+    },
+    "mean_luma": 0.1616,
+    "feedback_dark_p15": {
+      "dark": true,
+      "mean_luma": 0.1616,
+      "action": "ارفع الإضاءة بتلوين ستايل واحد"
+    },
+    "feedback_sfx_p14": {
+      "too_low": false,
+      "gap_db": 12.0,
+      "action": "مستوى مقبول"
+    },
+    "proof": {
+      "decode_ok": true,
+      "duration": 3.96,
+      "lufs": -34.94,
+      "true_peak": -14.96,
+      "pass": true,
+      "أسباب": []
+    }
+  },
+  "pipeline_ok": true,
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "skipped_resume": true
+    },
+    {
+      "name": "رندر-هرمي",
+      "ok": true,
+      "skipped_resume": true
+    },
+    {
+      "name": "حرق-كابشن",
+      "ok": true,
+      "skipped_resume": true
+    },
+    {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "skipped_resume": false
+    }
+  ],
+  "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-مكسور/نهائي-بكابشن.mp4",
+  "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+  "prompts_12_16": {
+    "p12_phone_approval": {
+      "approved": [],
+      "pending": [],
+      "publish_permission": false
+    },
+    "p13_keep_going": "محدود بمعيار وقوف وحدّ جولات (برومبتات-12-16)",
+    "p14_p15_feedback": {
+      "p14_sfx": {
+        "too_low": false,
+        "gap_db": 12.0,
+        "action": "مستوى مقبول"
+      },
+      "p15_dark": {
+        "dark": true,
+        "mean_luma": 0.1616,
+        "action": "ارفع الإضاءة بتلوين ستايل واحد"
+      }
+    },
+    "p16_twenty_lists": {
+      "features_total": 20,
+      "ui_total": 20
+    }
+  },
+  "q7_evidence": {
+    "change": "تشغيل خط موحّد: جولة-أ-خام-صعب-جديد",
+    "why": "Q7: برهان مرفق لكل تغيير بلا تراجع اختبارات",
+    "proof": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-مكسور/نهائي-بكابشن.mp4",
+    "proof_sha256_16": "fa28c644be6a143b",
+    "proof_bytes": 48007,
+    "tests_before": {
+      "passed": 45,
+      "failed": 0
+    },
+    "tests_after": {
+      "passed": 45,
+      "failed": 0
+    },
+    "regression": false,
+    "accepted": true
+  }
+}

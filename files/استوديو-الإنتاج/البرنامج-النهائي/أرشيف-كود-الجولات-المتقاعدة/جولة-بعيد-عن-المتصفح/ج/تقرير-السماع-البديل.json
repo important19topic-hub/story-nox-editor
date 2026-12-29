@@ -1,0 +1,67 @@
+{
+ "per_sentence": [
+  {
+   "text": "طرقا على الباب في نص الليل",
+   "start": 0.0,
+   "end": 3.11,
+   "RMS_dBFS": -17.8,
+   "peak_dBFS": -2.2,
+   "SNR_vs_floor_dB": 53.4,
+   "clipped": 0
+  },
+  {
+   "text": "كنت خايف أفتح الباب",
+   "start": 3.11,
+   "end": 5.84,
+   "RMS_dBFS": -16.5,
+   "peak_dBFS": -2.4,
+   "SNR_vs_floor_dB": 54.8,
+   "clipped": 0
+  },
+  {
+   "text": "وبعدها سمعت صوت يناديني من ور الباب",
+   "start": 5.84,
+   "end": 9.85,
+   "RMS_dBFS": -16.2,
+   "peak_dBFS": -2.3,
+   "SNR_vs_floor_dB": 55.0,
+   "clipped": 0
+  },
+  {
+   "text": "كنت خايف أفتح الباب",
+   "start": 9.85,
+   "end": 12.39,
+   "RMS_dBFS": -21.8,
+   "peak_dBFS": -6.2,
+   "SNR_vs_floor_dB": 49.4,
+   "clipped": 0
+  },
+  {
+   "text": "صوت يناديني من ور الباب",
+   "start": 12.39,
+   "end": 15.31,
+   "RMS_dBFS": -14.1,
+   "peak_dBFS": -2.1,
+   "SNR_vs_floor_dB": 57.1,
+   "clipped": 0
+  }
+ ],
+ "flags": [],
+ "caption_sync_offset_s": [
+  -0.023,
+  0.6,
+  0.6,
+  0.595,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.577,
+  0.596,
+  0.6
+ ],
+ "caption_sync_median_abs_s": 0.6,
+ "retranscribe_WER_vs_intended": 0.154,
+ "human_listening": "لم يحدث — بوابة بشرية محجوبة حتى مراجعة المستخدم",
+ "limits": "SNR/طاقة/WER بدائل قياس لا أذن؛ لا تحكم على طبيعية الأداء ولا إزعاج المؤثر"
+}

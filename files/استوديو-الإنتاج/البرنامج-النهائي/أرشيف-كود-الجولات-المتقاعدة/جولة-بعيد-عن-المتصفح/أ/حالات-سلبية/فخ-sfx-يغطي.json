@@ -1,0 +1,142 @@
+{
+ "schema": "story-nox-unified/2",
+ "name": "جولة-أ-خام-صعب-جديد",
+ "timeline": {
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "tracks": [
+   {
+    "id": "رئيسي",
+    "kind": "video",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "ج1",
+      "kind": "video",
+      "source": "خام-مركب-صعب-جديد.mp4",
+      "timeline_start": 0.0,
+      "source_in": 3.1,
+      "source_out": 6.1,
+      "duration": 3.0,
+      "text": "",
+      "opacity": 1.0,
+      "gain_db": 10.0,
+      "scale": 1.0
+     }
+    ]
+   },
+   {
+    "id": "تراكب",
+    "kind": "video",
+    "z_order": 10,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "بطاقة",
+      "kind": "image",
+      "source": "بطاقة-باب-أحمر.png",
+      "timeline_start": 0.25,
+      "source_in": 0.0,
+      "source_out": null,
+      "duration": 2.6,
+      "text": "",
+      "opacity": 0.94,
+      "gain_db": 0.0,
+      "scale": 0.6
+     }
+    ]
+   },
+   {
+    "id": "صوت",
+    "kind": "audio",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "هبة-طويلة",
+      "kind": "audio",
+      "source": "هبة-هواء.wav",
+      "timeline_start": 0.0,
+      "source_in": 0.0,
+      "source_out": 0.9,
+      "duration": 3.0,
+      "text": "",
+      "opacity": 1.0,
+      "gain_db": 14.0,
+      "scale": 1.0
+     }
+    ]
+   },
+   {
+    "id": "كابشن",
+    "kind": "caption",
+    "z_order": 20,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "كابشن-ج1-1",
+      "kind": "text",
+      "source": "",
+      "timeline_start": 0.15,
+      "source_in": 0.0,
+      "source_out": null,
+      "duration": 1.6,
+      "text": "الطرقة جت من",
+      "opacity": 1.0,
+      "gain_db": 0.0,
+      "scale": 1.0
+     },
+     {
+      "id": "كابشن-ج1-2",
+      "kind": "text",
+      "source": "",
+      "timeline_start": 1.77,
+      "source_in": 0.0,
+      "source_out": null,
+      "duration": 1.06,
+      "text": "**داخل** البيت",
+      "opacity": 1.0,
+      "gain_db": 0.0,
+      "scale": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "style": "horror_cold",
+ "captions": {
+  "font_scale": 1.0
+ },
+ "audio": {},
+ "export": {
+  "targets": [
+   "draft"
+  ]
+ },
+ "notes": [
+  {
+   "time": 0.0,
+   "text": "مسودة مراجعة — لا نشر"
+  }
+ ],
+ "broll": [],
+ "house_spec": {},
+ "edit_requests": [
+  {
+   "text": "راجع كسب الجملة الهادئة بعد +10dB",
+   "at_seconds": 0.2,
+   "target": "audio",
+   "status": "open"
+  }
+ ],
+ "approvals": {},
+ "provenance": {
+  "converted_from": "جولة-بعيد-عن-المتصفح/أ خام مركب جديد"
+ }
+}

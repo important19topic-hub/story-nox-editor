@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV, BorderStyle, Outline, Shadow
+Style: Cap,Noto Kufi Arabic,63,&H00FFFFFF,&H0000D7FF,&H00000000,&H64000000,-1,2,50,50,205,1,4,2
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.75,Cap,,0,0,0,,{\fad(60,60)\kf96}الطرقة {\fad(60,60)\kf32}جت {\fad(60,60)\kf32}من
+Dialogue: 0,0:00:01.77,0:00:02.83,Cap,,0,0,0,,{\fad(60,60)\c&H0000FF&\kf47}داخل{\r} {\fad(60,60)\kf59}البيت

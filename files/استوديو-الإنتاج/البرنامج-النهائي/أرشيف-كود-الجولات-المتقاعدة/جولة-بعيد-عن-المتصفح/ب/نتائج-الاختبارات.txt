@@ -1,0 +1,37 @@
+/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:18: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/proof.json' mode='r' encoding='utf-8'>
+  cls.proof = json.load(open(os.path.join(HERE, "proof.json"), encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:20: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/عينات/سكربت.txt' mode='r' encoding='utf-8'>
+  cls.script = open(os.path.join(SAMPLES, "سكربت.txt"), encoding="utf-8").read().strip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_ass_srt_vtt_written_with_karaoke (__main__.CaptionAlign.test_ass_srt_vtt_written_with_karaoke) ... /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:58: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/عينات/كابشن-محاذاة-طاقة.ass' mode='r' encoding='utf-8'>
+  ass = open(os.path.join(SAMPLES, "كابشن-محاذاة-طاقة.ass"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:62: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/عينات/كابشن-محاذاة-طاقة.vtt' mode='r' encoding='utf-8'>
+  encoding="utf-8").read().startswith("WEBVTT"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dip_only_still_aligns (__main__.CaptionAlign.test_dip_only_still_aligns) ... ok
+test_energy_beats_length_proportional (__main__.CaptionAlign.test_energy_beats_length_proportional) ... ok
+test_silence_refused_not_invented (__main__.CaptionAlign.test_silence_refused_not_invented) ... ok
+test_timed_overlap_repaired_and_flagged (__main__.CaptionAlign.test_timed_overlap_repaired_and_flagged) ... /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/caption_align.py:164: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0ml27gt6.json' mode='r' encoding='utf-8'>
+  data = json.load(open(path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_timed_transcript_respected_not_redistributed (__main__.CaptionAlign.test_timed_transcript_respected_not_redistributed) ... ok
+test_word_length_does_not_change_timing (__main__.CaptionAlign.test_word_length_does_not_change_timing) ... ok
+/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:68: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/calibration.json' mode='r' encoding='utf-8'>
+  cls.cal = json.load(open(os.path.join(HERE, "calibration.json"),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/tests.py:70: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ب/rubric-heldout-results.json' mode='r' encoding='utf-8'>
+  cls.held = json.load(open(os.path.join(HERE, "rubric-heldout-results.json"),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_evaluate_reproducible (__main__.Rubric.test_evaluate_reproducible) ... ok
+test_good_passes_and_each_fault_flagged_on_its_dimension (__main__.Rubric.test_good_passes_and_each_fault_flagged_on_its_dimension) ... ok
+test_heldout_all_correct (__main__.Rubric.test_heldout_all_correct) ... ok
+test_metrics_are_finer_than_frame_count (__main__.Rubric.test_metrics_are_finer_than_frame_count) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 15.611s
+
+OK

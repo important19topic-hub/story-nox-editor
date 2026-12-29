@@ -1,0 +1,63 @@
+{
+ "ok": true,
+ "project": "جولة-أ-خام-صعب-جديد",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/ناتج/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/ناتج/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 13.17,
+  "lufs": -13.08,
+  "true_peak": -2.66,
+  "pass": true,
+  "أسباب": []
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 9.8,
+  "مدة_ثانية": 13.17,
+  "علو": {
+   "LUFS": -13.08,
+   "ذروة_dBTP": -2.66,
+   "LRA": 3.0
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/ناتج/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/نهائي-أ.mp4",
+ "house_violations": [
+  "R12"
+ ]
+}

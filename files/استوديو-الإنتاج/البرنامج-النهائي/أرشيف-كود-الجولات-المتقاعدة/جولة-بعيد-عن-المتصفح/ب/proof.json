@@ -1,0 +1,278 @@
+{
+ "scope": "مسار ب فقط — بلا متصفح/شبكة/نشر/مدفوع/ثري دي",
+ "caption": {
+  "method": "energy_dp (طاقة/صمت، بلا طول كلمة)",
+  "vad": {
+   "noise_floor_db": -47.93,
+   "peak_db": -11.13,
+   "vad_threshold_db": -38.93
+  },
+  "speech_segments": [
+   [
+    0.34,
+    3.06
+   ],
+   [
+    3.6,
+    6.77
+   ]
+  ],
+  "energy_dp_vs_truth": {
+   "start_mae_s": 0.026,
+   "end_mae_s": 0.008,
+   "start_max_s": 0.03,
+   "within_120ms_start": "10/10"
+  },
+  "proportional_length_baseline_vs_truth": {
+   "start_mae_s": 0.3321,
+   "end_mae_s": 0.3861,
+   "start_max_s": 0.637,
+   "within_120ms_start": "1/10"
+  },
+  "dip_only_no_silence_vs_truth": {
+   "start_mae_s": 0.068,
+   "end_mae_s": 0.024,
+   "start_max_s": 0.13,
+   "within_120ms_start": "8/10"
+  },
+  "length_invariant_same_audio": true,
+  "timed_transcript_passthrough_exact": true,
+  "timed_words_mean_voiced_crosscheck": 1.0,
+  "words": [
+   {
+    "word": "سمعتُ",
+    "start": 0.34,
+    "end": 0.98,
+    "confidence": 0.977,
+    "source": "energy_dp"
+   },
+   {
+    "word": "صوتًا",
+    "start": 1.04,
+    "end": 1.38,
+    "confidence": 0.917,
+    "source": "energy_dp"
+   },
+   {
+    "word": "خلفَ",
+    "start": 1.42,
+    "end": 2.24,
+    "confidence": 0.963,
+    "source": "energy_dp"
+   },
+   {
+    "word": "البابِ",
+    "start": 2.32,
+    "end": 2.7,
+    "confidence": 0.92,
+    "source": "energy_dp"
+   },
+   {
+    "word": "المغلقِ",
+    "start": 2.76,
+    "end": 3.06,
+    "confidence": 0.974,
+    "source": "energy_dp"
+   },
+   {
+    "word": "فتجمّدتُ",
+    "start": 3.58,
+    "end": 3.92,
+    "confidence": 0.919,
+    "source": "energy_dp"
+   },
+   {
+    "word": "مكاني",
+    "start": 3.98,
+    "end": 4.74,
+    "confidence": 0.958,
+    "source": "energy_dp"
+   },
+   {
+    "word": "ولم",
+    "start": 4.78,
+    "end": 5.48,
+    "confidence": 0.957,
+    "source": "energy_dp"
+   },
+   {
+    "word": "أتحرّك",
+    "start": 5.56,
+    "end": 5.88,
+    "confidence": 0.966,
+    "source": "energy_dp"
+   },
+   {
+    "word": "أبدًا",
+    "start": 5.94,
+    "end": 6.78,
+    "confidence": 0.964,
+    "source": "energy_dp"
+   }
+  ]
+ },
+ "rubric": {
+  "thresholds": {
+   "sharpness_min": 38.1078,
+   "contrast_min": 61.636,
+   "black_ratio_max": 0.3585,
+   "freeze_ratio_max": 0.086,
+   "motion_min": 0.1805,
+   "motion_max": 5.4112,
+   "caption_edge_max": 0.083,
+   "caption_luma_max": 86.3018,
+   "zoom_rate_max": 0.2104,
+   "zoom_jitter_max": 0.2044
+  },
+  "heldout": {
+   "good_zoom": {
+    "expected": "good",
+    "overall": 9.62,
+    "verdict": "pass",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.39,
+     "black": 9.42,
+     "motion": 9.19,
+     "freeze": 10.0,
+     "caption_zone": 9.26,
+     "zoom": 9.96
+    },
+    "correct": true
+   },
+   "good_pan": {
+    "expected": "good",
+    "overall": 9.51,
+    "verdict": "pass",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.39,
+     "black": 9.45,
+     "motion": 8.22,
+     "freeze": 10.0,
+     "caption_zone": 9.25,
+     "zoom": 9.99
+    },
+    "correct": true
+   },
+   "blur": {
+    "expected": "sharpness",
+    "overall": 8.17,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 0.0,
+     "contrast": 9.42,
+     "black": 9.77,
+     "motion": 9.98,
+     "freeze": 10.0,
+     "caption_zone": 9.22,
+     "zoom": 10.0
+    },
+    "correct": true
+   },
+   "low_contrast": {
+    "expected": "contrast",
+    "overall": 6.48,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 2.01,
+     "contrast": 0.61,
+     "black": 10.0,
+     "motion": 9.26,
+     "freeze": 10.0,
+     "caption_zone": 3.6,
+     "zoom": 10.0
+    },
+    "correct": true
+   },
+   "black": {
+    "expected": "black",
+    "overall": 1.73,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 0.0,
+     "contrast": 0.0,
+     "black": 0.62,
+     "motion": 0.0,
+     "freeze": 0.0,
+     "caption_zone": 9.99,
+     "zoom": 0.32
+    },
+    "correct": true
+   },
+   "freeze": {
+    "expected": "freeze",
+    "overall": 6.91,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.39,
+     "black": 9.38,
+     "motion": 0.0,
+     "freeze": 0.0,
+     "caption_zone": 9.26,
+     "zoom": 9.95
+    },
+    "correct": true
+   },
+   "shake": {
+    "expected": "motion",
+    "overall": 7.58,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.39,
+     "black": 9.47,
+     "motion": 0.48,
+     "freeze": 10.0,
+     "caption_zone": 9.25,
+     "zoom": 2.79
+    },
+    "correct": true
+   },
+   "caption_clutter": {
+    "expected": "caption_zone",
+    "overall": 7.64,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.7,
+     "black": 10.0,
+     "motion": 3.84,
+     "freeze": 10.0,
+     "caption_zone": 0.12,
+     "zoom": 10.0
+    },
+    "correct": true
+   },
+   "zoom_bad": {
+    "expected": "zoom",
+    "overall": 7.04,
+    "verdict": "fail",
+    "scores": {
+     "sharpness": 10.0,
+     "contrast": 9.39,
+     "black": 8.22,
+     "motion": 0.62,
+     "freeze": 10.0,
+     "caption_zone": 9.26,
+     "zoom": 0.02
+    },
+    "correct": true
+   }
+  },
+  "heldout_correct": "9/9"
+ },
+ "caption_video": {
+  "file": "عينة-كابشن-محاذاة-صوتية.mp4",
+  "contact_sheet": "كونتاكت-كابشن-كلمة-بكلمة.jpg",
+  "contact_at_word_starts": [
+   0.34,
+   1.42,
+   2.76,
+   3.58,
+   4.78,
+   5.94
+  ]
+ }
+}

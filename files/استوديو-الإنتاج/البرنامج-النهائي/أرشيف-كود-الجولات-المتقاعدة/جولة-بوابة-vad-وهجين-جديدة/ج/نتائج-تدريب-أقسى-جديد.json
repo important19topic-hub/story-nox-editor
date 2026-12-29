@@ -1,0 +1,1425 @@
+{
+ "seed": 20280119,
+ "duration_s": 140.16,
+ "utterances": 24,
+ "words": 224,
+ "events": [
+  {
+   "type": "whisper",
+   "start": 12.661,
+   "end": 15.82,
+   "rel_db": -33.0
+  },
+  {
+   "type": "shout_clipped",
+   "start": 18.82,
+   "end": 21.933,
+   "rel_db": 18.0,
+   "clip_ratio": 0.524
+  },
+  {
+   "type": "quiet",
+   "start": 80.294,
+   "end": 84.628,
+   "rel_db": -12.0
+  },
+  {
+   "type": "whisper2",
+   "start": 88.228,
+   "end": 91.609,
+   "rel_db": -33.0
+  },
+  {
+   "type": "whisper3",
+   "start": 132.058,
+   "end": 133.436,
+   "rel_db": -33.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 1.2,
+   "end": 1.75,
+   "rel_db": -14.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 3.3,
+   "end": 3.85,
+   "rel_db": -14.0
+  },
+  {
+   "type": "pause_breath",
+   "start": 86.528,
+   "end": 87.028,
+   "rel_db": -15.0
+  },
+  {
+   "type": "laugh",
+   "start": 10.061,
+   "end": 11.411,
+   "rel_db": 9.0
+  },
+  {
+   "type": "cry",
+   "start": 16.52,
+   "end": 18.22,
+   "rel_db": -4.0
+  },
+  {
+   "type": "overlap_voice",
+   "start": 74.603,
+   "end": 78.759,
+   "rel_db": -2.0
+  },
+  {
+   "type": "laugh_overlap",
+   "start": 77.494,
+   "end": 78.494,
+   "rel_db": 5.0
+  },
+  {
+   "type": "cry_overlap",
+   "start": 106.553,
+   "end": 107.753,
+   "rel_db": -2.0
+  },
+  {
+   "type": "noise_varying",
+   "start": 0.0,
+   "end": 140.161,
+   "fan_db_range": [
+    -30.0,
+    -15.0
+   ],
+   "fan_swell_window": [
+    71.19,
+    92.61
+   ],
+   "hum_db": -26.0,
+   "drone_db": -23.0,
+   "pink_db": -28.0
+  },
+  {
+   "type": "reverb",
+   "start": 0.0,
+   "end": 140.161,
+   "taps": [
+    {
+     "delay_s": 0.11,
+     "gain_db": -8.0
+    },
+    {
+     "delay_s": 0.23,
+     "gain_db": -13.0
+    },
+    {
+     "delay_s": 0.41,
+     "gain_db": -18.0
+    },
+    {
+     "delay_s": 0.63,
+     "gain_db": -24.0
+    }
+   ]
+  }
+ ],
+ "whisper_cov_selected": {
+  "whisper": 0.0,
+  "whisper2": 0.316,
+  "whisper3": 0.0
+ },
+ "whisper_cov_unified_v5": {
+  "whisper": 1.0,
+  "whisper2": 1.0,
+  "whisper3": 1.0
+ },
+ "false_island_s_selected": 5.868,
+ "false_island_s_unified_v5": 40.123,
+ "islands_selected": 20,
+ "islands_unified": 8,
+ "retakes_unified": {
+  "expected": [
+   3,
+   6,
+   8,
+   10,
+   18
+  ],
+  "proposed_cut_first": [
+   3,
+   6,
+   10,
+   18
+  ],
+  "tp": 4,
+  "fp": 0,
+  "fn": 1,
+  "trap_fp": 0,
+  "proposals_total": 4,
+  "review_flags": 8
+ },
+ "silence": {
+  "selected_mode": "adaptive",
+  "vad_selection": {
+   "mode": "adaptive",
+   "v5_islands": 8,
+   "v5_coverage": 0.952,
+   "adaptive_islands": 20,
+   "adaptive_coverage": 0.635,
+   "v5_collapsed": true,
+   "adaptive_plausible": true,
+   "floor": {
+    "method": "rolling_lowest_frames_psd",
+    "window_s": 24.0,
+    "step_s": 4.0,
+    "low_frac": 0.15,
+    "windows": 30,
+    "floor_broadband_db_median": 0.87,
+    "dynamic_range_db": 22.72,
+    "warnings": []
+   },
+   "note": "متكيف فقط عند انهيار v5 تحت ضجيج مستمر؛ غير ذلك v5 القائم"
+  },
+  "selected": {
+   "proposals": 12,
+   "speech_eaten_s": 0.0,
+   "whisper_eaten_s": 0.0,
+   "breath_eaten_s": 0.0,
+   "long_pauses": 15,
+   "hit": 11
+  },
+  "unified_v5": {
+   "proposals": 2,
+   "speech_eaten_s": 0.0,
+   "whisper_eaten_s": 0.0,
+   "breath_eaten_s": 0.0,
+   "long_pauses": 15,
+   "hit": 2
+  }
+ },
+ "alignment_selected": {
+  "mae_start_s": 0.4178,
+  "mae_end_s": 0.4297,
+  "median_start_s": 0.1305,
+  "p90_start_s": 0.8186,
+  "max_start_s": 4.433,
+  "within_100ms": 0.406,
+  "glued": 4,
+  "overlap": 0,
+  "overlap_total_s": -0.0,
+  "nonmonotonic_starts": 0,
+  "min_gap_s": 0.0
+ },
+ "alignment_unified_v5": {
+  "mae_start_s": 12.4028,
+  "mae_end_s": 12.4175,
+  "median_start_s": 12.4315,
+  "p90_start_s": 26.0403,
+  "max_start_s": 34.18,
+  "within_100ms": 0.013,
+  "glued": 41,
+  "overlap": 0,
+  "overlap_total_s": -0.0,
+  "nonmonotonic_starts": 0,
+  "min_gap_s": 0.0
+ },
+ "alignment_selected_method": "adaptive_floor_islands_denoised_flux",
+ "nonverbal": {
+  "laugh": {
+   "flagged": false,
+   "island_coverage_selected": 1.0
+  },
+  "cry": {
+   "flagged": false,
+   "island_coverage_selected": 0.971
+  },
+  "overlap_voice": {
+   "flagged": false,
+   "island_coverage_selected": 0.991
+  },
+  "laugh_overlap": {
+   "flagged": false,
+   "island_coverage_selected": 1.0
+  },
+  "cry_overlap": {
+   "flagged": false,
+   "island_coverage_selected": 0.997
+  }
+ },
+ "dynamics": {
+  "range_before_db": 8.16,
+  "range_after_simulated_db": 3.03,
+  "proposals": [
+   {
+    "kind": "whisper",
+    "start": 10.08,
+    "proposed_gain_db": -3.0,
+    "caution": null
+   },
+   {
+    "kind": "whisper",
+    "start": 18.8,
+    "proposed_gain_db": -6.55,
+    "caution": null
+   },
+   {
+    "kind": "background_music",
+    "start": null,
+    "proposed_gain_db": -6.0,
+    "caution": null
+   }
+  ]
+ },
+ "video_truth": {
+  "black_frozen": [
+   28.23,
+   32.23
+  ],
+  "freeze_bright": [
+   73.49,
+   77.49
+  ],
+  "dark_alive_candle": [
+   107.55,
+   112.55
+  ],
+  "dark_frozen": [
+   118.54,
+   122.54
+  ],
+  "dark_alive_breath": [
+   128.86,
+   133.86
+  ],
+  "dramatic_black": [
+   133.84,
+   134.44
+  ]
+ },
+ "dark_alive_cli": {
+  "black_frozen": {
+   "truth": [
+    28.23,
+    32.23
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": true,
+   "note": "اقتراح فقط بانتظار اعتماد صريح؛ لا تطبيق آلي"
+  },
+  "freeze_bright": {
+   "truth": [
+    73.49,
+    77.49
+   ],
+   "cli_exit": 0,
+   "verdict": "ليس-داكنًا",
+   "confidence": 0.8,
+   "proposal": false,
+   "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "dark_alive_candle": {
+   "truth": [
+    107.55,
+    112.55
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false,
+   "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "dark_frozen": {
+   "truth": [
+    118.54,
+    122.54
+   ],
+   "cli_exit": 0,
+   "verdict": "مجمّد-ملون",
+   "confidence": 0.92,
+   "proposal": true,
+   "note": "اقتراح فقط بانتظار اعتماد صريح؛ لا تطبيق آلي"
+  },
+  "dark_alive_breath": {
+   "truth": [
+    128.86,
+    133.86
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false,
+   "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "dramatic_black": {
+   "truth": [
+    133.84,
+    134.44
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": false,
+   "note": "سواد قصير محتمل درامي: لا يُقترح قصّه"
+  }
+ },
+ "dark_checks": {
+  "black_frozen_proposed": true,
+  "dark_frozen_proposed": true,
+  "candle_no_proposal": true,
+  "breath_no_proposal": true,
+  "dramatic_no_proposal": true,
+  "freeze_bright_verdict": "ليس-داكنًا"
+ },
+ "cli": {
+  "unified_retakes": {
+   "args": [
+    "مسار-موحد",
+    "محاولات",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/جمل-التفريغ.json"
+   ],
+   "exit": 0,
+   "summary": {
+    "retake_proposals": 4,
+    "correction_proposals": 4,
+    "silence_proposals": 0,
+    "dynamics_proposals": 0,
+    "review_flags": 3,
+    "nonverbal_or_overlap_flags": 0,
+    "islands": 0,
+    "aligned_words": 0,
+    "coordination_events": 6
+   },
+   "proposals": 4
+  },
+  "unified_analyze": {
+   "args": [
+    "مسار-موحد",
+    "تحليل",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/خام-أقسى-جديد.wav",
+    "--align-script",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/سكربت-المحاذاة.txt"
+   ],
+   "exit": 0,
+   "summary": {
+    "retake_proposals": 4,
+    "correction_proposals": 4,
+    "silence_proposals": 2,
+    "dynamics_proposals": 3,
+    "review_flags": 8,
+    "nonverbal_or_overlap_flags": 0,
+    "islands": 8,
+    "aligned_words": 224,
+    "coordination_events": 7
+   },
+   "proposals": 9
+  },
+  "vad_select": {
+   "args": [
+    "vad-متكيف",
+    "اختيار",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/خام-أقسى-جديد.wav"
+   ],
+   "exit": 0,
+   "summary": {
+    "mode": "adaptive",
+    "v5_coverage": 0.952,
+    "adaptive_coverage": 0.635
+   }
+  },
+  "vad_silence": {
+   "args": [
+    "vad-متكيف",
+    "صمت",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بوابة-vad-وهجين-جديدة/ج/خام-أقسى-جديد.wav"
+   ],
+   "exit": 0,
+   "summary": {},
+   "proposals": 12
+  }
+ },
+ "simulated_cuts_merged": [
+  [
+   0.25,
+   0.92
+  ],
+  [
+   22.42,
+   23.27
+  ],
+  [
+   23.53,
+   25.58
+  ],
+  [
+   30.5,
+   32.64
+  ],
+  [
+   32.91,
+   36.82
+  ],
+  [
+   40.91,
+   42.9
+  ],
+  [
+   52.91,
+   56.0
+  ],
+  [
+   59.77,
+   61.96
+  ],
+  [
+   70.55,
+   72.93
+  ],
+  [
+   78.97,
+   80.04
+  ],
+  [
+   84.87,
+   86.25
+  ],
+  [
+   92.85,
+   94.54
+  ],
+  [
+   109.14,
+   110.08
+  ],
+  [
+   110.35,
+   113.1
+  ],
+  [
+   118.61,
+   120.76
+  ],
+  [
+   129.09,
+   131.66
+  ]
+ ],
+ "sample": {
+  "file": "عينة-نهائية-simulated_proposal.mp4",
+  "duration_s": 107.28,
+  "keeps": 13,
+  "label": "simulated_proposal_not_approved"
+ },
+ "proof_sample": {
+  "exit": 0,
+  "verdict": "pass",
+  "score": 9.4,
+  "LUFS": -17.84,
+  "peak_dbtp": -2.25,
+  "failures": [],
+  "warnings": [
+   "معدل عينة غير معتاد: 96000Hz (المتوقع 48000)"
+  ]
+ },
+ "quality_sample": {
+  "exit": 1,
+  "json": {
+   "file": "عينة-نهائية-simulated_proposal.mp4",
+   "duration": 107.5,
+   "width": 320,
+   "height": 568,
+   "gates": [
+    {
+     "id": "Q1",
+     "name": "جودة تصدير",
+     "pass": false,
+     "score": 5.0,
+     "acceptance": [
+      {
+       "metric": "width",
+       "value": 320,
+       "threshold": ">=720",
+       "pass": false
+      },
+      {
+       "metric": "height",
+       "value": 568,
+       "threshold": ">=1280",
+       "pass": false
+      },
+      {
+       "metric": "fps",
+       "value": 15.0,
+       "threshold": "23..61",
+       "pass": false
+      },
+      {
+       "metric": "bitrate_kbps",
+       "value": 435,
+       "threshold": ">=16",
+       "pass": true
+      },
+      {
+       "metric": "sharpness_lap_var_median",
+       "value": 654.93,
+       "threshold": ">=80",
+       "pass": true
+      },
+      {
+       "metric": "black_frame_ratio",
+       "value": 0.0837,
+       "threshold": "<=0.35",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "duration": 107.5,
+      "size": 5842439,
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "bitrate_kbps": 435,
+      "has_audio": true,
+      "audio_rate": 96000,
+      "dark_analysis": {
+       "frames": 160,
+       "median_mean_luma": 125.25,
+       "median_contrast_std": 42.55,
+       "median_range_p5_p95": 85.33,
+       "median_p99_luma": 174.0,
+       "median_black_pixel_ratio": 0.0003,
+       "black_frame_ratio": 0.0208,
+       "true_black_frame_ratio": 0.0208,
+       "median_highlight60_ratio": 0.9828,
+       "edge_density_grad25": 0.0445,
+       "edge_density_adaptive": 0.0966,
+       "edge_map_change_grad25": 0.025,
+       "edge_map_change_adaptive": 0.04445,
+       "saturation_median": 239.31,
+       "sharpness_lap_var_median": 435.45,
+       "grad_p99_median": 55.74,
+       "scene_motion_median": 0.01398,
+       "scene_edge_change_adaptive": 0.03961,
+       "scene_edge_change_dist": {
+        "mean": 0.03785,
+        "p75": 0.04773,
+        "active_share": 1.0,
+        "pairs": 23
+       },
+       "full_edge_change_dist": {
+        "mean": 0.04737,
+        "p75": 0.04908,
+        "active_share": 1.0,
+        "pairs": 23
+       },
+       "scene_luma_temporal_std": 24.254,
+       "full_motion_median": 0.01454,
+       "full_luma_temporal_std": 24.716,
+       "is_dark": false,
+       "is_true_black": false,
+       "is_dead": false,
+       "scene_alive": true,
+       "alive_strong": true,
+       "alive_moderate": true,
+       "verdict": "not_dark"
+      }
+     },
+     "proof": {
+      "frames_sampled": 215,
+      "black_intervals": [
+       [
+        24.0,
+        26.5
+       ],
+       [
+        83.5,
+        85.0
+       ],
+       [
+        90.5,
+        92.5
+       ],
+       [
+        98.5,
+        101.5
+       ]
+      ],
+      "dark_rescue": {
+       "applied": false,
+       "declared_dark_horror": true,
+       "verdict": "not_dark"
+      }
+     }
+    },
+    {
+     "id": "Q2",
+     "name": "جرافيك",
+     "pass": true,
+     "score": 10.0,
+     "acceptance": [
+      {
+       "metric": "saturation_median",
+       "value": 239.55,
+       "threshold": ">=2.5 (رعب داكن أحادي مقبول، رمادي صرف مرفوض)",
+       "pass": true
+      },
+      {
+       "metric": "edge_density",
+       "value": 0.0404,
+       "threshold": "0.008..0.30",
+       "pass": true
+      },
+      {
+       "metric": "edge_map_change",
+       "value": 0.0245,
+       "threshold": ">=0.002",
+       "pass": true
+      },
+      {
+       "metric": "contrast_std_median",
+       "value": 65.21,
+       "threshold": ">=18",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "saturation_median": 239.55,
+      "edge_density": 0.0404,
+      "edge_map_change": 0.0245,
+      "dark_analysis": {
+       "frames": 160,
+       "median_mean_luma": 125.25,
+       "median_contrast_std": 42.55,
+       "median_range_p5_p95": 85.33,
+       "median_p99_luma": 174.0,
+       "median_black_pixel_ratio": 0.0003,
+       "black_frame_ratio": 0.0208,
+       "true_black_frame_ratio": 0.0208,
+       "median_highlight60_ratio": 0.9828,
+       "edge_density_grad25": 0.0445,
+       "edge_density_adaptive": 0.0966,
+       "edge_map_change_grad25": 0.025,
+       "edge_map_change_adaptive": 0.04445,
+       "saturation_median": 239.31,
+       "sharpness_lap_var_median": 435.45,
+       "grad_p99_median": 55.74,
+       "scene_motion_median": 0.01398,
+       "scene_edge_change_adaptive": 0.03961,
+       "scene_edge_change_dist": {
+        "mean": 0.03785,
+        "p75": 0.04773,
+        "active_share": 1.0,
+        "pairs": 23
+       },
+       "full_edge_change_dist": {
+        "mean": 0.04737,
+        "p75": 0.04908,
+        "active_share": 1.0,
+        "pairs": 23
+       },
+       "scene_luma_temporal_std": 24.254,
+       "full_motion_median": 0.01454,
+       "full_luma_temporal_std": 24.716,
+       "is_dark": false,
+       "is_true_black": false,
+       "is_dead": false,
+       "scene_alive": true,
+       "alive_strong": true,
+       "alive_moderate": true,
+       "verdict": "not_dark"
+      }
+     },
+     "proof": {
+      "frames_compared": 24,
+      "dark_rescue": {
+       "applied": false,
+       "declared_dark_horror": true,
+       "verdict": "not_dark"
+      }
+     }
+    },
+    {
+     "id": "Q3",
+     "name": "صوت",
+     "pass": true,
+     "score": 10.0,
+     "acceptance": [
+      {
+       "metric": "peak_dBFS",
+       "value": -2.28,
+       "threshold": "-12..-0.3",
+       "pass": true
+      },
+      {
+       "metric": "rms_dBFS",
+       "value": -18.7,
+       "threshold": "-32..-10",
+       "pass": true
+      },
+      {
+       "metric": "clipping_ratio",
+       "value": 0.0,
+       "threshold": "<=0.001",
+       "pass": true
+      },
+      {
+       "metric": "silence_ratio",
+       "value": 0.0,
+       "threshold": "<=0.45",
+       "pass": true
+      },
+      {
+       "metric": "dynamic_range_dB",
+       "value": 19.25,
+       "threshold": ">=3",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "peak_dBFS": -2.28,
+      "rms_dBFS": -18.7,
+      "clipping_ratio": 0.0,
+      "silence_ratio": 0.0,
+      "dynamic_range_dB": 19.25,
+      "samples": 1719467
+     },
+     "proof": {}
+    },
+    {
+     "id": "Q4",
+     "name": "موشن",
+     "pass": false,
+     "score": 7.5,
+     "acceptance": [
+      {
+       "metric": "median_motion",
+       "value": 0.02088,
+       "threshold": "0.0015..0.08",
+       "pass": true
+      },
+      {
+       "metric": "freeze_ratio",
+       "value": 0.0841,
+       "threshold": "<=0.45",
+       "pass": true
+      },
+      {
+       "metric": "longest_freeze_s",
+       "value": 3.5,
+       "threshold": "<=3.0",
+       "pass": false
+      },
+      {
+       "metric": "motion_jerk_median",
+       "value": 0.00191,
+       "threshold": "<=0.02",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "median_motion": 0.02088,
+      "freeze_ratio": 0.0841,
+      "longest_freeze_s": 3.5,
+      "motion_jerk_median": 0.00191
+     },
+     "proof": {
+      "freeze_intervals": [
+       [
+        24.5,
+        26.5
+       ],
+       [
+        54.0,
+        57.5
+       ],
+       [
+        84.0,
+        85.0
+       ],
+       [
+        91.0,
+        92.5
+       ],
+       [
+        99.5,
+        100.5
+       ]
+      ]
+     }
+    },
+    {
+     "id": "Q5",
+     "name": "انتقالات",
+     "pass": false,
+     "score": 7.5,
+     "acceptance": [
+      {
+       "metric": "cuts_detected",
+       "value": 7,
+       "threshold": "معلومة",
+       "pass": true
+      },
+      {
+       "metric": "black_at_cut",
+       "value": 2,
+       "threshold": "==0",
+       "pass": false
+      },
+      {
+       "metric": "flash_frames",
+       "value": 0,
+       "threshold": "==0",
+       "pass": true
+      },
+      {
+       "metric": "cuts_per_min",
+       "value": 3.91,
+       "threshold": "<=30",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "cuts_detected": 7,
+      "black_at_cut": 2,
+      "flash_frames": 0,
+      "cuts_per_min": 3.91
+     },
+     "proof": {
+      "cut_times_s": [
+       24.19,
+       26.2,
+       83.31,
+       85.33,
+       90.7,
+       98.77,
+       101.45
+      ]
+     }
+    },
+    {
+     "id": "Q6",
+     "name": "زوم",
+     "pass": true,
+     "score": 10.0,
+     "acceptance": [
+      {
+       "metric": "expect_zoom",
+       "value": false,
+       "threshold": "غير مطلوب: الغياب لا يُعاقب",
+       "pass": true
+      },
+      {
+       "metric": "harmful_zoom",
+       "value": false,
+       "threshold": "false (ضار واثق فقط: حضور>=0.5 أو |وسيط|>=0.4 مع |وسيط|>10 أو jerk>8 أو تذبذب بمعدل معتبر)",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "pairs": 156,
+      "nonzero": 7,
+      "nonzero_share": 0.045,
+      "median_rate": 0.0,
+      "sign_consistency": 0.714,
+      "jerk": 2.07,
+      "best_run_len": 1,
+      "best_run_median": 1.488,
+      "best_run_jerk": 0.0,
+      "present": false,
+      "confident": false,
+      "expect_zoom": null,
+      "rates_pct_s": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       -1.474,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       -1.474,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       0.0,
+       17.86,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "proof": {
+      "rates_pct_s": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       -1.474,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       -1.474,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.488,
+       0.0,
+       0.0,
+       0.0,
+       17.86,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "id": "Q7",
+     "name": "كابشن آمن",
+     "pass": true,
+     "score": 10.0,
+     "acceptance": [
+      {
+       "metric": "expect_caption",
+       "value": false,
+       "threshold": "مستبعد",
+       "pass": true
+      }
+     ],
+     "measured": {
+      "expect_caption": false
+     },
+     "proof": {}
+    }
+   ],
+   "passed": [
+    "Q2",
+    "Q3",
+    "Q6",
+    "Q7"
+   ],
+   "failed": [
+    "Q1",
+    "Q4",
+    "Q5"
+   ],
+   "overall_pass": false,
+   "rubric_overall": 9.44,
+   "method": "قياس فريمات RGB/رمادية + عينات صوتية، عتبات معلنة، لا مراجع",
+   "improvements": {
+    "before": {
+     "Q1": {
+      "pass": false,
+      "score": 5.0
+     },
+     "Q2": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q3": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q4": {
+      "pass": false,
+      "score": 7.5
+     },
+     "Q5": {
+      "pass": false,
+      "score": 7.5
+     },
+     "Q6": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q7": {
+      "pass": true,
+      "score": 10.0
+     }
+    },
+    "after": {
+     "Q1": {
+      "pass": false,
+      "score": 5.0
+     },
+     "Q2": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q3": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q4": {
+      "pass": false,
+      "score": 7.5
+     },
+     "Q5": {
+      "pass": false,
+      "score": 7.5
+     },
+     "Q6": {
+      "pass": true,
+      "score": 10.0
+     },
+     "Q7": {
+      "pass": true,
+      "score": 10.0
+     }
+    },
+    "dark_analysis": {
+     "frames": 160,
+     "median_mean_luma": 125.25,
+     "median_contrast_std": 42.55,
+     "median_range_p5_p95": 85.33,
+     "median_p99_luma": 174.0,
+     "median_black_pixel_ratio": 0.0003,
+     "black_frame_ratio": 0.0208,
+     "true_black_frame_ratio": 0.0208,
+     "median_highlight60_ratio": 0.9828,
+     "edge_density_grad25": 0.0445,
+     "edge_density_adaptive": 0.0966,
+     "edge_map_change_grad25": 0.025,
+     "edge_map_change_adaptive": 0.04445,
+     "saturation_median": 239.31,
+     "sharpness_lap_var_median": 435.45,
+     "grad_p99_median": 55.74,
+     "scene_motion_median": 0.01398,
+     "scene_edge_change_adaptive": 0.03961,
+     "scene_edge_change_dist": {
+      "mean": 0.03785,
+      "p75": 0.04773,
+      "active_share": 1.0,
+      "pairs": 23
+     },
+     "full_edge_change_dist": {
+      "mean": 0.04737,
+      "p75": 0.04908,
+      "active_share": 1.0,
+      "pairs": 23
+     },
+     "scene_luma_temporal_std": 24.254,
+     "full_motion_median": 0.01454,
+     "full_luma_temporal_std": 24.716,
+     "is_dark": false,
+     "is_true_black": false,
+     "is_dead": false,
+     "scene_alive": true,
+     "alive_strong": true,
+     "alive_moderate": true,
+     "verdict": "not_dark"
+    },
+    "permanent_caption_leak": null,
+    "caption_presence": null,
+    "intent_declared": {
+     "dark_horror": true
+    },
+    "module": "تحسين-جودة.py (لفّ، الأصل لم يُعدَّل)",
+    "q7_v2": {}
+   }
+  }
+ },
+ "auto_delete_or_apply_any": false,
+ "b_roll_proposed": false,
+ "proposals_only": true,
+ "needs_human_approval": true,
+ "scorecard": {
+  "dimensions": {
+   "محاذاة": 4.75,
+   "محاولات_وتصحيح": 8.89,
+   "صمت_ونفس": 7.33,
+   "همس_وصراخ_وديناميكية": 2.87,
+   "تداخل_وغير_كلامي": 0.0,
+   "سواد_وتجميد_وداكن": 10.0,
+   "أمان_الاقتراحات": 10.0,
+   "جاهزية_نشر": 3.0
+  },
+  "overall_training": 6.26,
+  "weights": {
+   "محاذاة": 2,
+   "محاولات_وتصحيح": 2,
+   "صمت_ونفس": 1.5,
+   "همس_وصراخ_وديناميكية": 1.5,
+   "تداخل_وغير_كلامي": 1,
+   "سواد_وتجميد_وداكن": 1,
+   "أمان_الاقتراحات": 1
+  },
+  "note": "جاهزية النشر خارج المتوسط؛ مركّب لا راوٍ بشري، لا سماع/مشاهدة بشرية ولا فحص هاتف"
+ }
+}

@@ -1,0 +1,872 @@
+{
+ "before": {
+  "LUFS": -24.81,
+  "TP_dBTP": -5.06,
+  "LRA": 3.6,
+  "threshold": -35.25
+ },
+ "naive_gain_dB": 8.81,
+ "naive_would_peak_dBTP": 3.75,
+ "naive_peak_limited": true,
+ "chosen": {
+  "gain_dB": 9.71,
+  "limit": 0.76,
+  "LUFS": -16.0,
+  "TP_dBTP": -2.37,
+  "LRA": 3.7,
+  "threshold": -26.42,
+  "clipped_samples": 0,
+  "score": 0.045
+ },
+ "after": {
+  "LUFS": -16.0,
+  "TP_dBTP": -2.37,
+  "LRA": 3.7,
+  "threshold": -26.42
+ },
+ "trials": [
+  {
+   "gain_dB": 8.81,
+   "limit": 0.84,
+   "LUFS": -16.34,
+   "TP_dBTP": -1.51,
+   "LRA": 3.6,
+   "threshold": -26.76,
+   "clipped_samples": 0,
+   "score": 3.84
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.84,
+   "LUFS": -16.11,
+   "TP_dBTP": -1.5,
+   "LRA": 3.6,
+   "threshold": -26.53,
+   "clipped_samples": 0,
+   "score": 2.675
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.84,
+   "LUFS": -15.89,
+   "TP_dBTP": -1.5,
+   "LRA": 3.6,
+   "threshold": -26.31,
+   "clipped_samples": 0,
+   "score": 2.69
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.84,
+   "LUFS": -15.69,
+   "TP_dBTP": -1.5,
+   "LRA": 3.6,
+   "threshold": -26.1,
+   "clipped_samples": 0,
+   "score": 3.905
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.84,
+   "LUFS": -15.48,
+   "TP_dBTP": -1.5,
+   "LRA": 3.7,
+   "threshold": -25.9,
+   "clipped_samples": 0,
+   "score": 5.18
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.84,
+   "LUFS": -15.24,
+   "TP_dBTP": -1.5,
+   "LRA": 3.6,
+   "threshold": -25.65,
+   "clipped_samples": 0,
+   "score": 6.64
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.84,
+   "LUFS": -15.0,
+   "TP_dBTP": -1.5,
+   "LRA": 3.6,
+   "threshold": -25.42,
+   "clipped_samples": 0,
+   "score": 8.1
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.84,
+   "LUFS": -14.8,
+   "TP_dBTP": -1.5,
+   "LRA": 3.5,
+   "threshold": -25.1,
+   "clipped_samples": 0,
+   "score": 9.33
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.84,
+   "LUFS": -14.44,
+   "TP_dBTP": -1.5,
+   "LRA": 3.4,
+   "threshold": -24.71,
+   "clipped_samples": 0,
+   "score": 11.53
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.84,
+   "LUFS": -13.95,
+   "TP_dBTP": -1.5,
+   "LRA": 2.9,
+   "threshold": -24.21,
+   "clipped_samples": 0,
+   "score": 14.525
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.84,
+   "LUFS": -13.17,
+   "TP_dBTP": -1.5,
+   "LRA": 2.4,
+   "threshold": -23.44,
+   "clipped_samples": 0,
+   "score": 19.305
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.84,
+   "LUFS": -12.44,
+   "TP_dBTP": -1.5,
+   "LRA": 2.1,
+   "threshold": -22.66,
+   "clipped_samples": 0,
+   "score": 23.81
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.8,
+   "LUFS": -16.44,
+   "TP_dBTP": -1.93,
+   "LRA": 3.7,
+   "threshold": -26.86,
+   "clipped_samples": 0,
+   "score": 2.64
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.8,
+   "LUFS": -16.23,
+   "TP_dBTP": -1.93,
+   "LRA": 3.7,
+   "threshold": -26.65,
+   "clipped_samples": 0,
+   "score": 1.395
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.8,
+   "LUFS": -16.02,
+   "TP_dBTP": -1.93,
+   "LRA": 3.7,
+   "threshold": -26.44,
+   "clipped_samples": 0,
+   "score": 0.15
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.8,
+   "LUFS": -15.82,
+   "TP_dBTP": -1.93,
+   "LRA": 3.6,
+   "threshold": -26.24,
+   "clipped_samples": 0,
+   "score": 1.125
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.8,
+   "LUFS": -15.64,
+   "TP_dBTP": -1.93,
+   "LRA": 3.6,
+   "threshold": -26.05,
+   "clipped_samples": 0,
+   "score": 2.22
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.8,
+   "LUFS": -15.41,
+   "TP_dBTP": -1.93,
+   "LRA": 3.6,
+   "threshold": -25.83,
+   "clipped_samples": 0,
+   "score": 3.62
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.8,
+   "LUFS": -15.24,
+   "TP_dBTP": -1.93,
+   "LRA": 3.6,
+   "threshold": -25.61,
+   "clipped_samples": 0,
+   "score": 4.66
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.8,
+   "LUFS": -15.04,
+   "TP_dBTP": -1.93,
+   "LRA": 3.4,
+   "threshold": -25.31,
+   "clipped_samples": 0,
+   "score": 5.89
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.8,
+   "LUFS": -14.67,
+   "TP_dBTP": -1.93,
+   "LRA": 3.2,
+   "threshold": -24.94,
+   "clipped_samples": 0,
+   "score": 8.15
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.8,
+   "LUFS": -14.19,
+   "TP_dBTP": -1.93,
+   "LRA": 2.8,
+   "threshold": -24.46,
+   "clipped_samples": 0,
+   "score": 11.085
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.8,
+   "LUFS": -13.47,
+   "TP_dBTP": -1.93,
+   "LRA": 2.3,
+   "threshold": -23.72,
+   "clipped_samples": 0,
+   "score": 15.505
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.8,
+   "LUFS": -12.74,
+   "TP_dBTP": -1.92,
+   "LRA": 2.1,
+   "threshold": -22.96,
+   "clipped_samples": 0,
+   "score": 20.01
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.76,
+   "LUFS": -16.58,
+   "TP_dBTP": -2.37,
+   "LRA": 3.6,
+   "threshold": -26.99,
+   "clipped_samples": 0,
+   "score": 3.48
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.76,
+   "LUFS": -16.37,
+   "TP_dBTP": -2.37,
+   "LRA": 3.6,
+   "threshold": -26.79,
+   "clipped_samples": 0,
+   "score": 2.235
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.76,
+   "LUFS": -16.18,
+   "TP_dBTP": -2.37,
+   "LRA": 3.7,
+   "threshold": -26.6,
+   "clipped_samples": 0,
+   "score": 1.11
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.76,
+   "LUFS": -16.0,
+   "TP_dBTP": -2.37,
+   "LRA": 3.7,
+   "threshold": -26.42,
+   "clipped_samples": 0,
+   "score": 0.045
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.76,
+   "LUFS": -15.83,
+   "TP_dBTP": -2.37,
+   "LRA": 3.6,
+   "threshold": -26.25,
+   "clipped_samples": 0,
+   "score": 1.08
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.76,
+   "LUFS": -15.67,
+   "TP_dBTP": -2.37,
+   "LRA": 3.6,
+   "threshold": -26.03,
+   "clipped_samples": 0,
+   "score": 2.06
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.76,
+   "LUFS": -15.53,
+   "TP_dBTP": -2.37,
+   "LRA": 3.5,
+   "threshold": -25.83,
+   "clipped_samples": 0,
+   "score": 2.92
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.76,
+   "LUFS": -15.28,
+   "TP_dBTP": -2.37,
+   "LRA": 3.4,
+   "threshold": -25.55,
+   "clipped_samples": 0,
+   "score": 4.45
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.76,
+   "LUFS": -14.92,
+   "TP_dBTP": -2.37,
+   "LRA": 3.0,
+   "threshold": -25.19,
+   "clipped_samples": 0,
+   "score": 6.65
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.76,
+   "LUFS": -14.46,
+   "TP_dBTP": -2.37,
+   "LRA": 2.5,
+   "threshold": -24.73,
+   "clipped_samples": 0,
+   "score": 9.465
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.76,
+   "LUFS": -13.77,
+   "TP_dBTP": -2.37,
+   "LRA": 2.2,
+   "threshold": -24.01,
+   "clipped_samples": 0,
+   "score": 13.705
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.76,
+   "LUFS": -13.06,
+   "TP_dBTP": -2.36,
+   "LRA": 2.0,
+   "threshold": -23.28,
+   "clipped_samples": 0,
+   "score": 18.09
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.72,
+   "LUFS": -16.73,
+   "TP_dBTP": -2.84,
+   "LRA": 3.6,
+   "threshold": -27.15,
+   "clipped_samples": 0,
+   "score": 4.38
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.72,
+   "LUFS": -16.54,
+   "TP_dBTP": -2.84,
+   "LRA": 3.6,
+   "threshold": -26.96,
+   "clipped_samples": 0,
+   "score": 3.255
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.72,
+   "LUFS": -16.38,
+   "TP_dBTP": -2.84,
+   "LRA": 3.7,
+   "threshold": -26.79,
+   "clipped_samples": 0,
+   "score": 2.31
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.72,
+   "LUFS": -16.26,
+   "TP_dBTP": -2.84,
+   "LRA": 3.6,
+   "threshold": -26.62,
+   "clipped_samples": 0,
+   "score": 1.605
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.72,
+   "LUFS": -16.17,
+   "TP_dBTP": -2.84,
+   "LRA": 3.5,
+   "threshold": -26.46,
+   "clipped_samples": 0,
+   "score": 1.08
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.72,
+   "LUFS": -16.0,
+   "TP_dBTP": -2.84,
+   "LRA": 3.5,
+   "threshold": -26.27,
+   "clipped_samples": 0,
+   "score": 0.08
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.72,
+   "LUFS": -15.81,
+   "TP_dBTP": -2.84,
+   "LRA": 3.4,
+   "threshold": -26.08,
+   "clipped_samples": 0,
+   "score": 1.24
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.72,
+   "LUFS": -15.53,
+   "TP_dBTP": -2.84,
+   "LRA": 3.1,
+   "threshold": -25.79,
+   "clipped_samples": 0,
+   "score": 2.95
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.72,
+   "LUFS": -15.19,
+   "TP_dBTP": -2.84,
+   "LRA": 2.8,
+   "threshold": -25.46,
+   "clipped_samples": 0,
+   "score": 5.03
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.72,
+   "LUFS": -14.75,
+   "TP_dBTP": -2.84,
+   "LRA": 2.4,
+   "threshold": -25.02,
+   "clipped_samples": 0,
+   "score": 7.725
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.72,
+   "LUFS": -14.09,
+   "TP_dBTP": -2.84,
+   "LRA": 2.2,
+   "threshold": -24.33,
+   "clipped_samples": 0,
+   "score": 11.785
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.72,
+   "LUFS": -13.41,
+   "TP_dBTP": -2.83,
+   "LRA": 2.0,
+   "threshold": -23.62,
+   "clipped_samples": 0,
+   "score": 15.99
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.68,
+   "LUFS": -16.92,
+   "TP_dBTP": -3.34,
+   "LRA": 3.6,
+   "threshold": -27.34,
+   "clipped_samples": 0,
+   "score": 5.52
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.68,
+   "LUFS": -16.82,
+   "TP_dBTP": -3.34,
+   "LRA": 3.6,
+   "threshold": -27.19,
+   "clipped_samples": 0,
+   "score": 4.935
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.68,
+   "LUFS": -16.65,
+   "TP_dBTP": -3.34,
+   "LRA": 3.6,
+   "threshold": -27.01,
+   "clipped_samples": 0,
+   "score": 3.93
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.68,
+   "LUFS": -16.58,
+   "TP_dBTP": -3.34,
+   "LRA": 3.5,
+   "threshold": -26.87,
+   "clipped_samples": 0,
+   "score": 3.525
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.68,
+   "LUFS": -16.45,
+   "TP_dBTP": -3.34,
+   "LRA": 3.4,
+   "threshold": -26.72,
+   "clipped_samples": 0,
+   "score": 2.76
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.68,
+   "LUFS": -16.26,
+   "TP_dBTP": -3.34,
+   "LRA": 3.4,
+   "threshold": -26.53,
+   "clipped_samples": 0,
+   "score": 1.64
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.68,
+   "LUFS": -16.08,
+   "TP_dBTP": -3.34,
+   "LRA": 3.2,
+   "threshold": -26.35,
+   "clipped_samples": 0,
+   "score": 0.58
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.68,
+   "LUFS": -15.8,
+   "TP_dBTP": -3.34,
+   "LRA": 2.9,
+   "threshold": -26.07,
+   "clipped_samples": 0,
+   "score": 1.33
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.68,
+   "LUFS": -15.48,
+   "TP_dBTP": -3.34,
+   "LRA": 2.6,
+   "threshold": -25.75,
+   "clipped_samples": 0,
+   "score": 3.29
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.68,
+   "LUFS": -15.06,
+   "TP_dBTP": -3.34,
+   "LRA": 2.4,
+   "threshold": -25.33,
+   "clipped_samples": 0,
+   "score": 5.865
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.68,
+   "LUFS": -14.47,
+   "TP_dBTP": -3.33,
+   "LRA": 2.1,
+   "threshold": -24.68,
+   "clipped_samples": 0,
+   "score": 9.505
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.68,
+   "LUFS": -13.77,
+   "TP_dBTP": -3.32,
+   "LRA": 2.0,
+   "threshold": -23.99,
+   "clipped_samples": 0,
+   "score": 13.83
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.6,
+   "LUFS": -17.6,
+   "TP_dBTP": -4.43,
+   "LRA": 3.5,
+   "threshold": -27.86,
+   "clipped_samples": 0,
+   "score": 9.6
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.6,
+   "LUFS": -17.45,
+   "TP_dBTP": -4.43,
+   "LRA": 3.4,
+   "threshold": -27.72,
+   "clipped_samples": 0,
+   "score": 8.715
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.6,
+   "LUFS": -17.31,
+   "TP_dBTP": -4.43,
+   "LRA": 3.3,
+   "threshold": -27.58,
+   "clipped_samples": 0,
+   "score": 7.89
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.6,
+   "LUFS": -17.17,
+   "TP_dBTP": -4.43,
+   "LRA": 3.2,
+   "threshold": -27.44,
+   "clipped_samples": 0,
+   "score": 7.065
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.6,
+   "LUFS": -17.04,
+   "TP_dBTP": -4.43,
+   "LRA": 3.1,
+   "threshold": -27.31,
+   "clipped_samples": 0,
+   "score": 6.3
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.6,
+   "LUFS": -16.86,
+   "TP_dBTP": -4.43,
+   "LRA": 2.9,
+   "threshold": -27.13,
+   "clipped_samples": 0,
+   "score": 5.24
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.6,
+   "LUFS": -16.69,
+   "TP_dBTP": -4.43,
+   "LRA": 2.8,
+   "threshold": -26.96,
+   "clipped_samples": 0,
+   "score": 4.24
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.6,
+   "LUFS": -16.45,
+   "TP_dBTP": -4.43,
+   "LRA": 2.5,
+   "threshold": -26.72,
+   "clipped_samples": 0,
+   "score": 2.83
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.6,
+   "LUFS": -16.15,
+   "TP_dBTP": -4.43,
+   "LRA": 2.4,
+   "threshold": -26.42,
+   "clipped_samples": 0,
+   "score": 1.07
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.6,
+   "LUFS": -15.81,
+   "TP_dBTP": -4.42,
+   "LRA": 2.2,
+   "threshold": -26.05,
+   "clipped_samples": 0,
+   "score": 1.365
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.6,
+   "LUFS": -15.24,
+   "TP_dBTP": -4.42,
+   "LRA": 2.1,
+   "threshold": -25.45,
+   "clipped_samples": 0,
+   "score": 4.885
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.6,
+   "LUFS": -14.61,
+   "TP_dBTP": -4.41,
+   "LRA": 1.8,
+   "threshold": -24.8,
+   "clipped_samples": 0,
+   "score": 8.79
+  },
+  {
+   "gain_dB": 8.81,
+   "limit": 0.52,
+   "LUFS": -18.25,
+   "TP_dBTP": -5.67,
+   "LRA": 3.1,
+   "threshold": -28.52,
+   "clipped_samples": 0,
+   "score": 13.5
+  },
+  {
+   "gain_dB": 9.11,
+   "limit": 0.52,
+   "LUFS": -18.13,
+   "TP_dBTP": -5.67,
+   "LRA": 2.9,
+   "threshold": -28.4,
+   "clipped_samples": 0,
+   "score": 12.795
+  },
+  {
+   "gain_dB": 9.41,
+   "limit": 0.52,
+   "LUFS": -18.0,
+   "TP_dBTP": -5.67,
+   "LRA": 2.8,
+   "threshold": -28.27,
+   "clipped_samples": 0,
+   "score": 12.03
+  },
+  {
+   "gain_dB": 9.71,
+   "limit": 0.52,
+   "LUFS": -17.87,
+   "TP_dBTP": -5.67,
+   "LRA": 2.7,
+   "threshold": -28.14,
+   "clipped_samples": 0,
+   "score": 11.265
+  },
+  {
+   "gain_dB": 10.01,
+   "limit": 0.52,
+   "LUFS": -17.76,
+   "TP_dBTP": -5.67,
+   "LRA": 2.5,
+   "threshold": -28.03,
+   "clipped_samples": 0,
+   "score": 10.62
+  },
+  {
+   "gain_dB": 10.41,
+   "limit": 0.52,
+   "LUFS": -17.61,
+   "TP_dBTP": -5.67,
+   "LRA": 2.5,
+   "threshold": -27.87,
+   "clipped_samples": 0,
+   "score": 9.74
+  },
+  {
+   "gain_dB": 10.81,
+   "limit": 0.52,
+   "LUFS": -17.46,
+   "TP_dBTP": -5.67,
+   "LRA": 2.4,
+   "threshold": -27.73,
+   "clipped_samples": 0,
+   "score": 8.86
+  },
+  {
+   "gain_dB": 11.41,
+   "limit": 0.52,
+   "LUFS": -17.27,
+   "TP_dBTP": -5.67,
+   "LRA": 2.3,
+   "threshold": -27.51,
+   "clipped_samples": 0,
+   "score": 7.75
+  },
+  {
+   "gain_dB": 12.21,
+   "limit": 0.52,
+   "LUFS": -17.01,
+   "TP_dBTP": -5.67,
+   "LRA": 2.2,
+   "threshold": -27.25,
+   "clipped_samples": 0,
+   "score": 6.23
+  },
+  {
+   "gain_dB": 13.31,
+   "limit": 0.52,
+   "LUFS": -16.7,
+   "TP_dBTP": -5.66,
+   "LRA": 2.1,
+   "threshold": -26.92,
+   "clipped_samples": 0,
+   "score": 4.425
+  },
+  {
+   "gain_dB": 15.31,
+   "limit": 0.52,
+   "LUFS": -16.15,
+   "TP_dBTP": -5.65,
+   "LRA": 1.9,
+   "threshold": -26.37,
+   "clipped_samples": 0,
+   "score": 1.225
+  },
+  {
+   "gain_dB": 17.81,
+   "limit": 0.52,
+   "LUFS": -15.58,
+   "TP_dBTP": -5.65,
+   "LRA": 1.7,
+   "threshold": -25.75,
+   "clipped_samples": 0,
+   "score": 2.97
+  }
+ ],
+ "target_LUFS": -16.0,
+ "tp_max": -1.6,
+ "pass": true
+}

@@ -1,0 +1,235 @@
+{
+ "events": 11,
+ "placed": [
+  {
+   "start": 0.1,
+   "end": 1.596,
+   "text": "طرقا على الباب",
+   "box": [
+    50,
+    734,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": true
+  },
+  {
+   "start": 1.596,
+   "end": 2.793,
+   "text": "في نص الليل",
+   "box": [
+    50,
+    734,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": true
+  },
+  {
+   "start": 3.213,
+   "end": 4.826,
+   "text": "كنت خايف أفتح",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 4.826,
+   "end": 5.518,
+   "text": "الباب",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 5.938,
+   "end": 7.534,
+   "text": "وبعدها سمعت صوت",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 7.534,
+   "end": 8.93,
+   "text": "يناديني من ور",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 8.93,
+   "end": 9.528,
+   "text": "الباب",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 9.948,
+   "end": 11.436,
+   "text": "كنت خايف أفتح",
+   "box": [
+    50,
+    734,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": true
+  },
+  {
+   "start": 11.436,
+   "end": 12.074,
+   "text": "الباب",
+   "box": [
+    50,
+    734,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": true
+  },
+  {
+   "start": 12.494,
+   "end": 14.053,
+   "text": "صوت يناديني من",
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  },
+  {
+   "start": 14.053,
+   "end": 14.988,
+   "text": "ور الباب",
+   "shock": true,
+   "box": [
+    50,
+    964,
+    620,
+    92
+   ],
+   "scale": 1.0,
+   "overlap_px": 0,
+   "collides_with": [],
+   "moved_from_default": false
+  }
+ ],
+ "obstacles": [
+  {
+   "name": "وجه الراوي (منطقة محاكاة)",
+   "start": 0,
+   "end": 15.308000000000007,
+   "box": [
+    210,
+    300,
+    300,
+    360
+   ]
+  },
+  {
+   "name": "جرافيك سفلي",
+   "start": 0.0,
+   "end": 2.811,
+   "box": [
+    40,
+    920,
+    640,
+    210
+   ]
+  },
+  {
+   "name": "B-roll سفلي",
+   "start": 9.848,
+   "end": 12.214,
+   "box": [
+    40,
+    930,
+    640,
+    200
+   ]
+  }
+ ],
+ "moved_events": 4,
+ "total_overlap_px": 0,
+ "toggle_proof_frame_diff": [
+  {
+   "t": 0.85,
+   "mean_diff_outside_caption": 0.169,
+   "mean_diff_inside_caption": 78.391
+  },
+  {
+   "t": 4.02,
+   "mean_diff_outside_caption": 0.304,
+   "mean_diff_inside_caption": 59.605
+  },
+  {
+   "t": 6.74,
+   "mean_diff_outside_caption": 0.31,
+   "mean_diff_inside_caption": 61.963
+  },
+  {
+   "t": 9.23,
+   "mean_diff_outside_caption": 0.338,
+   "mean_diff_inside_caption": 57.131
+  }
+ ],
+ "master_without_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/ج/عينات/ماستر-بلا-كابشن.mp4",
+ "sidecars": [
+  "كابشن-جانبي.ass",
+  "كابشن-جانبي.srt"
+ ]
+}

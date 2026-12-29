@@ -1,0 +1,67 @@
+{
+ "ok": false,
+ "project": "جولة-أ-خام-صعب-جديد",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-يغطي/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-يغطي/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 3.0,
+  "lufs": -15.65,
+  "true_peak": -0.37,
+  "pass": false,
+  "أسباب": [
+   "ذروة -0.37 dBTP فوق -0.5"
+  ]
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "proof": {
+  "verdict": "fail",
+  "حكم": "فاشل",
+  "درجة_من_10": 5.0,
+  "مدة_ثانية": 3.0,
+  "علو": {
+   "LUFS": -15.65,
+   "ذروة_dBTP": -0.37,
+   "LRA": 0.0
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-يغطي/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-فخ-يغطي/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [
+   "عدم تزامن مدد المسارات: فيديو 3.000000ث مقابل صوت 0.900000ث",
+   "ذروة -0.37 dBTP فوق -1.0"
+  ],
+  "تحذيرات": []
+ },
+ "house_violations": [
+  "R12"
+ ]
+}

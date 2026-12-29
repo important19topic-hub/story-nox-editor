@@ -1,0 +1,46 @@
+{
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "attempts": 3,
+      "seconds": 0.01,
+      "fingerprint": "ebe7b5760e19f7eb",
+      "skipped_resume": false,
+      "result": {
+        "valid": true,
+        "house_violations": [
+          "R12"
+        ]
+      }
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.01,
+      "fingerprint": "2f8ea89a3dcf9bab",
+      "skipped_resume": true,
+      "result": {
+        "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/ناتج-مفقود/كابشن-هرمي.ass",
+        "events": 9,
+        "bytes": 1491,
+        "caption_gate": {
+          "ok": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "name": "رندر-هرمي",
+      "ok": false,
+      "attempts": 3,
+      "seconds": 0.0,
+      "fingerprint": "bd21218d607f4cd0",
+      "skipped_resume": false,
+      "error": "FileNotFoundError: مصدر كليب ج1 مفقود: /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-بعيد-عن-المتصفح/أ/حالات-سلبية/غير-موجود.mp4"
+    }
+  ],
+  "ok": false,
+  "تحذيرات": []
+}

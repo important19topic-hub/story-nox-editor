@@ -1,0 +1,18 @@
+[Script Info]
+Title: Story Nox caption (acoustic alignment)
+ScriptType: v4.00+
+PlayResX: 360
+PlayResY: 640
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Kufi Arabic,40,&H000000FF&,&H00FFFFFF&,&H00000000&,&H96000000&,-1,0,0,0,100,100,0,0,1,4,1,2,36,36,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.34,0:00:02.70,Cap,,0,0,0,,{\kf70}سمعتُ {\kf38}صوتًا {\kf90}خلفَ {\kf38}البابِ
+Dialogue: 0,0:00:02.76,0:00:03.06,Cap,,0,0,0,,{\kf30}المغلقِ
+Dialogue: 0,0:00:03.58,0:00:05.88,Cap,,0,0,0,,{\kf40}فتجمّدتُ {\kf80}مكاني {\kf78}ولم {\kf32}أتحرّك
+Dialogue: 0,0:00:05.94,0:00:06.78,Cap,,0,0,0,,{\kf84}أبدًا

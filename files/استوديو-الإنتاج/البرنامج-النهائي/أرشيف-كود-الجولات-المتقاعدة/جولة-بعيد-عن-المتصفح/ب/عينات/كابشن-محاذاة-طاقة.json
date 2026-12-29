@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "method": "energy_dp (طاقة/صمت، بلا طول كلمة)",
+  "vad": {
+   "noise_floor_db": -47.93,
+   "peak_db": -11.13,
+   "vad_threshold_db": -38.93
+  },
+  "audio_duration": 7.17,
+  "speech_segments": [
+   [
+    0.34,
+    3.06
+   ],
+   [
+    3.6,
+    6.77
+   ]
+  ]
+ },
+ "words": [
+  {
+   "word": "سمعتُ",
+   "start": 0.34,
+   "end": 0.98,
+   "confidence": 0.977,
+   "source": "energy_dp"
+  },
+  {
+   "word": "صوتًا",
+   "start": 1.04,
+   "end": 1.38,
+   "confidence": 0.917,
+   "source": "energy_dp"
+  },
+  {
+   "word": "خلفَ",
+   "start": 1.42,
+   "end": 2.24,
+   "confidence": 0.963,
+   "source": "energy_dp"
+  },
+  {
+   "word": "البابِ",
+   "start": 2.32,
+   "end": 2.7,
+   "confidence": 0.92,
+   "source": "energy_dp"
+  },
+  {
+   "word": "المغلقِ",
+   "start": 2.76,
+   "end": 3.06,
+   "confidence": 0.974,
+   "source": "energy_dp"
+  },
+  {
+   "word": "فتجمّدتُ",
+   "start": 3.58,
+   "end": 3.92,
+   "confidence": 0.919,
+   "source": "energy_dp"
+  },
+  {
+   "word": "مكاني",
+   "start": 3.98,
+   "end": 4.74,
+   "confidence": 0.958,
+   "source": "energy_dp"
+  },
+  {
+   "word": "ولم",
+   "start": 4.78,
+   "end": 5.48,
+   "confidence": 0.957,
+   "source": "energy_dp"
+  },
+  {
+   "word": "أتحرّك",
+   "start": 5.56,
+   "end": 5.88,
+   "confidence": 0.966,
+   "source": "energy_dp"
+  },
+  {
+   "word": "أبدًا",
+   "start": 5.94,
+   "end": 6.78,
+   "confidence": 0.964,
+   "source": "energy_dp"
+  }
+ ]
+}

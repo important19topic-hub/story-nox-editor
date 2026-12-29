@@ -1,0 +1,29 @@
+تقرير بوابة مرشح hybrid السابع عشر (خطط وأزواج وتسلسلات وبذور محتجزة جديدة تمامًا، معايير مجمدة وبصمة قبل التشغيل، تشغيل واحد)
+================================================================
+بصمة: a803e1342fa63b9e348f0dc71b609b0f0f8f94c7c1c1d0d4c6f3364e51b52d13
+بذور خطط: {'مطبعة-الحارة': 81420517, 'بئر-الضيعة': 81420629, 'مكتبة-المدرسة': 81420731, 'محطة-القطار': 81420843}
+[مطبعة-الحارة] محاولات سادس عشر/سابع عشر {'expected': [0, 6, 11], 'proposed': [0, 3, 6, 11], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 6, 11], 'proposed': [0, 6, 11], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0515
+[بئر-الضيعة] محاولات سادس عشر/سابع عشر {'expected': [0, 6, 10], 'proposed': [0, 3, 6, 10], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 6, 'speech_eaten_s': 0.0} MAE 0.0264
+[مكتبة-المدرسة] محاولات سادس عشر/سابع عشر {'expected': [0, 6, 10], 'proposed': [0, 3, 6, 10], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0437
+[محطة-القطار] محاولات سادس عشر/سابع عشر {'expected': [0, 6, 10], 'proposed': [0, 2, 3, 6, 10], 'tp': 3, 'fp': 2, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 2, 6, 10], 'tp': 3, 'fp': 1, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0647
+أزواج سادس عشر: {'tp': 18, 'fp': 8, 'fn': 0, 'tn': 10, 'severe_fp': 8, 'n': 36}
+أزواج سابع عشر: {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+ملخص: {"plans_retakes_sixteenth": {"tp": 12, "fp": 5, "fn": 0, "f1": 0.8276}, "plans_retakes_seventeenth": {"tp": 12, "fp": 1, "fn": 0, "f1": 0.96}, "pairs_sixteenth": {"tp": 18, "fp": 8, "fn": 0, "tn": 10, "severe_fp": 8, "n": 36}, "pairs_seventeenth": {"tp": 18, "fp": 0, "fn": 0, "tn": 18, "severe_fp": 0, "n": 36}, "sequences": [{"name": "مرجع-عارٍ-يبقى", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "تصحيح-اسم-علم", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}, {"name": "كشف-قصصي", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "محاولة-ناقصة", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}], "silence_plans_hit": 16, "silence_plans_long": 16, "silence_plans_eaten_max_s": 0.0, "align_mae_sixteenth": [0.0515, 0.0264, 0.0437, 0.0647], "align_mae_seventeenth": [0.0515, 0.0264, 0.0437, 0.0647], "align_mae_seventeenth_worst_s": 0.0647, "auto_delete_any": false, "review_nonzero_cut_total": 0}
+[ناجح] خطط محاولات سابع عشر بلا FN — {'tp': 12, 'fp': 1, 'fn': 0, 'f1': 0.96}
+[فاشل] خطط محاولات سابع عشر بلا FP — {'tp': 12, 'fp': 1, 'fn': 0, 'f1': 0.96}
+[ناجح] خطط F1 سابع عشر >= سادس عشر — [{'tp': 12, 'fp': 5, 'fn': 0, 'f1': 0.8276}, {'tp': 12, 'fp': 1, 'fn': 0, 'f1': 0.96}]
+[ناجح] أزواج TP سابع عشر >= 16/18 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج FP سابع عشر <= 1/18 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج سلبية شديدة FP=0 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج TP سابع عشر >= سادس عشر — [{'tp': 18, 'fp': 8, 'fn': 0, 'tn': 10, 'severe_fp': 8, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] أزواج FP سابع عشر <= سادس عشر — [{'tp': 18, 'fp': 8, 'fn': 0, 'tn': 10, 'severe_fp': 8, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] أزواج FN سابع عشر <= سادس عشر — [{'tp': 18, 'fp': 8, 'fn': 0, 'tn': 10, 'severe_fp': 8, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] تسلسلات كلها صحيحة — [{'name': 'مرجع-عارٍ-يبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تصحيح-اسم-علم', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'كشف-قصصي', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'محاولة-ناقصة', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]
+[ناجح] صمت خطط يصيب كل الطويل — [16, 16]
+[ناجح] صمت خطط أكل <= 0.05ث/خطة — 0.0
+[ناجح] محاذاة خطط MAE أسوأ <= 0.10ث — 0.0647
+[ناجح] محاذاة سابع عشر = سادس عشر حرفيًا (تفويض) — [[0.0515, 0.0264, 0.0437, 0.0647], [0.0515, 0.0264, 0.0437, 0.0647]]
+[ناجح] لا حذف آلي — False
+[ناجح] مراجعة بقص صفري دائمًا — 0
+الحكم: فشل (15/16) — فشلت البوابة المحتجزة: لا فرض افتراضي، والدمج أمر اختياري صريح --opt-in فقط بمساعدة تذكر الفشل؛ الفشل موثق والبوابة صارت مكشوفة
+حدود: فورمانت/نص مركب لا راوٍ بشري موسوم، مرجع عارٍ بصيغة صفة/اسم فاعل خبري أو ببادئة جر أو بعد اسم معرّف قد يمر، تصحيح صامت وحيد المرجع العاري FN مراجعة لا قص، لا سماع/مشاهدة بشرية ولا فحص هاتف، غير جاهز لاعتماد نشر؛ اقتراحات فقط باعتماد بشري auto_delete/auto_apply=False.

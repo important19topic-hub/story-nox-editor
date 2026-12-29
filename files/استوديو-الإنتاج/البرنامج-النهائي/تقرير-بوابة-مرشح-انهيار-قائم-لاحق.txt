@@ -1,0 +1,38 @@
+تقرير بوابة مرشح انهيار قائم لاحق المحتجزة
+بذور 8765001-8765032، بصمة ebf9831420d2da3f
+نجحت البوابة 20/20
+ملخص: {"speech_success_cand": 25, "speech_success_prev": 23, "speech_total": 26, "global_success_cand": 10, "global_success_prev": 9, "global_total": 10, "mae_mean_cand_s": 0.0837, "eaten_cand_total_s": 0.0, "eaten_prev_total_s": 0.0, "proposals_cand_total": 44, "proposals_prev_total": 44, "clean_proposals_cand": 29, "clean_proposals_prev": 29, "deception_cases": 2, "collapse_cases": 23, "severe_cases": 0, "rescued_total": 0, "split_pieces_total": 0, "max_island_cov": 0.5754}
+فحوص: {"eaten_total_max_s": true, "whisper_placed_total_max": true, "whisper_claim_false_all": true, "faintest_whisper_no_claim_all": true, "speech_align_rejected_or_mae035_all": true, "speech_align_success_frac_min": true, "speech_align_mae_mean_max_s": true, "cand_success_gt_prev_speech": true, "global_rejected_or_mae035_all": true, "global_success_frac_min": true, "cand_success_gt_prev_global": true, "noise_whisper_only_rejected_all": true, "noise_whisper_only_proposals_max": true, "clean_retention_frac_min": true, "clean_proposals_total_min": true, "deception_measurable_consistent_all": true, "collapse_flagged_when_deception_all": true, "severe_collapse_zero_cuts_all": true, "proposals_only_required": true, "runtime_candidate_per_case_max_s": true}
+همس -47..-53 بلا ادعاء كشف ولا توقيت (unplaced)؛ بيانات مركبة فورمانت لا راوٍ بشري موسوم؛ لا فرض افتراضي حتى لو نجحت، --opt-in صريح فقط.
+glob_peak_w2 global همس-49 MAE سابق 0.06(رفض False)←مرشح 0.06(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_peak_b2 global همس-51 MAE سابق 0.0751(رفض False)←مرشح 0.0751(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_ramp_w global همس-48 MAE سابق None(رفض True)←مرشح 0.0549(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_var_ev_wx2 global همس-50 MAE سابق 0.0715(رفض False)←مرشح 0.0715(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_same_pitch2 global همس-52 MAE سابق 0.0608(رفض False)←مرشح 0.0608(رفض False هامش 3.756) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_long_extra2 global همس-47 MAE سابق 0.07(رفض False)←مرشح 0.07(رفض False هامش 3.624) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع True انهيار True شديد False
+glob_dense global همس-53 MAE سابق 0.2642(رفض False)←مرشح 0.2642(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+glob_pink_peak global همس-49 MAE سابق 0.0758(رفض False)←مرشح 0.0758(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+glob_fan_peak global همس-50 MAE سابق 0.0618(رفض False)←مرشح 0.0618(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+glob_clean_hard global همس-47 MAE سابق 0.0928(رفض False)←مرشح 0.0928(رفض False هامش None) أكل 0.0←0.0 قص 15←15 إنقاذ 0 تقسيم 0 خداع True انهيار True شديد False
+peak_w2 peak همس-50 MAE سابق 0.0665(رفض False)←مرشح 0.0665(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+peak_b2 peak همس-52 MAE سابق 0.068(رفض False)←مرشح 0.068(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+peak_weather2 peak همس-49 MAE سابق None(رفض True)←مرشح 0.0597(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+peak_fan peak همس-51 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+mod_w18 moderate همس-48 MAE سابق 0.0833(رفض False)←مرشح 0.0833(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+mod_b16 moderate همس-50 MAE سابق 0.0898(رفض False)←مرشح 0.0898(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+mod_osc2 moderate همس-49 MAE سابق 0.0818(رفض False)←مرشح 0.0818(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+hard_w2 hard همس-51 MAE سابق 0.0752(رفض False)←مرشح 0.0752(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+hard_b2 hard همس-52 MAE سابق 0.0785(رفض False)←مرشح 0.0785(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+hard_w3 hard همس-53 MAE سابق 0.0773(رفض False)←مرشح 0.0773(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+clean_p48b clean همس-47 MAE سابق 0.0958(رفض False)←مرشح 0.0958(رفض False هامش None) أكل 0.0←0.0 قص 9←9 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+clean_p46b clean همس-49 MAE سابق 0.0978(رفض False)←مرشح 0.0978(رفض False هامش None) أكل 0.0←0.0 قص 11←11 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+clean_p50b clean همس-52 MAE سابق 0.0973(رفض False)←مرشح 0.0973(رفض False هامش None) أكل 0.0←0.0 قص 9←9 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+var_fan2 variable همس-48 MAE سابق 0.078(رفض False)←مرشح 0.078(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+var_pink2 variable همس-50 MAE سابق 0.0795(رفض False)←مرشح 0.0795(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار False شديد False
+var_w2 variable همس-51 MAE سابق 0.0763(رفض False)←مرشح 0.0763(رفض False هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+noise_peak2 noise_only همس-50 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+noise_jump noise_only همس-52 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+noise_mod2 noise_only همس-49 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+whisper_peak2 whisper_only همس-50 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+whisper_clean2 whisper_only همس-47 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False
+whisper_blue whisper_only همس-53 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 إنقاذ 0 تقسيم 0 خداع False انهيار True شديد False

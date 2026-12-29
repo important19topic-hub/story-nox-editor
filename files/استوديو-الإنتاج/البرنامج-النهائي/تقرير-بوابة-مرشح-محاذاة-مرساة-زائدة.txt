@@ -1,0 +1,32 @@
+تقرير بوابة مرشح محاذاة مرساة زائدة المحتجزة
+بذور 9876001-9876026، بصمة 6a664e214234dcdb
+نجحت البوابة 17/17
+ملخص: {"speech_success_cand": 21, "speech_success_prev": 15, "speech_total": 22, "global_success_cand": 7, "global_success_prev": 1, "global_total": 8, "mae_mean_cand_s": 0.0834, "eaten_cand_total_s": 0.0, "eaten_prev_total_s": 0.0, "proposals_cand_total": 40, "proposals_prev_total": 40, "clean_proposals_cand": 27, "clean_proposals_prev": 27, "extra_excluded_total": 11, "merged_suspects_total": 29, "deception_cases": 0, "max_island_cov": 0.5482}
+فحوص: {"eaten_total_max_s": true, "whisper_placed_total_max": true, "whisper_claim_false_all": true, "speech_align_rejected_or_mae035_all": true, "speech_align_success_frac_min": true, "speech_align_mae_mean_max_s": true, "cand_success_gt_prev_speech": true, "global_rejected_or_mae035_all": true, "global_success_frac_min": true, "cand_success_gt_prev_global": true, "noise_whisper_only_rejected_all": true, "noise_whisper_only_proposals_max": true, "clean_retention_frac_min": true, "clean_proposals_total_min": true, "deception_measurable_consistent_all": true, "proposals_only_required": true, "runtime_candidate_per_case_max_s": true}
+همس -43..-48 بلا ادعاء كشف ولا توقيت (unplaced)؛ بيانات مركبة فورمانت لا راوٍ بشري موسوم؛ لا فرض افتراضي حتى لو نجحت، --opt-in صريح فقط.
+glob_peak_w global همس-46 MAE سابق None(رفض True)←مرشح 0.0622(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 2 مدمجة 4 مراسي 14 خداع False
+glob_peak_b_ev global همس-48 MAE سابق None(رفض True)←مرشح 0.0752(رفض False هامش 3.517) أكل 0←0 قص 0←0 زائدة مستبعدة 2 مدمجة 3 مراسي 15 خداع False
+glob_mod_w global همس-44 MAE سابق None(رفض True)←مرشح 0.0893(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 3 مدمجة 2 مراسي 15 خداع False
+glob_clean_p global همس-43 MAE سابق None(رفض True)←مرشح 0.096(رفض False هامش None) أكل 0.0←0.0 قص 13←13 زائدة مستبعدة 1 مدمجة 5 مراسي 13 خداع False
+glob_var_ev_wx global همس-45 MAE سابق 4.3602(رفض False)←مرشح None(رفض True هامش 1.321) أكل 0←0 قص 0←0 زائدة مستبعدة 1 مدمجة 3 مراسي 14 خداع False
+glob_same_pitch global همس-47 MAE سابق None(رفض True)←مرشح 0.0656(رفض False هامش 8.183) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 3 مراسي 15 خداع False
+glob_long_extra global همس-46 MAE سابق 0.0927(رفض False)←مرشح 0.0927(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 5 مراسي 12 خداع False
+glob_var_pink_ev global همس-45 MAE سابق None(رفض True)←مرشح 0.0842(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 2 مدمجة 4 مراسي 14 خداع False
+peak_w peak همس-46 MAE سابق 0.0765(رفض False)←مرشح 0.0765(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+peak_b peak همس-48 MAE سابق 0.0813(رفض False)←مرشح 0.0813(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+peak_weather peak همس-45 MAE سابق 0.0675(رفض False)←مرشح 0.0675(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+mod_w22 moderate همس-44 MAE سابق 0.0865(رفض False)←مرشح 0.0865(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+mod_b20 moderate همس-46 MAE سابق 0.0915(رفض False)←مرشح 0.0915(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+mod_osc moderate همس-47 MAE سابق 0.087(رفض False)←مرشح 0.087(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+stat_w29 stationary همس-43 MAE سابق 0.0952(رفض False)←مرشح 0.0952(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+clean_p48 clean همس-44 MAE سابق 0.0967(رفض False)←مرشح 0.0967(رفض False هامش None) أكل 0.0←0.0 قص 8←8 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+clean_p46_ev clean همس-45 MAE سابق 0.092(رفض False)←مرشح 0.092(رفض False هامش None) أكل 0.0←0.0 قص 10←10 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+clean_p50 clean همس-48 MAE سابق 0.0927(رفض False)←مرشح 0.0927(رفض False هامش None) أكل 0.0←0.0 قص 9←9 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+var_fan variable همس-45 MAE سابق 0.0835(رفض False)←مرشح 0.0835(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+var_pink variable همس-46 MAE سابق 0.0852(رفض False)←مرشح 0.0852(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+var_loud_w variable همس-47 MAE سابق 0.0718(رفض False)←مرشح 0.0718(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False
+noise_peak_w noise_only همس-46 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 0 خداع False
+noise_mod_w noise_only همس-46 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 0 خداع False
+whisper_peak whisper_only همس-45 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 0 خداع False
+whisper_clean whisper_only همس-43 MAE سابق None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 0 خداع False
+hard_w_m6 hard همس-44 MAE سابق 0.0778(رفض False)←مرشح 0.0778(رفض False هامش None) أكل 0←0 قص 0←0 زائدة مستبعدة 0 مدمجة 0 مراسي 6 خداع False

@@ -1,0 +1,31 @@
+تقرير بوابة مرشح hybrid الحادي والعشرين (خطط وأزواج وتسلسلات وبذور محتجزة جديدة تمامًا، معايير مجمدة وبصمة قبل التشغيل، تشغيل واحد)
+================================================================
+بصمة: f26e37714a607c26289a164ee2382258185595db9331492f83acf7b3d6b47bed
+بذور خطط: {'مخيم-الوادي': 83521011, 'استراحة-الطريق': 83521127, 'معمل-القرية': 83521243, 'ساحة-الميناء': 83521361}
+[مخيم-الوادي] محاولات عشرون/حادي وعشرون {'expected': [0, 8, 13], 'proposed': [0, 8, 13], 'tp': 3, 'fp': 0, 'fn': 0} | {'expected': [0, 8, 13], 'proposed': [0, 8, 13], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 0 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 5, 'speech_eaten_s': 0.0} MAE 0.0344
+[استراحة-الطريق] محاولات عشرون/حادي وعشرون {'expected': [0, 8, 12], 'proposed': [0, 5, 8, 12], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 8, 12], 'proposed': [0, 8, 12], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0488
+[معمل-القرية] محاولات عشرون/حادي وعشرون {'expected': [0, 8, 12], 'proposed': [0, 8, 12], 'tp': 3, 'fp': 0, 'fn': 0} | {'expected': [0, 8, 12], 'proposed': [0, 8, 12], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 0 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0658
+[ساحة-الميناء] محاولات عشرون/حادي وعشرون {'expected': [0, 8, 13], 'proposed': [0, 5, 8, 13], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 8, 13], 'proposed': [0, 8, 13], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0624
+أزواج عشرون: {'tp': 18, 'fp': 5, 'fn': 0, 'tn': 13, 'severe_fp': 5, 'n': 36}
+أزواج حادي وعشرون: {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}
+  خطأ زوج: {'a': 'رجعت لمخيم قديم', 'b': 'رجعت لاستراحة قديمة', 'retake': False, 'severe_negative': True, 'score': 0.7851, 'pred': True}
+  خطأ زوج: {'a': 'مررت بمعمل قديم', 'b': 'مررت بمزرعة قديمة', 'retake': False, 'severe_negative': True, 'score': 0.7983, 'pred': True}
+ملخص: {"plans_retakes_twentieth": {"tp": 12, "fp": 2, "fn": 0, "f1": 0.9231}, "plans_retakes_twenty_first": {"tp": 12, "fp": 0, "fn": 0, "f1": 1.0}, "pairs_twentieth": {"tp": 18, "fp": 5, "fn": 0, "tn": 13, "severe_fp": 5, "n": 36}, "pairs_twenty_first": {"tp": 18, "fp": 2, "fn": 0, "tn": 16, "severe_fp": 2, "n": 36}, "sequences": [{"name": "خانة-مكان-تبقى", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "خانة-مكان-قصيرة-تبقى", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "حشو-إدراكي-يبقى", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 2, "auto_delete": false}, {"name": "تصحيح-اسم-علم", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}, {"name": "محاولة-ناقصة", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}], "silence_plans_hit": 16, "silence_plans_long": 16, "silence_plans_eaten_max_s": 0.0, "align_mae_twentieth": [0.0344, 0.0488, 0.0658, 0.0624], "align_mae_twenty_first": [0.0344, 0.0488, 0.0658, 0.0624], "align_mae_twenty_first_worst_s": 0.0658, "auto_delete_any": false, "review_nonzero_cut_total": 0}
+[ناجح] خطط محاولات حادي وعشرون بلا FN — {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}
+[ناجح] خطط محاولات حادي وعشرون بلا FP — {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}
+[ناجح] خطط F1 حادي وعشرون >= عشرون — [{'tp': 12, 'fp': 2, 'fn': 0, 'f1': 0.9231}, {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}]
+[ناجح] أزواج TP حادي وعشرون >= 16/18 — {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}
+[فاشل] أزواج FP حادي وعشرون <= 1/18 — {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}
+[فاشل] أزواج سلبية شديدة FP=0 — {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}
+[ناجح] أزواج TP حادي وعشرون >= عشرون — [{'tp': 18, 'fp': 5, 'fn': 0, 'tn': 13, 'severe_fp': 5, 'n': 36}, {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}]
+[ناجح] أزواج FP حادي وعشرون <= عشرون — [{'tp': 18, 'fp': 5, 'fn': 0, 'tn': 13, 'severe_fp': 5, 'n': 36}, {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}]
+[ناجح] أزواج FN حادي وعشرون <= عشرون — [{'tp': 18, 'fp': 5, 'fn': 0, 'tn': 13, 'severe_fp': 5, 'n': 36}, {'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}]
+[ناجح] تسلسلات كلها صحيحة — [{'name': 'خانة-مكان-تبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'خانة-مكان-قصيرة-تبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'حشو-إدراكي-يبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 2, 'auto_delete': False}, {'name': 'تصحيح-اسم-علم', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'محاولة-ناقصة', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]
+[ناجح] صمت خطط يصيب كل الطويل — [16, 16]
+[ناجح] صمت خطط أكل <= 0.05ث/خطة — 0.0
+[ناجح] محاذاة خطط MAE أسوأ <= 0.10ث — 0.0658
+[ناجح] محاذاة حادي وعشرون = عشرون حرفيًا (تفويض) — [[0.0344, 0.0488, 0.0658, 0.0624], [0.0344, 0.0488, 0.0658, 0.0624]]
+[ناجح] لا حذف آلي — False
+[ناجح] مراجعة بقص صفري دائمًا — 0
+الحكم: فشل (14/16) — فشلت البوابة المحتجزة: لا فرض افتراضي، والدمج أمر اختياري صريح --opt-in فقط بمساعدة تذكر الفشل؛ الفشل موثق والبوابة صارت مكشوفة
+حدود: فورمانت/نص مركب لا راوٍ بشري موسوم، قيمة مكان بعد رأس خارج فئة الرؤوس أو بفرقين غير صفة أو بلا إطار مكان صريح قد تمر FP، مرادف مكان مجهول واسم علم مضاف إليه بلا سياق صريح FN مراجعة لا قص، لا سماع/مشاهدة بشرية ولا فحص هاتف، غير جاهز لاعتماد نشر؛ اقتراحات فقط باعتماد بشري auto_delete/auto_apply=False.

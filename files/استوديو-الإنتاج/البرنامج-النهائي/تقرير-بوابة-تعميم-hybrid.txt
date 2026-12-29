@@ -1,0 +1,58 @@
+تقرير بوابة تعميم hybrid (بذور وخطط وأزواج محتجزة جديدة، معايير مجمدة قبل التشغيل)
+================================================================
+بصمة الخطط+الأزواج+المعايير: c6158f24b009cc916661a655feb6c266edfad028ff181556d01e787d71f5b385
+بذور: {'منارة-الساحل': 20270511, 'نفق-الطريق': 20270529, 'بيت-الطين': 20270613, 'سوق-قديم': 20270627}
+[منارة-الساحل] مدة 41.79ث بذرة 20270511
+  محاولات TP/FP/FN قائم/v3/hybrid: 1/0/2 | 3/0/0 | 3/0/0
+  صمت طويل قائم/hybrid: 2/3 | 3/3 (أكل 0.0ث)
+  محاذاة MAE قائم/v3/hybrid: 0.0644ث | 0.0792ث | 0.0474ث (within100: 0.794 | 0.632 | 0.809) picks={'guard': 3, 'v3_island': 3, 'blend_guard_v3': 6}
+  محاذاة بمراسٍ MAE قائم/v3/hybrid: 0.0446ث | 0.0907ث | 0.0422ث picks={'guard_anchored': 3, 'median3_anchored': 9}
+[نفق-الطريق] مدة 42.8ث بذرة 20270529
+  محاولات TP/FP/FN قائم/v3/hybrid: 2/0/1 | 3/0/0 | 3/0/0
+  صمت طويل قائم/hybrid: 2/3 | 3/3 (أكل 0.0ث)
+  محاذاة MAE قائم/v3/hybrid: 0.0808ث | 0.0509ث | 0.0478ث (within100: 0.747 | 0.795 | 0.819) picks={'guard': 0, 'v3_island': 2, 'blend_guard_v3': 11}
+  محاذاة بمراسٍ MAE قائم/v3/hybrid: 0.0548ث | 0.1405ث | 0.0572ث picks={'guard_anchored': 4, 'median3_anchored': 9}
+[بيت-الطين] مدة 44.77ث بذرة 20270613
+  محاولات TP/FP/FN قائم/v3/hybrid: 2/1/1 | 3/1/0 | 3/0/0
+  صمت طويل قائم/hybrid: 2/3 | 3/3 (أكل 0.0ث)
+  محاذاة MAE قائم/v3/hybrid: 0.0548ث | 0.089ث | 0.0746ث (within100: 0.789 | 0.579 | 0.671) picks={'guard': 2, 'v3_island': 5, 'blend_guard_v3': 5}
+  محاذاة بمراسٍ MAE قائم/v3/hybrid: 0.0652ث | 0.0775ث | 0.0637ث picks={'guard_anchored': 8, 'median3_anchored': 4}
+[سوق-قديم] مدة 41.79ث بذرة 20270627
+  محاولات TP/FP/FN قائم/v3/hybrid: 2/0/1 | 3/1/0 | 3/0/0
+  صمت طويل قائم/hybrid: 2/3 | 3/3 (أكل 0.0ث)
+  محاذاة MAE قائم/v3/hybrid: 0.3921ث | 0.044ث | 0.0381ث (within100: 0.487 | 0.812 | 0.875) picks={'guard': 0, 'v3_island': 8, 'blend_guard_v3': 5}
+  محاذاة بمراسٍ MAE قائم/v3/hybrid: 0.0337ث | 0.1339ث | 0.0346ث picks={'guard_anchored': 4, 'median3_anchored': 9}
+أزواج قائم: {'tp': 8, 'fp': 6, 'fn': 4, 'tn': 6, 'severe_fp': 5, 'n': 24}
+أزواج v3: {'tp': 10, 'fp': 6, 'fn': 2, 'tn': 6, 'severe_fp': 6, 'n': 24}
+أزواج hybrid: {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}
+ملخص: {"plans_retakes_old": {"tp": 7, "fp": 1, "fn": 5, "f1": 0.7}, "plans_retakes_v3": {"tp": 12, "fp": 2, "fn": 0, "f1": 0.9231}, "plans_retakes_hybrid": {"tp": 12, "fp": 0, "fn": 0, "f1": 1.0}, "pairs_old": {"tp": 8, "fp": 6, "fn": 4, "tn": 6, "severe_fp": 5, "n": 24}, "pairs_v3": {"tp": 10, "fp": 6, "fn": 2, "tn": 6, "severe_fp": 6, "n": 24}, "pairs_hybrid": {"tp": 11, "fp": 2, "fn": 1, "tn": 10, "severe_fp": 1, "n": 24}, "silence_old_hit": 8, "silence_hybrid_hit": 12, "silence_long_total": 12, "silence_hybrid_speech_eaten_max_s": 0.0, "align_mae_old_mean_s": 0.148, "align_mae_v3_mean_s": 0.0658, "align_mae_hybrid_mean_s": 0.052, "align_mae_old_worst_s": 0.3921, "align_mae_v3_worst_s": 0.089, "align_mae_hybrid_worst_s": 0.0746, "align_within100_old_mean": 0.7043, "align_within100_v3_mean": 0.7045, "align_within100_hybrid_mean": 0.7935, "align_hybrid_picks": {"guard": 5, "v3_island": 18, "blend_guard_v3": 27}, "align_anchored_mae_old_mean_s": 0.0496, "align_anchored_mae_v3_mean_s": 0.1106, "align_anchored_mae_hybrid_mean_s": 0.0494, "align_anchored_mae_hybrid_worst_s": 0.0637, "align_anchored_mae_old_worst_s": 0.0652, "align_anchored_within100_old_mean": 0.8207, "align_anchored_within100_hybrid_mean": 0.8183, "align_anchored_fallbacks": 0, "auto_delete_any": false}
+[ناجح] خطط محاولات hybrid بلا FN — {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}
+[ناجح] خطط محاولات hybrid بلا FP — {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}
+[ناجح] خطط محاولات F1 hybrid >= قائم — [0.7, 1.0]
+[ناجح] خطط محاولات F1 hybrid >= v3 — [0.9231, 1.0]
+[ناجح] أزواج TP hybrid >= 10/12 — {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}
+[فاشل] أزواج FP hybrid <= 1/12 — {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}
+[فاشل] أزواج سلبية شديدة FP=0 — {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}
+[ناجح] أزواج TP hybrid >= قائم — [{'tp': 8, 'fp': 6, 'fn': 4, 'tn': 6, 'severe_fp': 5, 'n': 24}, {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}]
+[ناجح] أزواج FP hybrid <= قائم — [{'tp': 8, 'fp': 6, 'fn': 4, 'tn': 6, 'severe_fp': 5, 'n': 24}, {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}]
+[ناجح] أزواج TP hybrid >= v3 — [{'tp': 10, 'fp': 6, 'fn': 2, 'tn': 6, 'severe_fp': 6, 'n': 24}, {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}]
+[ناجح] أزواج FP hybrid <= v3 — [{'tp': 10, 'fp': 6, 'fn': 2, 'tn': 6, 'severe_fp': 6, 'n': 24}, {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 1, 'n': 24}]
+[ناجح] صمت hybrid يصيب كل الطويل — [12, 12]
+[ناجح] صمت hybrid أكل كلام <= 0.05ث/خطة — 0.0
+[ناجح] صمت hybrid إصابة >= قائم — [8, 12]
+[ناجح] محاذاة MAE hybrid <= 0.10ث/خطة — 0.0746
+[ناجح] محاذاة MAE متوسط hybrid <= قائم — [0.148, 0.052]
+[ناجح] محاذاة MAE متوسط hybrid <= v3 — [0.0658, 0.052]
+[ناجح] محاذاة MAE أسوأ hybrid <= أسوأ قائم — [0.3921, 0.0746]
+[ناجح] محاذاة MAE أسوأ hybrid <= أسوأ v3 — [0.089, 0.0746]
+[ناجح] محاذاة within100 hybrid >= قائم-0.02 — [0.7043, 0.7935]
+[ناجح] محاذاة within100 hybrid >= v3 — [0.7045, 0.7935]
+[ناجح] محاذاة hybrid يمزج قائمًا وv3 فعلًا — {'guard': 5, 'v3_island': 18, 'blend_guard_v3': 27}
+[ناجح] محاذاة مراسٍ MAE hybrid <= 0.09ث/خطة — 0.0637
+[ناجح] محاذاة مراسٍ متوسط hybrid <= قائم+0.005 — [0.0496, 0.0494]
+[ناجح] محاذاة مراسٍ أسوأ hybrid <= أسوأ قائم+0.01 — [0.0652, 0.0637]
+[ناجح] محاذاة مراسٍ within100 hybrid >= قائم-0.02 — [0.8207, 0.8183]
+[ناجح] محاذاة مراسٍ بلا رجوع للقائم وحده — 0
+[ناجح] لا حذف آلي — False
+الحكم: فشل (26/28) — لا فرض: بقي القائم افتراضيًا وhybrid اختياريًا؛ الفشل موثّق بالأرقام أعلاه
+حدود: فورمانت مركّب لا راوٍ بشري، VAD/محاذاة خوارزمية بلا نموذج عصبي/فونيمي، معجم يدوي بلا تضمين، لا سماع بشري ولا فحص هاتف، غير جاهز لاعتماد نشر؛ اقتراحات فقط auto_delete=False باعتماد بشري.

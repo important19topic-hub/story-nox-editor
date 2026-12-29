@@ -1,0 +1,19 @@
+تقرير إصلاح FP الشديدة وFN — محتجزة ثانية جديدة
+============================================================
+بصمة المعايير+المحتجزة2+الإصلاح: 51dfc9a0a2ca71cb3a9e98109f003c756d6596f4c6cf7ae25d78ee960ecf10f3
+جولة أولى فاشلة (صارت تطويرًا): v3 {'tp': 15, 'fp': 6, 'fn': 3, 'tn': 12, 'severe_fp': 5, 'n': 36, 'f1': 0.7692} ← مرشّح أول {'tp': 14, 'fp': 1, 'fn': 4, 'tn': 17, 'severe_fp': 0, 'n': 36, 'f1': 0.8485}
+محتجزة ثانية 36 زوجًا: v3 {'tp': 16, 'fp': 7, 'fn': 2, 'tn': 11, 'severe_fp': 6, 'n': 36, 'f1': 0.7805} ← v4 {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36, 'f1': 1.0}
+امتناع v4: 10 | مراجعة/امتناع: 13
+تسلسلات: 5/5
+[ناجح] FP شديدة v4 = 0 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36, 'f1': 1.0}
+[ناجح] FN v4 <= FN v3 — [2, 0]
+[ناجح] FP v4 <= FP v3 — [7, 0]
+[ناجح] TP v4 >= TP v3 — [16, 18]
+[ناجح] F1 v4 >= F1 v3 — [0.7805, 1.0]
+[ناجح] تسلسلات الكاشف كلها صحيحة — [{'name': 'اعتراض-وذيل-منفي-2', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'استبدال-شيء-2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تكملة-أحداث-2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'طقس-قطبي-2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 0, 'auto_delete': False}, {'name': 'حدثان-مختلفان-2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 0, 'auto_delete': False}]
+[ناجح] لا حذف آلي — False
+الحكم: نجاح على المحتجزة الثانية
+تراجع تشخيصي بوابة v3: {'tp': 11, 'fp': 2, 'fn': 1, 'tn': 10, 'severe_fp': 2, 'n': 24, 'f1': 0.88} ← {'tp': 12, 'fp': 0, 'fn': 0, 'tn': 12, 'severe_fp': 0, 'n': 24, 'f1': 1.0}
+أخطاء المحتجزة الثانية بعد الإصلاح:
+حدود: محتجزة من تأليفنا لا خام موسوم بشريًا؛ معجمي بلا تضمين؛ مرادف مرجع مجهول يُمتنع عنه لمراجعة بشرية؛ لا سماع/مشاهدة بشرية ولا فحص هاتف؛ غير جاهز لاعتماد نشر
+اقتراحات فقط auto_delete=False؛ برنامج.py لم يُعدَّل.

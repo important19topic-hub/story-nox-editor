@@ -1,0 +1,29 @@
+تقرير بوابة مرشح حيوان-لاحق (خطط وأزواج وتسلسلات وبذور محتجزة جديدة تمامًا، معايير مجمدة وبصمة قبل التشغيل)
+================================================================
+بصمة: 4e2f94e992b610879b6d764155ef95af6528b882338b969344e60a18114671c6
+بذور خطط: {'مزرعة-الوادي': 61803398, 'شاطئ-القرية': 61803411, 'غابة-الصنوبر': 61803427, 'سوق-الحي-القديم': 61803443}
+[مزرعة-الوادي] محاولات خامس عشر/حيوان {'expected': [0, 6, 10], 'proposed': [0, 3, 6, 10], 'tp': 3, 'fp': 1, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0592
+[شاطئ-القرية] محاولات خامس عشر/حيوان {'expected': [0, 3, 9], 'proposed': [0, 3, 9], 'tp': 3, 'fp': 0, 'fn': 0} | {'expected': [0, 3, 9], 'proposed': [0, 9], 'tp': 2, 'fp': 0, 'fn': 1} تنزيل 1 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.053
+[غابة-الصنوبر] محاولات خامس عشر/حيوان {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 0 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0468
+[سوق-الحي-القديم] محاولات خامس عشر/حيوان {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} | {'expected': [0, 6, 10], 'proposed': [0, 6, 10], 'tp': 3, 'fp': 0, 'fn': 0} تنزيل 0 صمت {'long_pauses': 4, 'hit': 4, 'proposals': 4, 'speech_eaten_s': 0.0} MAE 0.0484
+أزواج خامس عشر: {'tp': 18, 'fp': 3, 'fn': 0, 'tn': 15, 'severe_fp': 3, 'n': 36}
+أزواج حيوان-لاحق: {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+ملخص: {"plans_retakes_fifteenth": {"tp": 12, "fp": 1, "fn": 0, "f1": 0.96}, "plans_retakes_animal": {"tp": 11, "fp": 0, "fn": 1, "f1": 0.9565}, "pairs_fifteenth": {"tp": 18, "fp": 3, "fn": 0, "tn": 15, "severe_fp": 3, "n": 36}, "pairs_animal": {"tp": 18, "fp": 0, "fn": 0, "tn": 18, "severe_fp": 0, "n": 36}, "sequences": [{"name": "حيوان-مختلف-يبقى", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "تصحيح-حيوان-صريح", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}, {"name": "كشف-حيوان-قصصي", "expect_first_proposed": false, "first_proposed": false, "ok": true, "proposals": 0, "review_flags": 1, "auto_delete": false}, {"name": "محاولة-ناقصة-حقيقية", "expect_first_proposed": true, "first_proposed": true, "ok": true, "proposals": 1, "review_flags": 0, "auto_delete": false}], "silence_plans_hit": 16, "silence_plans_long": 16, "silence_plans_eaten_max_s": 0.0, "align_mae_fifteenth": [0.0592, 0.053, 0.0468, 0.0484], "align_mae_animal": [0.0592, 0.053, 0.0468, 0.0484], "align_mae_animal_worst_s": 0.0592, "auto_delete_any": false, "review_nonzero_cut_total": 0}
+[فاشل] خطط محاولات حيوان بلا FN — {'tp': 11, 'fp': 0, 'fn': 1, 'f1': 0.9565}
+[ناجح] خطط محاولات حيوان بلا FP — {'tp': 11, 'fp': 0, 'fn': 1, 'f1': 0.9565}
+[فاشل] خطط F1 حيوان >= الخامس عشر — [{'tp': 12, 'fp': 1, 'fn': 0, 'f1': 0.96}, {'tp': 11, 'fp': 0, 'fn': 1, 'f1': 0.9565}]
+[ناجح] أزواج TP حيوان >= 16/18 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج FP حيوان <= 1/18 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج سلبية شديدة FP=0 — {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}
+[ناجح] أزواج TP حيوان >= الخامس عشر — [{'tp': 18, 'fp': 3, 'fn': 0, 'tn': 15, 'severe_fp': 3, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] أزواج FP حيوان <= الخامس عشر — [{'tp': 18, 'fp': 3, 'fn': 0, 'tn': 15, 'severe_fp': 3, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] أزواج FN حيوان <= الخامس عشر — [{'tp': 18, 'fp': 3, 'fn': 0, 'tn': 15, 'severe_fp': 3, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]
+[ناجح] تسلسلات كلها صحيحة — [{'name': 'حيوان-مختلف-يبقى', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تصحيح-حيوان-صريح', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'كشف-حيوان-قصصي', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'محاولة-ناقصة-حقيقية', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]
+[ناجح] صمت خطط يصيب كل الطويل — [16, 16]
+[ناجح] صمت خطط أكل <= 0.05ث/خطة — 0.0
+[ناجح] محاذاة خطط MAE أسوأ <= 0.10ث — 0.0592
+[ناجح] محاذاة حيوان = الخامس عشر حرفيًا (تفويض) — [[0.0592, 0.053, 0.0468, 0.0484], [0.0592, 0.053, 0.0468, 0.0484]]
+[ناجح] لا حذف آلي — False
+[ناجح] مراجعة بقص صفري دائمًا — 0
+الحكم: فشل (14/16) — فشلت البوابة المحتجزة: لا فرض افتراضي، والدمج أمر اختياري صريح --opt-in فقط بمساعدة تذكر الفشل؛ الفشل موثق والبوابة صارت مكشوفة
+حدود: فورمانت/نص مركب لا راوٍ بشري موسوم، معجم حيوان يدوي ونوع مجهول مقابل مجهول قد يمر، مرادف مجهول امتناع مراجعة، لا سماع/مشاهدة بشرية ولا فحص هاتف، غير جاهز لاعتماد نشر؛ اقتراحات فقط باعتماد بشري auto_delete/auto_apply=False.

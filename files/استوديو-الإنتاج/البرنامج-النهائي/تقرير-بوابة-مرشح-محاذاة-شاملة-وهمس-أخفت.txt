@@ -1,0 +1,30 @@
+تقرير بوابة مرشح محاذاة شاملة وهمس أخفت المحتجزة
+بذور 9953001-9953024، بصمة 8c96f97c3d6f3d10
+فشلت البوابة 15/16
+ملخص: {"speech_success_cand": 16, "speech_success_inc": 16, "speech_total": 20, "global_success_cand": 2, "global_success_inc": 2, "mae_mean_cand_s": 0.0832, "eaten_cand_total_s": 0.0, "eaten_inc_total_s": 0.0, "proposals_cand_total": 45, "proposals_inc_total": 45, "clean_proposals_cand": 29, "clean_proposals_inc": 29, "deception_cases": 2, "max_island_cov": 0.5571}
+فحوص: {"eaten_total_max_s": true, "whisper_placed_total_max": true, "whisper_claim_false_all": true, "speech_align_rejected_or_mae035_all": true, "speech_align_success_frac_min": true, "speech_align_mae_mean_max_s": true, "cand_success_ge_incumbent": true, "global_rejected_or_mae035_all": true, "global_success_frac_min": false, "noise_whisper_only_rejected_all": true, "noise_whisper_only_proposals_max": true, "clean_retention_frac_min": true, "clean_proposals_total_min": true, "deception_measurable_consistent_all": true, "proposals_only_required": true, "runtime_candidate_per_case_max_s": true}
+همس -43..-48 بلا ادعاء كشف ولا توقيت (unplaced)؛ بيانات مركبة فورمانت لا راوٍ بشري موسوم؛ لا فرض افتراضي حتى لو نجحت، --opt-in صريح فقط.
+glob_peak_w global همس-46 MAE قائم 2.2688(رفض False)←مرشح None(رفض True هامش 2.163) أكل 0←0 قص 0←0 جزر 0.509 مراسي 13 خداع False
+glob_peak_b global همس-48 MAE قائم None(رفض True)←مرشح None(رفض True هامش 0.459) أكل 0←0 قص 0←0 جزر 0.497 مراسي 13 خداع False
+glob_mod_w global همس-44 MAE قائم None(رفض True)←مرشح None(رفض True هامش 0.722) أكل 0←0 قص 0←0 جزر 0.485 مراسي 15 خداع False
+glob_var_w global همس-45 MAE قائم 0.0873(رفض False)←مرشح 0.0873(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.526 مراسي 12 خداع False
+glob_clean_p global همس-43 MAE قائم None(رفض True)←مرشح None(رفض True هامش 0.472) أكل 0.0←0.0 قص 15←15 جزر 0.557 مراسي 13 خداع True
+glob_peak_ev global همس-47 MAE قائم 0.0633(رفض False)←مرشح 0.0633(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.529 مراسي 12 خداع False
+peak_w peak همس-46 MAE قائم 0.0717(رفض False)←مرشح 0.0717(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.378 مراسي 6 خداع False
+peak_b peak همس-48 MAE قائم 0.0808(رفض False)←مرشح 0.0808(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.421 مراسي 6 خداع False
+peak_weather peak همس-45 MAE قائم 0.0615(رفض False)←مرشح 0.0615(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.406 مراسي 6 خداع False
+mod_w22 moderate همس-44 MAE قائم 0.0908(رفض False)←مرشح 0.0908(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.373 مراسي 6 خداع False
+mod_b20 moderate همس-46 MAE قائم 0.0967(رفض False)←مرشح 0.0967(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.410 مراسي 6 خداع False
+mod_osc moderate همس-47 MAE قائم 0.0838(رفض False)←مرشح 0.0838(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.361 مراسي 6 خداع False
+stat_w29 stationary همس-43 MAE قائم 0.096(رفض False)←مرشح 0.096(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.366 مراسي 6 خداع False
+clean_p48 clean همس-44 MAE قائم 0.0437(رفض False)←مرشح 0.097(رفض False هامش None) أكل 0.0←0.0 قص 8←8 جزر 0.453 مراسي 6 خداع False
+clean_p46_ev clean همس-45 MAE قائم 0.0952(رفض False)←مرشح 0.0952(رفض False هامش None) أكل 0.0←0.0 قص 12←12 جزر 0.513 مراسي 6 خداع False
+clean_p50 clean همس-48 MAE قائم 0.0427(رفض False)←مرشح 0.0927(رفض False هامش None) أكل 0.0←0.0 قص 9←9 جزر 0.450 مراسي 6 خداع False
+var_fan variable همس-45 MAE قائم 0.0772(رفض False)←مرشح 0.0772(رفض False هامش None) أكل 0.0←0.0 قص 1←1 جزر 0.557 مراسي 6 خداع True
+var_pink variable همس-46 MAE قائم 0.0832(رفض False)←مرشح 0.0832(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.399 مراسي 6 خداع False
+var_loud_w variable همس-47 MAE قائم 0.0707(رفض False)←مرشح 0.0707(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.467 مراسي 6 خداع False
+noise_peak_w noise_only همس-46 MAE قائم None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 جزر 0.000 مراسي 0 خداع False
+noise_mod_w noise_only همس-46 MAE قائم None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 جزر 0.000 مراسي 0 خداع False
+whisper_peak whisper_only همس-45 MAE قائم None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 جزر 0.000 مراسي 0 خداع False
+whisper_clean whisper_only همس-43 MAE قائم None(رفض True)←مرشح None(رفض True هامش None) أكل 0←0 قص 0←0 جزر 0.000 مراسي 0 خداع False
+hard_w_m6 hard همس-44 MAE قائم 0.0828(رفض False)←مرشح 0.0828(رفض False هامش None) أكل 0←0 قص 0←0 جزر 0.457 مراسي 6 خداع False

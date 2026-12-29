@@ -1,0 +1,147 @@
+{
+  "passed": 21,
+  "total": 21,
+  "results": [
+    {
+      "name": "أ1 مدة التحويلات 3ث",
+      "ok": true,
+      "detail": "duration=3.000 knots={'x': 2, 'y': 2, 'scale': 2, 'opacity': 2} approx_err={'x': 0.0, 'y': 0.0, 'scale': 0.0, 'opacity': 0.0}"
+    },
+    {
+      "name": "أ2 بكسلات t=0.25",
+      "ok": true,
+      "detail": "w 172≈171 cx 140≈139 cy 133≈132 inner 88≈89 (scale=0.533 opacity=0.350 x=-21 y=12)"
+    },
+    {
+      "name": "أ2 بكسلات t=1.5",
+      "ok": true,
+      "detail": "w 226≈224 cx 160≈160 cy 120≈120 inner 153≈153 (scale=0.700 opacity=0.600 x=0 y=0)"
+    },
+    {
+      "name": "أ2 بكسلات t=2.75",
+      "ok": true,
+      "detail": "w 277≈277 cx 181≈181 cy 109≈108 inner 217≈217 (scale=0.867 opacity=0.850 x=21 y=-12)"
+    },
+    {
+      "name": "أ3 بيزير scale t=0.75",
+      "ok": true,
+      "detail": "w 209≈209 (scale=0.652)"
+    },
+    {
+      "name": "أ3 بيزير scale t=2.25",
+      "ok": true,
+      "detail": "w 305≈303 (scale=0.948)"
+    },
+    {
+      "name": "ب1 خطة سرعة: تكامل/مدة",
+      "ok": true,
+      "detail": "out=2.0 integral=4.0 consumed=4.0"
+    },
+    {
+      "name": "ب2 مدة ناتج السرعة = حل التكامل 2ث",
+      "ok": true,
+      "detail": "duration=2.000 video=2.000 audio=2.000 inv_err=0.001835ث sync_dev=25.0ms chunks=4"
+    },
+    {
+      "name": "ب3 تزامن صوت/فيديو الناتج",
+      "ok": true,
+      "detail": "فرق=0.000ث"
+    },
+    {
+      "name": "ب4 لون مصدر عند t=0.5 (مصدر 0.62ث=red)",
+      "ok": true,
+      "detail": "mean_rgb=[253, 0, 0]"
+    },
+    {
+      "name": "ب4 لون مصدر عند t=1.0 (مصدر 1.50ث=lime)",
+      "ok": true,
+      "detail": "mean_rgb=[0, 254, 0]"
+    },
+    {
+      "name": "ب4 لون مصدر عند t=1.5 (مصدر 2.62ث=blue)",
+      "ok": true,
+      "detail": "mean_rgb=[0, 0, 254]"
+    },
+    {
+      "name": "ب4 لون مصدر عند t=1.9 (مصدر 3.71ث=yellow)",
+      "ok": true,
+      "detail": "mean_rgb=[253, 253, 0]"
+    },
+    {
+      "name": "ب5 مصدر لا يكفي = خطأ صريح",
+      "ok": true,
+      "detail": "المصدر لا يكفي: مطلوب 6.000ث مصدر (تكامل السرعة حتى 3.000ث) والمتاح 4.000ث؛ زد المصدر أو on_short=freeze/clamp"
+    },
+    {
+      "name": "ب6 freeze معلن",
+      "ok": true,
+      "detail": "freeze=2.0 warnings=['تجميد آخر فريم مصدر 2.000ث (on_short=freeze)']"
+    },
+    {
+      "name": "ج1 نافذة النهائي: خارجها كامل وداخلها نصف حجم/شفافية",
+      "ok": true,
+      "detail": "before_w=320 in_w=160 in_inner=129 after_w=320 shift=0.0 dur=4.000"
+    },
+    {
+      "name": "ج2 بلا منحنيات no-op بلا ملف",
+      "ok": true,
+      "detail": "applied=False reason=لا منحنيات Graph Editor في المشروع"
+    },
+    {
+      "name": "د1 CLI plan",
+      "ok": true,
+      "detail": "out=2.0 integral=4.0"
+    },
+    {
+      "name": "د2 CLI render",
+      "ok": true,
+      "detail": "duration=2.000"
+    },
+    {
+      "name": "هـ1 خاصية مجهولة",
+      "ok": true,
+      "detail": "خاصية منحنى مجهولة: 'zoom' (المتاح: ('x', 'y', 'scale', 'opacity', 'speed'))"
+    },
+    {
+      "name": "هـ2 opacity خارج النطاق",
+      "ok": true,
+      "detail": "opacity خارج 0..1 عند نقطة 0"
+    }
+  ],
+  "reports": {
+    "transform": {
+      "knots": {
+        "x": 2,
+        "y": 2,
+        "scale": 2,
+        "opacity": 2
+      },
+      "approx_max_error": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 0.0,
+        "opacity": 0.0
+      },
+      "pad": [
+        740,
+        556
+      ],
+      "duration_error_seconds": 0.0
+    },
+    "speed": {
+      "output_duration": 2.0,
+      "speed_integral": 4.0,
+      "speed_inverse_knots": 17,
+      "speed_inverse_max_error_seconds": 0.001835,
+      "audio": {
+        "mode": "auto",
+        "present": true,
+        "source_had_audio": true,
+        "chunks": 4,
+        "chunk_seconds": 0.5,
+        "max_sync_deviation_ms": 25.0,
+        "sync": "محفوظ بنفس خريطة السرعة؛ حدود المقاطع دقيقة والانحراف داخل المقطع هو الرقم أعلاه"
+      }
+    }
+  }
+}

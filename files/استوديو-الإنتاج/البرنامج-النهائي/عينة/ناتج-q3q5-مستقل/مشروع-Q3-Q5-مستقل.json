@@ -1,0 +1,52 @@
+{
+ "schema": "story-nox-unified/2",
+ "name": "عينة-Q3-Q5-مستقلة",
+ "timeline": {
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "tracks": [
+   {
+    "id": "رئيسي",
+    "kind": "video",
+    "z_order": 0,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "ق3ق5-أ",
+      "kind": "video",
+      "source": "خام-صغير.mp4",
+      "timeline_start": 0.0,
+      "source_in": 0.0,
+      "source_out": 1.6,
+      "duration": 1.6,
+      "text": ""
+     },
+     {
+      "id": "ق3ق5-ب",
+      "kind": "video",
+      "source": "خام-صغير.mp4",
+      "timeline_start": 1.6,
+      "source_in": 2.4,
+      "source_out": 4.0,
+      "duration": 1.6,
+      "text": ""
+     }
+    ]
+   }
+  ]
+ },
+ "house_spec": {
+  "q5": {
+   "cuts": {
+    "ق3ق5-أ->ق3ق5-ب": {
+     "scene_change": true,
+     "time_jump_s": 3600
+    }
+   }
+  }
+ },
+ "notes": [
+  "عينة مركبة مستقلة لبرهان Q3/Q5؛ السمات الدلالية معلنة في house_spec.q5.cuts لا مستنتجة من الخام"
+ ]
+}

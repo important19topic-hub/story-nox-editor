@@ -1,0 +1,15 @@
+تقرير علو Q3 — بوابة ربط مسار التصدير (Story Nox)
+الناتج: /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.mp4
+الحكم: pass_with_not_applicable | ok=True blocked=False | اعتماد كامل محجوب: True | متحقق كاملًا: False
+العتبات: proposed_unconfirmed_awaiting_user_confirmation — مقترحة معلنة بانتظار تأكيد المستخدم، ليست مؤكدة نيابة عنه
+إعدادات مستخدمة: {"target_integrated_lufs": -16.0, "lufs_tolerance_db": 2.0, "true_peak_ceiling_dbtp": -1.5, "dialogue_to_bed_min_db": 12.0, "center_balance_max_db": 1.5, "center_side_to_mid_max_db": -12.0, "silent_below_lufs": -50.0}
+مقاس: {"final": {"integrated_lufs": -15.53, "true_peak_dbtp": -8.27}, "dialogue": null, "bed": null, "dialogue_to_bed_ratio_db": null, "dialogue_centering": null}
+- [pass] integrated_lufs: مقاس=-15.53 حد=[-18.0, -14.0] — -15.53 LUFS مقابل نطاق قبول مقترح [-18.0, -14.0] حول الهدف -16.0
+- [pass] true_peak: مقاس=-8.27 حد=-1.5 — -8.27 dBTP مقابل سقف مقترح -1.5 dBTP
+- [not_applicable] dialogue_to_bed_ratio_db: مقاس=None حد=12.0 — not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران
+- [not_applicable] dialogue_centering: مقاس=None حد=None — not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم
+سبب: not_applicable[stem_not_provided] dialogue_to_bed_ratio_db: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران
+سبب: not_applicable[stem_not_provided] dialogue_centering: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم
+حد صادق: النسبة والتمركز من مسارين معلنين لا فصل مصادر من المكس؛ غيابهما not_applicable معلن يحجب الاعتماد الكامل
+حد صادق: كل العتبات مقترحة معلنة بانتظار تأكيد المستخدم
+حد صادق: قياس ffmpeg على ملف فعلي؛ لا سماع بشري ولا فحص هاتف

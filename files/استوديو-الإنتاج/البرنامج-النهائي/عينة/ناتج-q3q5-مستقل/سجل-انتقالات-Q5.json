@@ -1,0 +1,88 @@
+{
+  "gate": "Q5-transitions-conform",
+  "verdict": "pass",
+  "main_track_id": "رئيسي",
+  "decisions": [
+    {
+      "cut_id": "ق3ق5-أ->ق3ق5-ب",
+      "from_clip": "ق3ق5-أ",
+      "to_clip": "ق3ق5-ب",
+      "track_id": "رئيسي",
+      "cut_time_s": 1.6,
+      "gap_s": 0.0,
+      "declared_attributes": [
+        "scene_change",
+        "time_jump_s"
+      ],
+      "declared_source": "house_spec.q5.cuts",
+      "transition": "dissolve",
+      "rule": "R3",
+      "reason": "تغيير مشهد/قفزة زمن 3600ث بلا حوار متصل: إذابة 0.4ث تعلن الانتقال",
+      "duration_s": 0.4,
+      "subject_distance": null,
+      "motion_cosine": null,
+      "motion_reversal": {
+        "reversal": false,
+        "cosine": null,
+        "blocks": false,
+        "reason": "لا قياس حركة معلن — فحص الانعكاس not_applicable معلن"
+      },
+      "beat_lock": {
+        "applied": false,
+        "cut_time_s": 1.6,
+        "snapped_time_s": 1.6,
+        "shift_s": 0.0,
+        "blocks": false,
+        "reason": "not_applicable معلن: لا شبكة إيقاع معلنة"
+      },
+      "blocks": false
+    }
+  ],
+  "excluded_clips": [],
+  "fps_conform": {
+    "timeline_fps": 24,
+    "plans": [
+      {
+        "clip_id": "ق3ق5-أ",
+        "source_fps": 24.0,
+        "timeline_fps": 24,
+        "method": "none",
+        "speed_factor": 1.0,
+        "source_frames": 38,
+        "output_frames": 38,
+        "frames_delta": 0,
+        "reason": "مطابق لمعدل الخط الزمني",
+        "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+        "track_id": "رئيسي",
+        "video_filter": "fps=24:round=near",
+        "audio_filter": null,
+        "effective_duration_s": 1.6
+      },
+      {
+        "clip_id": "ق3ق5-ب",
+        "source_fps": 24.0,
+        "timeline_fps": 24,
+        "method": "none",
+        "speed_factor": 1.0,
+        "source_frames": 38,
+        "output_frames": 38,
+        "frames_delta": 0,
+        "reason": "مطابق لمعدل الخط الزمني",
+        "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+        "track_id": "رئيسي",
+        "video_filter": "fps=24:round=near",
+        "audio_filter": null,
+        "effective_duration_s": 1.6
+      }
+    ],
+    "errors": [],
+    "verdict": "pass",
+    "conform_declared": true
+  },
+  "errors": [],
+  "limits": [
+    "سمات دلالية معلنة من house_spec.q5 فقط",
+    "مسار رئيسي واحد يصنع القطع؛ التراكب مستبعد بسببه",
+    "لا مشاهدة بشرية ولا فحص هاتف"
+  ]
+}

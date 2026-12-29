@@ -1,0 +1,108 @@
+{
+ "raw": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/خام-طويل-مركب.mp4",
+  "seconds": 225.0,
+  "bytes": 5747218,
+  "chapters": 10,
+  "structure": "10×(2s صمت+4s محاولة معادة+1.5s صمت+15s سليمة)، ظلمة أول 3s في فصلين",
+  "words": 193
+ },
+ "runs": [
+  {
+   "code": 0,
+   "seconds": 251.2,
+   "peak_tree_rss_mb": 592,
+   "ok": true,
+   "error": null,
+   "proof": {
+    "verdict": "pass",
+    "حكم": "ناجح",
+    "درجة_من_10": 7.5,
+    "مدة_ثانية": 150.0,
+    "علو": {
+     "LUFS": -16.99,
+     "ذروة_dBTP": -8.05,
+     "LRA": 1.6
+    },
+    "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+    "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/نهائي-بكابشن-proof.json",
+    "أسباب_الفشل": [],
+    "تحذيرات": [
+     "تجميد صورة 51% من المدة (قد يكون مقصودًا)"
+    ]
+   },
+   "caption_cache_hit": false,
+   "encode": {
+    "mode": "chunked",
+    "chunks_total": 10,
+    "encoded_this_run": 10,
+    "skipped_valid": 0
+   }
+  },
+  {
+   "code": 0,
+   "seconds": 77.8,
+   "peak_tree_rss_mb": 269,
+   "ok": true,
+   "error": null,
+   "proof": {
+    "verdict": "pass",
+    "حكم": "ناجح",
+    "درجة_من_10": 7.5,
+    "مدة_ثانية": 150.0,
+    "علو": {
+     "LUFS": -16.99,
+     "ذروة_dBTP": -8.05,
+     "LRA": 1.6
+    },
+    "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+    "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/نهائي-بكابشن-proof.json",
+    "أسباب_الفشل": [],
+    "تحذيرات": [
+     "تجميد صورة 51% من المدة (قد يكون مقصودًا)"
+    ]
+   },
+   "caption_cache_hit": true,
+   "encode": {
+    "mode": "chunked",
+    "chunks_total": 10,
+    "encoded_this_run": 0,
+    "skipped_valid": 10
+   }
+  }
+ ],
+ "final": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/نهائي-بكابشن.mp4",
+  "seconds": 150.0,
+  "bytes": 4297976
+ },
+ "caption_track_bytes": 19931224,
+ "caption_cache": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/كاش-كابشن-كلمة",
+  "exists": true,
+  "files": 1,
+  "bytes": 19931224,
+  "max_bytes": 1073741824,
+  "max_age_days": 30.0,
+  "over_cap_bytes": 0,
+  "expired_files": 0,
+  "oldest_last_used": 1797727123.6790087,
+  "newest_last_used": 1797727123.6790087,
+  "skipped": []
+ },
+ "overlay_cache": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة-خام-طويل/ناتج/كاش-تراكب",
+  "exists": true,
+  "files": 3,
+  "bytes": 5747452,
+  "max_bytes": 2147483648,
+  "max_age_days": 30.0,
+  "over_cap_bytes": 0,
+  "expired_files": 0,
+  "oldest_last_used": 1797726826.7266889,
+  "newest_last_used": 1797727065.6326149,
+  "skipped": []
+ },
+ "out_dir_bytes": 49575066,
+ "memory_note": "ذروة مجموع VmRSS شجرة العمليات بعينة 0.4ث (تقريبي، صفحات مشتركة قد تتكرر)"
+}

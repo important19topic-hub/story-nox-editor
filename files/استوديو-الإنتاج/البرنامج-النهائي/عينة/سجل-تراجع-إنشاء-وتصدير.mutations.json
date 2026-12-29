@@ -1,0 +1,509 @@
+{
+ "schema": "story-nox-mutations/1",
+ "cap": 50,
+ "seq": 690,
+ "undo": [
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797937633354-591.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797937648221-592.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797937648.2219522
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938160691-593.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938174762-594.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797938174.7666655
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938579657-595.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938593741-596.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797938593.7419133
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938697930-597.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938711895-598.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797938711.8970392
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938831017-599.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797938844914-600.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797938844.9157393
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797939606825-601.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797939621101-602.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797939621.1026711
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940026277-603.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940040077-604.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797940040.0781949
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940415632-605.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940429976-606.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797940429.9775724
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940771225-607.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797940786199-608.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797940786.2006972
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797941239749-609.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797941254245-610.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797941254.2463605
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797941704066-611.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797941718002-612.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797941718.0035126
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797942141885-613.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797942155857-614.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797942155.8582456
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797942566807-615.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797942581191-616.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797942581.1921349
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797943060535-617.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797943074490-618.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797943074.4985113
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797943791323-619.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797943805259-620.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797943805.2608316
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797944331932-621.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797944346192-622.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797944346.1930814
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797944998830-623.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797945022816-624.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797945022.8179953
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797945757311-625.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797945776966-626.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797945776.967531
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797946674851-627.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797946694680-628.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797946694.6818008
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797947843877-629.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797947863482-630.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797947863.4851944
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797948628937-631.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797948648717-632.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797948648.7195592
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797949504009-633.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797949523686-634.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797949523.6882436
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797950487427-635.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797950502007-636.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797950502.0086446
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951002270-637.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951016366-638.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797951016.3671665
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951462610-639.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951477632-640.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797951477.633857
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951862838-641.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797951877185-642.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797951877.1866708
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952280158-643.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952294659-644.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797952294.6600218
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952368274-645.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952383920-646.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797952383.921682
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952811950-647.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797952826287-648.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797952826.2880342
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797953188612-649.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797953202739-650.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797953202.7403157
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797953821568-651.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797953835787-652.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797953835.788188
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797954594015-653.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797954609349-654.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797954609.3507545
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797955247612-655.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797955262003-656.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797955262.0043213
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797957117494-657.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797957132594-658.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797957132.5955613
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958092635-659.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958106865-660.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797958106.8669896
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958266198-661.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958281316-662.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797958281.3170965
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958353430-663.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797958376216-664.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797958376.217745
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797979720581-665.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797979736684-666.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797979736.685029
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797979901162-667.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797979915650-668.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797979915.6517165
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797980091983-669.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797980106695-670.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797980106.6965866
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797980298029-671.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1797980312683-672.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1797980312.6840825
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798002219021-673.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798002241006-674.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798002241.007649
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798002397808-675.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798002412065-676.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798002412.0658789
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798027483385-677.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798027499906-678.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798027499.9081311
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798028298770-679.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798028312744-680.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798028312.7448163
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798035736007-681.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798035756561-682.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798035756.5625
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798061909538-683.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798061925825-684.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798061925.8267722
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501025600-685.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501043165-686.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798501043.1669855
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501191966-687.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501206638-688.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798501206.6396308
+  },
+  {
+   "type": "export",
+   "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+   "before": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501309686-689.mp4",
+   "before_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/لقطات-تراجع-التصدير/لقطة-1798501324093-690.mp4",
+   "after_sha": "0dce471371f2a3dbbe2a848ad4a18c0108b49e8de1f014cc2105987e21e89a74",
+   "label": "تصدير نهائي-بكابشن.mp4",
+   "at": 1798501324.094837
+  }
+ ],
+ "redo": [],
+ "fingerprint": "b3a3e6f11a60793cd7b260e1e615d1080a1e5c3f0cd505b7254b71051d5b396f"
+}

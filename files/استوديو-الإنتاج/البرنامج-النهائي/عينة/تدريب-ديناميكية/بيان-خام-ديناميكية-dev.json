@@ -1,0 +1,2288 @@
+{
+ "plan": "dev",
+ "seed": 20261224,
+ "duration_s": 53.61,
+ "utterances": [
+  {
+   "index": 0,
+   "text": "قال أبو فهد إن الساعة كانت ثنتين وسبع وأربعين دقيقة فجرا",
+   "kind": "normal",
+   "start": 1.4,
+   "end": 5.684,
+   "pause_after": 2.6
+  },
+  {
+   "index": 1,
+   "text": "اسمع الصوت يجي من ورا الجدار",
+   "kind": "whisper",
+   "start": 8.284,
+   "end": 10.692,
+   "pause_after": 2.6
+  },
+  {
+   "index": 2,
+   "text": "ابتعد عن الباب الآن بسرعة",
+   "kind": "shout",
+   "start": 13.292,
+   "end": 14.94,
+   "pause_after": 1.2
+  },
+  {
+   "index": 3,
+   "text": "ناديت سالم ثلاث مرات عند مدخل الحوش القديم",
+   "kind": "name_first",
+   "start": 16.14,
+   "end": 18.742,
+   "pause_after": 0.7
+  },
+  {
+   "index": 4,
+   "text": "ناديت فهد ثلاث مرات عند مدخل الحوش القديم",
+   "kind": "name_corr",
+   "start": 19.442,
+   "end": 21.926,
+   "pause_after": 1.0
+  },
+  {
+   "index": 5,
+   "text": "كانوا سبعة طلاب واقفين عند السور",
+   "kind": "num_first",
+   "start": 22.926,
+   "end": 25.01,
+   "pause_after": 0.7
+  },
+  {
+   "index": 6,
+   "text": "كانوا تسعة طلاب واقفين عند السور",
+   "kind": "num_corr",
+   "start": 25.71,
+   "end": 28.121,
+   "pause_after": 2.6
+  },
+  {
+   "index": 7,
+   "text": "كنت أقول إن الصوت يجي من",
+   "kind": "truncated",
+   "start": 30.721,
+   "end": 32.749,
+   "pause_after": 0.45
+  },
+  {
+   "index": 8,
+   "text": "لا انتظر سمعت شيئا ثانيا",
+   "kind": "interjection",
+   "start": 33.199,
+   "end": 34.817,
+   "pause_after": 0.5
+  },
+  {
+   "index": 9,
+   "text": "كنت أقول إن الصوت يجي من ورا الباب المقفل",
+   "kind": "resume",
+   "start": 35.317,
+   "end": 38.352,
+   "pause_after": 1.4
+  },
+  {
+   "index": 10,
+   "text": "ومشيت في الممر الطويل اللي ما فيه إلا لمبة وحدة ترمش فوق باب حديد صدئ وأنا أسمع خطواتي ترجع لي من آخر الممر كأن أحد يمشي وراي خطوة بخطوة بدون ما أشوفه أبدا",
+   "kind": "long",
+   "start": 39.752,
+   "end": 49.787,
+   "pause_after": 1.0
+  },
+  {
+   "index": 11,
+   "text": "رجعنا البيت قبل ما يطلع الفجر",
+   "kind": "normal",
+   "start": 50.787,
+   "end": 52.81,
+   "pause_after": 0.0
+  }
+ ],
+ "words_ref": [
+  {
+   "word": "قال",
+   "start": 1.4,
+   "end": 1.59,
+   "utt": 0
+  },
+  {
+   "word": "أبو",
+   "start": 1.597,
+   "end": 2.024,
+   "utt": 0
+  },
+  {
+   "word": "فهد",
+   "start": 2.033,
+   "end": 2.215,
+   "utt": 0
+  },
+  {
+   "word": "إن",
+   "start": 2.225,
+   "end": 2.399,
+   "utt": 0
+  },
+  {
+   "word": "الساعة",
+   "start": 2.406,
+   "end": 3.03,
+   "utt": 0
+  },
+  {
+   "word": "كانت",
+   "start": 3.036,
+   "end": 3.347,
+   "utt": 0
+  },
+  {
+   "word": "ثنتين",
+   "start": 3.347,
+   "end": 3.917,
+   "utt": 0
+  },
+  {
+   "word": "وسبع",
+   "start": 3.923,
+   "end": 4.267,
+   "utt": 0
+  },
+  {
+   "word": "وأربعين",
+   "start": 4.278,
+   "end": 4.898,
+   "utt": 0
+  },
+  {
+   "word": "دقيقة",
+   "start": 4.907,
+   "end": 5.292,
+   "utt": 0
+  },
+  {
+   "word": "فجرا",
+   "start": 5.293,
+   "end": 5.684,
+   "utt": 0
+  },
+  {
+   "word": "اسمع",
+   "start": 8.284,
+   "end": 8.779,
+   "utt": 1
+  },
+  {
+   "word": "الصوت",
+   "start": 8.791,
+   "end": 9.304,
+   "utt": 1
+  },
+  {
+   "word": "يجي",
+   "start": 9.308,
+   "end": 9.511,
+   "utt": 1
+  },
+  {
+   "word": "من",
+   "start": 9.512,
+   "end": 9.731,
+   "utt": 1
+  },
+  {
+   "word": "ورا",
+   "start": 9.733,
+   "end": 9.996,
+   "utt": 1
+  },
+  {
+   "word": "الجدار",
+   "start": 10.007,
+   "end": 10.692,
+   "utt": 1
+  },
+  {
+   "word": "ابتعد",
+   "start": 13.292,
+   "end": 13.628,
+   "utt": 2
+  },
+  {
+   "word": "عن",
+   "start": 13.636,
+   "end": 13.805,
+   "utt": 2
+  },
+  {
+   "word": "الباب",
+   "start": 13.811,
+   "end": 14.175,
+   "utt": 2
+  },
+  {
+   "word": "الآن",
+   "start": 14.184,
+   "end": 14.546,
+   "utt": 2
+  },
+  {
+   "word": "بسرعة",
+   "start": 14.551,
+   "end": 14.94,
+   "utt": 2
+  },
+  {
+   "word": "ناديت",
+   "start": 16.14,
+   "end": 16.465,
+   "utt": 3
+  },
+  {
+   "word": "سالم",
+   "start": 16.471,
+   "end": 16.677,
+   "utt": 3
+  },
+  {
+   "word": "ثلاث",
+   "start": 16.682,
+   "end": 17.038,
+   "utt": 3
+  },
+  {
+   "word": "مرات",
+   "start": 17.039,
+   "end": 17.433,
+   "utt": 3
+  },
+  {
+   "word": "عند",
+   "start": 17.44,
+   "end": 17.793,
+   "utt": 3
+  },
+  {
+   "word": "مدخل",
+   "start": 17.798,
+   "end": 17.948,
+   "utt": 3
+  },
+  {
+   "word": "الحوش",
+   "start": 17.954,
+   "end": 18.269,
+   "utt": 3
+  },
+  {
+   "word": "القديم",
+   "start": 18.27,
+   "end": 18.742,
+   "utt": 3
+  },
+  {
+   "word": "ناديت",
+   "start": 19.442,
+   "end": 19.783,
+   "utt": 4
+  },
+  {
+   "word": "فهد",
+   "start": 19.789,
+   "end": 19.929,
+   "utt": 4
+  },
+  {
+   "word": "ثلاث",
+   "start": 19.929,
+   "end": 20.225,
+   "utt": 4
+  },
+  {
+   "word": "مرات",
+   "start": 20.226,
+   "end": 20.542,
+   "utt": 4
+  },
+  {
+   "word": "عند",
+   "start": 20.55,
+   "end": 20.698,
+   "utt": 4
+  },
+  {
+   "word": "مدخل",
+   "start": 20.707,
+   "end": 21.075,
+   "utt": 4
+  },
+  {
+   "word": "الحوش",
+   "start": 21.083,
+   "end": 21.408,
+   "utt": 4
+  },
+  {
+   "word": "القديم",
+   "start": 21.413,
+   "end": 21.926,
+   "utt": 4
+  },
+  {
+   "word": "كانوا",
+   "start": 22.926,
+   "end": 23.288,
+   "utt": 5
+  },
+  {
+   "word": "سبعة",
+   "start": 23.292,
+   "end": 23.642,
+   "utt": 5
+  },
+  {
+   "word": "طلاب",
+   "start": 23.644,
+   "end": 24.026,
+   "utt": 5
+  },
+  {
+   "word": "واقفين",
+   "start": 24.037,
+   "end": 24.525,
+   "utt": 5
+  },
+  {
+   "word": "عند",
+   "start": 24.526,
+   "end": 24.689,
+   "utt": 5
+  },
+  {
+   "word": "السور",
+   "start": 24.689,
+   "end": 25.01,
+   "utt": 5
+  },
+  {
+   "word": "كانوا",
+   "start": 25.71,
+   "end": 26.237,
+   "utt": 6
+  },
+  {
+   "word": "تسعة",
+   "start": 26.247,
+   "end": 26.696,
+   "utt": 6
+  },
+  {
+   "word": "طلاب",
+   "start": 26.696,
+   "end": 26.872,
+   "utt": 6
+  },
+  {
+   "word": "واقفين",
+   "start": 26.878,
+   "end": 27.478,
+   "utt": 6
+  },
+  {
+   "word": "عند",
+   "start": 27.488,
+   "end": 27.698,
+   "utt": 6
+  },
+  {
+   "word": "السور",
+   "start": 27.706,
+   "end": 28.121,
+   "utt": 6
+  },
+  {
+   "word": "كنت",
+   "start": 30.721,
+   "end": 31.151,
+   "utt": 7
+  },
+  {
+   "word": "أقول",
+   "start": 31.16,
+   "end": 31.56,
+   "utt": 7
+  },
+  {
+   "word": "إن",
+   "start": 31.566,
+   "end": 31.751,
+   "utt": 7
+  },
+  {
+   "word": "الصوت",
+   "start": 31.763,
+   "end": 32.158,
+   "utt": 7
+  },
+  {
+   "word": "يجي",
+   "start": 32.164,
+   "end": 32.555,
+   "utt": 7
+  },
+  {
+   "word": "من",
+   "start": 32.563,
+   "end": 32.749,
+   "utt": 7
+  },
+  {
+   "word": "لا",
+   "start": 33.199,
+   "end": 33.388,
+   "utt": 8
+  },
+  {
+   "word": "انتظر",
+   "start": 33.388,
+   "end": 33.753,
+   "utt": 8
+  },
+  {
+   "word": "سمعت",
+   "start": 33.754,
+   "end": 34.18,
+   "utt": 8
+  },
+  {
+   "word": "شيئا",
+   "start": 34.189,
+   "end": 34.377,
+   "utt": 8
+  },
+  {
+   "word": "ثانيا",
+   "start": 34.383,
+   "end": 34.817,
+   "utt": 8
+  },
+  {
+   "word": "كنت",
+   "start": 35.317,
+   "end": 35.464,
+   "utt": 9
+  },
+  {
+   "word": "أقول",
+   "start": 35.47,
+   "end": 36.046,
+   "utt": 9
+  },
+  {
+   "word": "إن",
+   "start": 36.056,
+   "end": 36.253,
+   "utt": 9
+  },
+  {
+   "word": "الصوت",
+   "start": 36.255,
+   "end": 36.692,
+   "utt": 9
+  },
+  {
+   "word": "يجي",
+   "start": 36.704,
+   "end": 36.879,
+   "utt": 9
+  },
+  {
+   "word": "من",
+   "start": 36.88,
+   "end": 37.038,
+   "utt": 9
+  },
+  {
+   "word": "ورا",
+   "start": 37.04,
+   "end": 37.405,
+   "utt": 9
+  },
+  {
+   "word": "الباب",
+   "start": 37.406,
+   "end": 37.815,
+   "utt": 9
+  },
+  {
+   "word": "المقفل",
+   "start": 37.825,
+   "end": 38.352,
+   "utt": 9
+  },
+  {
+   "word": "ومشيت",
+   "start": 39.752,
+   "end": 39.966,
+   "utt": 10
+  },
+  {
+   "word": "في",
+   "start": 39.975,
+   "end": 40.127,
+   "utt": 10
+  },
+  {
+   "word": "الممر",
+   "start": 40.134,
+   "end": 40.585,
+   "utt": 10
+  },
+  {
+   "word": "الطويل",
+   "start": 40.596,
+   "end": 41.183,
+   "utt": 10
+  },
+  {
+   "word": "اللي",
+   "start": 41.185,
+   "end": 41.48,
+   "utt": 10
+  },
+  {
+   "word": "ما",
+   "start": 41.492,
+   "end": 41.691,
+   "utt": 10
+  },
+  {
+   "word": "فيه",
+   "start": 41.701,
+   "end": 41.884,
+   "utt": 10
+  },
+  {
+   "word": "إلا",
+   "start": 41.896,
+   "end": 42.082,
+   "utt": 10
+  },
+  {
+   "word": "لمبة",
+   "start": 42.087,
+   "end": 42.242,
+   "utt": 10
+  },
+  {
+   "word": "وحدة",
+   "start": 42.247,
+   "end": 42.412,
+   "utt": 10
+  },
+  {
+   "word": "ترمش",
+   "start": 42.414,
+   "end": 42.617,
+   "utt": 10
+  },
+  {
+   "word": "فوق",
+   "start": 42.624,
+   "end": 42.843,
+   "utt": 10
+  },
+  {
+   "word": "باب",
+   "start": 42.854,
+   "end": 43.114,
+   "utt": 10
+  },
+  {
+   "word": "حديد",
+   "start": 43.116,
+   "end": 43.581,
+   "utt": 10
+  },
+  {
+   "word": "صدئ",
+   "start": 43.59,
+   "end": 43.763,
+   "utt": 10
+  },
+  {
+   "word": "وأنا",
+   "start": 43.768,
+   "end": 44.162,
+   "utt": 10
+  },
+  {
+   "word": "أسمع",
+   "start": 44.162,
+   "end": 44.346,
+   "utt": 10
+  },
+  {
+   "word": "خطواتي",
+   "start": 44.352,
+   "end": 44.93,
+   "utt": 10
+  },
+  {
+   "word": "ترجع",
+   "start": 44.933,
+   "end": 45.108,
+   "utt": 10
+  },
+  {
+   "word": "لي",
+   "start": 45.117,
+   "end": 45.304,
+   "utt": 10
+  },
+  {
+   "word": "من",
+   "start": 45.312,
+   "end": 45.479,
+   "utt": 10
+  },
+  {
+   "word": "آخر",
+   "start": 45.486,
+   "end": 45.907,
+   "utt": 10
+  },
+  {
+   "word": "الممر",
+   "start": 45.917,
+   "end": 46.322,
+   "utt": 10
+  },
+  {
+   "word": "كأن",
+   "start": 46.329,
+   "end": 46.486,
+   "utt": 10
+  },
+  {
+   "word": "أحد",
+   "start": 46.49,
+   "end": 46.706,
+   "utt": 10
+  },
+  {
+   "word": "يمشي",
+   "start": 46.711,
+   "end": 47.108,
+   "utt": 10
+  },
+  {
+   "word": "وراي",
+   "start": 47.111,
+   "end": 47.566,
+   "utt": 10
+  },
+  {
+   "word": "خطوة",
+   "start": 47.57,
+   "end": 47.984,
+   "utt": 10
+  },
+  {
+   "word": "بخطوة",
+   "start": 47.987,
+   "end": 48.396,
+   "utt": 10
+  },
+  {
+   "word": "بدون",
+   "start": 48.401,
+   "end": 48.753,
+   "utt": 10
+  },
+  {
+   "word": "ما",
+   "start": 48.763,
+   "end": 48.956,
+   "utt": 10
+  },
+  {
+   "word": "أشوفه",
+   "start": 48.961,
+   "end": 49.334,
+   "utt": 10
+  },
+  {
+   "word": "أبدا",
+   "start": 49.343,
+   "end": 49.787,
+   "utt": 10
+  },
+  {
+   "word": "رجعنا",
+   "start": 50.787,
+   "end": 51.173,
+   "utt": 11
+  },
+  {
+   "word": "البيت",
+   "start": 51.178,
+   "end": 51.608,
+   "utt": 11
+  },
+  {
+   "word": "قبل",
+   "start": 51.614,
+   "end": 51.813,
+   "utt": 11
+  },
+  {
+   "word": "ما",
+   "start": 51.816,
+   "end": 51.969,
+   "utt": 11
+  },
+  {
+   "word": "يطلع",
+   "start": 51.969,
+   "end": 52.315,
+   "utt": 11
+  },
+  {
+   "word": "الفجر",
+   "start": 52.321,
+   "end": 52.81,
+   "utt": 11
+  }
+ ],
+ "events": [
+  {
+   "type": "whisper",
+   "start": 8.284,
+   "end": 10.692,
+   "rel_db": -20.0
+  },
+  {
+   "type": "shout_clipped",
+   "start": 13.292,
+   "end": 14.94,
+   "rel_db": 13.0,
+   "clip_ratio": 0.3329
+  },
+  {
+   "type": "background_music",
+   "start": 0.0,
+   "end": 53.61,
+   "rel_db": -27.0,
+   "chords": [
+    [
+     110.0,
+     164.8,
+     261.6
+    ],
+    [
+     87.3,
+     130.8,
+     220.0
+    ],
+    [
+     98.0,
+     146.8,
+     246.9
+    ],
+    [
+     110.0,
+     164.8,
+     261.6
+    ]
+   ]
+  },
+  {
+   "type": "breath_before_long",
+   "start": 39.252,
+   "end": 39.702,
+   "rel_db": -13.0
+  },
+  {
+   "type": "breath_inside_long",
+   "start": 44.569,
+   "end": 45.02,
+   "rel_db": -15.0
+  }
+ ],
+ "layer": {
+  "whisper_db": -20.0,
+  "shout_db": 13.0,
+  "music_db": -27.0,
+  "room_db": -34.0
+ },
+ "evaluation": {
+  "plan": "dev",
+  "seed": 20261224,
+  "duration_s": 53.61,
+  "layer": {
+   "whisper_db": -20.0,
+   "shout_db": 13.0,
+   "music_db": -27.0,
+   "room_db": -34.0
+  },
+  "events": [
+   {
+    "type": "whisper",
+    "start": 8.284,
+    "end": 10.692,
+    "rel_db": -20.0
+   },
+   {
+    "type": "shout_clipped",
+    "start": 13.292,
+    "end": 14.94,
+    "rel_db": 13.0,
+    "clip_ratio": 0.3329
+   },
+   {
+    "type": "background_music",
+    "start": 0.0,
+    "end": 53.61,
+    "rel_db": -27.0,
+    "chords": [
+     [
+      110.0,
+      164.8,
+      261.6
+     ],
+     [
+      87.3,
+      130.8,
+      220.0
+     ],
+     [
+      98.0,
+      146.8,
+      246.9
+     ],
+     [
+      110.0,
+      164.8,
+      261.6
+     ]
+    ]
+   },
+   {
+    "type": "breath_before_long",
+    "start": 39.252,
+    "end": 39.702,
+    "rel_db": -13.0
+   },
+   {
+    "type": "breath_inside_long",
+    "start": 44.569,
+    "end": 45.02,
+    "rel_db": -15.0
+   }
+  ],
+  "whisper_coverage_before": 0.0,
+  "whisper_coverage_after": 0.993,
+  "false_island_s_before": 0.053,
+  "false_island_s_after": 0.075,
+  "silence_before": {
+   "proposals": 7,
+   "speech_eaten_s": 2.408
+  },
+  "silence_after": {
+   "proposals": 8,
+   "speech_eaten_s": 0.0
+  },
+  "alignment_before": {
+   "mae_start_s": 0.4195,
+   "mae_end_s": 0.4448,
+   "median_start_s": 0.018,
+   "p90_start_s": 0.6384,
+   "max_start_s": 4.717,
+   "within_100ms": 0.55,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "alignment_after": {
+   "mae_start_s": 0.1269,
+   "mae_end_s": 0.1286,
+   "median_start_s": 0.016,
+   "p90_start_s": 0.4176,
+   "max_start_s": 0.644,
+   "within_100ms": 0.633,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "retakes_before": {
+   "expected": [
+    3,
+    5
+   ],
+   "proposed": [
+    3
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "correction_flags": 0
+  },
+  "retakes_after": {
+   "expected": [
+    3,
+    5
+   ],
+   "proposed": [
+    3,
+    5
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "correction_flags": 2
+  },
+  "dynamics_before": {
+   "range_db": 8.71,
+   "proposals": 1
+  },
+  "dynamics_after": {
+   "range_before_db": 26.85,
+   "range_after_simulated_db": 2.75,
+   "proposals": [
+    {
+     "start": 8.3,
+     "end": 10.7,
+     "kind": "whisper",
+     "rms_db": -30.48,
+     "peak_db": -11.87,
+     "clip_ratio": 0.0,
+     "target_rms_db": -12.12,
+     "proposed_gain_db": 16.0,
+     "limiter_ceiling_dbtp": null,
+     "action": "propose_gain_ride",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "همس: الرفع يرفع الموسيقى/الضجيج معه، سقف +16dB ومراجعة سماعية"
+    },
+    {
+     "start": 13.28,
+     "end": 14.94,
+     "kind": "shout",
+     "rms_db": -3.63,
+     "peak_db": -0.09,
+     "clip_ratio": 0.2513,
+     "target_rms_db": -12.12,
+     "proposed_gain_db": -8.5,
+     "limiter_ceiling_dbtp": -1.0,
+     "action": "propose_gain_ride",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "صراخ مقصوص: خفض + محدِّد، والقصّ الأصلي لا يُسترد"
+    }
+   ]
+  },
+  "islands_after": [
+   {
+    "start": 1.4,
+    "end": 5.68,
+    "rms_db_rel_median": 0.39,
+    "clip_ratio": 0.0024,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 8.3,
+    "end": 10.7,
+    "envelope_peaks": 10,
+    "modulation_ratio": 0.875,
+    "edge_trimmed_to_core": true,
+    "kind": "whisper",
+    "protected_from_silence_cut": true,
+    "rms_db_rel_median": -18.36,
+    "clip_ratio": 0.0
+   },
+   {
+    "start": 13.28,
+    "end": 14.94,
+    "rms_db_rel_median": 8.5,
+    "clip_ratio": 0.2513,
+    "kind": "shout",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 16.14,
+    "end": 18.74,
+    "rms_db_rel_median": -0.14,
+    "clip_ratio": 0.0035,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 19.44,
+    "end": 21.94,
+    "rms_db_rel_median": -0.25,
+    "clip_ratio": 0.0027,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 22.92,
+    "end": 25.0,
+    "rms_db_rel_median": 0.28,
+    "clip_ratio": 0.0016,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 25.7,
+    "end": 28.12,
+    "rms_db_rel_median": 0.03,
+    "clip_ratio": 0.0029,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 30.72,
+    "end": 32.74,
+    "rms_db_rel_median": 0.16,
+    "clip_ratio": 0.0047,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 33.2,
+    "end": 34.82,
+    "rms_db_rel_median": -0.03,
+    "clip_ratio": 0.0034,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 35.32,
+    "end": 38.34,
+    "rms_db_rel_median": -0.1,
+    "clip_ratio": 0.0019,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 39.74,
+    "end": 49.78,
+    "rms_db_rel_median": 0.06,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 50.78,
+    "end": 52.8,
+    "rms_db_rel_median": -0.11,
+    "clip_ratio": 0.0018,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   }
+  ],
+  "caption_long": {
+   "long_sentence_words": 33,
+   "caption_events": 11,
+   "max_event_words": 3,
+   "max_event_chars": 16
+  },
+  "auto_delete_any": false,
+  "auto_apply_any": false
+ },
+ "proposals_v4": {
+  "proposals": [
+   {
+    "first_index": 3,
+    "second_index": 4,
+    "type": "محاولة معادة",
+    "action": "propose_cut",
+    "cut": {
+     "start": 16.14,
+     "end": 18.742
+    },
+    "first": {
+     "start": 16.14,
+     "end": 18.742,
+     "text": "ناديت سالم ثلاث مرات عند مدخل الحوش القديم"
+    },
+    "second": {
+     "start": 19.442,
+     "end": 21.926,
+     "text": "ناديت فهد ثلاث مرات عند مدخل الحوش القديم"
+    },
+    "gap_seconds": 0.7,
+    "similarity": {
+     "score": 0.9718,
+     "score_v2": 0.7326,
+     "bonus": 0.11,
+     "dice_concepts": 0.8571,
+     "containment": 0.8571,
+     "dice_tokens": 0.8571,
+     "sequence": 0.9157,
+     "lcs": 0.8571,
+     "prefix": false,
+     "prefix_incomplete": false,
+     "new_content_ratio": 0.1429,
+     "shared_concepts": [
+      "ثلاث",
+      "فناء",
+      "قديم",
+      "قرب",
+      "مدخل",
+      "نداء"
+     ],
+     "cues": [
+      "بداية مفاهيم مشتركة",
+      "احتواء نواة قوي"
+     ],
+     "corrections": [],
+     "penalties": [],
+     "severe_penalty": false
+    },
+    "confidence": 0.82,
+    "reason": "نفس المعنى في محاولة تالية قريبة؛ تُبقى الأخيرة؛ مع علم تصحيح صريح (لا قص صامت)",
+    "keep": "الأخيرة",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "correction_flag": {
+     "type": "correction_review",
+     "first_index": 3,
+     "second_index": 4,
+     "correction": {
+      "kind": "name_or_word",
+      "frame_tokens": 7,
+      "changes": [
+       {
+        "from": "سالم",
+        "to": "فهد"
+       }
+      ],
+      "containment": 0.875
+     },
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تغيّر اسم/كلمة بين محاولتين بنفس الإطار: سالم←فهد؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+    }
+   },
+   {
+    "first_index": 5,
+    "second_index": 6,
+    "type": "تصحيح اسم/رقم",
+    "action": "propose_cut",
+    "cut": {
+     "start": 22.926,
+     "end": 25.01
+    },
+    "first": {
+     "start": 22.926,
+     "end": 25.01,
+     "text": "كانوا سبعة طلاب واقفين عند السور"
+    },
+    "second": {
+     "start": 25.71,
+     "end": 28.121,
+     "text": "كانوا تسعة طلاب واقفين عند السور"
+    },
+    "gap_seconds": 0.7,
+    "correction_flag": {
+     "type": "correction_review",
+     "first_index": 5,
+     "second_index": 6,
+     "correction": {
+      "kind": "number",
+      "frame_tokens": 5,
+      "changes": [
+       {
+        "from": "سبعة",
+        "to": "تسعة"
+       }
+      ],
+      "containment": 0.833
+     },
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تغيّر رقم بين محاولتين بنفس الإطار: سبعة←تسعة؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+    },
+    "confidence": 0.78,
+    "reason": "نفس الإطار مع تصحيح رقم؛ تُبقى الأخيرة باعتماد بشري",
+    "keep": "الأخيرة",
+    "auto_delete": false,
+    "needs_human_approval": true
+   }
+  ],
+  "review_flags": [
+   {
+    "type": "correction_review",
+    "first_index": 3,
+    "second_index": 4,
+    "correction": {
+     "kind": "name_or_word",
+     "frame_tokens": 7,
+     "changes": [
+      {
+       "from": "سالم",
+       "to": "فهد"
+      }
+     ],
+     "containment": 0.875
+    },
+    "action": "propose_review",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "تغيّر اسم/كلمة بين محاولتين بنفس الإطار: سالم←فهد؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+   },
+   {
+    "type": "correction_review",
+    "first_index": 5,
+    "second_index": 6,
+    "correction": {
+     "kind": "number",
+     "frame_tokens": 5,
+     "changes": [
+      {
+       "from": "سبعة",
+       "to": "تسعة"
+      }
+     ],
+     "containment": 0.833
+    },
+    "action": "propose_review",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "تغيّر رقم بين محاولتين بنفس الإطار: سبعة←تسعة؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+   }
+  ],
+  "auto_delete": false,
+  "needs_human_approval": true,
+  "note": "اقتراحات فقط؛ تصحيح الاسم/الرقم بعلم صريح وثقة مقصوصة، تُبقى الأخيرة"
+ },
+ "silence_proposals_v4": [
+  {
+   "type": "silence_trim",
+   "start": 0.0,
+   "end": 1.4,
+   "duration": 1.4,
+   "proposed_cut": {
+    "start": 0.25,
+    "end": 1.15
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 5.68,
+   "end": 8.3,
+   "duration": 2.62,
+   "proposed_cut": {
+    "start": 5.93,
+    "end": 8.05
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 10.7,
+   "end": 13.28,
+   "duration": 2.58,
+   "proposed_cut": {
+    "start": 10.95,
+    "end": 13.03
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 14.94,
+   "end": 16.14,
+   "duration": 1.2,
+   "proposed_cut": {
+    "start": 15.19,
+    "end": 15.89
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 21.94,
+   "end": 22.92,
+   "duration": 0.98,
+   "proposed_cut": {
+    "start": 22.19,
+    "end": 22.67
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 28.12,
+   "end": 30.72,
+   "duration": 2.6,
+   "proposed_cut": {
+    "start": 28.37,
+    "end": 30.47
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 38.34,
+   "end": 39.74,
+   "duration": 1.4,
+   "proposed_cut": {
+    "start": 38.59,
+    "end": 39.49
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [
+    {
+     "start": 39.3,
+     "end": 39.64,
+     "envelope_peaks": 1,
+     "modulation_ratio": 0.0,
+     "type": "breath_or_noise_review",
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "عريض قصير/بلا تعديل مقطعي: نَفَس محتمل، مراجعة لا جزيرة"
+    }
+   ],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 49.78,
+   "end": 50.78,
+   "duration": 1.0,
+   "proposed_cut": {
+    "start": 50.03,
+    "end": 50.53
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v4 (قد تحوي موسيقى خلفية خفيفة/نَفَسًا: اعتماد صريح قبل القص)"
+  }
+ ],
+ "aligned_words_v4": [
+  {
+   "word": "قال",
+   "start": 1.4,
+   "end": 1.78,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أبو",
+   "start": 1.8,
+   "end": 2.0,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "فهد",
+   "start": 2.02,
+   "end": 2.2,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "إن",
+   "start": 2.22,
+   "end": 2.38,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الساعة",
+   "start": 2.4,
+   "end": 3.0,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كانت",
+   "start": 3.02,
+   "end": 3.33,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ثنتين",
+   "start": 3.35,
+   "end": 3.89,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "وسبع",
+   "start": 3.91,
+   "end": 4.24,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "وأربعين",
+   "start": 4.26,
+   "end": 4.87,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "دقيقة",
+   "start": 4.89,
+   "end": 5.27,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "فجرا",
+   "start": 5.29,
+   "end": 5.68,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "اسمع",
+   "start": 8.3,
+   "end": 8.7,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الصوت",
+   "start": 8.72,
+   "end": 9.22,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "يجي",
+   "start": 9.24,
+   "end": 9.53,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "من",
+   "start": 9.55,
+   "end": 9.7,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ورا",
+   "start": 9.72,
+   "end": 9.99,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الجدار",
+   "start": 10.01,
+   "end": 10.7,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ابتعد",
+   "start": 13.28,
+   "end": 13.62,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "عن",
+   "start": 13.64,
+   "end": 13.79,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الباب",
+   "start": 13.81,
+   "end": 14.17,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الآن",
+   "start": 14.19,
+   "end": 14.53,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "بسرعة",
+   "start": 14.55,
+   "end": 14.94,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ناديت",
+   "start": 16.14,
+   "end": 16.65,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "سالم",
+   "start": 16.67,
+   "end": 16.81,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ثلاث",
+   "start": 16.83,
+   "end": 17.02,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "مرات",
+   "start": 17.04,
+   "end": 17.4,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "عند",
+   "start": 17.42,
+   "end": 17.58,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "مدخل",
+   "start": 17.6,
+   "end": 18.07,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الحوش",
+   "start": 18.09,
+   "end": 18.4,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "القديم",
+   "start": 18.42,
+   "end": 18.74,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ناديت",
+   "start": 19.44,
+   "end": 19.76,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "فهد",
+   "start": 19.78,
+   "end": 19.91,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ثلاث",
+   "start": 19.93,
+   "end": 20.21,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "مرات",
+   "start": 20.23,
+   "end": 20.52,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "عند",
+   "start": 20.54,
+   "end": 20.68,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "مدخل",
+   "start": 20.7,
+   "end": 21.06,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الحوش",
+   "start": 21.08,
+   "end": 21.51,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "القديم",
+   "start": 21.53,
+   "end": 21.94,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كانوا",
+   "start": 22.92,
+   "end": 23.44,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "سبعة",
+   "start": 23.46,
+   "end": 23.62,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "طلاب",
+   "start": 23.64,
+   "end": 24.0,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "واقفين",
+   "start": 24.02,
+   "end": 24.16,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "عند",
+   "start": 24.18,
+   "end": 24.51,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "السور",
+   "start": 24.53,
+   "end": 25.0,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كانوا",
+   "start": 25.7,
+   "end": 26.01,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "تسعة",
+   "start": 26.03,
+   "end": 26.44,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "طلاب",
+   "start": 26.46,
+   "end": 26.84,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "واقفين",
+   "start": 26.86,
+   "end": 27.45,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "عند",
+   "start": 27.47,
+   "end": 27.67,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "السور",
+   "start": 27.69,
+   "end": 28.12,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كنت",
+   "start": 30.72,
+   "end": 31.12,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أقول",
+   "start": 31.14,
+   "end": 31.53,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "إن",
+   "start": 31.55,
+   "end": 31.73,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الصوت",
+   "start": 31.75,
+   "end": 32.14,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "يجي",
+   "start": 32.16,
+   "end": 32.53,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "من",
+   "start": 32.55,
+   "end": 32.74,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "لا",
+   "start": 33.2,
+   "end": 33.37,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "انتظر",
+   "start": 33.39,
+   "end": 33.74,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "سمعت",
+   "start": 33.76,
+   "end": 33.93,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "شيئا",
+   "start": 33.95,
+   "end": 34.37,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ثانيا",
+   "start": 34.39,
+   "end": 34.82,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كنت",
+   "start": 35.32,
+   "end": 35.64,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أقول",
+   "start": 35.66,
+   "end": 36.03,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "إن",
+   "start": 36.05,
+   "end": 36.23,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الصوت",
+   "start": 36.25,
+   "end": 36.47,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "يجي",
+   "start": 36.49,
+   "end": 36.69,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "من",
+   "start": 36.71,
+   "end": 37.03,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ورا",
+   "start": 37.05,
+   "end": 37.38,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الباب",
+   "start": 37.4,
+   "end": 37.79,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "المقفل",
+   "start": 37.81,
+   "end": 38.34,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ومشيت",
+   "start": 39.74,
+   "end": 39.96,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "في",
+   "start": 39.98,
+   "end": 40.12,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الممر",
+   "start": 40.14,
+   "end": 40.58,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الطويل",
+   "start": 40.6,
+   "end": 41.17,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "اللي",
+   "start": 41.19,
+   "end": 41.48,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ما",
+   "start": 41.5,
+   "end": 41.64,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "فيه",
+   "start": 41.66,
+   "end": 41.88,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "إلا",
+   "start": 41.9,
+   "end": 42.07,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "لمبة",
+   "start": 42.09,
+   "end": 42.6,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "وحدة",
+   "start": 42.62,
+   "end": 42.83,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ترمش",
+   "start": 42.85,
+   "end": 43.1,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "فوق",
+   "start": 43.12,
+   "end": 43.35,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "باب",
+   "start": 43.37,
+   "end": 43.74,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "حديد",
+   "start": 43.76,
+   "end": 43.96,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "صدئ",
+   "start": 43.98,
+   "end": 44.15,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "وأنا",
+   "start": 44.17,
+   "end": 44.51,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أسمع",
+   "start": 44.53,
+   "end": 44.91,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "خطواتي",
+   "start": 44.93,
+   "end": 45.46,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ترجع",
+   "start": 45.48,
+   "end": 45.72,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "لي",
+   "start": 45.74,
+   "end": 45.89,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "من",
+   "start": 45.91,
+   "end": 46.09,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "آخر",
+   "start": 46.11,
+   "end": 46.31,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الممر",
+   "start": 46.33,
+   "end": 46.69,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "كأن",
+   "start": 46.71,
+   "end": 46.91,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أحد",
+   "start": 46.93,
+   "end": 47.1,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "يمشي",
+   "start": 47.12,
+   "end": 47.55,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "وراي",
+   "start": 47.57,
+   "end": 47.96,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "خطوة",
+   "start": 47.98,
+   "end": 48.16,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "بخطوة",
+   "start": 48.18,
+   "end": 48.55,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "بدون",
+   "start": 48.57,
+   "end": 48.93,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ما",
+   "start": 48.95,
+   "end": 49.12,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أشوفه",
+   "start": 49.14,
+   "end": 49.5,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "أبدا",
+   "start": 49.52,
+   "end": 49.78,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "رجعنا",
+   "start": 50.78,
+   "end": 51.16,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "البيت",
+   "start": 51.18,
+   "end": 51.6,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "قبل",
+   "start": 51.62,
+   "end": 51.8,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "ما",
+   "start": 51.82,
+   "end": 51.96,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "يطلع",
+   "start": 51.98,
+   "end": 52.31,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  },
+  {
+   "word": "الفجر",
+   "start": 52.33,
+   "end": 52.8,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v4_flux"
+  }
+ ],
+ "note": "بيان موسوم؛ همس/موسيقى مركّبة لا راوٍ بشري؛ كل الاقتراحات auto_delete=False"
+}

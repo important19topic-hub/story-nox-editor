@@ -1,0 +1,16 @@
+عينة Q3-Q5 مستقلة — توثيق الفرق والبرهان
+قبل: Q3-Q5 md5=644c21f83578b20445ee1f8975b0499a مطابقة Q1-Q2-Q7 md5=644c21f83578b20445ee1f8975b0499a
+بعد: Q3-Q5 md5=becd2c387bb80f171da6936b30ee376c sha256=64e9ab9a7f9c068614ea357c7407dc461fe2c67aef852927d5881ecff0024abd bytes=85218
+Q1-Q2-Q7 باقية md5=644c21f83578b20445ee1f8975b0499a sha256=4a83d8f29e58b6f5875764cd897dc0fcd4df3389c1d42b2de4f1c56895b342e6
+- كليبان رئيسيان غير متواصلين مصدريًا (0.0-1.6 ثم 2.4-4.0) بدل كليب واحد 0.0-4.0
+- قطع واحد بقرار Q5 مسجل: إذابة R3 ‏0.4ث (xfade+acrossfade) لسمة تغيير مشهد/قفزة زمن معلنة
+- مدة متوقعة/مقاسة نحو 2.8ث بدل 4.0ث
+- بلا تراكب صورة/كابشن: معاينة مسار رئيسي Q5 بحدها المعلن، لا التصدير القانوني الكامل
+- بصمة md5/sha256 مختلفة عن Q1-Q2-Q7 وعن Q3-Q5 السابقة
+Q5: [{"cut_id": "ق3ق5-أ->ق3ق5-ب", "from_clip": "ق3ق5-أ", "to_clip": "ق3ق5-ب", "track_id": "رئيسي", "cut_time_s": 1.6, "gap_s": 0.0, "declared_attributes": ["scene_change", "time_jump_s"], "declared_source": "house_spec.q5.cuts", "transition": "dissolve", "rule": "R3", "reason": "تغيير مشهد/قفزة زمن 3600ث بلا حوار متصل: إذابة 0.4ث تعلن الانتقال", "duration_s": 0.4, "subject_distance": null, "motion_cosine": null, "motion_reversal": {"reversal": false, "cosine": null, "blocks": false, "reason": "لا قياس حركة معلن — فحص الانعكاس not_applicable معلن"}, "beat_lock": {"applied": false, "cut_time_s": 1.6, "snapped_time_s": 1.6, "shift_s": 0.0, "blocks": false, "reason": "not_applicable معلن: لا شبكة إيقاع معلنة"}, "blocks": false}]
+Q3 verdict=pass_with_not_applicable measured={"final": {"integrated_lufs": -15.53, "true_peak_dbtp": -8.27}, "dialogue": null, "bed": null, "dialogue_to_bed_ratio_db": null, "dialogue_centering": null}
+proof ok=True checks={"full_decode_ok": true, "video_h264_720x1280": true, "fps_24_measured": true, "audio_aac_48000": true, "duration_matches_transition_plan": true, "no_black_segment": true, "no_silence_segment": true}
+حد: خام مركب (تدرج+نغمة) لا خام راوٍ حقيقي
+حد: عتبات Q3 مقترحة بانتظار تأكيد المستخدم
+حد: حوار/سرير not_applicable معلن: اعتماد كامل محجوب
+حد: لا مشاهدة/سماع بشري ولا فحص هاتف؛ لا اعتماد نشر

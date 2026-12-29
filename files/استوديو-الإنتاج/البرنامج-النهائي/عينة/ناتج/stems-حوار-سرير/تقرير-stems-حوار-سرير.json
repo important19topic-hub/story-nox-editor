@@ -1,0 +1,92 @@
+{
+  "schema": "story-nox-dialogue-bed-stems/1",
+  "timeline_duration_s": 4.0,
+  "sample_rate": 48000,
+  "classification": {
+    "dialogue_tracks": [],
+    "sfx_tracks": [],
+    "bed_music_tracks": [],
+    "bed_tracks": [],
+    "unclassified_audio_tracks": [],
+    "muted_excluded_tracks": [],
+    "declared_unknown_role": [],
+    "ambiguous_name_tracks": [],
+    "embedded_declared_clips": {
+      "dialogue": [],
+      "sfx": [],
+      "bed_music": []
+    },
+    "embedded_unaccounted": [
+      {
+        "track_id": "رئيسي",
+        "clip_id": "خام-1",
+        "source": "خام-صغير.mp4",
+        "declared_role": null,
+        "gaps": [
+          {
+            "start": 0.0,
+            "end": 4.0
+          }
+        ],
+        "reason": "مضمّن مسموع بلا تصريح دور"
+      }
+    ],
+    "embedded_unprobeable": [],
+    "embedded_unknown_role": []
+  },
+  "sides": {
+    "dialogue": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "embedded_clips": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار dialogue مصنف في المشروع — لكن توجد مسارات غير مصنفة/مضمّن غير محسوب قد تكون هي هذا الجانب، فالغياب غير مؤكد"
+    },
+    "bed": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "embedded_clips": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار bed مصنف في المشروع — لكن توجد مسارات غير مصنفة/مضمّن غير محسوب قد تكون هي هذا الجانب، فالغياب غير مؤكد"
+    },
+    "sfx": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "embedded_clips": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار sfx مصنف في المشروع — لكن توجد مسارات غير مصنفة/مضمّن غير محسوب قد تكون هي هذا الجانب، فالغياب غير مؤكد"
+    }
+  },
+  "gaps_db": {
+    "dialogue_to_bed_db": null,
+    "dialogue_to_sfx_db": null
+  },
+  "absent_declared": {
+    "dialogue": false,
+    "bed": false
+  },
+  "embedded_audio_possible": true,
+  "complete": false,
+  "errors": [],
+  "warns": [
+    "صوت مضمّن غير محسوب لكليب فيديو «خام-1» على مسار «رئيسي» (مضمّن مسموع بلا تصريح دور) فجواته [{'start': 0.0, 'end': 4.0}] تدخل المكس ولا تدخل أي stem — صرّح بدوره في house_spec.audio_roles باسم الكليب أو المسار (dialogue/sfx/bed) أو افصل صوته unlink حتى يكتمل قياس Q3/14"
+  ],
+  "applied_changes": [],
+  "note": "stems قياس فقط بدلالات رندر المكس؛ اقتراح رفع 14 يبقى applied=False بانتظار اعتماد، لا تعديل مكس هنا",
+  "limits": [
+    "لا فصل مصادر من المكس النهائي: الـstem من مسارات المشروع المصنفة فقط، وغير المصنف خارج القياس معلنًا",
+    "معالجات على النهائي وحده (loudnorm/ducking خارج المسارات) لا تظهر في الـstem",
+    "صوت فيديو مضمّن بلا تصريح دور في audio_roles (كليب/مسار) لا يُستخرج ولا يُخمَّن، وغير المحسوب منه يحجب الاكتمال",
+    "قياس ffmpeg على ملفات فعلية؛ لا سماع بشري ولا فحص هاتف"
+  ],
+  "report_paths": [
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/stems-حوار-سرير/تقرير-stems-حوار-سرير.json",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/stems-حوار-سرير/تقرير-stems-حوار-سرير.txt"
+  ]
+}

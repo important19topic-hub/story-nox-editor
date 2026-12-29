@@ -1,0 +1,107 @@
+{
+ "schema": "story-nox-intake/1",
+ "kind": "short",
+ "title": "عينة-تجريبية",
+ "received_at_riyadh": "2026-12-20T21:49:50.630403+03:00",
+ "source_name": "خام-صغير.mp4",
+ "original_copy": "01-خام-أصلي/خام.mp4",
+ "original_readonly": true,
+ "original_must_not_be_modified": true,
+ "media": {
+  "duration_s": 4.0,
+  "size_bytes": 109939,
+  "sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "video_codec": "h264",
+  "orientation": "vertical",
+  "audio_codec": "aac"
+ },
+ "dry_run": true,
+ "real_raw_verified": false,
+ "note": "لا اعتماد نشر ولا حذف آلي ولا B-roll بلا اعتماد صريح",
+ "pipeline": [
+  {
+   "order": 1,
+   "id": "intake",
+   "step": "استلام وفحص قبول وبصمة ونسخة أصل للقراءة فقط",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "manifest.json",
+   "status": "done"
+  },
+  {
+   "order": 2,
+   "id": "moment",
+   "step": "اختيار لحظة/جزء من قلب الحدث، أول مفاجأة خلال ~15 ثانية",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم للاختيار",
+   "output": "اختيار-لحظة.json",
+   "status": "pending"
+  },
+  {
+   "order": 3,
+   "id": "vertical",
+   "step": "عمودي 9:16 ومنطقة آمنة للنص بعيدًا عن الحواف والوجه",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "عمودي.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 4,
+   "id": "captions",
+   "step": "كابشن عربي واضح، تصعيد توتر كل 20-30 ثانية عند خدمة القصة",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "كابشن.ass",
+   "status": "pending"
+  },
+  {
+   "order": 5,
+   "id": "sound",
+   "step": "صوت النسخة المعدلة ومؤثرات عند الحاجة، ضربة في وقفة الراوي",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "مكس.wav",
+   "status": "pending"
+  },
+  {
+   "order": 6,
+   "id": "cover_title",
+   "step": "غلاف كلمتين بلا تكرار سابق، عنوان بلا رقم جزء وبلا رعب سعودي/سعودية",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم",
+   "output": "غلاف.png",
+   "status": "pending"
+  },
+  {
+   "order": 7,
+   "id": "quality_gates",
+   "step": "بوابات Q وproof وفحص منطقة آمنة وLUFS",
+   "owner": "agent",
+   "approval_gate": "حجب الاعتماد عند فشل",
+   "output": "تقارير-جودة/",
+   "status": "pending"
+  },
+  {
+   "order": 8,
+   "id": "human_review",
+   "step": "مشاهدة على الهاتف عموديًا وسماع بشري",
+   "owner": "user",
+   "approval_gate": "اعتماد نهائي من المستخدم",
+   "output": "قائمة-مراجعة.md",
+   "status": "pending"
+  },
+  {
+   "order": 9,
+   "id": "short_outputs",
+   "step": "مخرجات تيك توك/Shorts: فيديو وغلاف وكابشن وهاشتاقات، بلا نشر آلي",
+   "owner": "agent",
+   "approval_gate": "النشر بيد المستخدم/الشريك",
+   "output": "03-مخرجات/شورت/",
+   "status": "pending"
+  }
+ ]
+}

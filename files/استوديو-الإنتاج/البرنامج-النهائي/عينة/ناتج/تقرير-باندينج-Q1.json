@@ -1,0 +1,186 @@
+{
+ "schema": "story-nox-q1-banding-export-gate/1",
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+ "frames": [
+  {
+   "at_s": 1.0,
+   "frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-1.00.png",
+   "analysis": {
+    "export_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-1.00.png",
+    "ok": false,
+    "width": 720,
+    "height": 1280,
+    "applicable": true,
+    "banded": true,
+    "axes": {
+     "columns": {
+      "applicable": true,
+      "range": 126.357,
+      "unique_levels": 37,
+      "plateau_mean_px": 11.077,
+      "plateau_max_px": 328,
+      "step_mean": 10.13,
+      "banded": true
+     },
+     "rows": {
+      "applicable": true,
+      "range": 127.902,
+      "unique_levels": 23,
+      "plateau_mean_px": 23.704,
+      "plateau_max_px": 300,
+      "step_mean": 6.911,
+      "banded": true
+     }
+    },
+    "verdict": "banding",
+    "applied": false,
+    "publish": false
+   },
+   "reference_frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/مرجع-1.00.png",
+   "reference_note": "خام وسيط قبل الكابشن؛ PSNR إعلامي لا حكم",
+   "comparison": {
+    "same_size": true,
+    "psnr_db": 28.855,
+    "mean_abs_diff": 0.6681,
+    "findings": [
+     "خسارة إعادة ترميز محتملة: PSNR 28.85dB < 40.0",
+     "banding في التصدير (موجود أصلًا في المصدر أيضًا)"
+    ],
+    "proposed_fixes": [
+     {
+      "fix": "وسيط mezzanine داخلي وترميز نهائي واحد، أو CRF أخفض/بت ريت أعلى ضمن سلم المنصة",
+      "applied": false
+     },
+     {
+      "fix": "معالجة من المصدر: dither/10-bit قبل التصدير",
+      "applied": false
+     }
+    ]
+   },
+   "banding_new_vs_reference": false
+  },
+  {
+   "at_s": 2.0,
+   "frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-2.00.png",
+   "analysis": {
+    "export_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-2.00.png",
+    "ok": false,
+    "width": 720,
+    "height": 1280,
+    "applicable": true,
+    "banded": true,
+    "axes": {
+     "columns": {
+      "applicable": true,
+      "range": 126.067,
+      "unique_levels": 38,
+      "plateau_mean_px": 11.077,
+      "plateau_max_px": 328,
+      "step_mean": 10.092,
+      "banded": true
+     },
+     "rows": {
+      "applicable": true,
+      "range": 126.902,
+      "unique_levels": 29,
+      "plateau_mean_px": 18.551,
+      "plateau_max_px": 301,
+      "step_mean": 7.023,
+      "banded": true
+     }
+    },
+    "verdict": "banding",
+    "applied": false,
+    "publish": false
+   },
+   "reference_frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/مرجع-2.00.png",
+   "reference_note": "خام وسيط قبل الكابشن؛ PSNR إعلامي لا حكم",
+   "comparison": {
+    "same_size": true,
+    "psnr_db": 59.403,
+    "mean_abs_diff": 0.04,
+    "findings": [
+     "banding في التصدير (موجود أصلًا في المصدر أيضًا)"
+    ],
+    "proposed_fixes": [
+     {
+      "fix": "معالجة من المصدر: dither/10-bit قبل التصدير",
+      "applied": false
+     }
+    ]
+   },
+   "banding_new_vs_reference": false
+  },
+  {
+   "at_s": 3.0,
+   "frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-3.00.png",
+   "analysis": {
+    "export_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/نهائي-3.00.png",
+    "ok": false,
+    "width": 720,
+    "height": 1280,
+    "applicable": true,
+    "banded": true,
+    "axes": {
+     "columns": {
+      "applicable": true,
+      "range": 126.067,
+      "unique_levels": 41,
+      "plateau_mean_px": 10.0,
+      "plateau_max_px": 305,
+      "step_mean": 8.989,
+      "banded": true
+     },
+     "rows": {
+      "applicable": true,
+      "range": 126.902,
+      "unique_levels": 36,
+      "plateau_mean_px": 13.196,
+      "plateau_max_px": 305,
+      "step_mean": 4.414,
+      "banded": true
+     }
+    },
+    "verdict": "banding",
+    "applied": false,
+    "publish": false
+   },
+   "reference_frame": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/فحص-باندينج-Q1/مرجع-3.00.png",
+   "reference_note": "خام وسيط قبل الكابشن؛ PSNR إعلامي لا حكم",
+   "comparison": {
+    "same_size": true,
+    "psnr_db": 27.719,
+    "mean_abs_diff": 0.8992,
+    "findings": [
+     "خسارة إعادة ترميز محتملة: PSNR 27.72dB < 40.0",
+     "banding في التصدير (موجود أصلًا في المصدر أيضًا)"
+    ],
+    "proposed_fixes": [
+     {
+      "fix": "وسيط mezzanine داخلي وترميز نهائي واحد، أو CRF أخفض/بت ريت أعلى ضمن سلم المنصة",
+      "applied": false
+     },
+     {
+      "fix": "معالجة من المصدر: dither/10-bit قبل التصدير",
+      "applied": false
+     }
+    ]
+   },
+   "banding_new_vs_reference": false
+  }
+ ],
+ "errors": [],
+ "thresholds_proposed_unconfirmed": true,
+ "applied": false,
+ "publish": false,
+ "banded_at_s": [
+  1.0,
+  2.0,
+  3.0
+ ],
+ "verdict": "banding",
+ "sign_off_blocked": true,
+ "reasons": [
+  "banding مقاس في فريمات النهائي عند [1.0, 2.0, 3.0]ث بعتبات مقترحة غير معايرة — الاعتماد الكامل محجوب حتى مراجعة بشرية/معايرة، والناتج مسودة بلا حذف آلي"
+ ]
+}

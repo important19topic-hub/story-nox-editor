@@ -1,0 +1,143 @@
+{
+ "schema": "story-nox-intake/1",
+ "kind": "long",
+ "title": "عينة-تجريبية",
+ "received_at_riyadh": "2026-12-20T21:49:50.294265+03:00",
+ "source_name": "خام-صغير.mp4",
+ "original_copy": "01-خام-أصلي/خام.mp4",
+ "original_readonly": true,
+ "original_must_not_be_modified": true,
+ "media": {
+  "duration_s": 4.0,
+  "size_bytes": 109939,
+  "sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39",
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "video_codec": "h264",
+  "orientation": "vertical",
+  "audio_codec": "aac"
+ },
+ "dry_run": true,
+ "real_raw_verified": false,
+ "note": "لا اعتماد نشر ولا حذف آلي ولا B-roll بلا اعتماد صريح",
+ "pipeline": [
+  {
+   "order": 1,
+   "id": "intake",
+   "step": "استلام وفحص قبول وبصمة ونسخة أصل للقراءة فقط",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "manifest.json",
+   "status": "done"
+  },
+  {
+   "order": 2,
+   "id": "transcribe",
+   "step": "تفريغ كلام عربي بكلمات موقوتة ومراجعة أخطاء اللهجة",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "تفريغ.json",
+   "status": "pending"
+  },
+  {
+   "order": 3,
+   "id": "cut_proposal",
+   "step": "اقتراح قص السكتات والمحاولات المعادة والحشو",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم قبل أي حذف",
+   "output": "اقتراح-قص.json",
+   "status": "pending"
+  },
+  {
+   "order": 4,
+   "id": "clean_cut",
+   "step": "نسخة نظيفة متصلة بآخر محاولة صحيحة، بلا انتقالات",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "نسخة-نظيفة.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 5,
+   "id": "hook",
+   "step": "خطاف من قلب القصة ≤7 كلمات، وميض واهتزاز وضربة، بلا حرق نهاية",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم",
+   "output": "خطاف.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 6,
+   "id": "intro",
+   "step": "مقدمة موشن بعد الخطاف، ومقطع صلِّ على النبي صامت تمامًا",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "مقدمة.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 7,
+   "id": "captions",
+   "step": "كابشن عربي بفونت أصيل، أحمر لكلمة صدمة فقط، خارج منطقة الوجه",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "كابشن.ass",
+   "status": "pending"
+  },
+  {
+   "order": 8,
+   "id": "sound",
+   "step": "تنظيف صوت ومؤثرات حقيقية عند الحاجة فقط، بلا موسيقى/هواء مستمر",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "مكس.wav",
+   "status": "pending"
+  },
+  {
+   "order": 9,
+   "id": "graphics",
+   "step": "جرافيك/موشن بستايل واحد وB-roll مقترح فقط",
+   "owner": "agent",
+   "approval_gate": "اعتماد B-roll صريح",
+   "output": "جرافيك/",
+   "status": "pending"
+  },
+  {
+   "order": 10,
+   "id": "color_frame",
+   "step": "تلوين وAuto Frame وZoom عند الكلمة المهمة فقط",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "تلوين.json",
+   "status": "pending"
+  },
+  {
+   "order": 11,
+   "id": "quality_gates",
+   "step": "بوابات Q1-Q7 وproof وباندينج وLUFS وذروة",
+   "owner": "agent",
+   "approval_gate": "حجب الاعتماد عند فشل",
+   "output": "تقارير-جودة/",
+   "status": "pending"
+  },
+  {
+   "order": 12,
+   "id": "human_review",
+   "step": "مشاهدة وسماع بشري وفحص هاتف",
+   "owner": "user",
+   "approval_gate": "اعتماد نهائي من المستخدم",
+   "output": "قائمة-مراجعة.md",
+   "status": "pending"
+  },
+  {
+   "order": 13,
+   "id": "youtube_outputs",
+   "step": "فيديو يوتيوب + صورة مصغرة + وصف وفصول، بلا نشر آلي",
+   "owner": "agent",
+   "approval_gate": "النشر بيد المستخدم",
+   "output": "03-مخرجات/يوتيوب/",
+   "status": "pending"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "before": {
+  "q3q5_before": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/نهائي-Q3-Q5-مربوط.mp4",
+   "bytes": 236368,
+   "md5": "644c21f83578b20445ee1f8975b0499a",
+   "sha256": "4a83d8f29e58b6f5875764cd897dc0fcd4df3389c1d42b2de4f1c56895b342e6"
+  },
+  "q1q2q7": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/نهائي-Q1-Q2-Q7-مربوط.mp4",
+   "bytes": 236368,
+   "md5": "644c21f83578b20445ee1f8975b0499a",
+   "sha256": "4a83d8f29e58b6f5875764cd897dc0fcd4df3389c1d42b2de4f1c56895b342e6"
+  },
+  "raw": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+   "bytes": 109939,
+   "md5": "87933715ceb6148d1b859a6007dc22f1",
+   "sha256": "14bfc4c54b719e1b1b17832a077d62c248c8e5b5cf9e8b0700a09c6420096f39"
+  }
+ },
+ "after": {
+  "q3q5_after": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/نهائي-Q3-Q5-مربوط.mp4",
+   "bytes": 85218,
+   "md5": "becd2c387bb80f171da6936b30ee376c",
+   "sha256": "64e9ab9a7f9c068614ea357c7407dc461fe2c67aef852927d5881ecff0024abd"
+  },
+  "rendered": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.mp4",
+   "bytes": 85218,
+   "md5": "becd2c387bb80f171da6936b30ee376c",
+   "sha256": "64e9ab9a7f9c068614ea357c7407dc461fe2c67aef852927d5881ecff0024abd"
+  }
+ },
+ "project": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/مشروع-Q3-Q5-مستقل.json",
+ "q5_gate_log": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/سجل-انتقالات-Q5.json",
+ "q5_decisions": [
+  {
+   "cut_id": "ق3ق5-أ->ق3ق5-ب",
+   "from_clip": "ق3ق5-أ",
+   "to_clip": "ق3ق5-ب",
+   "track_id": "رئيسي",
+   "cut_time_s": 1.6,
+   "gap_s": 0.0,
+   "declared_attributes": [
+    "scene_change",
+    "time_jump_s"
+   ],
+   "declared_source": "house_spec.q5.cuts",
+   "transition": "dissolve",
+   "rule": "R3",
+   "reason": "تغيير مشهد/قفزة زمن 3600ث بلا حوار متصل: إذابة 0.4ث تعلن الانتقال",
+   "duration_s": 0.4,
+   "subject_distance": null,
+   "motion_cosine": null,
+   "motion_reversal": {
+    "reversal": false,
+    "cosine": null,
+    "blocks": false,
+    "reason": "لا قياس حركة معلن — فحص الانعكاس not_applicable معلن"
+   },
+   "beat_lock": {
+    "applied": false,
+    "cut_time_s": 1.6,
+    "snapped_time_s": 1.6,
+    "shift_s": 0.0,
+    "blocks": false,
+    "reason": "not_applicable معلن: لا شبكة إيقاع معلنة"
+   },
+   "blocks": false
+  }
+ ],
+ "q5_render": {
+  "verdict": "pass",
+  "measured": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.mp4",
+   "fps": 24.0,
+   "width": 720,
+   "height": 1280,
+   "duration_s": 2.8333,
+   "has_audio": true
+  },
+  "expected_duration_s": 2.825,
+  "fps_ok": true,
+  "duration_ok": true,
+  "limits": [
+   "معاينة مسار رئيسي فقط بلا تراكب/كابشن/تلوين Q1",
+   "minterpolate اختياري؛ الافتراضي fps filter",
+   "لا مشاهدة بشرية ولا فحص هاتف"
+  ]
+ },
+ "q3": {
+  "ok": true,
+  "blocked": false,
+  "verdict": "pass_with_not_applicable",
+  "fully_verified": false,
+  "sign_off_blocked": true,
+  "measured": {
+   "final": {
+    "integrated_lufs": -15.53,
+    "true_peak_dbtp": -8.27
+   },
+   "dialogue": null,
+   "bed": null,
+   "dialogue_to_bed_ratio_db": null,
+   "dialogue_centering": null
+  },
+  "not_applicable": [
+   {
+    "check": "dialogue_to_bed_ratio_db",
+    "kind": "stem_not_provided",
+    "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران"
+   },
+   {
+    "check": "dialogue_centering",
+    "kind": "stem_not_provided",
+    "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم"
+   }
+  ],
+  "thresholds_status": "proposed_unconfirmed_awaiting_user_confirmation",
+  "report_paths": [
+   "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.تقرير-علو-Q3.txt",
+   "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.تقرير-علو-Q3.json"
+  ]
+ },
+ "proof": {
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q3q5-مستقل/نهائي-Q3-Q5-مستقل.mp4",
+  "duration_s": 2.833333,
+  "expected_duration_s": 2.825,
+  "video": {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 720,
+   "height": 1280,
+   "avg_frame_rate": "24/1"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 1,
+   "avg_frame_rate": "0/0"
+  },
+  "fps_measured": 24.0,
+  "black_segments": [],
+  "silence_segments": [],
+  "decode_stderr": "",
+  "checks": {
+   "full_decode_ok": true,
+   "video_h264_720x1280": true,
+   "fps_24_measured": true,
+   "audio_aac_48000": true,
+   "duration_matches_transition_plan": true,
+   "no_black_segment": true,
+   "no_silence_segment": true
+  },
+  "ok": true,
+  "limits": [
+   "proof آلي ffmpeg على خام مركب؛ لا مشاهدة/سماع بشري",
+   "لا فحص هاتف؛ ليست اعتماد نشر"
+  ]
+ },
+ "difference_from_q1_sample": [
+  "كليبان رئيسيان غير متواصلين مصدريًا (0.0-1.6 ثم 2.4-4.0) بدل كليب واحد 0.0-4.0",
+  "قطع واحد بقرار Q5 مسجل: إذابة R3 ‏0.4ث (xfade+acrossfade) لسمة تغيير مشهد/قفزة زمن معلنة",
+  "مدة متوقعة/مقاسة نحو 2.8ث بدل 4.0ث",
+  "بلا تراكب صورة/كابشن: معاينة مسار رئيسي Q5 بحدها المعلن، لا التصدير القانوني الكامل",
+  "بصمة md5/sha256 مختلفة عن Q1-Q2-Q7 وعن Q3-Q5 السابقة"
+ ],
+ "limits": [
+  "خام مركب (تدرج+نغمة) لا خام راوٍ حقيقي",
+  "عتبات Q3 مقترحة بانتظار تأكيد المستخدم",
+  "حوار/سرير not_applicable معلن: اعتماد كامل محجوب",
+  "لا مشاهدة/سماع بشري ولا فحص هاتف؛ لا اعتماد نشر"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "story-nox-q-integration/1",
+ "dimensions": {
+  "Q1_color": {
+   "verdict": false,
+   "target": "youtube"
+  },
+  "Q1_banding": {
+   "verdict": "banding",
+   "banded_at_s": [
+    1.0,
+    2.0,
+    3.0
+   ]
+  },
+  "Q2_graphics": {
+   "verdict": "rendered",
+   "burn_in": false
+  },
+  "Q3_loudness": {
+   "verdict": "pass_with_not_applicable",
+   "fully_verified": false
+  },
+  "Q4_motion": {
+   "verdict": "validated",
+   "elements": 16
+  },
+  "Q5_transitions": {
+   "verdict": "pass"
+  },
+  "Q6_zoom": {
+   "ok": true,
+   "moves": 0
+  }
+ },
+ "conflicts": [
+  "Q1 banding مقاس بعتبات غير معايرة: الاعتماد الكامل محجوب حتى مراجعة/معايرة",
+  "Q2 جرافيك supersample أصل بجانب الناتج غير محروق فيه: لا يدّعي ظهوره في النهائي",
+  "Q3 علو غير متحقق كاملًا (stems/غياب معلن): لا اعتماد كامل رغم مرور البوابة"
+ ],
+ "sign_off_blocked": true,
+ "applied": false,
+ "publish": false
+}

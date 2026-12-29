@@ -1,0 +1,47 @@
+{
+ "schema": "story-nox-q6-pixel-export-gate/2",
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/نهائي-بكابشن.mp4",
+ "applied": true,
+ "publish": false,
+ "verdict": "pass",
+ "sign_off_blocked": false,
+ "peak_rate_pct_s": 0.09,
+ "max_rate_pct_s": 10.0,
+ "declared_zoom_moves": [],
+ "declared_speed_curves": [],
+ "reasons": [
+  "Q6 بكسل: ذروة مقاسة 0.09%/ث ≤ حد 10.0%/ث (بلا زوم معلن — القياس فعلي لا not_declared)"
+ ],
+ "errors": [],
+ "version": "q6-pixel-zoom/1",
+ "source": {
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "duration": 4.0
+ },
+ "decoded_fps": 24.0,
+ "decoded_frames": 96,
+ "windows_s": [
+  0.5,
+  0.25
+ ],
+ "step_s": 0.125,
+ "step_s_requested": 0.125,
+ "adaptive_step": false,
+ "min_confidence": 8.0,
+ "samples": 58,
+ "usable_samples": 52,
+ "usable_fraction": 0.897,
+ "peak_sample": {
+  "t": 1.875,
+  "window_s": 0.25,
+  "ratio": 1.00022,
+  "rate_pct_s": 0.09,
+  "signed_rate_pct_s": 0.09,
+  "confidence": 42.79,
+  "usable": true
+ },
+ "median_rate_pct_s": 0.002,
+ "reason": "ذروة مقاسة 0.09%/ث ≤ 10.0%/ث"
+}

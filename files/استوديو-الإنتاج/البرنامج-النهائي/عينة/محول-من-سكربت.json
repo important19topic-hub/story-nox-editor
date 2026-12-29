@@ -1,0 +1,237 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "STORY NOX",
+  "timeline": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "مشهد-1",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 0.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "لا تفتح **الباب**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "مشهد-2",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 3.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "اسمع **الطرقة**… ولا ترد",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "مشهد-3",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 6.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "كل **ليلة** في نفس الموعد",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "مشهد-4",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 9.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.6,
+            "text": "ثلاث قواعد **للنجاة**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "مشهد-5",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 12.6,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.2,
+            "text": "وكل مرة **يقترب** أكثر",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "مشهد-6",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 15.8,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "القصة كاملة **قريبًا**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "horror_cold",
+  "captions": {},
+  "audio": {},
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  },
+  "notes": [
+    {
+      "time": 0.0,
+      "text": "مشهد door motion=zoom sfx=heartbeat"
+    },
+    {
+      "time": 3.0,
+      "text": "مشهد figure motion=pop sfx=hit"
+    },
+    {
+      "time": 6.0,
+      "text": "مشهد calendar motion=pop sfx=pop"
+    },
+    {
+      "time": 9.0,
+      "text": "مشهد checklist motion=pop sfx=none"
+    },
+    {
+      "time": 12.6,
+      "text": "مشهد progression motion=pop sfx=whoosh"
+    },
+    {
+      "time": 15.8,
+      "text": "مشهد figure motion=shake sfx=hit"
+    }
+  ],
+  "broll": [],
+  "house_spec": {},
+  "edit_requests": [],
+  "approvals": {},
+  "provenance": {
+    "converted_from": "scenes-text",
+    "warnings": [
+      "مشاهد بلا خام: التايملاين قماش أسود + كابشن حتى يُرفق خام"
+    ],
+    "legacy": {
+      "brand": "STORY NOX",
+      "fps": 24,
+      "handle": "@story1nox",
+      "height": 1920,
+      "scenes": [
+        {
+          "callout": {
+            "r": 105,
+            "x": 0.74,
+            "y": 0.5
+          },
+          "duration": 3.0,
+          "keyword": "الباب",
+          "keyword_color": "red",
+          "motion": "zoom",
+          "sfx": "heartbeat",
+          "text": "لا تفتح الباب",
+          "type": "door"
+        },
+        {
+          "duration": 3.0,
+          "highlight": "red",
+          "keyword": "الطرقة",
+          "keyword_color": "red",
+          "label": "المهمة ١",
+          "label_color": "red",
+          "motion": "pop",
+          "pose": "stand",
+          "sfx": "hit",
+          "text": "اسمع الطرقة… ولا ترد",
+          "type": "figure"
+        },
+        {
+          "duration": 3.0,
+          "keyword": "ليلة",
+          "keyword_color": "cyan",
+          "mark_day": 13,
+          "motion": "pop",
+          "sfx": "pop",
+          "text": "كل ليلة في نفس الموعد",
+          "type": "calendar"
+        },
+        {
+          "duration": 3.6,
+          "items": [
+            {
+              "ok": true,
+              "text": "أطفئ النور"
+            },
+            {
+              "ok": false,
+              "text": "لا تنادِ باسمه"
+            },
+            {
+              "ok": true,
+              "text": "انتظر حتى يسكت"
+            }
+          ],
+          "keyword": "للنجاة",
+          "keyword_color": "green",
+          "label": "المهمة ٢",
+          "label_color": "green",
+          "motion": "pop",
+          "sfx": "none",
+          "text": "ثلاث قواعد للنجاة",
+          "text_delay": 2.2,
+          "type": "checklist"
+        },
+        {
+          "count": 4,
+          "duration": 3.2,
+          "highlight": "green",
+          "keyword": "يقترب",
+          "keyword_color": "orange",
+          "motion": "pop",
+          "sfx": "whoosh",
+          "text": "وكل مرة يقترب أكثر",
+          "type": "progression"
+        },
+        {
+          "duration": 3.0,
+          "fade_out": true,
+          "highlight": "green",
+          "keyword": "قريبًا",
+          "keyword_color": "green",
+          "motion": "shake",
+          "pose": "stop",
+          "sfx": "hit",
+          "text": "القصة كاملة قريبًا",
+          "type": "figure"
+        }
+      ],
+      "width": 1080
+    }
+  }
+}

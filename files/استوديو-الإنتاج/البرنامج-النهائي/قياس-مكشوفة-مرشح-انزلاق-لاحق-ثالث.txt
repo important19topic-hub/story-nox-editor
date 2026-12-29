@@ -1,0 +1,39 @@
+قياس مكشوفة مرشح انزلاق لاحق ثالث على بوابة انزلاق لاحق ثاني المكشوفة (7531001-7531036)
+ملخص: {"speech_success": 26, "speech_total": 30, "global_success": 11, "global_total": 12, "silent_bad": 1, "silent_bad_masked": 0, "speech_placed": 225, "mae_mean_s": 0.0803, "max_err_s": 1.012, "eaten_total_s": 0.0, "proposals_total": 44, "clean_proposals": 31, "whisper_placed": 0, "actions": {"drop_outlier_1": 1, "prev_rejected": 6, "repaired_v2": 12, "verified_decontaminated": 4, "verified_pass": 13}, "prev2_gate_report": {"speech_success": 24, "global_success": 10, "silent_bad": 4, "silent_bad_masked": 0, "speech_placed": 227, "mae_mean_s": 0.1218, "max_err_s": 1.408}}
+همس unplaced بلا ادعاء؛ مركب فورمانت لا راوٍ بشري؛ لا فرض افتراضي ولا opt-in من المرشح.
+glob_masked1at4_blue global محجوبTrue MAE 0.0775 موضوع 11 رفض False أقصى 0.088 فعل repaired_v2 قص-مشروط 3 انزلاق-صامت False أكل 0 قص 0
+glob_dense_fan global محجوبFalse MAE 0.1381 موضوع 10 رفض False أقصى 0.607 فعل repaired_v2 قص-مشروط 2 انزلاق-صامت False أكل 0 قص 0
+glob_masked2_white global محجوبTrue MAE 0.0595 موضوع 10 رفض False أقصى 0.084 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_many_pink global محجوبFalse MAE 0.073 موضوع 12 رفض False أقصى 0.142 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_same_fan global محجوبFalse MAE 0.1931 موضوع 10 رفض False أقصى 1.012 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت True أكل 0 قص 0
+glob_masked1at7_peak global محجوبTrue MAE 0.0566 موضوع 11 رفض False أقصى 0.08 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_long_blue global محجوبFalse MAE 0.0676 موضوع 12 رفض False أقصى 0.091 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_dense_same_pink global محجوبFalse MAE 0.0591 موضوع 12 رفض False أقصى 0.149 فعل verified_decontaminated قص-مشروط 2 انزلاق-صامت False أكل 0 قص 0
+glob_masked2_fan global محجوبTrue MAE 0.065 موضوع 6 رفض False أقصى 0.09 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_ramp_masked1at2 global محجوبTrue MAE 0.0453 موضوع 10 رفض False أقصى 0.078 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+glob_dense_ev global محجوبFalse MAE 0.122 موضوع 12 رفض False أقصى 0.286 فعل verified_decontaminated قص-مشروط 3 انزلاق-صامت False أكل 0 قص 0
+glob_clean_masked1at9 global محجوبTrue MAE 0.0922 موضوع 12 رفض False أقصى 0.099 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0.0 قص 13
+peak_dense_b peak محجوبFalse MAE 0.056 موضوع 6 رفض False أقصى 0.088 فعل verified_decontaminated قص-مشروط 2 انزلاق-صامت False أكل 0 قص 0
+peak_masked1_fan peak محجوبTrue MAE 0.0503 موضوع 3 رفض False أقصى 0.08 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+peak_w peak محجوبFalse MAE 0.0594 موضوع 5 رفض False أقصى 0.072 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+peak_masked1_pink peak محجوبTrue MAE 0.0585 موضوع 4 رفض False أقصى 0.087 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+peak_fan_dense peak محجوبFalse MAE 0.1004 موضوع 5 رفض False أقصى 0.295 فعل drop_outlier_1 قص-مشروط 2 انزلاق-صامت False أكل 0 قص 0
+peak_blue peak محجوبFalse MAE 0.0687 موضوع 6 رفض False أقصى 0.083 فعل verified_decontaminated قص-مشروط 1 انزلاق-صامت False أكل 0 قص 0
+mod_p18 moderate محجوبFalse MAE 0.0823 موضوع 6 رفض False أقصى 0.091 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+mod_w15 moderate محجوبFalse MAE 0.08 موضوع 6 رفض False أقصى 0.09 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+mod_fan_osc moderate محجوبFalse MAE 0.0738 موضوع 6 رفض False أقصى 0.098 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+hard_pink hard محجوبFalse MAE 0.0655 موضوع 6 رفض False أقصى 0.08 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+hard_masked1_w hard محجوبTrue MAE 0.0694 موضوع 5 رفض False أقصى 0.078 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+hard_fan hard محجوبFalse MAE 0.0697 موضوع 3 رفض False أقصى 0.076 فعل repaired_v2 قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+clean_p46 clean محجوبFalse MAE 0.0988 موضوع 6 رفض False أقصى 0.103 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0.0 قص 9
+clean_p48 clean محجوبFalse MAE 0.0973 موضوع 6 رفض False أقصى 0.103 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0.0 قص 11
+clean_p44 clean محجوبFalse MAE 0.0935 موضوع 6 رفض False أقصى 0.101 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0.0 قص 11
+var_blue variable محجوبFalse MAE 0.0862 موضوع 6 رفض False أقصى 0.089 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+var_w_osc variable محجوبFalse MAE 0.0743 موضوع 6 رفض False أقصى 0.085 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+var_fan2 variable محجوبFalse MAE 0.0745 موضوع 6 رفض False أقصى 0.09 فعل verified_pass قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+noise_fan noise_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+noise_pink noise_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+noise_blue_jump noise_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+whisper_fan whisper_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+whisper_w whisper_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0
+whisper_pink_clean whisper_only محجوبFalse MAE None موضوع 0 رفض True أقصى None فعل prev_rejected قص-مشروط 0 انزلاق-صامت False أكل 0 قص 0

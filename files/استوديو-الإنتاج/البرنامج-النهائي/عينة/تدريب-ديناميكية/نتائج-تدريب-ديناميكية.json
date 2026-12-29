@@ -1,0 +1,591 @@
+{
+ "plans": {
+  "dev": {
+   "plan": "dev",
+   "seed": 20261224,
+   "duration_s": 53.61,
+   "layer": {
+    "whisper_db": -20.0,
+    "shout_db": 13.0,
+    "music_db": -27.0,
+    "room_db": -34.0
+   },
+   "events": [
+    {
+     "type": "whisper",
+     "start": 8.284,
+     "end": 10.692,
+     "rel_db": -20.0
+    },
+    {
+     "type": "shout_clipped",
+     "start": 13.292,
+     "end": 14.94,
+     "rel_db": 13.0,
+     "clip_ratio": 0.3329
+    },
+    {
+     "type": "background_music",
+     "start": 0.0,
+     "end": 53.61,
+     "rel_db": -27.0,
+     "chords": [
+      [
+       110.0,
+       164.8,
+       261.6
+      ],
+      [
+       87.3,
+       130.8,
+       220.0
+      ],
+      [
+       98.0,
+       146.8,
+       246.9
+      ],
+      [
+       110.0,
+       164.8,
+       261.6
+      ]
+     ]
+    },
+    {
+     "type": "breath_before_long",
+     "start": 39.252,
+     "end": 39.702,
+     "rel_db": -13.0
+    },
+    {
+     "type": "breath_inside_long",
+     "start": 44.569,
+     "end": 45.02,
+     "rel_db": -15.0
+    }
+   ],
+   "whisper_coverage_before": 0.0,
+   "whisper_coverage_after": 0.993,
+   "false_island_s_before": 0.053,
+   "false_island_s_after": 0.075,
+   "silence_before": {
+    "proposals": 7,
+    "speech_eaten_s": 2.408
+   },
+   "silence_after": {
+    "proposals": 8,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.4195,
+    "mae_end_s": 0.4448,
+    "median_start_s": 0.018,
+    "p90_start_s": 0.6384,
+    "max_start_s": 4.717,
+    "within_100ms": 0.55,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.1269,
+    "mae_end_s": 0.1286,
+    "median_start_s": 0.016,
+    "p90_start_s": 0.4176,
+    "max_start_s": 0.644,
+    "within_100ms": 0.633,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "retakes_before": {
+    "expected": [
+     3,
+     5
+    ],
+    "proposed": [
+     3
+    ],
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "correction_flags": 0
+   },
+   "retakes_after": {
+    "expected": [
+     3,
+     5
+    ],
+    "proposed": [
+     3,
+     5
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "correction_flags": 2
+   },
+   "dynamics_before": {
+    "range_db": 8.71,
+    "proposals": 1
+   },
+   "dynamics_after": {
+    "range_before_db": 26.85,
+    "range_after_simulated_db": 2.75,
+    "proposals": [
+     {
+      "start": 8.3,
+      "end": 10.7,
+      "kind": "whisper",
+      "rms_db": -30.48,
+      "peak_db": -11.87,
+      "clip_ratio": 0.0,
+      "target_rms_db": -12.12,
+      "proposed_gain_db": 16.0,
+      "limiter_ceiling_dbtp": null,
+      "action": "propose_gain_ride",
+      "auto_apply": false,
+      "auto_delete": false,
+      "needs_human_approval": true,
+      "note": "همس: الرفع يرفع الموسيقى/الضجيج معه، سقف +16dB ومراجعة سماعية"
+     },
+     {
+      "start": 13.28,
+      "end": 14.94,
+      "kind": "shout",
+      "rms_db": -3.63,
+      "peak_db": -0.09,
+      "clip_ratio": 0.2513,
+      "target_rms_db": -12.12,
+      "proposed_gain_db": -8.5,
+      "limiter_ceiling_dbtp": -1.0,
+      "action": "propose_gain_ride",
+      "auto_apply": false,
+      "auto_delete": false,
+      "needs_human_approval": true,
+      "note": "صراخ مقصوص: خفض + محدِّد، والقصّ الأصلي لا يُسترد"
+     }
+    ]
+   },
+   "islands_after": [
+    {
+     "start": 1.4,
+     "end": 5.68,
+     "rms_db_rel_median": 0.39,
+     "clip_ratio": 0.0024,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 8.3,
+     "end": 10.7,
+     "envelope_peaks": 10,
+     "modulation_ratio": 0.875,
+     "edge_trimmed_to_core": true,
+     "kind": "whisper",
+     "protected_from_silence_cut": true,
+     "rms_db_rel_median": -18.36,
+     "clip_ratio": 0.0
+    },
+    {
+     "start": 13.28,
+     "end": 14.94,
+     "rms_db_rel_median": 8.5,
+     "clip_ratio": 0.2513,
+     "kind": "shout",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 16.14,
+     "end": 18.74,
+     "rms_db_rel_median": -0.14,
+     "clip_ratio": 0.0035,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 19.44,
+     "end": 21.94,
+     "rms_db_rel_median": -0.25,
+     "clip_ratio": 0.0027,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 22.92,
+     "end": 25.0,
+     "rms_db_rel_median": 0.28,
+     "clip_ratio": 0.0016,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 25.7,
+     "end": 28.12,
+     "rms_db_rel_median": 0.03,
+     "clip_ratio": 0.0029,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 30.72,
+     "end": 32.74,
+     "rms_db_rel_median": 0.16,
+     "clip_ratio": 0.0047,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 33.2,
+     "end": 34.82,
+     "rms_db_rel_median": -0.03,
+     "clip_ratio": 0.0034,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 35.32,
+     "end": 38.34,
+     "rms_db_rel_median": -0.1,
+     "clip_ratio": 0.0019,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 39.74,
+     "end": 49.78,
+     "rms_db_rel_median": 0.06,
+     "clip_ratio": 0.0,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 50.78,
+     "end": 52.8,
+     "rms_db_rel_median": -0.11,
+     "clip_ratio": 0.0018,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    }
+   ],
+   "caption_long": {
+    "long_sentence_words": 33,
+    "caption_events": 11,
+    "max_event_words": 3,
+    "max_event_chars": 16
+   },
+   "auto_delete_any": false,
+   "auto_apply_any": false
+  },
+  "heldout": {
+   "plan": "heldout",
+   "seed": 20270112,
+   "duration_s": 54.58,
+   "layer": {
+    "whisper_db": -18.0,
+    "shout_db": 11.0,
+    "music_db": -24.0,
+    "room_db": -33.0
+   },
+   "events": [
+    {
+     "type": "whisper",
+     "start": 7.01,
+     "end": 8.899,
+     "rel_db": -18.0
+    },
+    {
+     "type": "shout_clipped",
+     "start": 11.299,
+     "end": 13.277,
+     "rel_db": 11.0,
+     "clip_ratio": 0.232
+    },
+    {
+     "type": "background_music",
+     "start": 0.0,
+     "end": 54.584,
+     "rel_db": -24.0,
+     "chords": [
+      [
+       130.8,
+       196.0,
+       329.6
+      ],
+      [
+       110.0,
+       164.8,
+       261.6
+      ],
+      [
+       146.8,
+       220.0,
+       293.7
+      ],
+      [
+       98.0,
+       146.8,
+       246.9
+      ]
+     ]
+    },
+    {
+     "type": "breath_before_long",
+     "start": 37.321,
+     "end": 37.771,
+     "rel_db": -13.0
+    },
+    {
+     "type": "breath_inside_long",
+     "start": 44.164,
+     "end": 44.614,
+     "rel_db": -15.0
+    }
+   ],
+   "whisper_coverage_before": 0.0,
+   "whisper_coverage_after": 0.995,
+   "false_island_s_before": 0.034,
+   "false_island_s_after": 0.088,
+   "silence_before": {
+    "proposals": 7,
+    "speech_eaten_s": 1.889
+   },
+   "silence_after": {
+    "proposals": 8,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 2.2546,
+    "mae_end_s": 2.2261,
+    "median_start_s": 2.516,
+    "p90_start_s": 4.2526,
+    "max_start_s": 4.498,
+    "within_100ms": 0.127,
+    "glued": 1,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.0
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0714,
+    "mae_end_s": 0.0779,
+    "median_start_s": 0.0125,
+    "p90_start_s": 0.2415,
+    "max_start_s": 0.453,
+    "within_100ms": 0.725,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "retakes_before": {
+    "expected": [
+     3,
+     5
+    ],
+    "proposed": [
+     3
+    ],
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "correction_flags": 0
+   },
+   "retakes_after": {
+    "expected": [
+     3,
+     5
+    ],
+    "proposed": [
+     3,
+     5
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "correction_flags": 2
+   },
+   "dynamics_before": {
+    "range_db": 8.04,
+    "proposals": 1
+   },
+   "dynamics_after": {
+    "range_before_db": 23.82,
+    "range_after_simulated_db": 0.72,
+    "proposals": [
+     {
+      "start": 7.02,
+      "end": 8.9,
+      "kind": "whisper",
+      "rms_db": -28.42,
+      "peak_db": -11.03,
+      "clip_ratio": 0.0,
+      "target_rms_db": -12.27,
+      "proposed_gain_db": 16.0,
+      "limiter_ceiling_dbtp": null,
+      "action": "propose_gain_ride",
+      "auto_apply": false,
+      "auto_delete": false,
+      "needs_human_approval": true,
+      "note": "همس: الرفع يرفع الموسيقى/الضجيج معه، سقف +16dB ومراجعة سماعية"
+     },
+     {
+      "start": 11.3,
+      "end": 13.28,
+      "kind": "shout",
+      "rms_db": -4.6,
+      "peak_db": -0.09,
+      "clip_ratio": 0.0976,
+      "target_rms_db": -12.27,
+      "proposed_gain_db": -7.67,
+      "limiter_ceiling_dbtp": -1.0,
+      "action": "propose_gain_ride",
+      "auto_apply": false,
+      "auto_delete": false,
+      "needs_human_approval": true,
+      "note": "صراخ مقصوص: خفض + محدِّد، والقصّ الأصلي لا يُسترد"
+     }
+    ]
+   },
+   "islands_after": [
+    {
+     "start": 1.4,
+     "end": 4.6,
+     "rms_db_rel_median": -0.05,
+     "clip_ratio": 0.0011,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 7.02,
+     "end": 8.9,
+     "envelope_peaks": 11,
+     "modulation_ratio": 0.677,
+     "edge_trimmed_to_core": true,
+     "kind": "whisper",
+     "protected_from_silence_cut": true,
+     "rms_db_rel_median": -16.16,
+     "clip_ratio": 0.0
+    },
+    {
+     "start": 11.3,
+     "end": 13.28,
+     "rms_db_rel_median": 7.66,
+     "clip_ratio": 0.0976,
+     "kind": "shout",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 14.36,
+     "end": 16.8,
+     "rms_db_rel_median": -0.16,
+     "clip_ratio": 0.0008,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 17.6,
+     "end": 20.34,
+     "rms_db_rel_median": 0.05,
+     "clip_ratio": 0.002,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 21.44,
+     "end": 23.66,
+     "rms_db_rel_median": 0.19,
+     "clip_ratio": 0.0012,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 24.46,
+     "end": 26.5,
+     "rms_db_rel_median": 0.22,
+     "clip_ratio": 0.0015,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 28.88,
+     "end": 30.88,
+     "rms_db_rel_median": -0.13,
+     "clip_ratio": 0.0013,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 31.28,
+     "end": 33.52,
+     "rms_db_rel_median": 0.31,
+     "clip_ratio": 0.0021,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 34.06,
+     "end": 36.32,
+     "rms_db_rel_median": -0.42,
+     "clip_ratio": 0.0014,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 37.82,
+     "end": 50.9,
+     "rms_db_rel_median": 0.11,
+     "clip_ratio": 0.0,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    },
+    {
+     "start": 51.9,
+     "end": 53.78,
+     "rms_db_rel_median": -0.16,
+     "clip_ratio": 0.0026,
+     "kind": "normal",
+     "protected_from_silence_cut": false
+    }
+   ],
+   "caption_long": {
+    "long_sentence_words": 33,
+    "caption_events": 11,
+    "max_event_words": 3,
+    "max_event_chars": 16
+   },
+   "auto_delete_any": false,
+   "auto_apply_any": false
+  }
+ },
+ "proof": {
+  "raw": {
+   "video": "عينة/تدريب-ديناميكية/عينة-ديناميكية-raw.mp4",
+   "proof_exit": 1,
+   "verdict": "fail",
+   "score": 6.5,
+   "LUFS": -12.2,
+   "peak_dbtp": 3.13,
+   "failures": [
+    "ذروة 3.13 dBTP فوق -1.0"
+   ]
+  },
+  "simulated_proposal": {
+   "video": "عينة/تدريب-ديناميكية/عينة-ديناميكية-simulated_proposal.mp4",
+   "proof_exit": 0,
+   "verdict": "pass",
+   "score": 9.5,
+   "LUFS": -16.85,
+   "peak_dbtp": -3.25,
+   "failures": []
+  }
+ },
+ "note": "قبل=v3، بعد=v4؛ اقتراحات فقط بلا حذف/تطبيق آلي"
+}

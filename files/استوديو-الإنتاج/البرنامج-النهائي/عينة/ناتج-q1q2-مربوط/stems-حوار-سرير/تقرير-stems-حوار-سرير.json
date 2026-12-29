@@ -1,0 +1,67 @@
+{
+  "schema": "story-nox-dialogue-bed-stems/1",
+  "timeline_duration_s": 4.0,
+  "sample_rate": 48000,
+  "classification": {
+    "dialogue_tracks": [],
+    "sfx_tracks": [],
+    "bed_music_tracks": [],
+    "bed_tracks": [],
+    "unclassified_audio_tracks": [],
+    "muted_excluded_tracks": [],
+    "declared_unknown_role": [],
+    "ambiguous_name_tracks": []
+  },
+  "sides": {
+    "dialogue": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار dialogue مصنف في المشروع — غياب مؤكد بمسح التصنيف"
+    },
+    "bed": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار bed مصنف في المشروع — غياب مؤكد بمسح التصنيف"
+    },
+    "sfx": {
+      "status": "not_applicable",
+      "path": null,
+      "tracks": [],
+      "clips": [],
+      "measured": null,
+      "reason": "not_applicable معلن: لا مسار sfx مصنف في المشروع — غياب مؤكد بمسح التصنيف"
+    }
+  },
+  "gaps_db": {
+    "dialogue_to_bed_db": null,
+    "dialogue_to_sfx_db": null
+  },
+  "absent_declared": {
+    "dialogue": false,
+    "bed": false
+  },
+  "embedded_audio_possible": true,
+  "complete": false,
+  "errors": [],
+  "warns": [
+    "لا مسار صوت غير مكتوم بكليبات: الرندر قد يعكس صوت الفيديو المضمّن، فغياب الحوار/السرير غير مؤكد ولا يُستخرج stem من المضمّن تخمينًا — صرّح بمسارات صوت فعلية لقياس Q3/14 كاملًا"
+  ],
+  "applied_changes": [],
+  "note": "stems قياس فقط بدلالات رندر المكس؛ اقتراح رفع 14 يبقى applied=False بانتظار اعتماد، لا تعديل مكس هنا",
+  "limits": [
+    "لا فصل مصادر من المكس النهائي: الـstem من مسارات المشروع المصنفة فقط، وغير المصنف خارج القياس معلنًا",
+    "معالجات على النهائي وحده (loudnorm/ducking خارج المسارات) لا تظهر في الـstem",
+    "صوت فيديو مضمّن بلا مسار مصنف لا يُستخرج ولا يُخمَّن حوارًا",
+    "قياس ffmpeg على ملفات فعلية؛ لا سماع بشري ولا فحص هاتف"
+  ],
+  "report_paths": [
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q1q2-مربوط/stems-حوار-سرير/تقرير-stems-حوار-سرير.json",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q1q2-مربوط/stems-حوار-سرير/تقرير-stems-حوار-سرير.txt"
+  ]
+}

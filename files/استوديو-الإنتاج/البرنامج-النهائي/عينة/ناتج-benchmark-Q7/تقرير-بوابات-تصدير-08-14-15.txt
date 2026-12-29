@@ -1,0 +1,151 @@
+تقرير بوابات تصدير 08/14/15 — Story Nox
+====================================================
+الناتج: /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/نهائي-بكابشن.mp4
+الحكم: warn | الاعتماد محجوب: لا
+
+[08] علو الصوت بعد الرندر
+  مقاس: -15.45 LUFS | هدف: -16.0 | انحراف: 0.55dB | ذروة: -11.21 dBTP | حكم: pass
+[08] جرافيك بلا keyframes
+  عناصر: 1 | ثابت قوي: 1 | شبه ثابت: 0 | مخفي مستبعد معلن: 0 | حكم: warn
+  - باب (مسار تراكب) مدة=3.4ث كي_فريم=0 حكم=static_strong
+[14] مؤثرات خافتة (اقتراح فقط — لم يُطبق شيء)
+  حكم: not_applicable | حوار: None LUFS | مؤثرات: None LUFS | فجوة: NonedB
+  لا مسار مؤثرات مصنف في المشروع — 14 لا ينطبق صراحة، لا ادعاء فحص مؤثرات مدمجة في الخام
+  ثابت sfx_audible_floor_lufs = -38.0 (مقترح معلن بانتظار تأكيد المستخدم)
+  ثابت sfx_ceiling_lufs = -28.0 (audio.sfx_ceiling_lufs (مشروع أو افتراضي مدمج))
+  ثابت sfx_below_dialogue_db = 12.0 (audio.below_voice_db (مشروع أو افتراضي مدمج))
+  ثابت sfx_max_gap_db = 18.0 (مقترح معلن بانتظار تأكيد المستخدم)
+  ثابت sfx_max_raise_db = 6.0 (مقترح معلن بانتظار تأكيد المستخدم)
+  stems مرندرة: حوار None LUFS | سرير None LUFS | مؤثرات None LUFS | فجوة حوار−سرير NonedB | فجوة حوار−مؤثرات NonedB | اكتمال False
+[15] ظلمة + جرافيك — look-pass واحد لا ينقسم
+  luma مقاس: 0.2185 | عتبة: 0.18 | مظلم: False | حكم: pass
+  إضاءة مقاسة 0.2185 فوق عتبة الظلمة 0.18 — look-pass غير مطلوب
+
+تحذيرات صريحة:
+  - تحذير صريح 08: جرافيك ثابت بلا keyframes متحركة أطول من 3.0ث — جرافيك «باب» (مسار تراكب) مدة=3.4ث كي_فريم=0؛ يحتاج حركة أو تصريح ثبات مقصود في house_spec.static_graphics_intentional
+
+JSON:
+{
+ "schema": "story-nox-export-gates-08-14-15/1",
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-benchmark-Q7/نهائي-بكابشن.mp4",
+ "verdict": "warn",
+ "sign_off_blocked": false,
+ "blocks_ok": false,
+ "prompt08_loudness": {
+  "target_lufs": -16.0,
+  "warn_range_lufs": [
+   -19.0,
+   -13.0
+  ],
+  "fail_above_lufs": -9.0,
+  "silent_below_lufs": -50.0,
+  "true_peak_fail_dbtp": -1.0,
+  "measured_lufs": -15.45,
+  "true_peak_dbtp": -11.21,
+  "deviation_db": 0.55,
+  "fails": [],
+  "warns": [],
+  "errors": [],
+  "verdict": "pass"
+ },
+ "prompt08_graphics": {
+  "verdict": "warn",
+  "items": [
+   {
+    "id": "باب",
+    "where": "مسار تراكب",
+    "duration_s": 3.4,
+    "keyframes": 0,
+    "animated_curves": [],
+    "motion": null,
+    "verdict": "static_strong"
+   }
+  ],
+  "excluded_hidden": 0,
+  "static_strong_count": 1,
+  "static_warn_count": 0,
+  "warns": [
+   "تحذير صريح 08: جرافيك ثابت بلا keyframes متحركة أطول من 3.0ث — جرافيك «باب» (مسار تراكب) مدة=3.4ث كي_فريم=0؛ يحتاج حركة أو تصريح ثبات مقصود في house_spec.static_graphics_intentional"
+  ],
+  "errors": [],
+  "fails": []
+ },
+ "prompt14_sfx": {
+  "constants": {
+   "sfx_audible_floor_lufs": {
+    "value": -38.0,
+    "source": "مقترح معلن بانتظار تأكيد المستخدم"
+   },
+   "sfx_ceiling_lufs": {
+    "value": -28.0,
+    "source": "audio.sfx_ceiling_lufs (مشروع أو افتراضي مدمج)"
+   },
+   "sfx_below_dialogue_db": {
+    "value": 12.0,
+    "source": "audio.below_voice_db (مشروع أو افتراضي مدمج)"
+   },
+   "sfx_max_gap_db": {
+    "value": 18.0,
+    "source": "مقترح معلن بانتظار تأكيد المستخدم"
+   },
+   "sfx_max_raise_db": {
+    "value": 6.0,
+    "source": "مقترح معلن بانتظار تأكيد المستخدم"
+   }
+  },
+  "constants_pending_user_confirmation": true,
+  "applied": false,
+  "warns": [],
+  "errors": [],
+  "fails": [],
+  "stems": {
+   "dialogue_stem_lufs": null,
+   "bed_stem_lufs": null,
+   "sfx_stem_lufs": null,
+   "dialogue_to_bed_db": null,
+   "dialogue_to_sfx_db": null,
+   "stem_paths": {
+    "dialogue": null,
+    "bed": null,
+    "sfx": null
+   },
+   "stem_status": {
+    "dialogue": "not_applicable",
+    "bed": "not_applicable",
+    "sfx": "not_applicable"
+   },
+   "absent_declared": {
+    "dialogue": false,
+    "bed": false
+   },
+   "complete": false,
+   "errors": [],
+   "applied": false
+  },
+  "dialogue_tracks": [],
+  "sfx_tracks": [],
+  "unclassified_audio_tracks": [],
+  "verdict": "not_applicable",
+  "note": "لا مسار مؤثرات مصنف في المشروع — 14 لا ينطبق صراحة، لا ادعاء فحص مؤثرات مدمجة في الخام"
+ },
+ "prompt15_look_pass": {
+  "mean_luma": 0.2185,
+  "dark_threshold": 0.18,
+  "look_pass_item": "look_pass_15 (إضاءة/لون + جرافيك معًا — بند واحد)",
+  "warns": [],
+  "errors": [],
+  "fails": [],
+  "dark": false,
+  "verdict": "pass",
+  "sign_off_blocked": false,
+  "note": "إضاءة مقاسة 0.2185 فوق عتبة الظلمة 0.18 — look-pass غير مطلوب"
+ },
+ "errors": [],
+ "fails": [],
+ "warns": [
+  "تحذير صريح 08: جرافيك ثابت بلا keyframes متحركة أطول من 3.0ث — جرافيك «باب» (مسار تراكب) مدة=3.4ث كي_فريم=0؛ يحتاج حركة أو تصريح ثبات مقصود في house_spec.static_graphics_intentional"
+ ],
+ "delivery_blocked": [],
+ "applied_changes": [],
+ "note": "14 اقتراح فقط لم يُطبق؛ لا تعديل مكس/ناتج من هذه البوابات"
+}

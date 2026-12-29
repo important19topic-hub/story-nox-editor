@@ -1,0 +1,2666 @@
+{
+ "plan": "heldout",
+ "seed": 20270214,
+ "duration_s": 59.32,
+ "utterances": [
+  {
+   "index": 0,
+   "text": "حكت أم سعد إن الباب انفتح وحده آخر الليل",
+   "kind": "normal",
+   "start": 1.4,
+   "end": 4.371,
+   "pause_after": 3.0
+  },
+  {
+   "index": 1,
+   "text": "الصوت يعرف اسمك لا ترد عليه",
+   "kind": "whisper",
+   "start": 7.371,
+   "end": 9.918,
+   "pause_after": 3.2
+  },
+  {
+   "index": 2,
+   "text": "سكّر الباب واجلس مكانك الحين",
+   "kind": "shout",
+   "start": 13.118,
+   "end": 15.412,
+   "pause_after": 1.2
+  },
+  {
+   "index": 3,
+   "text": "سألت بدر عن السلم اللي فوق السطح",
+   "kind": "name_first",
+   "start": 16.612,
+   "end": 19.153,
+   "pause_after": 0.8
+  },
+  {
+   "index": 4,
+   "text": "سألت سعد عن السلم اللي فوق السطح",
+   "kind": "name_corr",
+   "start": 19.953,
+   "end": 22.161,
+   "pause_after": 1.1
+  },
+  {
+   "index": 5,
+   "text": "سمعنا الطرق سبعة وثلاثين مرة على الجدار",
+   "kind": "num_first",
+   "start": 23.261,
+   "end": 26.182,
+   "pause_after": 0.8
+  },
+  {
+   "index": 6,
+   "text": "سمعنا الطرق ثمانية وثلاثين مرة على الجدار",
+   "kind": "num_corr",
+   "start": 26.982,
+   "end": 29.585,
+   "pause_after": 1.1
+  },
+  {
+   "index": 7,
+   "text": "بدأت القصة ليلة الجمعة في شهر مارس الماضي",
+   "kind": "date_first",
+   "start": 30.685,
+   "end": 33.061,
+   "pause_after": 0.6
+  },
+  {
+   "index": 8,
+   "text": "لا أقصد شهر أبريل",
+   "kind": "interjection",
+   "start": 33.661,
+   "end": 34.969,
+   "pause_after": 0.55
+  },
+  {
+   "index": 9,
+   "text": "بدأت القصة ليلة الجمعة في شهر أبريل الماضي",
+   "kind": "date_corr",
+   "start": 35.519,
+   "end": 39.296,
+   "pause_after": 2.6
+  },
+  {
+   "index": 10,
+   "text": "وبعدها صرت أسمع صوت ثاني يردد كلامي وراي",
+   "kind": "overlap_main",
+   "start": 41.896,
+   "end": 44.508,
+   "pause_after": 1.5
+  },
+  {
+   "index": 11,
+   "text": "ومشيت على الدرج درجة درجة وأنا أعد الخطوات اللي وراي وأحاول ما ألتفت لين وصلت آخر درجة وسمعت الباب تحت ينفتح ببطء كأن أحد توه دخل البيت",
+   "kind": "long",
+   "start": 46.008,
+   "end": 55.841,
+   "pause_after": 1.0
+  },
+  {
+   "index": 12,
+   "text": "طلعنا الصبح وما رجعنا أبدا",
+   "kind": "normal",
+   "start": 56.841,
+   "end": 58.52,
+   "pause_after": 0.0
+  }
+ ],
+ "words_ref": [
+  {
+   "word": "حكت",
+   "start": 1.4,
+   "end": 1.598,
+   "utt": 0
+  },
+  {
+   "word": "أم",
+   "start": 1.607,
+   "end": 1.973,
+   "utt": 0
+  },
+  {
+   "word": "سعد",
+   "start": 1.977,
+   "end": 2.202,
+   "utt": 0
+  },
+  {
+   "word": "إن",
+   "start": 2.213,
+   "end": 2.41,
+   "utt": 0
+  },
+  {
+   "word": "الباب",
+   "start": 2.412,
+   "end": 2.846,
+   "utt": 0
+  },
+  {
+   "word": "انفتح",
+   "start": 2.85,
+   "end": 3.277,
+   "utt": 0
+  },
+  {
+   "word": "وحده",
+   "start": 3.284,
+   "end": 3.716,
+   "utt": 0
+  },
+  {
+   "word": "آخر",
+   "start": 3.726,
+   "end": 3.975,
+   "utt": 0
+  },
+  {
+   "word": "الليل",
+   "start": 3.977,
+   "end": 4.371,
+   "utt": 0
+  },
+  {
+   "word": "الصوت",
+   "start": 7.371,
+   "end": 7.766,
+   "utt": 1
+  },
+  {
+   "word": "يعرف",
+   "start": 7.767,
+   "end": 8.464,
+   "utt": 1
+  },
+  {
+   "word": "اسمك",
+   "start": 8.466,
+   "end": 8.836,
+   "utt": 1
+  },
+  {
+   "word": "لا",
+   "start": 8.841,
+   "end": 9.044,
+   "utt": 1
+  },
+  {
+   "word": "ترد",
+   "start": 9.051,
+   "end": 9.438,
+   "utt": 1
+  },
+  {
+   "word": "عليه",
+   "start": 9.445,
+   "end": 9.918,
+   "utt": 1
+  },
+  {
+   "word": "سكّر",
+   "start": 13.118,
+   "end": 13.519,
+   "utt": 2
+  },
+  {
+   "word": "الباب",
+   "start": 13.52,
+   "end": 14.004,
+   "utt": 2
+  },
+  {
+   "word": "واجلس",
+   "start": 14.014,
+   "end": 14.44,
+   "utt": 2
+  },
+  {
+   "word": "مكانك",
+   "start": 14.447,
+   "end": 15.021,
+   "utt": 2
+  },
+  {
+   "word": "الحين",
+   "start": 15.023,
+   "end": 15.412,
+   "utt": 2
+  },
+  {
+   "word": "سألت",
+   "start": 16.612,
+   "end": 17.053,
+   "utt": 3
+  },
+  {
+   "word": "بدر",
+   "start": 17.06,
+   "end": 17.501,
+   "utt": 3
+  },
+  {
+   "word": "عن",
+   "start": 17.502,
+   "end": 17.667,
+   "utt": 3
+  },
+  {
+   "word": "السلم",
+   "start": 17.674,
+   "end": 18.248,
+   "utt": 3
+  },
+  {
+   "word": "اللي",
+   "start": 18.251,
+   "end": 18.6,
+   "utt": 3
+  },
+  {
+   "word": "فوق",
+   "start": 18.604,
+   "end": 18.789,
+   "utt": 3
+  },
+  {
+   "word": "السطح",
+   "start": 18.797,
+   "end": 19.153,
+   "utt": 3
+  },
+  {
+   "word": "سألت",
+   "start": 19.953,
+   "end": 20.34,
+   "utt": 4
+  },
+  {
+   "word": "سعد",
+   "start": 20.349,
+   "end": 20.619,
+   "utt": 4
+  },
+  {
+   "word": "عن",
+   "start": 20.622,
+   "end": 20.811,
+   "utt": 4
+  },
+  {
+   "word": "السلم",
+   "start": 20.816,
+   "end": 21.166,
+   "utt": 4
+  },
+  {
+   "word": "اللي",
+   "start": 21.168,
+   "end": 21.566,
+   "utt": 4
+  },
+  {
+   "word": "فوق",
+   "start": 21.574,
+   "end": 21.841,
+   "utt": 4
+  },
+  {
+   "word": "السطح",
+   "start": 21.845,
+   "end": 22.161,
+   "utt": 4
+  },
+  {
+   "word": "سمعنا",
+   "start": 23.261,
+   "end": 23.695,
+   "utt": 5
+  },
+  {
+   "word": "الطرق",
+   "start": 23.699,
+   "end": 24.089,
+   "utt": 5
+  },
+  {
+   "word": "سبعة",
+   "start": 24.093,
+   "end": 24.478,
+   "utt": 5
+  },
+  {
+   "word": "وثلاثين",
+   "start": 24.48,
+   "end": 25.081,
+   "utt": 5
+  },
+  {
+   "word": "مرة",
+   "start": 25.087,
+   "end": 25.291,
+   "utt": 5
+  },
+  {
+   "word": "على",
+   "start": 25.299,
+   "end": 25.498,
+   "utt": 5
+  },
+  {
+   "word": "الجدار",
+   "start": 25.507,
+   "end": 26.182,
+   "utt": 5
+  },
+  {
+   "word": "سمعنا",
+   "start": 26.982,
+   "end": 27.182,
+   "utt": 6
+  },
+  {
+   "word": "الطرق",
+   "start": 27.185,
+   "end": 27.61,
+   "utt": 6
+  },
+  {
+   "word": "ثمانية",
+   "start": 27.617,
+   "end": 28.173,
+   "utt": 6
+  },
+  {
+   "word": "وثلاثين",
+   "start": 28.181,
+   "end": 28.737,
+   "utt": 6
+  },
+  {
+   "word": "مرة",
+   "start": 28.742,
+   "end": 28.954,
+   "utt": 6
+  },
+  {
+   "word": "على",
+   "start": 28.962,
+   "end": 29.125,
+   "utt": 6
+  },
+  {
+   "word": "الجدار",
+   "start": 29.132,
+   "end": 29.585,
+   "utt": 6
+  },
+  {
+   "word": "بدأت",
+   "start": 30.685,
+   "end": 31.063,
+   "utt": 7
+  },
+  {
+   "word": "القصة",
+   "start": 31.07,
+   "end": 31.43,
+   "utt": 7
+  },
+  {
+   "word": "ليلة",
+   "start": 31.43,
+   "end": 31.573,
+   "utt": 7
+  },
+  {
+   "word": "الجمعة",
+   "start": 31.581,
+   "end": 31.841,
+   "utt": 7
+  },
+  {
+   "word": "في",
+   "start": 31.848,
+   "end": 32.007,
+   "utt": 7
+  },
+  {
+   "word": "شهر",
+   "start": 32.013,
+   "end": 32.196,
+   "utt": 7
+  },
+  {
+   "word": "مارس",
+   "start": 32.208,
+   "end": 32.563,
+   "utt": 7
+  },
+  {
+   "word": "الماضي",
+   "start": 32.57,
+   "end": 33.061,
+   "utt": 7
+  },
+  {
+   "word": "لا",
+   "start": 33.661,
+   "end": 33.892,
+   "utt": 8
+  },
+  {
+   "word": "أقصد",
+   "start": 33.898,
+   "end": 34.28,
+   "utt": 8
+  },
+  {
+   "word": "شهر",
+   "start": 34.292,
+   "end": 34.496,
+   "utt": 8
+  },
+  {
+   "word": "أبريل",
+   "start": 34.505,
+   "end": 34.969,
+   "utt": 8
+  },
+  {
+   "word": "بدأت",
+   "start": 35.519,
+   "end": 35.969,
+   "utt": 9
+  },
+  {
+   "word": "القصة",
+   "start": 35.98,
+   "end": 36.424,
+   "utt": 9
+  },
+  {
+   "word": "ليلة",
+   "start": 36.429,
+   "end": 36.877,
+   "utt": 9
+  },
+  {
+   "word": "الجمعة",
+   "start": 36.879,
+   "end": 37.51,
+   "utt": 9
+  },
+  {
+   "word": "في",
+   "start": 37.518,
+   "end": 37.8,
+   "utt": 9
+  },
+  {
+   "word": "شهر",
+   "start": 37.804,
+   "end": 37.998,
+   "utt": 9
+  },
+  {
+   "word": "أبريل",
+   "start": 38.006,
+   "end": 38.53,
+   "utt": 9
+  },
+  {
+   "word": "الماضي",
+   "start": 38.54,
+   "end": 39.296,
+   "utt": 9
+  },
+  {
+   "word": "وبعدها",
+   "start": 41.896,
+   "end": 42.311,
+   "utt": 10
+  },
+  {
+   "word": "صرت",
+   "start": 42.321,
+   "end": 42.481,
+   "utt": 10
+  },
+  {
+   "word": "أسمع",
+   "start": 42.488,
+   "end": 42.843,
+   "utt": 10
+  },
+  {
+   "word": "صوت",
+   "start": 42.854,
+   "end": 43.039,
+   "utt": 10
+  },
+  {
+   "word": "ثاني",
+   "start": 43.047,
+   "end": 43.544,
+   "utt": 10
+  },
+  {
+   "word": "يردد",
+   "start": 43.55,
+   "end": 43.909,
+   "utt": 10
+  },
+  {
+   "word": "كلامي",
+   "start": 43.918,
+   "end": 44.262,
+   "utt": 10
+  },
+  {
+   "word": "وراي",
+   "start": 44.27,
+   "end": 44.508,
+   "utt": 10
+  },
+  {
+   "word": "ومشيت",
+   "start": 46.008,
+   "end": 46.448,
+   "utt": 11
+  },
+  {
+   "word": "على",
+   "start": 46.453,
+   "end": 46.908,
+   "utt": 11
+  },
+  {
+   "word": "الدرج",
+   "start": 46.913,
+   "end": 47.349,
+   "utt": 11
+  },
+  {
+   "word": "درجة",
+   "start": 47.358,
+   "end": 47.801,
+   "utt": 11
+  },
+  {
+   "word": "درجة",
+   "start": 47.806,
+   "end": 48.209,
+   "utt": 11
+  },
+  {
+   "word": "وأنا",
+   "start": 48.22,
+   "end": 48.73,
+   "utt": 11
+  },
+  {
+   "word": "أعد",
+   "start": 48.73,
+   "end": 48.927,
+   "utt": 11
+  },
+  {
+   "word": "الخطوات",
+   "start": 48.933,
+   "end": 49.548,
+   "utt": 11
+  },
+  {
+   "word": "اللي",
+   "start": 49.551,
+   "end": 49.991,
+   "utt": 11
+  },
+  {
+   "word": "وراي",
+   "start": 50.002,
+   "end": 50.452,
+   "utt": 11
+  },
+  {
+   "word": "وأحاول",
+   "start": 50.456,
+   "end": 50.84,
+   "utt": 11
+  },
+  {
+   "word": "ما",
+   "start": 50.842,
+   "end": 50.996,
+   "utt": 11
+  },
+  {
+   "word": "ألتفت",
+   "start": 51.0,
+   "end": 51.22,
+   "utt": 11
+  },
+  {
+   "word": "لين",
+   "start": 51.229,
+   "end": 51.516,
+   "utt": 11
+  },
+  {
+   "word": "وصلت",
+   "start": 51.52,
+   "end": 51.904,
+   "utt": 11
+  },
+  {
+   "word": "آخر",
+   "start": 51.91,
+   "end": 52.135,
+   "utt": 11
+  },
+  {
+   "word": "درجة",
+   "start": 52.139,
+   "end": 52.311,
+   "utt": 11
+  },
+  {
+   "word": "وسمعت",
+   "start": 52.32,
+   "end": 52.785,
+   "utt": 11
+  },
+  {
+   "word": "الباب",
+   "start": 52.786,
+   "end": 53.378,
+   "utt": 11
+  },
+  {
+   "word": "تحت",
+   "start": 53.381,
+   "end": 53.641,
+   "utt": 11
+  },
+  {
+   "word": "ينفتح",
+   "start": 53.643,
+   "end": 54.068,
+   "utt": 11
+  },
+  {
+   "word": "ببطء",
+   "start": 54.075,
+   "end": 54.526,
+   "utt": 11
+  },
+  {
+   "word": "كأن",
+   "start": 54.535,
+   "end": 54.769,
+   "utt": 11
+  },
+  {
+   "word": "أحد",
+   "start": 54.775,
+   "end": 54.97,
+   "utt": 11
+  },
+  {
+   "word": "توه",
+   "start": 54.97,
+   "end": 55.159,
+   "utt": 11
+  },
+  {
+   "word": "دخل",
+   "start": 55.16,
+   "end": 55.356,
+   "utt": 11
+  },
+  {
+   "word": "البيت",
+   "start": 55.365,
+   "end": 55.841,
+   "utt": 11
+  },
+  {
+   "word": "طلعنا",
+   "start": 56.841,
+   "end": 57.191,
+   "utt": 12
+  },
+  {
+   "word": "الصبح",
+   "start": 57.193,
+   "end": 57.505,
+   "utt": 12
+  },
+  {
+   "word": "وما",
+   "start": 57.505,
+   "end": 57.862,
+   "utt": 12
+  },
+  {
+   "word": "رجعنا",
+   "start": 57.867,
+   "end": 58.163,
+   "utt": 12
+  },
+  {
+   "word": "أبدا",
+   "start": 58.163,
+   "end": 58.52,
+   "utt": 12
+  }
+ ],
+ "events": [
+  {
+   "type": "whisper",
+   "start": 7.371,
+   "end": 9.918,
+   "rel_db": -27.0
+  },
+  {
+   "type": "shout_clipped",
+   "start": 13.118,
+   "end": 15.412,
+   "rel_db": 12.0,
+   "clip_ratio": 0.312
+  },
+  {
+   "type": "laugh",
+   "start": 5.071,
+   "end": 6.421,
+   "rel_db": 6.0
+  },
+  {
+   "type": "cry",
+   "start": 10.718,
+   "end": 12.418,
+   "rel_db": -3.0
+  },
+  {
+   "type": "overlap_voice",
+   "start": 43.071,
+   "end": 45.478,
+   "rel_db": -6.0
+  },
+  {
+   "type": "background_music",
+   "start": 0.0,
+   "end": 59.32,
+   "rel_db": -16.0,
+   "note": "باد+إيقاع+أربيجو متحرك"
+  },
+  {
+   "type": "echo",
+   "start": 0.0,
+   "end": 59.32,
+   "taps": [
+    {
+     "delay_s": 0.19,
+     "gain_db": -12.0
+    },
+    {
+     "delay_s": 0.38,
+     "gain_db": -18.0
+    }
+   ]
+  }
+ ],
+ "layer": {
+  "whisper_db": -27.0,
+  "shout_db": 12.0,
+  "music_db": -16.0,
+  "laugh_db": 6.0,
+  "cry_db": -3.0,
+  "overlap_db": -6.0,
+  "room_db": -31.0
+ },
+ "evaluation": {
+  "plan": "heldout",
+  "seed": 20270214,
+  "duration_s": 59.32,
+  "layer": {
+   "whisper_db": -27.0,
+   "shout_db": 12.0,
+   "music_db": -16.0,
+   "laugh_db": 6.0,
+   "cry_db": -3.0,
+   "overlap_db": -6.0,
+   "room_db": -31.0
+  },
+  "echo_taps": [
+   [
+    0.19,
+    -12.0
+   ],
+   [
+    0.38,
+    -18.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whisper",
+    "start": 7.371,
+    "end": 9.918,
+    "rel_db": -27.0
+   },
+   {
+    "type": "shout_clipped",
+    "start": 13.118,
+    "end": 15.412,
+    "rel_db": 12.0,
+    "clip_ratio": 0.312
+   },
+   {
+    "type": "laugh",
+    "start": 5.071,
+    "end": 6.421,
+    "rel_db": 6.0
+   },
+   {
+    "type": "cry",
+    "start": 10.718,
+    "end": 12.418,
+    "rel_db": -3.0
+   },
+   {
+    "type": "overlap_voice",
+    "start": 43.071,
+    "end": 45.478,
+    "rel_db": -6.0
+   },
+   {
+    "type": "background_music",
+    "start": 0.0,
+    "end": 59.32,
+    "rel_db": -16.0,
+    "note": "باد+إيقاع+أربيجو متحرك"
+   },
+   {
+    "type": "echo",
+    "start": 0.0,
+    "end": 59.32,
+    "taps": [
+     {
+      "delay_s": 0.19,
+      "gain_db": -12.0
+     },
+     {
+      "delay_s": 0.38,
+      "gain_db": -18.0
+     }
+    ]
+   }
+  ],
+  "whisper_coverage_before": 0.0,
+  "whisper_coverage_after": 1.0,
+  "false_island_s_before": 6.588,
+  "false_island_s_after": 0.277,
+  "silence_before": {
+   "proposals": 4,
+   "speech_eaten_s": 2.547
+  },
+  "silence_after": {
+   "proposals": 7,
+   "speech_eaten_s": 0.0
+  },
+  "alignment_before": {
+   "mae_start_s": 0.4543,
+   "mae_end_s": 0.4921,
+   "median_start_s": 0.216,
+   "p90_start_s": 0.9239,
+   "max_start_s": 3.233,
+   "within_100ms": 0.259,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "alignment_after": {
+   "mae_start_s": 0.0814,
+   "mae_end_s": 0.0873,
+   "median_start_s": 0.013,
+   "p90_start_s": 0.2275,
+   "max_start_s": 0.456,
+   "within_100ms": 0.685,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "retakes_before": {
+   "expected": [
+    3,
+    5,
+    7
+   ],
+   "proposed": [
+    3,
+    5
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 1,
+   "correction_flags": 2,
+   "kinds": [
+    "name_or_word",
+    "number"
+   ]
+  },
+  "retakes_after": {
+   "expected": [
+    3,
+    5,
+    7
+   ],
+   "proposed": [
+    3,
+    5,
+    7
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "correction_flags": 3,
+   "kinds": [
+    "date",
+    "name_or_word",
+    "number"
+   ]
+  },
+  "nonverbal": {
+   "laugh": {
+    "before_flagged": false,
+    "after_flagged": true,
+    "before_island_coverage": 1.0,
+    "after_island_coverage": 0.993
+   },
+   "cry": {
+    "before_flagged": false,
+    "after_flagged": true,
+    "before_island_coverage": 1.0,
+    "after_island_coverage": 0.941
+   },
+   "overlap_voice": {
+    "before_flagged": false,
+    "after_flagged": true,
+    "before_island_coverage": 0.81,
+    "after_island_coverage": 0.594
+   }
+  },
+  "dynamics_before": {
+   "range_db": 11.08,
+   "proposals": 3
+  },
+  "dynamics_after": {
+   "range_before_db": 24.1,
+   "range_after_simulated_db": 1.19,
+   "proposals": [
+    {
+     "start": 5.08,
+     "end": 6.46,
+     "kind": "laugh",
+     "rms_db": -17.09,
+     "peak_db": -0.09,
+     "clip_plateau90": 0.0004,
+     "target_rms_db": -22.91,
+     "proposed_gain_db": -5.82,
+     "limiter_ceiling_dbtp": -1.0,
+     "action": "propose_gain_ride",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "ضحك عالٍ: خفض + محدِّد باعتماد"
+    },
+    {
+     "start": 7.32,
+     "end": 9.98,
+     "kind": "whisper",
+     "rms_db": -38.65,
+     "peak_db": -22.97,
+     "clip_plateau90": 0.0,
+     "target_rms_db": -22.91,
+     "proposed_gain_db": 15.74,
+     "limiter_ceiling_dbtp": null,
+     "action": "propose_gain_ride",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "همس أخف: الرفع يرفع موسيقى أعلى معه، سقف +18dB ومراجعة سماعية"
+    },
+    {
+     "start": 13.12,
+     "end": 15.46,
+     "kind": "shout",
+     "rms_db": -14.55,
+     "peak_db": -8.19,
+     "clip_plateau90": 0.0144,
+     "target_rms_db": -22.91,
+     "proposed_gain_db": -8.36,
+     "limiter_ceiling_dbtp": -1.0,
+     "action": "propose_gain_ride",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "صراخ مقصوص: خفض + محدِّد، والقصّ الأصلي لا يُسترد"
+    },
+    {
+     "start": null,
+     "end": null,
+     "kind": "background_music",
+     "pause_rms_db": -36.37,
+     "target_rms_db": -22.91,
+     "proposed_gain_db": -6.0,
+     "limiter_ceiling_dbtp": null,
+     "action": "propose_music_duck",
+     "auto_apply": false,
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "موسيقى وقفات عالية نسبيًا: خفض/ducking مقترح تحت الكلام باعتماد، لا تطبيق آلي"
+    }
+   ]
+  },
+  "islands_before": [
+   {
+    "start": 1.0,
+    "end": 4.56,
+    "rms_db_rel_median": 0.03,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 5.0,
+    "end": 6.64,
+    "rms_db_rel_median": 5.59,
+    "clip_ratio": 0.0001,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 10.5,
+    "end": 12.56,
+    "rms_db_rel_median": -3.15,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 13.12,
+    "end": 16.04,
+    "rms_db_rel_median": 7.93,
+    "clip_ratio": 0.0,
+    "kind": "shout",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 16.5,
+    "end": 19.32,
+    "rms_db_rel_median": 0.32,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 19.96,
+    "end": 22.54,
+    "rms_db_rel_median": -0.11,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 23.26,
+    "end": 26.5,
+    "rms_db_rel_median": 0.0,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 26.98,
+    "end": 29.76,
+    "rms_db_rel_median": -0.09,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 30.5,
+    "end": 40.02,
+    "rms_db_rel_median": -0.43,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 41.9,
+    "end": 45.02,
+    "rms_db_rel_median": 0.62,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 46.0,
+    "end": 59.02,
+    "rms_db_rel_median": -0.06,
+    "clip_ratio": 0.0,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   }
+  ],
+  "islands_after": [
+   {
+    "start": 1.4,
+    "end": 4.38,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.26,
+    "clip_plateau90": 0.0004,
+    "f0_median": 125,
+    "duty": 0.99,
+    "per_median": 0.6,
+    "flat_median": 0.013,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 5.08,
+    "end": 6.46,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 5.82,
+    "clip_plateau90": 0.0004,
+    "f0_median": 188,
+    "duty": 0.35,
+    "per_median": 0.65,
+    "flat_median": 0.0228,
+    "kind": "laugh",
+    "protected_from_silence_cut": true
+   },
+   {
+    "start": 7.32,
+    "end": 9.98,
+    "envelope_peaks": 8,
+    "modulation_ratio": 0.418,
+    "kind": "whisper",
+    "protected_from_silence_cut": true,
+    "rms_db_rel_median": -15.74,
+    "clip_plateau90": 0.0,
+    "f0_median": 167,
+    "duty": 0.97,
+    "per_median": 0.3,
+    "flat_median": 0.1603
+   },
+   {
+    "start": 10.76,
+    "end": 12.36,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -2.67,
+    "clip_plateau90": 0.0004,
+    "f0_median": 267,
+    "duty": 0.96,
+    "per_median": 0.87,
+    "flat_median": 0.0027,
+    "kind": "cry",
+    "protected_from_silence_cut": true
+   },
+   {
+    "start": 13.12,
+    "end": 15.46,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 8.36,
+    "clip_plateau90": 0.0144,
+    "f0_median": 113,
+    "duty": 0.98,
+    "per_median": 0.58,
+    "flat_median": 0.031,
+    "kind": "shout",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 16.62,
+    "end": 19.16,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.23,
+    "clip_plateau90": 0.0009,
+    "f0_median": 110,
+    "duty": 0.98,
+    "per_median": 0.55,
+    "flat_median": 0.0165,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 19.96,
+    "end": 22.16,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.02,
+    "clip_plateau90": 0.0004,
+    "f0_median": 107,
+    "duty": 0.99,
+    "per_median": 0.53,
+    "flat_median": 0.0202,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 23.26,
+    "end": 26.18,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -0.09,
+    "clip_plateau90": 0.0006,
+    "f0_median": 120,
+    "duty": 1.0,
+    "per_median": 0.59,
+    "flat_median": 0.0123,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 26.98,
+    "end": 29.58,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -0.34,
+    "clip_plateau90": 0.0001,
+    "f0_median": 117,
+    "duty": 0.99,
+    "per_median": 0.57,
+    "flat_median": 0.0169,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 30.68,
+    "end": 33.06,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.25,
+    "clip_plateau90": 0.0007,
+    "f0_median": 113,
+    "duty": 1.0,
+    "per_median": 0.55,
+    "flat_median": 0.0161,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 33.66,
+    "end": 34.96,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -0.15,
+    "clip_plateau90": 0.0007,
+    "f0_median": 110,
+    "duty": 0.98,
+    "per_median": 0.54,
+    "flat_median": 0.0162,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 35.52,
+    "end": 39.3,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.0,
+    "clip_plateau90": 0.0011,
+    "f0_median": 108,
+    "duty": 0.98,
+    "per_median": 0.52,
+    "flat_median": 0.0161,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 41.9,
+    "end": 44.5,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": 0.85,
+    "clip_plateau90": 0.0004,
+    "f0_median": 124,
+    "duty": 0.99,
+    "per_median": 0.55,
+    "flat_median": 0.026,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 46.0,
+    "end": 55.88,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -0.06,
+    "clip_plateau90": 0.0003,
+    "f0_median": 120,
+    "duty": 0.99,
+    "per_median": 0.59,
+    "flat_median": 0.0148,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   },
+   {
+    "start": 56.84,
+    "end": 58.52,
+    "edge_trimmed_to_core": true,
+    "rms_db_rel_median": -0.19,
+    "clip_plateau90": 0.0006,
+    "f0_median": 113,
+    "duty": 1.0,
+    "per_median": 0.55,
+    "flat_median": 0.0227,
+    "kind": "normal",
+    "protected_from_silence_cut": false
+   }
+  ],
+  "bursts_after": [],
+  "vad_meta_after": {
+   "floor_db": -51.92,
+   "ref_db": -25.74,
+   "islands": 15,
+   "kinds": {
+    "normal": 11,
+    "whisper": 1,
+    "shout": 1,
+    "laugh": 1,
+    "cry": 1
+   },
+   "echo_taps": [
+    {
+     "delay_s": 0.19,
+     "gain": 0.273,
+     "cepstrum": 0.1031,
+     "applied": true,
+     "note": "إلغاء صدى لإشارة التحليل فقط"
+    },
+    {
+     "delay_s": 0.38,
+     "gain": 0.047,
+     "cepstrum": 0.0119,
+     "applied": true,
+     "note": "إلغاء صدى لإشارة التحليل فقط"
+    }
+   ],
+   "suppress": {
+    "method": "stationary_tonal_suppression_analysis_only",
+    "tonal_bin_ratio": 0.0082,
+    "mean_gain": 0.673,
+    "note": "إشارة تحليل فقط؛ صوت النشر لا يُمس"
+   },
+   "review_flags": [
+    {
+     "type": "nonverbal_review",
+     "kind": "laugh",
+     "start": 5.08,
+     "end": 6.46,
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "حدث غير كلامي/موسيقي محتمل (laugh): حماية من قص الصمت ومراجعة، لا حذف آلي"
+    },
+    {
+     "type": "nonverbal_review",
+     "kind": "cry",
+     "start": 10.76,
+     "end": 12.36,
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "حدث غير كلامي/موسيقي محتمل (cry): حماية من قص الصمت ومراجعة، لا حذف آلي"
+    },
+    {
+     "type": "overlap_review",
+     "start": 43.28,
+     "end": 44.5,
+     "flat_median_window": 0.0411,
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تسطّح طيفي عالٍ مستدام داخل جزيرة: تداخل صوتين محتمل، ثقة محاذاة أقل ومراجعة سماعية، لا قص آلي"
+    }
+   ],
+   "method": "echo_cancel+tonal_guard+broadband_whisper+nonverbal_pitch_am+overlap_flatness"
+  },
+  "auto_delete_any": false,
+  "auto_apply_any": false
+ },
+ "proposals_v5": {
+  "proposals": [
+   {
+    "first_index": 3,
+    "second_index": 4,
+    "type": "محاولة معادة",
+    "action": "propose_cut",
+    "cut": {
+     "start": 16.612,
+     "end": 19.153
+    },
+    "first": {
+     "start": 16.612,
+     "end": 19.153,
+     "text": "سألت بدر عن السلم اللي فوق السطح"
+    },
+    "second": {
+     "start": 19.953,
+     "end": 22.161,
+     "text": "سألت سعد عن السلم اللي فوق السطح"
+    },
+    "gap_seconds": 0.8,
+    "similarity": {
+     "score": 0.921,
+     "score_v2": 0.6894,
+     "bonus": 0.11,
+     "dice_concepts": 0.8,
+     "containment": 0.8,
+     "dice_tokens": 0.8,
+     "sequence": 0.9375,
+     "lcs": 0.8,
+     "prefix": false,
+     "prefix_incomplete": false,
+     "new_content_ratio": 0.2,
+     "shared_concepts": [
+      "سؤال_فعل",
+      "سطح",
+      "سلم",
+      "فوق"
+     ],
+     "cues": [
+      "بداية مفاهيم مشتركة",
+      "احتواء نواة قوي"
+     ],
+     "corrections": [],
+     "penalties": [],
+     "severe_penalty": false
+    },
+    "confidence": 0.82,
+    "reason": "نفس المعنى في محاولة تالية قريبة؛ تُبقى الأخيرة؛ مع علم تصحيح صريح (لا قص صامت)",
+    "keep": "الأخيرة",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "correction_flag": {
+     "type": "correction_review",
+     "first_index": 3,
+     "second_index": 4,
+     "correction": {
+      "kind": "name_or_word",
+      "frame_tokens": 6,
+      "changes": [
+       {
+        "from": "بدر",
+        "to": "سعد"
+       }
+      ],
+      "containment": 0.857
+     },
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تغيّر اسم/كلمة بين محاولتين بنفس الإطار: بدر←سعد؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+    }
+   },
+   {
+    "first_index": 5,
+    "second_index": 6,
+    "type": "تصحيح اسم/رقم",
+    "action": "propose_cut",
+    "cut": {
+     "start": 23.261,
+     "end": 26.182
+    },
+    "first": {
+     "start": 23.261,
+     "end": 26.182,
+     "text": "سمعنا الطرق سبعة وثلاثين مرة على الجدار"
+    },
+    "second": {
+     "start": 26.982,
+     "end": 29.585,
+     "text": "سمعنا الطرق ثمانية وثلاثين مرة على الجدار"
+    },
+    "gap_seconds": 0.8,
+    "correction_flag": {
+     "type": "correction_review",
+     "first_index": 5,
+     "second_index": 6,
+     "correction": {
+      "kind": "number",
+      "frame_tokens": 6,
+      "changes": [
+       {
+        "from": "سبعة",
+        "to": "ثمانية"
+       }
+      ],
+      "containment": 0.857
+     },
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تغيّر رقم بين محاولتين بنفس الإطار: سبعة←ثمانية؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+    },
+    "confidence": 0.78,
+    "reason": "نفس الإطار مع تصحيح رقم؛ تُبقى الأخيرة باعتماد بشري",
+    "keep": "الأخيرة",
+    "auto_delete": false,
+    "needs_human_approval": true
+   },
+   {
+    "first_index": 7,
+    "second_index": 9,
+    "type": "تصحيح تاريخ",
+    "action": "propose_cut",
+    "cut": {
+     "start": 30.685,
+     "end": 33.061
+    },
+    "first": {
+     "start": 30.685,
+     "end": 33.061,
+     "text": "بدأت القصة ليلة الجمعة في شهر مارس الماضي"
+    },
+    "second": {
+     "start": 35.519,
+     "end": 39.296,
+     "text": "بدأت القصة ليلة الجمعة في شهر أبريل الماضي"
+    },
+    "gap_seconds": 2.458,
+    "interjection": {
+     "index": 8,
+     "text": "لا أقصد شهر أبريل",
+     "start": 33.661,
+     "end": 34.969
+    },
+    "correction_flag": {
+     "type": "correction_review",
+     "first_index": 7,
+     "second_index": 9,
+     "correction": {
+      "kind": "date",
+      "frame_tokens": 7,
+      "changes": [
+       {
+        "from": "مارس",
+        "to": "أبريل",
+        "op": "replace"
+       }
+      ],
+      "containment": 0.875
+     },
+     "interjection": {
+      "index": 8,
+      "text": "لا أقصد شهر أبريل",
+      "start": 33.661,
+      "end": 34.969
+     },
+     "action": "propose_review",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "تغيّر تاريخ بين محاولتين بنفس الإطار: مارس←أبريل (بينهما اعتراض قصير يحتاج قرارًا)؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+    },
+    "confidence": 0.78,
+    "reason": "نفس الإطار مع تصحيح تاريخ وبينهما اعتراض قصير؛ تُبقى الأخيرة باعتماد بشري",
+    "keep": "الأخيرة",
+    "auto_delete": false,
+    "needs_human_approval": true
+   }
+  ],
+  "review_flags": [
+   {
+    "type": "correction_review",
+    "first_index": 3,
+    "second_index": 4,
+    "correction": {
+     "kind": "name_or_word",
+     "frame_tokens": 6,
+     "changes": [
+      {
+       "from": "بدر",
+       "to": "سعد"
+      }
+     ],
+     "containment": 0.857
+    },
+    "action": "propose_review",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "تغيّر اسم/كلمة بين محاولتين بنفس الإطار: بدر←سعد؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+   },
+   {
+    "type": "correction_review",
+    "first_index": 5,
+    "second_index": 6,
+    "correction": {
+     "kind": "number",
+     "frame_tokens": 6,
+     "changes": [
+      {
+       "from": "سبعة",
+       "to": "ثمانية"
+      }
+     ],
+     "containment": 0.857
+    },
+    "action": "propose_review",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "تغيّر رقم بين محاولتين بنفس الإطار: سبعة←ثمانية؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+   },
+   {
+    "type": "correction_review",
+    "first_index": 7,
+    "second_index": 9,
+    "correction": {
+     "kind": "date",
+     "frame_tokens": 7,
+     "changes": [
+      {
+       "from": "مارس",
+       "to": "أبريل",
+       "op": "replace"
+      }
+     ],
+     "containment": 0.875
+    },
+    "interjection": {
+     "index": 8,
+     "text": "لا أقصد شهر أبريل",
+     "start": 33.661,
+     "end": 34.969
+    },
+    "action": "propose_review",
+    "auto_delete": false,
+    "needs_human_approval": true,
+    "note": "تغيّر تاريخ بين محاولتين بنفس الإطار: مارس←أبريل (بينهما اعتراض قصير يحتاج قرارًا)؛ تأكد أنه تصحيح لا تقدّم سردي مقصود"
+   }
+  ],
+  "auto_delete": false,
+  "needs_human_approval": true,
+  "note": "اقتراحات فقط؛ تصحيح اسم/رقم/تاريخ بعلم صريح وثقة مقصوصة، تُبقى الأخيرة"
+ },
+ "silence_proposals_v5": [
+  {
+   "type": "silence_trim",
+   "start": 0.0,
+   "end": 1.4,
+   "duration": 1.4,
+   "proposed_cut": {
+    "start": 0.25,
+    "end": 1.15
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 15.46,
+   "end": 16.62,
+   "duration": 1.16,
+   "proposed_cut": {
+    "start": 15.71,
+    "end": 16.37
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 22.16,
+   "end": 23.26,
+   "duration": 1.1,
+   "proposed_cut": {
+    "start": 22.41,
+    "end": 23.01
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 29.58,
+   "end": 30.68,
+   "duration": 1.1,
+   "proposed_cut": {
+    "start": 29.83,
+    "end": 30.43
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 39.3,
+   "end": 41.9,
+   "duration": 2.6,
+   "proposed_cut": {
+    "start": 39.55,
+    "end": 41.65
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 44.5,
+   "end": 46.0,
+   "duration": 1.5,
+   "proposed_cut": {
+    "start": 44.75,
+    "end": 45.75
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  },
+  {
+   "type": "silence_trim",
+   "start": 55.88,
+   "end": 56.84,
+   "duration": 0.96,
+   "proposed_cut": {
+    "start": 56.13,
+    "end": 56.59
+   },
+   "keep_each_side_s": 0.25,
+   "bursts_inside": [],
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut",
+   "note": "وقفة بين جزر v5 (قد تحوي موسيقى أعلى/صدى: اعتماد صريح قبل القص)"
+  }
+ ],
+ "aligned_words_v5": [
+  {
+   "word": "حكت",
+   "start": 1.4,
+   "end": 1.58,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أم",
+   "start": 1.6,
+   "end": 1.76,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سعد",
+   "start": 1.78,
+   "end": 1.95,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "إن",
+   "start": 1.97,
+   "end": 2.38,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الباب",
+   "start": 2.4,
+   "end": 2.75,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "انفتح",
+   "start": 2.77,
+   "end": 3.25,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وحده",
+   "start": 3.27,
+   "end": 3.69,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "آخر",
+   "start": 3.71,
+   "end": 3.94,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الليل",
+   "start": 3.96,
+   "end": 4.38,
+   "sent": 0,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الصوت",
+   "start": 7.32,
+   "end": 7.83,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "يعرف",
+   "start": 7.85,
+   "end": 8.37,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "اسمك",
+   "start": 8.39,
+   "end": 8.89,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "لا",
+   "start": 8.91,
+   "end": 9.16,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ترد",
+   "start": 9.18,
+   "end": 9.48,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "عليه",
+   "start": 9.5,
+   "end": 9.98,
+   "sent": 1,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سكّر",
+   "start": 13.12,
+   "end": 13.33,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الباب",
+   "start": 13.35,
+   "end": 13.99,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "واجلس",
+   "start": 14.01,
+   "end": 14.42,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "مكانك",
+   "start": 14.44,
+   "end": 15.0,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الحين",
+   "start": 15.02,
+   "end": 15.46,
+   "sent": 2,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سألت",
+   "start": 16.62,
+   "end": 17.03,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "بدر",
+   "start": 17.05,
+   "end": 17.23,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "عن",
+   "start": 17.25,
+   "end": 17.64,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "السلم",
+   "start": 17.66,
+   "end": 18.0,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "اللي",
+   "start": 18.02,
+   "end": 18.43,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "فوق",
+   "start": 18.45,
+   "end": 18.76,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "السطح",
+   "start": 18.78,
+   "end": 19.16,
+   "sent": 3,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سألت",
+   "start": 19.96,
+   "end": 20.32,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سعد",
+   "start": 20.34,
+   "end": 20.59,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "عن",
+   "start": 20.61,
+   "end": 20.78,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "السلم",
+   "start": 20.8,
+   "end": 21.14,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "اللي",
+   "start": 21.16,
+   "end": 21.54,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "فوق",
+   "start": 21.56,
+   "end": 21.81,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "السطح",
+   "start": 21.83,
+   "end": 22.16,
+   "sent": 4,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سمعنا",
+   "start": 23.26,
+   "end": 23.67,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الطرق",
+   "start": 23.69,
+   "end": 24.07,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سبعة",
+   "start": 24.09,
+   "end": 24.46,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وثلاثين",
+   "start": 24.48,
+   "end": 25.07,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "مرة",
+   "start": 25.09,
+   "end": 25.27,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "على",
+   "start": 25.29,
+   "end": 25.48,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الجدار",
+   "start": 25.5,
+   "end": 26.18,
+   "sent": 5,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "سمعنا",
+   "start": 26.98,
+   "end": 27.31,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الطرق",
+   "start": 27.33,
+   "end": 27.64,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ثمانية",
+   "start": 27.66,
+   "end": 28.17,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وثلاثين",
+   "start": 28.19,
+   "end": 28.71,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "مرة",
+   "start": 28.73,
+   "end": 28.93,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "على",
+   "start": 28.95,
+   "end": 29.1,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الجدار",
+   "start": 29.12,
+   "end": 29.58,
+   "sent": 6,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "بدأت",
+   "start": 30.68,
+   "end": 31.03,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "القصة",
+   "start": 31.05,
+   "end": 31.21,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ليلة",
+   "start": 31.23,
+   "end": 31.55,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الجمعة",
+   "start": 31.57,
+   "end": 31.99,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "في",
+   "start": 32.01,
+   "end": 32.17,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "شهر",
+   "start": 32.19,
+   "end": 32.31,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "مارس",
+   "start": 32.33,
+   "end": 32.54,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الماضي",
+   "start": 32.56,
+   "end": 33.06,
+   "sent": 7,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "لا",
+   "start": 33.66,
+   "end": 33.87,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أقصد",
+   "start": 33.89,
+   "end": 34.27,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "شهر",
+   "start": 34.29,
+   "end": 34.49,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أبريل",
+   "start": 34.51,
+   "end": 34.96,
+   "sent": 8,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "بدأت",
+   "start": 35.52,
+   "end": 35.96,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "القصة",
+   "start": 35.98,
+   "end": 36.42,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ليلة",
+   "start": 36.44,
+   "end": 36.87,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الجمعة",
+   "start": 36.89,
+   "end": 37.62,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "في",
+   "start": 37.64,
+   "end": 37.79,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "شهر",
+   "start": 37.81,
+   "end": 37.99,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أبريل",
+   "start": 38.01,
+   "end": 38.53,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الماضي",
+   "start": 38.55,
+   "end": 39.3,
+   "sent": 9,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وبعدها",
+   "start": 41.9,
+   "end": 42.46,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "صرت",
+   "start": 42.48,
+   "end": 42.63,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أسمع",
+   "start": 42.65,
+   "end": 42.84,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "صوت",
+   "start": 42.86,
+   "end": 43.03,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ثاني",
+   "start": 43.05,
+   "end": 43.45,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "يردد",
+   "start": 43.47,
+   "end": 43.78,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "كلامي",
+   "start": 43.8,
+   "end": 44.1,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وراي",
+   "start": 44.12,
+   "end": 44.5,
+   "sent": 10,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ومشيت",
+   "start": 46.0,
+   "end": 46.43,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "على",
+   "start": 46.45,
+   "end": 46.7,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الدرج",
+   "start": 46.72,
+   "end": 47.12,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "درجة",
+   "start": 47.14,
+   "end": 47.56,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "درجة",
+   "start": 47.58,
+   "end": 47.95,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وأنا",
+   "start": 47.97,
+   "end": 48.34,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أعد",
+   "start": 48.36,
+   "end": 48.47,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الخطوات",
+   "start": 48.49,
+   "end": 49.11,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "اللي",
+   "start": 49.13,
+   "end": 49.54,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وراي",
+   "start": 49.56,
+   "end": 49.98,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وأحاول",
+   "start": 50.0,
+   "end": 50.61,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ما",
+   "start": 50.63,
+   "end": 50.83,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ألتفت",
+   "start": 50.85,
+   "end": 51.35,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "لين",
+   "start": 51.37,
+   "end": 51.51,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وصلت",
+   "start": 51.53,
+   "end": 52.11,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "آخر",
+   "start": 52.13,
+   "end": 52.29,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "درجة",
+   "start": 52.31,
+   "end": 52.64,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وسمعت",
+   "start": 52.66,
+   "end": 53.07,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الباب",
+   "start": 53.09,
+   "end": 53.5,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "تحت",
+   "start": 53.52,
+   "end": 53.64,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ينفتح",
+   "start": 53.66,
+   "end": 54.06,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "ببطء",
+   "start": 54.08,
+   "end": 54.52,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "كأن",
+   "start": 54.54,
+   "end": 54.76,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أحد",
+   "start": 54.78,
+   "end": 54.96,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "توه",
+   "start": 54.98,
+   "end": 55.15,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "دخل",
+   "start": 55.17,
+   "end": 55.35,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "البيت",
+   "start": 55.37,
+   "end": 55.88,
+   "sent": 11,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "طلعنا",
+   "start": 56.84,
+   "end": 57.18,
+   "sent": 12,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "الصبح",
+   "start": 57.2,
+   "end": 57.56,
+   "sent": 12,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "وما",
+   "start": 57.58,
+   "end": 57.76,
+   "sent": 12,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "رجعنا",
+   "start": 57.78,
+   "end": 58.14,
+   "sent": 12,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  },
+  {
+   "word": "أبدا",
+   "start": 58.16,
+   "end": 58.52,
+   "sent": 12,
+   "confidence": 0.8,
+   "source": "island_v5_flux"
+  }
+ ],
+ "note": "بيان موسوم مركّب؛ كل الاقتراحات auto_delete=False بلا تطبيق آلي"
+}

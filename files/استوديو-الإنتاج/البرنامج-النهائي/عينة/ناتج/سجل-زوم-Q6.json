@@ -1,0 +1,14 @@
+{
+ "version": "zoom-camera-q6/1",
+ "config": {
+  "max_scale_rate_pct_per_sec": 10.0,
+  "max_pan_rate_pct_per_sec": 12.0,
+  "min_reason_detail_chars": 3,
+  "min_exception_note_chars": 8
+ },
+ "ok": true,
+ "moves": [],
+ "violations": [],
+ "accepted_count": 0,
+ "rejected_count": 0
+}

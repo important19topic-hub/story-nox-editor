@@ -1,0 +1,50 @@
+{
+  "gate": "Q5-transitions-conform",
+  "verdict": "pass",
+  "main_track_id": "رئيسي",
+  "decisions": [],
+  "excluded_clips": [
+    {
+      "clip_id": "باب",
+      "reason": "مسار video/image: لا يصنع قطعًا متسلسلًا"
+    },
+    {
+      "clip_id": "ك1",
+      "reason": "مسار caption/text: لا يصنع قطعًا متسلسلًا"
+    },
+    {
+      "clip_id": "ك2",
+      "reason": "مسار caption/text: لا يصنع قطعًا متسلسلًا"
+    }
+  ],
+  "fps_conform": {
+    "timeline_fps": 24,
+    "plans": [
+      {
+        "clip_id": "خام-1",
+        "source_fps": 24.0,
+        "timeline_fps": 24,
+        "method": "none",
+        "speed_factor": 1.0,
+        "source_frames": 96,
+        "output_frames": 96,
+        "frames_delta": 0,
+        "reason": "مطابق لمعدل الخط الزمني",
+        "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+        "track_id": "رئيسي",
+        "video_filter": "fps=24:round=near",
+        "audio_filter": null,
+        "effective_duration_s": 4.0
+      }
+    ],
+    "errors": [],
+    "verdict": "pass",
+    "conform_declared": true
+  },
+  "errors": [],
+  "limits": [
+    "سمات دلالية معلنة من house_spec.q5 فقط",
+    "مسار رئيسي واحد يصنع القطع؛ التراكب مستبعد بسببه",
+    "لا مشاهدة بشرية ولا فحص هاتف"
+  ]
+}

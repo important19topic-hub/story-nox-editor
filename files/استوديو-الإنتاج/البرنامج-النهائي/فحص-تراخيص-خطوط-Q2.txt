@@ -1,0 +1,183 @@
+فحص تراخيص خطوط Q2 graphics/caption مقابل أساس-R/manifest-التراخيص.json
+======================================================================
+التاريخ: 2026-12-20 (بتوقيت الرياض)
+النطاق (الكود الحي فقط، بلا أرشيف-كود-الجولات-المتقاعدة وبلا اختبارات):
+  design-tokens.json + توكنات-تصميم-Q2.py + رندر-جرافيك-Q2.py
+  + إصلاح-صوت-وكابشن.py (كابشن طبقي/ASS من التوكنات)
+  + ../تطوير-كابشن-وتصدير/كابشن-كلمة.py (word_caption_mod في برنامج.py)
+  + ../دمج-موحد/أ/كابشن-هرمي.py (capmod عبر runner في برنامج.py)
+  + محاولات-وغراف-معزول.py (graph_layer من التوكنات)
+  + معالجة-تجميد-سواد.py (بطاقة عنوان make_title_card)
+  + برنامج.py (font-family الواجهة فقط؛ لم يُعدَّل)
+لا تنزيل، لا مجلد جولة، لم يُعدَّل برنامج.py ولا STATE.json.
+
+----------------------------------------------------------------------
+أوامر الفحص ومخرجاتها الحرفية (مختصرة الحذف معلّم بـ…)
+----------------------------------------------------------------------
+$ grep -n -i -E '\.ttf|font-family|caption_family|FONT_CANDIDATES|FontCandidate\(|load_default|drawtext' \
+    design-tokens.json رندر-جرافيك-Q2.py إصلاح-صوت-وكابشن.py محاولات-وغراف-معزول.py \
+    معالجة-تجميد-سواد.py ../دمج-موحد/أ/كابشن-هرمي.py ../تطوير-كابشن-وتصدير/كابشن-كلمة.py
+design-tokens.json:63:          "Almarai-ExtraBold.ttf"
+design-tokens.json:67:        "absolute": "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"
+design-tokens.json:70:        "absolute": "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"
+design-tokens.json:74:    "caption_family": "Almarai",
+design-tokens.json:107:    "font_bold_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+design-tokens.json:108:    "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+design-tokens.json:363:    "font_family": "sans-serif",
+رندر-جرافيك-Q2.py:74:    return ImageFont.load_default(), None
+رندر-جرافيك-Q2.py:196:        f'font-family="{html.escape(norm["font_family"])}" '
+إصلاح-صوت-وكابشن.py:692:           f"Style: Default,{_FONT['caption_family']},"
+محاولات-وغراف-معزول.py:930:            font = ImageFont.truetype(_gl["font_bold_path"],
+محاولات-وغراف-معزول.py:932:            small = ImageFont.truetype(_gl["font_path"],
+محاولات-وغراف-معزول.py:935:            font = small = ImageFont.load_default()
+محاولات-وغراف-معزول.py:1158:                 "drawtext=text='STORY NOX caption (static)':"
+معالجة-تجميد-سواد.py:786:    os.path.expanduser("~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf"),
+معالجة-تجميد-سواد.py:787:    "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
+معالجة-تجميد-سواد.py:788:    "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
+معالجة-تجميد-سواد.py:789:    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+معالجة-تجميد-سواد.py:798:    return ImageFont.load_default()
+../دمج-موحد/أ/كابشن-هرمي.py:53:        "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
+../دمج-موحد/أ/كابشن-هرمي.py:54:        "manifest: /usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"
+../دمج-موحد/أ/كابشن-هرمي.py:58:        os.path.join(_FONT_LIB, "Almarai", "Almarai-Bold.ttf"),
+../دمج-موحد/أ/كابشن-هرمي.py:63:        os.path.join(_FONT_LIB, "Cairo", "Cairo-Bold.ttf"),
+../دمج-موحد/أ/كابشن-هرمي.py:68:        os.path.join(_FONT_LIB, "Tajawal", "Tajawal-Bold.ttf"),
+../تطوير-كابشن-وتصدير/كابشن-كلمة.py:23:                        "04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf")
+../تطوير-كابشن-وتصدير/كابشن-كلمة.py:162:             "Style: Word,Almarai ExtraBold,46,…"
+
+$ for p in <كل المرشحين>; do [ -f "$p" ] && echo "EXISTS $p" || echo "MISSING $p"; done
+EXISTS /usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf
+EXISTS /usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf
+EXISTS /usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf
+EXISTS /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+EXISTS /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+EXISTS /home/hatch/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf
+EXISTS ../../مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf
+EXISTS ../../مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Almarai/Almarai-Bold.ttf
+EXISTS ../../مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Cairo/Cairo-Bold.ttf
+EXISTS ../../مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Tajawal/Tajawal-Bold.ttf
+(كلها موجودة على هذا الجهاز، فالأساسي في كل سلسلة هو المختار فعليًا هنا،
+والبقية احتياطيات لا تُختار إلا عند غياب ما قبلها.)
+
+$ sha256sum ~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf \
+    ../../مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf
+2e43a9e0f820fc043dfde1526351800000ba2cfde71982857fea7fcd89c51569  /home/hatch/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf
+2e43a9e0f820fc043dfde1526351800000ba2cfde71982857fea7fcd89c51569  مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf
+
+----------------------------------------------------------------------
+الحكم لكل خط
+----------------------------------------------------------------------
+[موثق في manifest أصلًا — لم يُمس]
+1) Almarai-ExtraBold.ttf (مكتبة: 04-النصوص-والفونتات/Almarai/)
+   الاستخدام الفعلي: أساسي رندر-جرافيك-Q2 (_font من arabic_font_candidates[0])
+   + أساسي كابشن طبقي (find_arabic_font) + خط كابشن-كلمة الوحيد (FONTFILE،
+   وASS «Almarai ExtraBold») + عائلة SVG/ASS ‏caption_family="Almarai".
+   manifest: source="Google Fonts"، license="SIL OFL 1.1 — Copyright 2019
+   The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai)
+   (النص الكامل في Almarai/OFL.txt)"، publish_blocked=false.
+2) Almarai-Bold.ttf / Cairo-Bold.ttf / Tajawal-Bold.ttf (مكتبة)
+   الاستخدام: احتياطيات 2–4 في كابشن-هرمي FONT_CANDIDATES.
+   manifest: كلها Google Fonts / SIL OFL 1.1 بنص OFL.txt لكل عائلة،
+   publish_blocked=false.
+
+[كان ناقصًا من manifest — أُضيف بإثبات محلي]
+3) /usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf (نظام)
+   الاستخدام الفعلي: الأساسي في كابشن-هرمي (أول FONT_CANDIDATES، وموجود
+   على الجهاز فيُختار فعليًا) + احتياطي ثانٍ في التوكنات وبطاقة العنوان.
+   قبل الفحص: غير موجود في manifest (total=189) رغم أن STATE.json:119
+   و:528 وحالة-بناء-برنامج-المونتاج.txt:682 تدّعي إضافته وtotal=190 —
+   إعادة توليد manifest من المكتبة فقط أسقطته. وlicense_ref في
+   كابشن-هرمي.py:54-55 كان يشير إلى manifest بلا سجل فعلي.
+   إثبات المصدر/الترخيص من ملفات المشروع المحلية:
+   - كابشن-هرمي.py:54-55: "manifest: /usr/share/fonts/truetype/noto/
+     NotoKufiArabic-Bold.ttf — SIL OFL 1.1 (fonts-noto-core)"
+   - حالة-بناء-برنامج-المونتاج.txt:682: «أُضيف خط نظام
+     NotoKufiArabic-Bold.ttf بترخيص SIL OFL 1.1 موثق من copyright الحزمة»
+   الإجراء: أُضيف سجل صريح SYSTEM_FONT_ENTRIES في مولّد
+   أساس-R/manifest-تراخيص.py (حتى لا تسقطه إعادة التوليد مجددًا)
+   وأُعيد توليد manifest. النتيجة الحرفية:
+   $ python3 أساس-R/manifest-تراخيص.py
+   {"total_files": 190, "documented": 190, "publish_blocked_count": 0,
+    "publish_blocked": []}
+   $ python3 أساس-R/بوابة-تصدير-أصول.py \
+       '/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf' \
+       '04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf'
+   {"assets_approved": true, "blocked": [], "unknown": [], "checked": 2,
+    "problems": [], "manifest_publish_blocked_count": 0}   (gate_exit=0)
+   $ timeout 120 python3 أساس-R/اختبارات-أساس-R.py
+   … ✓ R9 manifest يغطي كل ملفات المكتبة / ✓ R9 كل موثق له ترخيص …
+   أساس-R: كل الاختبارات ناجحة   (exit=0)
+
+[موثق بالمحتوى — بلا سجل منفصل]
+4) ~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf
+   الاستخدام الفعلي: أساسي بطاقة العنوان (معالجة-تجميد-سواد.py:786).
+   بصمته مطابقة حرفيًا لملف المكتبة الموثق في manifest (sha256 أعلاه)،
+   فترخيصه SIL OFL 1.1 بسجل المكتبة نفسه؛ لم يُضف سجل مكرر لمسار منزلي.
+
+[unverified — غير موجود في manifest ولا إثبات مصدر/ترخيص في ملفات
+ المشروع المحلية، فلم يُضف ولم يُخترع له ترخيص]
+5) /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf — unverified
+   الاستخدام الفعلي: عنوان طبقة الغراف في كل رندر
+   (توكنات graph_layer.font_bold_path ← محاولات-وغراف-معزول.py:930)
+   + احتياطي أخير لبطاقة العنوان.
+6) /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf — unverified
+   الاستخدام الفعلي: تسميات طبقة الغراف في كل رندر
+   (graph_layer.font_path ← محاولات-وغراف-معزول.py:932).
+7) /usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf — حُسم
+   2026-12-20: OFL-1.1 (كان unverified أعلاه في الفحص الأول).
+   الاستخدام: design-tokens.json:101 (arabic_font_candidates)
+   ودمج-موحد/ب/تشغيل-عينة.py:37.
+8) /usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf — حُسم
+   2026-12-20: OFL-1.1 (كان unverified أعلاه في الفحص الأول).
+   الاستخدام: معالجة-تجميد-سواد.py:788 وبرنامج-المونتاج.py:33
+   (FONT2) ودمج-موحد/ب/تشغيل-عينة.py:38.
+   بحث الإثبات الأول: grep -rn -i 'dejavu|notosansarabic|notonaskh'
+   في ملفات المشروع لم يجد إلا مسارات الاستخدام نفسها، بلا أي ذكر
+   مصدر أو ترخيص. الحسم جاء من مصدر نظام حرفي لا من ملفات المشروع:
+   $ dpkg -S /usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf \
+       /usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf
+   fonts-noto-core: /usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf
+   fonts-noto-core: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf
+   $ sed -n '7,14p' /usr/share/doc/fonts-noto-core/copyright
+   Files: *
+   Copyright:
+     2010,2012-2020, Google Inc.
+     2015-2020, Google LLC.
+   License-Grant:
+    This Font Software is licensed under the SIL Open Font License,
+    Version 1.1.
+   License: OFL-1.1
+   الإجراء: أُضيف سجلان صريحان SYSTEM_FONT_ENTRIES في مولّد
+   أساس-R/manifest-تراخيص.py (license="OFL-1.1" حرفيًا) وأُعيد توليد
+   manifest عبر مولّده: قبل 192/192/0 وبعد 194/194/0
+   (total/documented/publish_blocked). بوابة الأصول على الخطين:
+   assets_approved=true, checked=2, exit=0؛ واختبارات أساس-R كلها
+   ناجحة exit=0. (البندان 5 و6 DejaVu كانا موثقين أصلًا في manifest
+   قبل هذا الحسم ضمن الـ192، فوصف unverified لهما أعلاه متجاوَز.)
+
+[ليس ملف خط — لا سجل ترخيص ينطبق]
+9) "sans-serif" (توكنات ui.font_family:363 ← برنامج.py:7182 CSS الواجهة):
+   عائلة عامة يختارها متصفح/نظام المستخدم، لا ملف خط مضمّن أو مرندر.
+10) ImageFont.load_default() (رندر-جرافيك-Q2.py:74، محاولات:935،
+    معالجة-تجميد-سواد:798): خط PIL المدمج، احتياطي أخير لا يُبلغ على
+    هذا الجهاز (كل المرشحين موجودون)؛ unverified إن بُلغ على جهاز آخر.
+11) drawtext بلا fontfile (محاولات-وغراف-معزول.py:1158): خط ffmpeg
+    الافتراضي، داخل make_sample فقط (عينة إثبات، لا مسار كابشن إنتاجي)؛
+    unverified/default.
+
+----------------------------------------------------------------------
+الخلاصة
+----------------------------------------------------------------------
+- خطوط الكابشن/الجرافيك الأساسية فعليًا على هذا الجهاز موثقة كلها الآن:
+  Almarai-ExtraBold (مكتبة) + NotoKufiArabic-Bold (نظام، أُضيف) +
+  Almarai المحلي (مطابق البصمة)؛ واحتياطيات المكتبة الثلاثة موثقة.
+- الفجوة الباقية وقت الفحص الأول (DejaVu وNotoSansArabic/
+  NotoNaskhArabic unverified) أُغلقت لاحقًا: DejaVu بسجلين في
+  manifest قبل 2026-12-20 (192/192/0)، وNotoSansArabic-Bold و
+  NotoNaskhArabic-Bold في 2026-12-20 بترخيص OFL-1.1 الحرفي من
+  /usr/share/doc/fonts-noto-core/copyright قسم Files: * مع إثبات
+  ملكية fonts-noto-core بـdpkg -S (194/194/0 بعد إعادة التوليد).
+- الملفات المعدّلة في الفحص الأول فقط: أساس-R/manifest-تراخيص.py
+  (SYSTEM_FONT_ENTRIES) + أساس-R/manifest-التراخيص.json (أُعيد توليده:
+  190/190/0) + هذا التقرير. وفي حسم 2026-12-20 عُدّلت الملفات الثلاثة
+  نفسها فقط (manifest عبر مولّده: 194/194/0). برنامج.py وSTATE.json
+  لم يُعدَّلا في أيٍّ منهما.

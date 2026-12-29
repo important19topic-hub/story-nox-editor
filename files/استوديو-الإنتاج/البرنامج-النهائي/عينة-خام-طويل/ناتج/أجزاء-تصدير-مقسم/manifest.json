@@ -1,0 +1,87 @@
+{
+ "fingerprint": "6a4034fcfb6d14f5fe97472839bbeec4f3adc5407eb8829ce58338a615b2094b",
+ "spec": {
+  "src_sha256": "e10b65e85bba3d511c8073008fb926ad0ea98fbce494d738dd53ab3bfc8ab8e1",
+  "overlay_sha256": "f6f6167124152698ad700c445b51a16d2fbd84465258f16590eb71ce69e116a0",
+  "chunk_s": 15.0,
+  "preset": "veryfast",
+  "crf": 23,
+  "audio": "copy",
+  "vf": null,
+  "threads": null,
+  "fps": 24.0,
+  "dur": 150.0
+ },
+ "chunks": {
+  "0": {
+   "sha256": "cdebbfd91d91c9e7e147b42f2adde075c516cb9699bdf38acd41541e879bf24e",
+   "size": 69148,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.16
+  },
+  "1": {
+   "sha256": "2b1e34566be4fdc5d1bcaa353293824a14893ed30d6ac0ff4aa3b14c4fa0913f",
+   "size": 62083,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.49
+  },
+  "2": {
+   "sha256": "cd9162d4f8046dfa59a7539554cb28929c4de2fa1420fb2248f3cbcd05335f3b",
+   "size": 61813,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 14.08
+  },
+  "3": {
+   "sha256": "327f1bf0ce10dedfd554b2938cc7d178e7fa17837245ad61f02a0ccf93eebadb",
+   "size": 64776,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.92
+  },
+  "4": {
+   "sha256": "6d80bd20d24c4e3f600a764fa01cf7e413543af625098df2a8d342c37e46c24e",
+   "size": 61535,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 14.08
+  },
+  "5": {
+   "sha256": "7a43b00fb8a031061f6335a41173624a4f2ff195fb976861bfec6febe4f27030",
+   "size": 67121,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 14.29
+  },
+  "6": {
+   "sha256": "9438ae58982671917d97e864f9f7ae7c3b2c14165af854b8e80a48bbe56ab124",
+   "size": 64208,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.4
+  },
+  "7": {
+   "sha256": "9bfa32ce88dca2fc730a9387593b014f7368a28903b1478b0ed974206a35d8ec",
+   "size": 65421,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.2
+  },
+  "8": {
+   "sha256": "d8c5417eebd4af037ae6845ace296b92bba03646b3110de1c6e52c1ba2197c71",
+   "size": 61299,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 13.93
+  },
+  "9": {
+   "sha256": "b36734c602ff0ee51a28b07439d15699c09af655461dbfe178a9d89fa2644b18",
+   "size": 62944,
+   "frames": 360,
+   "duration": 15.0,
+   "encode_s": 8.03
+  }
+ }
+}

@@ -1,0 +1,378 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "عينة-البرنامج-النهائي",
+  "prompt_layer": {
+    "prompts": 16,
+    "agents": 16,
+    "playbook_steps": 10,
+    "skills": 10,
+    "job": "إيجنت محرر فيديو"
+  },
+  "house_consult": {
+    "نسخة_القواعد": 2,
+    "قواعد_منطبقة": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13"
+    ],
+    "مخالفات": [
+      {
+        "id": "R12",
+        "قاعدة": "لا نشر دون إذن صريح من المستخدم"
+      }
+    ],
+    "مسموح_بالبدء": false
+  },
+  "core_pipeline": {
+    "stages": 11,
+    "agents": 11,
+    "errors": []
+  },
+  "captions": {
+    "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/كابشن-هرمي.ass",
+    "events": 2,
+    "bytes": 727,
+    "caption_style": "karaoke",
+    "font_family": "Noto Kufi Arabic",
+    "font_path": "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
+    "font_license_ref": "manifest: /usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf — SIL OFL 1.1 (fonts-noto-core)",
+    "caption_gate": {
+      "ok": true,
+      "reasons": []
+    }
+  },
+  "q1_color": {
+    "target": "youtube",
+    "declared_source": "rec709",
+    "lut_path": null,
+    "sources": [
+      {
+        "clip": "خام-1",
+        "clips": [
+          "خام-1"
+        ],
+        "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/خام-صغير.mp4",
+        "kind": "rec709",
+        "basis": "declared",
+        "width": 720,
+        "height": 1280,
+        "fps": 24.0,
+        "color_range": "unknown",
+        "conversion_filter": null,
+        "warnings": [
+          "التصنيف (rec709) بتصريح المستخدم لا بوسوم الملف — مسجل في الخطة"
+        ]
+      }
+    ],
+    "kinds": [
+      "rec709"
+    ],
+    "sequential_conversion_filter": null,
+    "timeline": [
+      720,
+      1280
+    ],
+    "bitrate_ladder": {
+      "maxrate_mbps": 5.0,
+      "ladder_crf": 19
+    },
+    "audio_rate": 48000,
+    "no_upscale": true
+  },
+  "caption_y": {
+    "caption_y_ratio": 0.82,
+    "saved": false
+  },
+  "render": {
+    "mode": "direct_overlay",
+    "sequential_render_skipped": true,
+    "overlay": {
+      "version": "overlay-export/1",
+      "width": 720,
+      "height": 1280,
+      "fps": 24.0,
+      "duration": 4.0,
+      "layers": 2,
+      "curved_layers": 1,
+      "unique_curved": 1,
+      "hash_seconds": 0.004,
+      "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/كاش-تراكب",
+      "composition_key": "18c7548cd3ae51334cf0fb72c34d2b0d",
+      "composition_cache_hit": true,
+      "segment_hits": 0,
+      "segment_misses": 0,
+      "segment_seconds": 0.0,
+      "compose_seconds": 0.0,
+      "cache_cleanup": {
+        "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/كاش-تراكب",
+        "dry_run": false,
+        "max_bytes": 2147483648,
+        "max_age_days": 30.0,
+        "grace_seconds": 120.0,
+        "before_bytes": 7368994,
+        "before_files": 10,
+        "deleted": [],
+        "deleted_count": 0,
+        "freed_bytes": 0,
+        "remaining_bytes": 7368994,
+        "remaining_files": 10,
+        "over_cap_bytes": 0,
+        "skipped": []
+      },
+      "total_seconds": 0.307,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/عمل-تراكب/تراكب-بلا-كابشن.mp4",
+      "bytes": 113011
+    },
+    "audio": {
+      "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/عمل-تراكب/صوت-الخط.m4a",
+      "clips": 1,
+      "real_audio_clips": 0,
+      "embedded_audio_mirrored": 1,
+      "audio_unlinked": []
+    },
+    "expected_duration_s": 4.0
+  },
+  "burn": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+    "preset": "medium",
+    "crf": 18,
+    "q1_color_tags": "bt709/tv",
+    "q1_maxrate_mbps": 5.0,
+    "audio_rate": 48000,
+    "burned": true,
+    "zone_diff": {
+      "at_s": 1.05,
+      "zone": [
+        0,
+        793,
+        720,
+        1280
+      ],
+      "changed_px": 6286,
+      "changed_ratio": 0.01793,
+      "visible": true
+    }
+  },
+  "gates": {
+    "quality_gate_b": {
+      "حكم": "pass",
+      "أسباب_الفشل": [],
+      "تحذيرات": [],
+      "علو": {
+        "LUFS": -15.45,
+        "ذروة_dBTP": -11.21
+      },
+      "تجميد_ثانية": 0
+    },
+    "mean_luma": 0.2185,
+    "feedback_dark_p15": {
+      "dark": false,
+      "mean_luma": 0.2185,
+      "action": "إضاءة مقبولة"
+    },
+    "feedback_sfx_p14": {
+      "too_low": false,
+      "gap_db": 12.0,
+      "action": "مستوى مقبول"
+    },
+    "proof": {
+      "decode_ok": true,
+      "duration": 4.0,
+      "lufs": -15.45,
+      "true_peak": -11.21,
+      "pass": true,
+      "أسباب": []
+    }
+  },
+  "overlay_graph": {
+    "applied": true,
+    "mode": "overlay_per_clip_direct",
+    "direct": true,
+    "sequential_render_skipped": true,
+    "overlaps": [
+      {
+        "a": "خام-1",
+        "b": "باب",
+        "overlap_seconds": 3.4
+      }
+    ],
+    "layers": [
+      {
+        "id": "خام-1",
+        "track_id": "رئيسي",
+        "z_order": 0,
+        "kind": "video",
+        "timeline_start": 0.0,
+        "timeline_duration": 4.0
+      },
+      {
+        "id": "باب",
+        "track_id": "تراكب",
+        "z_order": 10,
+        "kind": "image",
+        "timeline_start": 0.3,
+        "timeline_duration": 3.4
+      }
+    ],
+    "audio_mode": "pipeline",
+    "pipeline_audio": {
+      "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/عمل-تراكب/صوت-الخط.m4a",
+      "clips": 1,
+      "real_audio_clips": 0,
+      "embedded_audio_mirrored": 1,
+      "audio_unlinked": []
+    },
+    "explicit_audio_clips": [],
+    "embedded_suppressed_layers": [],
+    "audio_fallback_reason": "لا منحنى سرعة",
+    "audio_unlinked": [],
+    "preflight_added_ignored_in_mix": [],
+    "caption_fixed_on_top": true,
+    "caption_burn": {
+      "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+      "preset": "medium",
+      "crf": 18,
+      "q1_color_tags": "bt709/tv",
+      "q1_maxrate_mbps": 5.0,
+      "audio_rate": 48000,
+      "burned": true,
+      "zone_diff": {
+        "at_s": 1.05,
+        "zone": [
+          0,
+          793,
+          720,
+          1280
+        ],
+        "changed_px": 6286,
+        "changed_ratio": 0.01793,
+        "visible": true
+      }
+    },
+    "q2_burn_in": null,
+    "render": {
+      "version": "overlay-export/1",
+      "width": 720,
+      "height": 1280,
+      "fps": 24.0,
+      "duration": 4.0,
+      "layers": 2,
+      "curved_layers": 1,
+      "unique_curved": 1,
+      "hash_seconds": 0.004,
+      "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/كاش-تراكب",
+      "composition_key": "18c7548cd3ae51334cf0fb72c34d2b0d",
+      "composition_cache_hit": true,
+      "segment_hits": 0,
+      "segment_misses": 0,
+      "segment_seconds": 0.0,
+      "compose_seconds": 0.0,
+      "cache_cleanup": {
+        "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/كاش-تراكب",
+        "dry_run": false,
+        "max_bytes": 2147483648,
+        "max_age_days": 30.0,
+        "grace_seconds": 120.0,
+        "before_bytes": 7368994,
+        "before_files": 10,
+        "deleted": [],
+        "deleted_count": 0,
+        "freed_bytes": 0,
+        "remaining_bytes": 7368994,
+        "remaining_files": 10,
+        "over_cap_bytes": 0,
+        "skipped": []
+      },
+      "total_seconds": 0.307,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/عمل-تراكب/تراكب-بلا-كابشن.mp4",
+      "bytes": 113011
+    },
+    "preview": null,
+    "width": 720,
+    "height": 1280,
+    "fps": 24.0,
+    "duration": 4.0,
+    "direct_seconds": 4.58
+  },
+  "pipeline_ok": true,
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "تراكب-مباشر-بلا-تسلسلي",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "حرق-كابشن-ثابت",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "skipped_resume": false
+    }
+  ],
+  "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+  "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+  "prompts_12_16": {
+    "p12_phone_approval": {
+      "approved": [],
+      "pending": [],
+      "publish_permission": false
+    },
+    "p13_keep_going": "محدود بمعيار وقوف وحدّ جولات (برومبتات-12-16)",
+    "p14_p15_feedback": {
+      "p14_sfx": {
+        "too_low": false,
+        "gap_db": 12.0,
+        "action": "مستوى مقبول"
+      },
+      "p15_dark": {
+        "dark": false,
+        "mean_luma": 0.2185,
+        "action": "إضاءة مقبولة"
+      }
+    },
+    "p16_twenty_lists": {
+      "features_total": 20,
+      "ui_total": 20
+    }
+  },
+  "q7_evidence": {
+    "change": "تشغيل تراكب مباشر بلا تسلسلي: عينة-البرنامج-النهائي",
+    "why": "Q7: برهان مرفق لكل تغيير بلا تراجع اختبارات",
+    "proof": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج/نهائي-بكابشن.mp4",
+    "proof_sha256_16": "0dce471371f2a3db",
+    "proof_bytes": 236292,
+    "tests_before": {
+      "passed": 45,
+      "failed": 0
+    },
+    "tests_after": {
+      "passed": 45,
+      "failed": 0
+    },
+    "regression": false,
+    "accepted": true
+  }
+}

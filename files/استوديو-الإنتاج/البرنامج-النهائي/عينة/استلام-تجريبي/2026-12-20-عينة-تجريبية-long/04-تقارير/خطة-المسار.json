@@ -1,0 +1,122 @@
+{
+ "kind": "long",
+ "steps": [
+  {
+   "order": 1,
+   "id": "intake",
+   "step": "استلام وفحص قبول وبصمة ونسخة أصل للقراءة فقط",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "manifest.json",
+   "status": "done"
+  },
+  {
+   "order": 2,
+   "id": "transcribe",
+   "step": "تفريغ كلام عربي بكلمات موقوتة ومراجعة أخطاء اللهجة",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "تفريغ.json",
+   "status": "pending"
+  },
+  {
+   "order": 3,
+   "id": "cut_proposal",
+   "step": "اقتراح قص السكتات والمحاولات المعادة والحشو",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم قبل أي حذف",
+   "output": "اقتراح-قص.json",
+   "status": "pending"
+  },
+  {
+   "order": 4,
+   "id": "clean_cut",
+   "step": "نسخة نظيفة متصلة بآخر محاولة صحيحة، بلا انتقالات",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "نسخة-نظيفة.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 5,
+   "id": "hook",
+   "step": "خطاف من قلب القصة ≤7 كلمات، وميض واهتزاز وضربة، بلا حرق نهاية",
+   "owner": "agent",
+   "approval_gate": "اعتماد المستخدم",
+   "output": "خطاف.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 6,
+   "id": "intro",
+   "step": "مقدمة موشن بعد الخطاف، ومقطع صلِّ على النبي صامت تمامًا",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "مقدمة.mp4",
+   "status": "pending"
+  },
+  {
+   "order": 7,
+   "id": "captions",
+   "step": "كابشن عربي بفونت أصيل، أحمر لكلمة صدمة فقط، خارج منطقة الوجه",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "كابشن.ass",
+   "status": "pending"
+  },
+  {
+   "order": 8,
+   "id": "sound",
+   "step": "تنظيف صوت ومؤثرات حقيقية عند الحاجة فقط، بلا موسيقى/هواء مستمر",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "مكس.wav",
+   "status": "pending"
+  },
+  {
+   "order": 9,
+   "id": "graphics",
+   "step": "جرافيك/موشن بستايل واحد وB-roll مقترح فقط",
+   "owner": "agent",
+   "approval_gate": "اعتماد B-roll صريح",
+   "output": "جرافيك/",
+   "status": "pending"
+  },
+  {
+   "order": 10,
+   "id": "color_frame",
+   "step": "تلوين وAuto Frame وZoom عند الكلمة المهمة فقط",
+   "owner": "agent",
+   "approval_gate": null,
+   "output": "تلوين.json",
+   "status": "pending"
+  },
+  {
+   "order": 11,
+   "id": "quality_gates",
+   "step": "بوابات Q1-Q7 وproof وباندينج وLUFS وذروة",
+   "owner": "agent",
+   "approval_gate": "حجب الاعتماد عند فشل",
+   "output": "تقارير-جودة/",
+   "status": "pending"
+  },
+  {
+   "order": 12,
+   "id": "human_review",
+   "step": "مشاهدة وسماع بشري وفحص هاتف",
+   "owner": "user",
+   "approval_gate": "اعتماد نهائي من المستخدم",
+   "output": "قائمة-مراجعة.md",
+   "status": "pending"
+  },
+  {
+   "order": 13,
+   "id": "youtube_outputs",
+   "step": "فيديو يوتيوب + صورة مصغرة + وصف وفصول، بلا نشر آلي",
+   "owner": "agent",
+   "approval_gate": "النشر بيد المستخدم",
+   "output": "03-مخرجات/يوتيوب/",
+   "status": "pending"
+  }
+ ]
+}

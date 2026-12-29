@@ -1,0 +1,110 @@
+{
+  "schema": "story-nox-q3-export-gate/1",
+  "gate": "Q3-loudness",
+  "ok": true,
+  "blocked": false,
+  "verdict": "pass_with_not_applicable",
+  "blocks_delivery": false,
+  "sign_off_blocked": true,
+  "fully_verified": false,
+  "reasons": [
+    "not_applicable[stem_not_provided] dialogue_to_bed_ratio_db: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران",
+    "not_applicable[stem_not_provided] dialogue_centering: not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم"
+  ],
+  "errors": [],
+  "not_applicable": [
+    {
+      "check": "dialogue_to_bed_ratio_db",
+      "kind": "stem_not_provided",
+      "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران"
+    },
+    {
+      "check": "dialogue_centering",
+      "kind": "stem_not_provided",
+      "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم"
+    }
+  ],
+  "final_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q1q2-مربوط/نهائي-بكابشن.mp4",
+  "dialogue_path": null,
+  "bed_path": null,
+  "bed_absent_declared": false,
+  "dialogue_absent_declared": false,
+  "require_dialogue_bed": false,
+  "config_used": {
+    "target_integrated_lufs": -16.0,
+    "lufs_tolerance_db": 2.0,
+    "true_peak_ceiling_dbtp": -1.5,
+    "dialogue_to_bed_min_db": 12.0,
+    "center_balance_max_db": 1.5,
+    "center_side_to_mid_max_db": -12.0,
+    "silent_below_lufs": -50.0
+  },
+  "thresholds_status": "proposed_unconfirmed_awaiting_user_confirmation",
+  "threshold_sources": {
+    "target_integrated_lufs": "قائم في المشروع (audio.TARGET_LUFS) — مقترح لـQ3 بانتظار تأكيد المستخدم",
+    "lufs_tolerance_db": "مقترح Q3 (±2 أضيق من تحذير 08 ±3) — بانتظار تأكيد المستخدم",
+    "true_peak_ceiling_dbtp": "قائم في المشروع (audio.TRUE_PEAK) — مقترح لـQ3 بانتظار تأكيد المستخدم",
+    "dialogue_to_bed_min_db": "قائم في المشروع (audio.SFX_BELOW_VOICE_DB) — مقترح لـQ3 بانتظار تأكيد المستخدم",
+    "center_balance_max_db": "مقترح Q3 — بانتظار تأكيد المستخدم",
+    "center_side_to_mid_max_db": "مقترح Q3 — بانتظار تأكيد المستخدم",
+    "silent_below_lufs": "قائم في المشروع (بوابات-08/proof) — مقترح لـQ3 بانتظار تأكيد المستخدم"
+  },
+  "measured": {
+    "final": {
+      "integrated_lufs": -15.45,
+      "true_peak_dbtp": -11.21
+    },
+    "dialogue": null,
+    "bed": null,
+    "dialogue_to_bed_ratio_db": null,
+    "dialogue_centering": null
+  },
+  "checks": [
+    {
+      "check": "integrated_lufs",
+      "status": "pass",
+      "pass": true,
+      "measured": -15.45,
+      "threshold": [
+        -18.0,
+        -14.0
+      ],
+      "reason": "-15.45 LUFS مقابل نطاق قبول مقترح [-18.0, -14.0] حول الهدف -16.0"
+    },
+    {
+      "check": "true_peak",
+      "status": "pass",
+      "pass": true,
+      "measured": -11.21,
+      "threshold": -1.5,
+      "reason": "-11.21 dBTP مقابل سقف مقترح -1.5 dBTP"
+    },
+    {
+      "check": "dialogue_to_bed_ratio_db",
+      "status": "not_applicable",
+      "pass": null,
+      "measured": null,
+      "threshold": 12.0,
+      "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — النسبة لا تُقاس من المكس وحده ولم تُخترع؛ الاعتماد الكامل محجوب حتى يقدم المساران",
+      "not_applicable_kind": "stem_not_provided"
+    },
+    {
+      "check": "dialogue_centering",
+      "status": "not_applicable",
+      "pass": null,
+      "measured": null,
+      "threshold": null,
+      "reason": "not_applicable معلن: مسار حوار غير مقدم لمسار التصدير — التمركز غير مفحوص والاعتماد الكامل محجوب حتى يقدم",
+      "not_applicable_kind": "stem_not_provided"
+    }
+  ],
+  "report_paths": [
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q1q2-مربوط/نهائي-بكابشن.تقرير-علو-Q3.txt",
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/ناتج-q1q2-مربوط/نهائي-بكابشن.تقرير-علو-Q3.json"
+  ],
+  "limits": [
+    "النسبة والتمركز من مسارين معلنين لا فصل مصادر من المكس؛ غيابهما not_applicable معلن يحجب الاعتماد الكامل",
+    "كل العتبات مقترحة معلنة بانتظار تأكيد المستخدم",
+    "قياس ffmpeg على ملف فعلي؛ لا سماع بشري ولا فحص هاتف"
+  ]
+}

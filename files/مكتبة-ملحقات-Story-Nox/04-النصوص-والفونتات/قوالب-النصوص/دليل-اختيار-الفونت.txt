@@ -1,0 +1,7 @@
+‏دليل اختيار الفونت في Story Nox (كلها OFL 1.1، تجارية، بتاريخ 2026-12-18)
+‏الصور المصغرة والعناوين الثقيلة: Cairo Black/ExtraBold، Changa ExtraBold، Lalezar، Rakkas (كلمات قليلة جدًا).
+‏الكابشن والنص على الشاشة: Tajawal Bold، Almarai Bold/ExtraBold، Mada SemiBold/Bold — واضحة على الجوال.
+‏الخطاف الافتتاحي (≤7 كلمات): Cairo ExtraBold أو Changa Bold، كلمة واحدة بالأحمر عند الحاجة فقط.
+‏لمسة تراثية/غموض: Amiri Bold (نسخ)، Aref Ruqaa Bold (رقعة)، Reem Kufi Bold (كوفي)، El Messiri Bold.
+‏نص طويل أو تشكيل: Scheherazade New، Amiri.
+‏تنبيه: Reem Kufi بلا رمز ٪. Rakkas وLalezar وزن واحد. لا تمدد الحروف ولا تفصلها يدويًا؛ فعّل RTL واترك التشكيل للمحرر.

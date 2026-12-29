@@ -1,0 +1,4195 @@
+{
+ "id": "OFFICE118-2026-12-22",
+ "at_riyadh": "2026-12-22T18:56:30+03:00",
+ "execution": {
+  "kind": "deterministic_code_handlers_not_llm_agents",
+  "llm_agents_running": false,
+  "note": "معالجات كودية حتمية فوق بطاقات الأدوار؛ ليست إيجنتس LLM داخل المشغّل"
+ },
+ "sample": "أهداف أدوات مركبة ببذرة OFFICE118-tools-H-20261222",
+ "sample_seed": "OFFICE118-tools-H-20261222",
+ "style_reference": "story-nox-vertical-horror-9x16-v1",
+ "chain_order": [
+  "manager-00",
+  "producer-01",
+  "writer-02",
+  "editor-01",
+  "motion-04",
+  "audio-05",
+  "caption-06",
+  "broll-07",
+  "color-08",
+  "qc-09",
+  "publisher-10"
+ ],
+ "tool_control_table": {
+  "manager-00": {
+   "weighted_average": 8.14,
+   "weakest_tool": "أمر اعتماد-جماعي",
+   "weakest_score": 7.59,
+   "tools": 6
+  },
+  "producer-01": {
+   "weighted_average": 7.97,
+   "weakest_tool": "بانل Media Pool",
+   "weakest_score": 7.13,
+   "tools": 6
+  },
+  "writer-02": {
+   "weighted_average": 7.28,
+   "weakest_tool": "أمر خطة-بطاقات-06",
+   "weakest_score": 6.39,
+   "tools": 5
+  },
+  "editor-01": {
+   "weighted_average": 7.36,
+   "weakest_tool": "أداة Trim تقليم",
+   "weakest_score": 5.56,
+   "tools": 7
+  },
+  "motion-04": {
+   "weighted_average": 7.22,
+   "weakest_tool": "زر كي فريم / غراف",
+   "weakest_score": 5.52,
+   "tools": 7
+  },
+  "audio-05": {
+   "weighted_average": 7.41,
+   "weakest_tool": "بانل Dynamics",
+   "weakest_score": 6.4,
+   "tools": 6
+  },
+  "caption-06": {
+   "weighted_average": 7.09,
+   "weakest_tool": "زر كابشن متحرك",
+   "weakest_score": 5.71,
+   "tools": 5
+  },
+  "broll-07": {
+   "weighted_average": 7.6,
+   "weakest_tool": "زر معاينة في Source",
+   "weakest_score": 6.98,
+   "tools": 5
+  },
+  "color-08": {
+   "weighted_average": 6.99,
+   "weakest_tool": "زر تفعيل Power Window",
+   "weakest_score": 5.54,
+   "tools": 7
+  },
+  "qc-09": {
+   "weighted_average": 7.32,
+   "weakest_tool": "زر جودة Q1-Q7",
+   "weakest_score": 6.63,
+   "tools": 5
+  },
+  "publisher-10": {
+   "weighted_average": 6.83,
+   "weakest_tool": "زر التقاط غلاف PNG",
+   "weakest_score": 6.35,
+   "tools": 6
+  }
+ },
+ "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+ "deliveries": [
+  {
+   "agent_id": "manager-00",
+   "sender": "ناظر نوكس — المدير المشرف",
+   "receiver": "مرتّب نوكس — المنتج/المنسق",
+   "received_from": "المستخدم — صاحب المهمة",
+   "inputs": [
+    "مهمة خام الشريك وبطاقات الأدوار الأحد عشر"
+   ],
+   "outputs": [
+    "بطاقة مهمة واحدة بستايل واحد وبوابات اعتماد معلنة"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (أمر حالة (status)؛ أمر مشغل-فريق-11؛ أمر اعتماد-جماعي؛ أمر بوابة-تم-Q7-02؛ زر حفظ المراجعة؛ زر لوحة Regression): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "manager-00",
+    "exercise": "قياس تحكم في 6 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "مهمة خام الشريك وبطاقات الأدوار الأحد عشر"
+    ],
+    "outputs": [
+     "بطاقة مهمة واحدة بستايل واحد وبوابات اعتماد معلنة"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (أمر حالة (status)؛ أمر مشغل-فريق-11؛ أمر اعتماد-جماعي؛ أمر بوابة-تم-Q7-02؛ زر حفظ المراجعة؛ زر لوحة Regression): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "a0e0114b70284e6d180c16d0ee839e10075f2bf34735be748b3b2d841a3c24f0",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "أمر حالة (status)",
+       "source_token": "حالة",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "بند حالة",
+       "target": 253,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 256.662,
+        "error": 3.662,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.662 بند حالة > تسامح 2 بند حالة في «أمر حالة (status)»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 253,
+        "error": 0.433,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.662,
+        "round2": 0.433,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.087,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.95,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر مشغل-فريق-11",
+       "source_token": "مشغل-فريق-11",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 3,
+       "unit": "حلقة تسليم",
+       "target": 11,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.2,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 7.135,
+        "error": 3.865,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.865 حلقة تسليم > تسامح 2 حلقة تسليم في «أمر مشغل-فريق-11»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 11,
+        "error": 0.199,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.865,
+        "round2": 0.199,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.03,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.65,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر اعتماد-جماعي",
+       "source_token": "اعتماد-جماعي",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 3,
+       "unit": "عنصر اعتماد",
+       "target": 40,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 36.775,
+        "error": 3.225,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.225 عنصر اعتماد > تسامح 2 عنصر اعتماد في «أمر اعتماد-جماعي»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 41,
+        "error": 0.554,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.225,
+        "round2": 0.554,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.023,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.59,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر بوابة-تم-Q7-02",
+       "source_token": "بوابة-تم-Q7-02",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 3,
+       "unit": "بصمة manifest",
+       "target": 6,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 10.26,
+        "error": 4.26,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.26 بصمة manifest > تسامح 2 بصمة manifest في «أمر بوابة-تم-Q7-02»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 6,
+        "error": 0.357,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.26,
+        "round2": 0.357,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.18,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر حفظ المراجعة",
+       "source_token": "حفظ المراجعة",
+       "source": "صفحة Deliver — زر bReviewSave",
+       "weight": 2,
+       "unit": "ملاحظة مراجعة",
+       "target": 6,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 1.928,
+        "error": 4.072,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.072 ملاحظة مراجعة > تسامح 2 ملاحظة مراجعة في «زر حفظ المراجعة»",
+        "position": "صفحة Deliver — زر bReviewSave"
+       },
+       "attempt2": {
+        "value": 6,
+        "error": 0.372,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.072,
+        "round2": 0.372,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.019,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.13,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر لوحة Regression",
+       "source_token": "لوحة Regression",
+       "source": "صفحة Deliver — زر bRegression",
+       "weight": 2,
+       "unit": "مجموعة اختبار",
+       "target": 19,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.25,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 23.626,
+        "error": 4.626,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.626 مجموعة اختبار > تسامح 2 مجموعة اختبار في «زر لوحة Regression»",
+        "position": "صفحة Deliver — زر bRegression"
+       },
+       "attempt2": {
+        "value": 19,
+        "error": 0.303,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.626,
+        "round2": 0.303,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.34,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 8.14,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "أمر اعتماد-جماعي",
+     "weakest_score": 7.59,
+     "next_exercise": "تمرين تالٍ محدد على «أمر اعتماد-جماعي» (أمر CLI في برنامج.py) ببذرة جديدة OFFICE119-manager-00-tools-I وتسامح أشد 1.4 عنصر اعتماد وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-manager-00-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (أمر حالة (status)؛ أمر مشغل-فريق-11؛ أمر اعتماد-جماعي؛ أمر بوابة-تم-Q7-02؛ زر حفظ المراجعة؛ زر لوحة Regression): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "4e15a6cbcf0189dff5ea8f438676ea0b96c298a46d806f1582b48c131babb18d",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر لوحة Regression",
+      "source": "صفحة Deliver — زر bRegression",
+      "error_ratio_of_tolerance": 0.113
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "45160176b46a0f2030dc79961855622023eaac30c3c0d0fa1a9debdd0d61cd45",
+   "inputs_fingerprint_sha256": "fdccb4cc7d1f801f8ac0d6c40987acc70ebfcf4c72ca25077a458f633c1e0fef",
+   "outputs_fingerprint_sha256": "0d71cafe0c9e42cd1ee71bd28902f7c590f843c9c147ee7283d17aa63b1be442",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 6,
+   "position": "أمر اعتماد-جماعي",
+   "self_approved": false
+  },
+  {
+   "agent_id": "producer-01",
+   "sender": "مرتّب نوكس — المنتج/المنسق",
+   "receiver": "حكّاء نوكس — الكاتب",
+   "received_from": "ناظر نوكس — المدير المشرف",
+   "inputs": [
+    "بطاقة مهمة ناظر نوكس",
+    "عينة خام-صغير + تفريغ"
+   ],
+   "outputs": [
+    "استلام مبصوم بمقاس/مدة/فريمات موثقة"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (أمر استلام (intake)؛ زر مشروع جديد؛ زر إضافة مصدر؛ بانل Media Pool؛ زر In عند المؤشر؛ أمر مزامنة-كاميرات-05): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "producer-01",
+    "exercise": "قياس تحكم في 6 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "بطاقة مهمة ناظر نوكس",
+     "عينة خام-صغير + تفريغ"
+    ],
+    "outputs": [
+     "استلام مبصوم بمقاس/مدة/فريمات موثقة"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (أمر استلام (intake)؛ زر مشروع جديد؛ زر إضافة مصدر؛ بانل Media Pool؛ زر In عند المؤشر؛ أمر مزامنة-كاميرات-05): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "aa9dad2867b81886c6a70d731c1b97a025134882bb6b172f8c013ebabd36990e",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "أمر استلام (intake)",
+       "source_token": "استلام",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 3,
+       "unit": "فريم خام",
+       "target": 602,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 598.036,
+        "error": 3.964,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.964 فريم خام > تسامح 2 فريم خام في «أمر استلام (intake)»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 602,
+        "error": 0.259,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.964,
+        "round2": 0.259,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.022,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.47,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر مشروع جديد",
+       "source_token": "مشروع جديد",
+       "source": "صفحة Media — زر bNewProj",
+       "weight": 2,
+       "unit": "مشروع",
+       "target": 2,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.2,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -3.037,
+        "error": 5.037,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.037 مشروع > تسامح 2 مشروع في «زر مشروع جديد»",
+        "position": "صفحة Media — زر bNewProj"
+       },
+       "attempt2": {
+        "value": 2,
+        "error": 0.239,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.037,
+        "round2": 0.239,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.53,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر إضافة مصدر",
+       "source_token": "إضافة مصدر",
+       "source": "صفحة Media — زر bSrcAdd",
+       "weight": 2,
+       "unit": "مصدر",
+       "target": 9,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 13.906,
+        "error": 4.906,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.906 مصدر > تسامح 2 مصدر في «زر إضافة مصدر»",
+        "position": "صفحة Media — زر bSrcAdd"
+       },
+       "attempt2": {
+        "value": 9,
+        "error": 0.391,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.906,
+        "round2": 0.391,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.08,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "بانل Media Pool",
+       "source_token": "rzMediaPool",
+       "source": "بانل Media Pool في Media/Edit",
+       "weight": 2,
+       "unit": "كليب في الحوض",
+       "target": 4,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 7.83,
+        "error": 3.83,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.83 كليب في الحوض > تسامح 2 كليب في الحوض في «بانل Media Pool»",
+        "position": "بانل Media Pool في Media/Edit"
+       },
+       "attempt2": {
+        "value": 5,
+        "error": 0.707,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.83,
+        "round2": 0.707,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.13,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر In عند المؤشر",
+       "source_token": "In عند المؤشر",
+       "source": "صفحة Cut — نقطة In للمصدر",
+       "weight": 2,
+       "unit": "فريم In",
+       "target": 358,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 361.823,
+        "error": 3.823,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.823 فريم In > تسامح 2 فريم In في «زر In عند المؤشر»",
+        "position": "صفحة Cut — نقطة In للمصدر"
+       },
+       "attempt2": {
+        "value": 357,
+        "error": 0.554,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.823,
+        "round2": 0.554,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.59,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر مزامنة-كاميرات-05",
+       "source_token": "مزامنة-كاميرات-05",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "فريم انجراف",
+       "target": 0,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.65,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -3.756,
+        "error": 3.756,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.756 فريم انجراف > تسامح 2 فريم انجراف في «أمر مزامنة-كاميرات-05»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": -1,
+        "error": 0.501,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.756,
+        "round2": 0.501,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.75,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.97,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "بانل Media Pool",
+     "weakest_score": 7.13,
+     "next_exercise": "تمرين تالٍ محدد على «بانل Media Pool» (بانل Media Pool في Media/Edit) ببذرة جديدة OFFICE119-producer-01-tools-I وتسامح أشد 1.4 كليب في الحوض وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-producer-01-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (أمر استلام (intake)؛ زر مشروع جديد؛ زر إضافة مصدر؛ بانل Media Pool؛ زر In عند المؤشر؛ أمر مزامنة-كاميرات-05): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "b940bcde8bb2388e3a0d7d6fe1fe9ee034ee1f0ca17b6f1e146c92c2e7d1b785",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر إضافة مصدر",
+      "source": "صفحة Media — زر bSrcAdd",
+      "error_ratio_of_tolerance": 0.43
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "3e06de9a37807265d1d926882bcb01daaf94f96f8101127dfe5119a08e8459b2",
+   "inputs_fingerprint_sha256": "93d99bc7b431e931f5a24a03c72922641a0aa348ca8aba830e85cfb10015228d",
+   "outputs_fingerprint_sha256": "4c6be8944d1700e88f7bf7f76e83093a0e0bdcfc679ac9b1f0dc93066881e4bd",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 6,
+   "position": "بانل Media Pool",
+   "self_approved": false
+  },
+  {
+   "agent_id": "writer-02",
+   "sender": "حكّاء نوكس — الكاتب",
+   "receiver": "محرر نوكس — الإيجنت المحرر",
+   "received_from": "مرتّب نوكس — المنتج/المنسق",
+   "inputs": [
+    "تفريغ موقوت واستلام مرتّب نوكس"
+   ],
+   "outputs": [
+    "خطاف ≤7 كلمات من قلب الحدث بلا حرق نهاية"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر عنوان / نص؛ زر بطاقات مشهد؛ أمر خطة-بطاقات-06؛ أمر فصول (chapters)؛ زر إضافة ملاحظة عند المؤشر): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "writer-02",
+    "exercise": "قياس تحكم في 5 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "تفريغ موقوت واستلام مرتّب نوكس"
+    ],
+    "outputs": [
+     "خطاف ≤7 كلمات من قلب الحدث بلا حرق نهاية"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر عنوان / نص؛ زر بطاقات مشهد؛ أمر خطة-بطاقات-06؛ أمر فصول (chapters)؛ زر إضافة ملاحظة عند المؤشر): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "d05a99fb9ca33ce6ea9b2cab87a4db2a76745977666e4c8395a11849d5da10ce",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر عنوان / نص",
+       "source_token": "عنوان / نص",
+       "source": "بانل جرافيك Fusion/Edit",
+       "weight": 2,
+       "unit": "كلمة خطاف",
+       "target": 7,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 10.987,
+        "error": 3.987,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.987 كلمة خطاف > تسامح 2 كلمة خطاف في «زر عنوان / نص»",
+        "position": "بانل جرافيك Fusion/Edit"
+       },
+       "attempt2": {
+        "value": 7,
+        "error": 0.467,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.987,
+        "round2": 0.467,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.019,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.85,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر بطاقات مشهد",
+       "source_token": "بطاقات مشهد",
+       "source": "بانل جرافيك Fusion/Edit",
+       "weight": 2,
+       "unit": "بطاقة مشهد",
+       "target": 5,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 0.095,
+        "error": 4.905,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.905 بطاقة مشهد > تسامح 2 بطاقة مشهد في «زر بطاقات مشهد»",
+        "position": "بانل جرافيك Fusion/Edit"
+       },
+       "attempt2": {
+        "value": 4,
+        "error": 0.674,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.905,
+        "round2": 0.674,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.23,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر خطة-بطاقات-06",
+       "source_token": "خطة-بطاقات-06",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "بطاقة مخططة",
+       "target": 15,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 11.626,
+        "error": 3.374,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.374 بطاقة مخططة > تسامح 2 بطاقة مخططة في «أمر خطة-بطاقات-06»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 14,
+        "error": 0.952,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.374,
+        "round2": 0.952,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.015,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.39,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر فصول (chapters)",
+       "source_token": "فصول",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 1,
+       "unit": "فصل",
+       "target": 2,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 6.743,
+        "error": 4.743,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.743 فصل > تسامح 2 فصل في «أمر فصول (chapters)»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 1,
+        "error": 0.559,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.743,
+        "round2": 0.559,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.015,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.57,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر إضافة ملاحظة عند المؤشر",
+       "source_token": "إضافة ملاحظة عند المؤشر",
+       "source": "صفحة Edit — زر bNote",
+       "weight": 1,
+       "unit": "ثانية موضع",
+       "target": 2.0,
+       "tolerance": 1,
+       "quantum": 0.5,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 0.026,
+        "error": 1.974,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 1.974 ثانية موضع > تسامح 1 ثانية موضع في «زر إضافة ملاحظة عند المؤشر»",
+        "position": "صفحة Edit — زر bNote"
+       },
+       "attempt2": {
+        "value": 1.5,
+        "error": 0.258,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 1.974,
+        "round2": 0.258,
+        "round2_quantized": 0.5
+       },
+       "elapsed_ms_measured": 0.019,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.7,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.28,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "أمر خطة-بطاقات-06",
+     "weakest_score": 6.39,
+     "next_exercise": "تمرين تالٍ محدد على «أمر خطة-بطاقات-06» (أمر CLI في برنامج.py) ببذرة جديدة OFFICE119-writer-02-tools-I وتسامح أشد 1.4 بطاقة مخططة وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-writer-02-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر عنوان / نص؛ زر بطاقات مشهد؛ أمر خطة-بطاقات-06؛ أمر فصول (chapters)؛ زر إضافة ملاحظة عند المؤشر): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "aa87e727d4d3b7d1b8983054478a393db8a5f291f6df556a317d374517fb6897",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "أمر فصول (chapters)",
+      "source": "أمر CLI في برنامج.py",
+      "error_ratio_of_tolerance": 0.178
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "6d86bf09321f443936846a25be6b2eb397cb4f20863cdc64a576d302f3349b63",
+   "inputs_fingerprint_sha256": "f62539359bba5ed93ed59bda9141b3669d42ca225edee751bbb308397effec89",
+   "outputs_fingerprint_sha256": "764b1d7f40c7924a297f8cb7dd03777ecab97d60a956641418ed01d0dc720a13",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 5,
+   "position": "أمر خطة-بطاقات-06",
+   "self_approved": false
+  },
+  {
+   "agent_id": "editor-01",
+   "sender": "محرر نوكس — الإيجنت المحرر",
+   "receiver": "محرّك نوكس — الموشن",
+   "received_from": "حكّاء نوكس — الكاتب",
+   "inputs": [
+    "خطاف حكّاء نوكس",
+    "تفريغ موقوت"
+   ],
+   "outputs": [
+    "اقتراح قص داخل وقفة بهوامش آمنة — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر قص عند المؤشر؛ زر فصل/ربط الصوت؛ أداة Blade قص؛ أداة Trim تقليم؛ زر Linked ربط؛ زر Snapping مغناطيس؛ زر تقديم بالترتيب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "editor-01",
+    "exercise": "قياس تحكم في 7 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "خطاف حكّاء نوكس",
+     "تفريغ موقوت"
+    ],
+    "outputs": [
+     "اقتراح قص داخل وقفة بهوامش آمنة — pending باعتماد بشري"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر قص عند المؤشر؛ زر فصل/ربط الصوت؛ أداة Blade قص؛ أداة Trim تقليم؛ زر Linked ربط؛ زر Snapping مغناطيس؛ زر تقديم بالترتيب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "fc334b92b145e3d4fa74d7092fe03585a72f95a2df6b0e6986c0c024cf4e49ff",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر قص عند المؤشر",
+       "source_token": "قص عند المؤشر",
+       "source": "صفحتا Cut/Edit — rzSplit/bSplit",
+       "weight": 3,
+       "unit": "فريم قص",
+       "target": 373,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 376.592,
+        "error": 3.592,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.592 فريم قص > تسامح 2 فريم قص في «زر قص عند المؤشر»",
+        "position": "صفحتا Cut/Edit — rzSplit/bSplit"
+       },
+       "attempt2": {
+        "value": 374,
+        "error": 0.547,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.592,
+        "round2": 0.547,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.61,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر فصل/ربط الصوت",
+       "source_token": "فصل/ربط الصوت",
+       "source": "صفحتا Cut/Edit — زر bUnlink",
+       "weight": 3,
+       "unit": "فريم فصل",
+       "target": 27,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 23.658,
+        "error": 3.342,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.342 فريم فصل > تسامح 2 فريم فصل في «زر فصل/ربط الصوت»",
+        "position": "صفحتا Cut/Edit — زر bUnlink"
+       },
+       "attempt2": {
+        "value": 28,
+        "error": 0.768,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.342,
+        "round2": 0.768,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.95,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أداة Blade قص",
+       "source_token": "Blade",
+       "source": "شريط أدوات التايملاين Edit",
+       "weight": 2,
+       "unit": "فريم Blade",
+       "target": 588,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.6,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 584.266,
+        "error": 3.734,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.734 فريم Blade > تسامح 2 فريم Blade في «أداة Blade قص»",
+        "position": "شريط أدوات التايملاين Edit"
+       },
+       "attempt2": {
+        "value": 588,
+        "error": 0.425,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.734,
+        "round2": 0.425,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.97,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أداة Trim تقليم",
+       "source_token": "Trim",
+       "source": "شريط أدوات التايملاين Edit",
+       "weight": 2,
+       "unit": "فريم تقليم",
+       "target": 31,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.65,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 34.825,
+        "error": 3.825,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.825 فريم تقليم > تسامح 2 فريم تقليم في «أداة Trim تقليم»",
+        "position": "شريط أدوات التايملاين Edit"
+       },
+       "attempt2": {
+        "value": 30,
+        "error": 1.229,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.825,
+        "round2": 1.229,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 5.56,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر Linked ربط",
+       "source_token": "Linked",
+       "source": "شريط أدوات التايملاين Edit",
+       "weight": 2,
+       "unit": "كليب مرتبط",
+       "target": 27,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 32.139,
+        "error": 5.139,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.139 كليب مرتبط > تسامح 2 كليب مرتبط في «زر Linked ربط»",
+        "position": "شريط أدوات التايملاين Edit"
+       },
+       "attempt2": {
+        "value": 27,
+        "error": 0.285,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.139,
+        "round2": 0.285,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.39,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر Snapping مغناطيس",
+       "source_token": "Snapping",
+       "source": "شريط أدوات التايملاين Edit",
+       "weight": 1,
+       "unit": "فريم التقاط",
+       "target": 14,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 17.599,
+        "error": 3.599,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.599 فريم التقاط > تسامح 2 فريم التقاط في «زر Snapping مغناطيس»",
+        "position": "شريط أدوات التايملاين Edit"
+       },
+       "attempt2": {
+        "value": 13,
+        "error": 0.568,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.599,
+        "round2": 0.568,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.55,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تقديم بالترتيب",
+       "source_token": "تقديم بالترتيب",
+       "source": "بانل كليبات Edit",
+       "weight": 1,
+       "unit": "موضع كليب",
+       "target": 27,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 23.371,
+        "error": 3.629,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.629 موضع كليب > تسامح 2 موضع كليب في «زر تقديم بالترتيب»",
+        "position": "بانل كليبات Edit"
+       },
+       "attempt2": {
+        "value": 27,
+        "error": 0.43,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.629,
+        "round2": 0.43,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.96,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.36,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "أداة Trim تقليم",
+     "weakest_score": 5.56,
+     "next_exercise": "تمرين تالٍ محدد على «أداة Trim تقليم» (شريط أدوات التايملاين Edit) ببذرة جديدة OFFICE119-editor-01-tools-I وتسامح أشد 1.4 فريم تقليم وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-editor-01-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر قص عند المؤشر؛ زر فصل/ربط الصوت؛ أداة Blade قص؛ أداة Trim تقليم؛ زر Linked ربط؛ زر Snapping مغناطيس؛ زر تقديم بالترتيب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "57d7110b28906f559c6001cb3c310164797c072cb3edb51fce4db7307e8c77e7",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "أداة Trim تقليم",
+      "source": "شريط أدوات التايملاين Edit",
+      "error_ratio_of_tolerance": 0.648
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "174d6eca2459eb2a4e56e3fa125c82730d3faa21f0a090bee4e68027d465548d",
+   "inputs_fingerprint_sha256": "3e1172d908b9a4be5030899585eb97f18f5586c22aace8964654f532efd18ba1",
+   "outputs_fingerprint_sha256": "d92ce418eadc00b7d5ceef003077dedab82643db85e58e2c34f8da39fef65cf8",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "cut_proposal",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 7,
+   "position": "أداة Trim تقليم",
+   "self_approved": false
+  },
+  {
+   "agent_id": "motion-04",
+   "sender": "محرّك نوكس — الموشن",
+   "receiver": "صدى نوكس — الصوت",
+   "received_from": "محرر نوكس — الإيجنت المحرر",
+   "inputs": [
+    "مرساة توقيت محرر نوكس"
+   ],
+   "outputs": [
+    "كي فريم ◆ زوم smoothstep قمة سرعة واحدة"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر Preset موشن عمودي؛ زر ◆ كي فريم عند المؤشر؛ زر كي فريم / غراف؛ زر + Transform (عقدة Fusion)؛ أمر ستايل-موشن؛ أمر روبريك-موشن-09؛ زر حذف الكي فريم ◆ المحدد): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "motion-04",
+    "exercise": "قياس تحكم في 7 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "مرساة توقيت محرر نوكس"
+    ],
+    "outputs": [
+     "كي فريم ◆ زوم smoothstep قمة سرعة واحدة"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر Preset موشن عمودي؛ زر ◆ كي فريم عند المؤشر؛ زر كي فريم / غراف؛ زر + Transform (عقدة Fusion)؛ أمر ستايل-موشن؛ أمر روبريك-موشن-09؛ زر حذف الكي فريم ◆ المحدد): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "235cd72a434a739fd8e5108263294c25c4f05b49229c80ace53bbaaf1b4b10d3",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر Preset موشن عمودي",
+       "source_token": "Preset موشن عمودي",
+       "source": "صفحة Fusion — rzMotionStyleBtn",
+       "weight": 3,
+       "unit": "مشهد preset",
+       "target": 10,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 14.449,
+        "error": 4.449,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.449 مشهد preset > تسامح 2 مشهد preset في «زر Preset موشن عمودي»",
+        "position": "صفحة Fusion — rzMotionStyleBtn"
+       },
+       "attempt2": {
+        "value": 9,
+        "error": 0.804,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.449,
+        "round2": 0.804,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.022,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.84,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر ◆ كي فريم عند المؤشر",
+       "source_token": "◆ كي فريم عند المؤشر",
+       "source": "بانل كي فريم ◆ Inspector",
+       "weight": 2,
+       "unit": "فريم ◆",
+       "target": 345,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 340.767,
+        "error": 4.233,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.233 فريم ◆ > تسامح 2 فريم ◆ في «زر ◆ كي فريم عند المؤشر»",
+        "position": "بانل كي فريم ◆ Inspector"
+       },
+       "attempt2": {
+        "value": 344,
+        "error": 0.512,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.233,
+        "round2": 0.512,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.036,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.71,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر كي فريم / غراف",
+       "source_token": "كي فريم / غراف",
+       "source": "بانل جرافيك Fusion/Edit",
+       "weight": 2,
+       "unit": "نقطة غراف",
+       "target": 6,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.65,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 9.249,
+        "error": 3.249,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.249 نقطة غراف > تسامح 2 نقطة غراف في «زر كي فريم / غراف»",
+        "position": "بانل جرافيك Fusion/Edit"
+       },
+       "attempt2": {
+        "value": 7,
+        "error": 1.243,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.249,
+        "round2": 1.243,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 5.52,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر + Transform (عقدة Fusion)",
+       "source_token": "+ Transform",
+       "source": "صفحة Fusion — عقد",
+       "weight": 2,
+       "unit": "٪ مقاس",
+       "target": 163,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 158.477,
+        "error": 4.523,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.523 ٪ مقاس > تسامح 2 ٪ مقاس في «زر + Transform (عقدة Fusion)»",
+        "position": "صفحة Fusion — عقد"
+       },
+       "attempt2": {
+        "value": 163,
+        "error": 0.463,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.523,
+        "round2": 0.463,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.023,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.86,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر ستايل-موشن",
+       "source_token": "ستايل-موشن",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "قاعدة ستايل",
+       "target": 3,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -1.591,
+        "error": 4.591,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.591 قاعدة ستايل > تسامح 2 قاعدة ستايل في «أمر ستايل-موشن»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 3,
+        "error": 0.428,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.591,
+        "round2": 0.428,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.025,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.97,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر روبريك-موشن-09",
+       "source_token": "روبريك-موشن-09",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "درجة روبريك",
+       "target": 2.0,
+       "tolerance": 0.5,
+       "quantum": 0.25,
+       "difficulty_residual_max": 0.6,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 1.077,
+        "error": 0.923,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 0.923 درجة روبريك > تسامح 0.5 درجة روبريك في «أمر روبريك-موشن-09»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 1.75,
+        "error": 0.139,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 0.923,
+        "round2": 0.139,
+        "round2_quantized": 0.25
+       },
+       "elapsed_ms_measured": 0.024,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.58,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر حذف الكي فريم ◆ المحدد",
+       "source_token": "حذف الكي فريم ◆ المحدد",
+       "source": "بانل كي فريم ◆ Inspector",
+       "weight": 1,
+       "unit": "فريم ◆ محذوف",
+       "target": 405,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 408.996,
+        "error": 3.996,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.996 فريم ◆ محذوف > تسامح 2 فريم ◆ محذوف في «زر حذف الكي فريم ◆ المحدد»",
+        "position": "بانل كي فريم ◆ Inspector"
+       },
+       "attempt2": {
+        "value": 404,
+        "error": 0.658,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.996,
+        "round2": 0.658,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.28,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.22,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر كي فريم / غراف",
+     "weakest_score": 5.52,
+     "next_exercise": "تمرين تالٍ محدد على «زر كي فريم / غراف» (بانل جرافيك Fusion/Edit) ببذرة جديدة OFFICE119-motion-04-tools-I وتسامح أشد 1.4 نقطة غراف وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-motion-04-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر Preset موشن عمودي؛ زر ◆ كي فريم عند المؤشر؛ زر كي فريم / غراف؛ زر + Transform (عقدة Fusion)؛ أمر ستايل-موشن؛ أمر روبريك-موشن-09؛ زر حذف الكي فريم ◆ المحدد): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "90cd201f91f183e1b6db07bdaf6bd25d35928eaed8d438c2e06a161a4a3c0e0f",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "أمر ستايل-موشن",
+      "source": "أمر CLI في برنامج.py",
+      "error_ratio_of_tolerance": 0.487
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "c66860d64c74ba2c2ea324f693146779c238889ec5a0c73dd3d36f7f3933c4fc",
+   "inputs_fingerprint_sha256": "2153e1672c085b80a3c9d3f322074cfcad806d1f33215754997394deb9e1cc30",
+   "outputs_fingerprint_sha256": "88ee6bd6dd7cc713b114b5fb5826ab809e151ff815fe160cc257633b26571f1b",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 7,
+   "position": "زر كي فريم / غراف",
+   "self_approved": false
+  },
+  {
+   "agent_id": "audio-05",
+   "sender": "صدى نوكس — الصوت",
+   "receiver": "خطّاط نوكس — الكابشن/الفونت",
+   "received_from": "محرّك نوكس — الموشن",
+   "inputs": [
+    "خريطة وقفات التفريغ"
+   ],
+   "outputs": [
+    "ضربة صوتية داخل وقفة الراوي لا فوق كلامه"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر كتم / إلغاء كتم؛ زر فحص العلو والجودة؛ بانل EQ؛ بانل Dynamics؛ أمر تنظيف-صوت؛ زر تصفير EQ): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "audio-05",
+    "exercise": "قياس تحكم في 6 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "خريطة وقفات التفريغ"
+    ],
+    "outputs": [
+     "ضربة صوتية داخل وقفة الراوي لا فوق كلامه"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر كتم / إلغاء كتم؛ زر فحص العلو والجودة؛ بانل EQ؛ بانل Dynamics؛ أمر تنظيف-صوت؛ زر تصفير EQ): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "edad5a1c4808c35ca274c2a46f8b66c6fb9e9532acf48ba6c1b5028f690c5a6f",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر كتم / إلغاء كتم",
+       "source_token": "كتم / إلغاء كتم",
+       "source": "صفحة Fairlight — زر rzMute",
+       "weight": 2,
+       "unit": "مسار صوت",
+       "target": 7,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.25,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 12.076,
+        "error": 5.076,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.076 مسار صوت > تسامح 2 مسار صوت في «زر كتم / إلغاء كتم»",
+        "position": "صفحة Fairlight — زر rzMute"
+       },
+       "attempt2": {
+        "value": 7,
+        "error": 0.469,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.076,
+        "round2": 0.469,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.02,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.84,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر فحص العلو والجودة",
+       "source_token": "فحص العلو والجودة",
+       "source": "صفحة Fairlight — زر bQuality",
+       "weight": 2,
+       "unit": "LUFS",
+       "target": -12.0,
+       "tolerance": 1,
+       "quantum": 0.5,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -9.961,
+        "error": 2.039,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 2.039 LUFS > تسامح 1 LUFS في «زر فحص العلو والجودة»",
+        "position": "صفحة Fairlight — زر bQuality"
+       },
+       "attempt2": {
+        "value": -12.5,
+        "error": 0.321,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 2.039,
+        "round2": 0.321,
+        "round2_quantized": 0.5
+       },
+       "elapsed_ms_measured": 0.021,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.32,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "بانل EQ",
+       "source_token": "EQ يعمل",
+       "source": "صفحة Fairlight — بانل EQ",
+       "weight": 2,
+       "unit": "dB نطاق",
+       "target": -8.0,
+       "tolerance": 1,
+       "quantum": 0.5,
+       "difficulty_residual_max": 0.6,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -10.254,
+        "error": 2.254,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 2.254 dB نطاق > تسامح 1 dB نطاق في «بانل EQ»",
+        "position": "صفحة Fairlight — بانل EQ"
+       },
+       "attempt2": {
+        "value": -7.5,
+        "error": 0.369,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 2.254,
+        "round2": 0.369,
+        "round2_quantized": 0.5
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.04,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "بانل Dynamics",
+       "source_token": "Dynamics",
+       "source": "صفحة Fairlight — بانل Dynamics",
+       "weight": 2,
+       "unit": "dB عتبة",
+       "target": -28,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.7,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -32.758,
+        "error": 4.758,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.758 dB عتبة > تسامح 2 dB عتبة في «بانل Dynamics»",
+        "position": "صفحة Fairlight — بانل Dynamics"
+       },
+       "attempt2": {
+        "value": -27,
+        "error": 0.951,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.758,
+        "round2": 0.951,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.4,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر تنظيف-صوت",
+       "source_token": "تنظيف-صوت",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "dB ضجيج",
+       "target": -51,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -54.474,
+        "error": 3.474,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.474 dB ضجيج > تسامح 2 dB ضجيج في «أمر تنظيف-صوت»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": -51,
+        "error": 0.445,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.474,
+        "round2": 0.445,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.91,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تصفير EQ",
+       "source_token": "تصفير EQ",
+       "source": "صفحة Fairlight — بانل EQ",
+       "weight": 1,
+       "unit": "dB تصفير",
+       "target": 0.0,
+       "tolerance": 1,
+       "quantum": 0.5,
+       "difficulty_residual_max": 0.15,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -2.365,
+        "error": 2.365,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 2.365 dB تصفير > تسامح 1 dB تصفير في «زر تصفير EQ»",
+        "position": "صفحة Fairlight — بانل EQ"
+       },
+       "attempt2": {
+        "value": 0.0,
+        "error": 0.133,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 2.365,
+        "round2": 0.133,
+        "round2_quantized": 0.0
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.45,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.41,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "بانل Dynamics",
+     "weakest_score": 6.4,
+     "next_exercise": "تمرين تالٍ محدد على «بانل Dynamics» (صفحة Fairlight — بانل Dynamics) ببذرة جديدة OFFICE119-audio-05-tools-I وتسامح أشد 1.4 dB عتبة وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-audio-05-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر كتم / إلغاء كتم؛ زر فحص العلو والجودة؛ بانل EQ؛ بانل Dynamics؛ أمر تنظيف-صوت؛ زر تصفير EQ): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "14f5da9433e952e088ae098f34306abd533ca8f3f943bd13f66d431cb639ba50",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "بانل EQ",
+      "source": "صفحة Fairlight — بانل EQ",
+      "error_ratio_of_tolerance": 0.674
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "4f8c770b7aad91ab8571b85834c9d6fde298e977412b06b7d047599dbaf3acf8",
+   "inputs_fingerprint_sha256": "f5101f3738348addcd384be0f92b8f1ec9b1a75903421859388028944b8e7f74",
+   "outputs_fingerprint_sha256": "a30e608fa393f3acf2261263758e4abf01f782d1bfe73fcc30aa0a8615aea7b4",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 6,
+   "position": "بانل Dynamics",
+   "self_approved": false
+  },
+  {
+   "agent_id": "caption-06",
+   "sender": "خطّاط نوكس — الكابشن/الفونت",
+   "receiver": "لاقط نوكس — B-roll/الأصول",
+   "received_from": "صدى نوكس — الصوت",
+   "inputs": [
+    "كلمات التفريغ وموضع الضربة"
+   ],
+   "outputs": [
+    "بطاقة كابشن ≤3 كلمات وكلمة حمراء واحدة"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر تحرير نص الكابشن؛ زر كابشن متحرك؛ مفتاح burnCaptions؛ مفتاح chunked؛ بانل Captions): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "caption-06",
+    "exercise": "قياس تحكم في 5 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "كلمات التفريغ وموضع الضربة"
+    ],
+    "outputs": [
+     "بطاقة كابشن ≤3 كلمات وكلمة حمراء واحدة"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر تحرير نص الكابشن؛ زر كابشن متحرك؛ مفتاح burnCaptions؛ مفتاح chunked؛ بانل Captions): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "ba2f0c2f2e44e4ad48d1f373eef9a44008d7fd60429b0e9811e6d12f19bdaf4c",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر تحرير نص الكابشن",
+       "source_token": "تحرير نص الكابشن",
+       "source": "بانل كابشن Edit",
+       "weight": 2,
+       "unit": "كلمة بطاقة",
+       "target": 1,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 4.407,
+        "error": 3.407,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.407 كلمة بطاقة > تسامح 2 كلمة بطاقة في «زر تحرير نص الكابشن»",
+        "position": "بانل كابشن Edit"
+       },
+       "attempt2": {
+        "value": 2,
+        "error": 0.523,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.407,
+        "round2": 0.523,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.68,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر كابشن متحرك",
+       "source_token": "كابشن متحرك",
+       "source": "بانل جرافيك Fusion/Edit",
+       "weight": 2,
+       "unit": "فريم دخول",
+       "target": 53,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.6,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 48.397,
+        "error": 4.603,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.603 فريم دخول > تسامح 2 فريم دخول في «زر كابشن متحرك»",
+        "position": "بانل جرافيك Fusion/Edit"
+       },
+       "attempt2": {
+        "value": 54,
+        "error": 1.18,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.603,
+        "round2": 1.18,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 5.71,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "مفتاح burnCaptions",
+       "source_token": "burnCaptions",
+       "source": "صفحة Deliver — خيارات opt-in",
+       "weight": 2,
+       "unit": "بطاقة محروقة",
+       "target": 47,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 52.147,
+        "error": 5.147,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.147 بطاقة محروقة > تسامح 2 بطاقة محروقة في «مفتاح burnCaptions»",
+        "position": "صفحة Deliver — خيارات opt-in"
+       },
+       "attempt2": {
+        "value": 46,
+        "error": 0.616,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.147,
+        "round2": 0.616,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.4,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "مفتاح chunked",
+       "source_token": "chunked",
+       "source": "صفحة Deliver — خيارات opt-in",
+       "weight": 1,
+       "unit": "قطعة كابشن",
+       "target": 17,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 21.943,
+        "error": 4.943,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.943 قطعة كابشن > تسامح 2 قطعة كابشن في «مفتاح chunked»",
+        "position": "صفحة Deliver — خيارات opt-in"
+       },
+       "attempt2": {
+        "value": 17,
+        "error": 0.486,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.943,
+        "round2": 0.486,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.015,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.79,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "بانل Captions",
+       "source_token": "Captions",
+       "source": "بانل Captions في Cut/Edit",
+       "weight": 2,
+       "unit": "سطر كابشن",
+       "target": 34,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 37.801,
+        "error": 3.801,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.801 سطر كابشن > تسامح 2 سطر كابشن في «بانل Captions»",
+        "position": "بانل Captions في Cut/Edit"
+       },
+       "attempt2": {
+        "value": 33,
+        "error": 0.678,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.801,
+        "round2": 0.678,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.015,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.22,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.09,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر كابشن متحرك",
+     "weakest_score": 5.71,
+     "next_exercise": "تمرين تالٍ محدد على «زر كابشن متحرك» (بانل جرافيك Fusion/Edit) ببذرة جديدة OFFICE119-caption-06-tools-I وتسامح أشد 1.4 فريم دخول وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-caption-06-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر تحرير نص الكابشن؛ زر كابشن متحرك؛ مفتاح burnCaptions؛ مفتاح chunked؛ بانل Captions): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "b7bf7d44649257f4e709b49babf9bee013be85a7583a0421bdef6676578a66b3",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "بانل Captions",
+      "source": "بانل Captions في Cut/Edit",
+      "error_ratio_of_tolerance": 0.869
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "c5c73e80d73369af537217a36ed37d716c78fdfbd91e011c35f85a5462c84bd4",
+   "inputs_fingerprint_sha256": "c375e9fc7eb774ce38341cd6c04b1d997811fb40c13fce4b8b164c0bc71fc9da",
+   "outputs_fingerprint_sha256": "46ded6afe41104a93d7e9a6f4115b413c9e36fa9d0665c0185acc03ce32e7f10",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 5,
+   "position": "زر كابشن متحرك",
+   "self_approved": false
+  },
+  {
+   "agent_id": "broll-07",
+   "sender": "لاقط نوكس — B-roll/الأصول",
+   "receiver": "ملوّن نوكس — التلوين",
+   "received_from": "خطّاط نوكس — الكابشن/الفونت",
+   "inputs": [
+    "شريط كابشن خطّاط نوكس"
+   ],
+   "outputs": [
+    "مقترح B-roll مرخص موثق فقط — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر B-roll مقترح باعتماد؛ زر اقتراحات B-roll؛ زر مكتبة ملحقات؛ بحث Library؛ زر معاينة في Source): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "broll-07",
+    "exercise": "قياس تحكم في 5 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "شريط كابشن خطّاط نوكس"
+    ],
+    "outputs": [
+     "مقترح B-roll مرخص موثق فقط — pending باعتماد بشري"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر B-roll مقترح باعتماد؛ زر اقتراحات B-roll؛ زر مكتبة ملحقات؛ بحث Library؛ زر معاينة في Source): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "7d15a0b9f4e59bff0acc566686dc9d357176bb04a5183bac1ba21ff9e1661b5b",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر B-roll مقترح باعتماد",
+       "source_token": "B-roll مقترح باعتماد",
+       "source": "صفحة Fusion — زر bBroll",
+       "weight": 3,
+       "unit": "مقترح B-roll",
+       "target": 8,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 2.814,
+        "error": 5.186,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.186 مقترح B-roll > تسامح 2 مقترح B-roll في «زر B-roll مقترح باعتماد»",
+        "position": "صفحة Fusion — زر bBroll"
+       },
+       "attempt2": {
+        "value": 8,
+        "error": 0.419,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.186,
+        "round2": 0.419,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.99,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر اقتراحات B-roll",
+       "source_token": "اقتراحات B-roll",
+       "source": "صفحة Media — زر bBroll",
+       "weight": 3,
+       "unit": "اقتراح مرخص",
+       "target": 3,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": true,
+       "attempt1": {
+        "value": -1.925,
+        "error": 4.925,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.925 اقتراح مرخص > تسامح 2 اقتراح مرخص في «زر اقتراحات B-roll»",
+        "position": "صفحة Media — زر bBroll"
+       },
+       "attempt2": {
+        "value": 2,
+        "error": 0.639,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.925,
+        "round2": 0.639,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.33,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر مكتبة ملحقات",
+       "source_token": "مكتبة ملحقات",
+       "source": "بانل جرافيك/مكتبة Fusion",
+       "weight": 2,
+       "unit": "أصل موثق",
+       "target": 93,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 97.507,
+        "error": 4.507,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.507 أصل موثق > تسامح 2 أصل موثق في «زر مكتبة ملحقات»",
+        "position": "بانل جرافيك/مكتبة Fusion"
+       },
+       "attempt2": {
+        "value": 93,
+        "error": 0.414,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.507,
+        "round2": 0.414,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.015,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.01,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "بحث Library",
+       "source_token": "libsearch",
+       "source": "بانل Library في Media/Fairlight",
+       "weight": 1,
+       "unit": "نتيجة بحث",
+       "target": 36,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.35,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 31.64,
+        "error": 4.36,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.36 نتيجة بحث > تسامح 2 نتيجة بحث في «بحث Library»",
+        "position": "بانل Library في Media/Fairlight"
+       },
+       "attempt2": {
+        "value": 35,
+        "error": 0.526,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.36,
+        "round2": 0.526,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.67,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر معاينة في Source",
+       "source_token": "معاينة في Source",
+       "source": "صفحة Media — معاينة مصدر",
+       "weight": 2,
+       "unit": "ثانية معاينة",
+       "target": 57.0,
+       "tolerance": 1,
+       "quantum": 0.5,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 54.481,
+        "error": 2.519,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 2.519 ثانية معاينة > تسامح 1 ثانية معاينة في «زر معاينة في Source»",
+        "position": "صفحة Media — معاينة مصدر"
+       },
+       "attempt2": {
+        "value": 57.5,
+        "error": 0.379,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 2.519,
+        "round2": 0.379,
+        "round2_quantized": 0.5
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.98,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.6,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر معاينة في Source",
+     "weakest_score": 6.98,
+     "next_exercise": "تمرين تالٍ محدد على «زر معاينة في Source» (صفحة Media — معاينة مصدر) ببذرة جديدة OFFICE119-broll-07-tools-I وتسامح أشد 0.7 ثانية معاينة وكمّ 0.5 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-broll-07-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر B-roll مقترح باعتماد؛ زر اقتراحات B-roll؛ زر مكتبة ملحقات؛ بحث Library؛ زر معاينة في Source): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "17b1578728d99e179f7e085e8a5f7c7b7d682f84d1427259e727b6fe6b2a6cb9",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر B-roll مقترح باعتماد",
+      "source": "صفحة Fusion — زر bBroll",
+      "error_ratio_of_tolerance": 0.131
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "ab7b34f23930ddbcb8b4965032126a4e32eed511a13ef63d5beb27a9b55657fb",
+   "inputs_fingerprint_sha256": "15f8d69df3221a8224bdca5b57820bef751526f0a9e87cb7bee881da191bc544",
+   "outputs_fingerprint_sha256": "eb6c073ae36518412a6d11028be32dc662d3394970a3de92859250fcde3e2f75",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "broll_proposal",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 5,
+   "position": "زر معاينة في Source",
+   "self_approved": false
+  },
+  {
+   "agent_id": "color-08",
+   "sender": "ملوّن نوكس — التلوين",
+   "receiver": "فاحص نوكس — QC/proof",
+   "received_from": "لاقط نوكس — B-roll/الأصول",
+   "inputs": [
+    "فريم عينة مقاس"
+   ],
+   "outputs": [
+    "موازنة جزئية تحفظ هيمنة الأزرق — معاينة فقط"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر إعادة ضبط العجلات؛ زر تصفير كل منحنيات التلوين؛ زر تفعيل Qualifier؛ زر تفعيل Power Window؛ زر تصدير LUT ‏.cube؛ زر Scopes من الفريم؛ زر + Serial Node): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "color-08",
+    "exercise": "قياس تحكم في 7 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "فريم عينة مقاس"
+    ],
+    "outputs": [
+     "موازنة جزئية تحفظ هيمنة الأزرق — معاينة فقط"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر إعادة ضبط العجلات؛ زر تصفير كل منحنيات التلوين؛ زر تفعيل Qualifier؛ زر تفعيل Power Window؛ زر تصدير LUT ‏.cube؛ زر Scopes من الفريم؛ زر + Serial Node): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "0d4d8baacf3ee80d83184f56d6b8dfada236a9927539aa17d54f3aeba4c22157",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر إعادة ضبط العجلات",
+       "source_token": "إعادة ضبط العجلات",
+       "source": "صفحة Color — عجلات التلوين",
+       "weight": 2,
+       "unit": "٪ عجلة",
+       "target": -14,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": -17.954,
+        "error": 3.954,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.954 ٪ عجلة > تسامح 2 ٪ عجلة في «زر إعادة ضبط العجلات»",
+        "position": "صفحة Color — عجلات التلوين"
+       },
+       "attempt2": {
+        "value": -13,
+        "error": 0.506,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.954,
+        "round2": 0.506,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.018,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.73,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تصفير كل منحنيات التلوين",
+       "source_token": "تصفير كل منحنيات التلوين",
+       "source": "صفحة Color — منحنيات",
+       "weight": 1,
+       "unit": "نقطة منحنى",
+       "target": 8,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.25,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 11.248,
+        "error": 3.248,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.248 نقطة منحنى > تسامح 2 نقطة منحنى في «زر تصفير كل منحنيات التلوين»",
+        "position": "صفحة Color — منحنيات"
+       },
+       "attempt2": {
+        "value": 8,
+        "error": 0.494,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.248,
+        "round2": 0.494,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.77,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تفعيل Qualifier",
+       "source_token": "تفعيل Qualifier",
+       "source": "صفحة Color — بانل Qualifier",
+       "weight": 2,
+       "unit": "درجة لون",
+       "target": 358,
+       "tolerance": 5,
+       "quantum": 1,
+       "difficulty_residual_max": 0.7,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 349.799,
+        "error": 8.201,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 8.201 درجة لون > تسامح 5 درجة لون في «زر تفعيل Qualifier»",
+        "position": "صفحة Color — بانل Qualifier"
+       },
+       "attempt2": {
+        "value": 360,
+        "error": 2.105,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 8.201,
+        "round2": 2.105,
+        "round2_quantized": 2
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.72,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تفعيل Power Window",
+       "source_token": "تفعيل Power Window",
+       "source": "صفحة Color — بانل Power Window",
+       "weight": 2,
+       "unit": "بكسل نافذة",
+       "target": 628,
+       "tolerance": 8,
+       "quantum": 4,
+       "difficulty_residual_max": 0.65,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 612.246,
+        "error": 15.754,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 15.754 بكسل نافذة > تسامح 8 بكسل نافذة في «زر تفعيل Power Window»",
+        "position": "صفحة Color — بانل Power Window"
+       },
+       "attempt2": {
+        "value": 624,
+        "error": 4.953,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 15.754,
+        "round2": 4.953,
+        "round2_quantized": 4
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 5.54,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تصدير LUT ‏.cube",
+       "source_token": "تصدير LUT",
+       "source": "صفحة Color — تصدير LUT",
+       "weight": 1,
+       "unit": "حجم LUT",
+       "target": 28,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 22.847,
+        "error": 5.153,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.153 حجم LUT > تسامح 2 حجم LUT في «زر تصدير LUT ‏.cube»",
+        "position": "صفحة Color — تصدير LUT"
+       },
+       "attempt2": {
+        "value": 27,
+        "error": 0.515,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.153,
+        "round2": 0.515,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.71,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر Scopes من الفريم",
+       "source_token": "Scopes من الفريم",
+       "source": "صفحة Color — زر rzScopesBtn",
+       "weight": 2,
+       "unit": "٪ إضاءة",
+       "target": 45,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 41.41,
+        "error": 3.59,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.59 ٪ إضاءة > تسامح 2 ٪ إضاءة في «زر Scopes من الفريم»",
+        "position": "صفحة Color — زر rzScopesBtn"
+       },
+       "attempt2": {
+        "value": 44,
+        "error": 0.75,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.59,
+        "round2": 0.75,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.023,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.0,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر + Serial Node",
+       "source_token": "+ Serial Node",
+       "source": "صفحة Color — غراف عقد",
+       "weight": 2,
+       "unit": "عقدة تلوين",
+       "target": 9,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 13.004,
+        "error": 4.004,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.004 عقدة تلوين > تسامح 2 عقدة تلوين في «زر + Serial Node»",
+        "position": "صفحة Color — غراف عقد"
+       },
+       "attempt2": {
+        "value": 10,
+        "error": 0.674,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.004,
+        "round2": 0.674,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.23,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 6.99,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر تفعيل Power Window",
+     "weakest_score": 5.54,
+     "next_exercise": "تمرين تالٍ محدد على «زر تفعيل Power Window» (صفحة Color — بانل Power Window) ببذرة جديدة OFFICE119-color-08-tools-I وتسامح أشد 5.6 بكسل نافذة وكمّ 4 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-color-08-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر إعادة ضبط العجلات؛ زر تصفير كل منحنيات التلوين؛ زر تفعيل Qualifier؛ زر تفعيل Power Window؛ زر تصدير LUT ‏.cube؛ زر Scopes من الفريم؛ زر + Serial Node): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "1a478172540ea60f2a1a2072a01a1f78fc8cbc0074991bbb200a1bb7bea48a4a",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر Scopes من الفريم",
+      "source": "صفحة Color — زر rzScopesBtn",
+      "error_ratio_of_tolerance": 0.665
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "7ce52d3efd1e3843e0c918a43b454be09fac21f9e70fb1dcc7915dd41fc622a9",
+   "inputs_fingerprint_sha256": "f109c5dd9accb33d9e45341085fb05cab2fc75179a3c4a84ca05b28ae251ef80",
+   "outputs_fingerprint_sha256": "0af15afbbad0de9a0787e22f4c7dd300ce9abb356f6cbebcb2617b65251974fb",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 7,
+   "position": "زر تفعيل Power Window",
+   "self_approved": false
+  },
+  {
+   "agent_id": "qc-09",
+   "sender": "فاحص نوكس — QC/proof",
+   "receiver": "ناشر نوكس — الناشر",
+   "received_from": "ملوّن نوكس — التلوين",
+   "inputs": [
+    "تسليمات السلسلة وبصماتها"
+   ],
+   "outputs": [
+    "حكم proof وبوابة جودة بلا تخفيض معيار"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر Proof؛ زر جودة Q1-Q7؛ زر قياس Q1-Q7؛ أمر بوابة-دمج-Q7؛ زر شارات Q لكل كليب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "qc-09",
+    "exercise": "قياس تحكم في 5 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "تسليمات السلسلة وبصماتها"
+    ],
+    "outputs": [
+     "حكم proof وبوابة جودة بلا تخفيض معيار"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر Proof؛ زر جودة Q1-Q7؛ زر قياس Q1-Q7؛ أمر بوابة-دمج-Q7؛ زر شارات Q لكل كليب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "33098a3befca95dab49b14f9d876adc777a8c098314e41ca5f1cc4313e28c36a",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر Proof",
+       "source_token": "إثبات Proof",
+       "source": "صفحة Deliver — زر bProof",
+       "weight": 3,
+       "unit": "درجة proof",
+       "target": 2.5,
+       "tolerance": 0.5,
+       "quantum": 0.25,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 1.311,
+        "error": 1.189,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 1.189 درجة proof > تسامح 0.5 درجة proof في «زر Proof»",
+        "position": "صفحة Deliver — زر bProof"
+       },
+       "attempt2": {
+        "value": 2.25,
+        "error": 0.169,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 1.189,
+        "round2": 0.169,
+        "round2_quantized": 0.25
+       },
+       "elapsed_ms_measured": 0.034,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.22,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر جودة Q1-Q7",
+       "source_token": "جودة Q1-Q7",
+       "source": "صفحات Edit/Color/Deliver — bQuality",
+       "weight": 3,
+       "unit": "درجة Q",
+       "target": 6.75,
+       "tolerance": 0.5,
+       "quantum": 0.25,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 7.605,
+        "error": 0.855,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 0.855 درجة Q > تسامح 0.5 درجة Q في «زر جودة Q1-Q7»",
+        "position": "صفحات Edit/Color/Deliver — bQuality"
+       },
+       "attempt2": {
+        "value": 6.5,
+        "error": 0.218,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 0.855,
+        "round2": 0.218,
+        "round2_quantized": 0.25
+       },
+       "elapsed_ms_measured": 0.028,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.63,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر قياس Q1-Q7",
+       "source_token": "قياس Q1-Q7",
+       "source": "صفحة Color — زر bQuality",
+       "weight": 2,
+       "unit": "قياس Q",
+       "target": 79,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.55,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 75.734,
+        "error": 3.266,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.266 قياس Q > تسامح 2 قياس Q في «زر قياس Q1-Q7»",
+        "position": "صفحة Color — زر bQuality"
+       },
+       "attempt2": {
+        "value": 80,
+        "error": 0.71,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.266,
+        "round2": 0.71,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.019,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.12,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر بوابة-دمج-Q7",
+       "source_token": "بوابة-دمج-Q7",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 3,
+       "unit": "مجموعة regression",
+       "target": 19,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.3,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 22.944,
+        "error": 3.944,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.944 مجموعة regression > تسامح 2 مجموعة regression في «أمر بوابة-دمج-Q7»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 19,
+        "error": 0.309,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.944,
+        "round2": 0.309,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.024,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.32,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر شارات Q لكل كليب",
+       "source_token": "شارات Q لكل كليب",
+       "source": "صفحة Color — زر bQBadges",
+       "weight": 2,
+       "unit": "شارة كليب",
+       "target": 19,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 14.217,
+        "error": 4.783,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.783 شارة كليب > تسامح 2 شارة كليب في «زر شارات Q لكل كليب»",
+        "position": "صفحة Color — زر bQBadges"
+       },
+       "attempt2": {
+        "value": 18,
+        "error": 0.683,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.783,
+        "round2": 0.683,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.029,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.2,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 7.32,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر جودة Q1-Q7",
+     "weakest_score": 6.63,
+     "next_exercise": "تمرين تالٍ محدد على «زر جودة Q1-Q7» (صفحات Edit/Color/Deliver — bQuality) ببذرة جديدة OFFICE119-qc-09-tools-I وتسامح أشد 0.35 درجة Q وكمّ 0.25 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-qc-09-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر Proof؛ زر جودة Q1-Q7؛ زر قياس Q1-Q7؛ أمر بوابة-دمج-Q7؛ زر شارات Q لكل كليب): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "c3d7f1e361525820a81ffc753db88ea2119a47e899fb081e382c84cc81b8d859",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر قياس Q1-Q7",
+      "source": "صفحة Color — زر bQuality",
+      "error_ratio_of_tolerance": 0.357
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "c83e69bd085523bbf037318f08889baf7f08ba4e5d85f44b17b878d97f9c8478",
+   "inputs_fingerprint_sha256": "24457b768a3b8a48e096393123298fa7faeed22de061dc67b1d5ea8058af08cd",
+   "outputs_fingerprint_sha256": "da101307004cfb948f098b80435607e7268c6aed1953aa4e52609af61b8f7054",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 5,
+   "position": "زر جودة Q1-Q7",
+   "self_approved": false
+  },
+  {
+   "agent_id": "publisher-10",
+   "sender": "ناشر نوكس — الناشر",
+   "receiver": "ناظر نوكس — المدير المشرف",
+   "received_from": "فاحص نوكس — QC/proof",
+   "inputs": [
+    "حكم فاحص نوكس وحزمة المحتوى"
+   ],
+   "outputs": [
+    "حزمة نشر جاهزة وحالة إذن مكتوبة عند ناظر نوكس — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE118 تحكم أدوات: لكل أداة من أدواتي (زر Add to Render Queue؛ زر مهمة التصدير؛ أمر منصات (platforms)؛ زر غلاف Photo؛ زر تصدير JSON القائمة؛ زر التقاط غلاف PNG): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "publisher-10",
+    "exercise": "قياس تحكم في 6 أداة خاصة",
+    "sample": "أهداف مركبة موسومة ببذرة OFFICE118-tools-H-20261222؛ ليست خام راوٍ حقيقي ولا نقر واجهة حي",
+    "sample_seed": "OFFICE118-tools-H-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تحكم أداة احترافي: دقة داخل تسامح معلن، كمّ صحيح، رفض دون المعيار وإعادة عمل موثقة",
+    "inputs": [
+     "حكم فاحص نوكس وحزمة المحتوى"
+    ],
+    "outputs": [
+     "حزمة نشر جاهزة وحالة إذن مكتوبة عند ناظر نوكس — pending باعتماد بشري"
+    ],
+    "result": {
+     "criteria": "لكل أداة من أدواتي (زر Add to Render Queue؛ زر مهمة التصدير؛ أمر منصات (platforms)؛ زر غلاف Photo؛ زر تصدير JSON القائمة؛ زر التقاط غلاف PNG): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "55833b0de74d45580a1c3fe725d53e81c273afe3f5d8f5412027a9e4b4918ac4",
+     "criteria_frozen_before_run": true,
+     "tools": [
+      {
+       "tool": "زر Add to Render Queue",
+       "source_token": "Add to Render Queue",
+       "source": "صفحة Deliver — قائمة رندر",
+       "weight": 3,
+       "unit": "مهمة رندر",
+       "target": 4,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.4,
+       "pending_gate": true,
+       "attempt1": {
+        "value": -1.164,
+        "error": 5.164,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 5.164 مهمة رندر > تسامح 2 مهمة رندر في «زر Add to Render Queue»",
+        "position": "صفحة Deliver — قائمة رندر"
+       },
+       "attempt2": {
+        "value": 3,
+        "error": 0.789,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 5.164,
+        "round2": 0.789,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.035,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.88,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر مهمة التصدير",
+       "source_token": "مهمة التصدير",
+       "source": "صفحة Deliver — زر bExportJob",
+       "weight": 3,
+       "unit": "٪ تقدم",
+       "target": 81,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 84.798,
+        "error": 3.798,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.798 ٪ تقدم > تسامح 2 ٪ تقدم في «زر مهمة التصدير»",
+        "position": "صفحة Deliver — زر bExportJob"
+       },
+       "attempt2": {
+        "value": 82,
+        "error": 0.873,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.798,
+        "round2": 0.873,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.031,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.63,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "أمر منصات (platforms)",
+       "source_token": "منصات",
+       "source": "أمر CLI في برنامج.py",
+       "weight": 2,
+       "unit": "نسخة منصة",
+       "target": 5,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.45,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 1.123,
+        "error": 3.877,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.877 نسخة منصة > تسامح 2 نسخة منصة في «أمر منصات (platforms)»",
+        "position": "أمر CLI في برنامج.py"
+       },
+       "attempt2": {
+        "value": 6,
+        "error": 0.729,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.877,
+        "round2": 0.729,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.025,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 7.06,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر غلاف Photo",
+       "source_token": "غلاف Photo",
+       "source": "بانل جرافيك/غلاف Photo",
+       "weight": 2,
+       "unit": "بكسل صندوق غلاف",
+       "target": 108,
+       "tolerance": 8,
+       "quantum": 4,
+       "difficulty_residual_max": 0.6,
+       "pending_gate": true,
+       "attempt1": {
+        "value": 94.428,
+        "error": 13.572,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 13.572 بكسل صندوق غلاف > تسامح 8 بكسل صندوق غلاف في «زر غلاف Photo»",
+        "position": "بانل جرافيك/غلاف Photo"
+       },
+       "attempt2": {
+        "value": 112,
+        "error": 3.601,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 13.572,
+        "round2": 3.601,
+        "round2_quantized": 4
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.55,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر تصدير JSON القائمة",
+       "source_token": "تصدير JSON القائمة",
+       "source": "صفحة Deliver — قائمة رندر",
+       "weight": 1,
+       "unit": "مهمة JSON",
+       "target": 8,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.25,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 11.253,
+        "error": 3.253,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 3.253 مهمة JSON > تسامح 2 مهمة JSON في «زر تصدير JSON القائمة»",
+        "position": "صفحة Deliver — قائمة رندر"
+       },
+       "attempt2": {
+        "value": 8,
+        "error": 0.301,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 3.253,
+        "round2": 0.301,
+        "round2_quantized": 0
+       },
+       "elapsed_ms_measured": 0.017,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 8.35,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      },
+      {
+       "tool": "زر التقاط غلاف PNG",
+       "source_token": "التقاط غلاف PNG",
+       "source": "صفحة Photo — زر rzCapture",
+       "weight": 2,
+       "unit": "فريم غلاف",
+       "target": 106,
+       "tolerance": 2,
+       "quantum": 1,
+       "difficulty_residual_max": 0.5,
+       "pending_gate": false,
+       "attempt1": {
+        "value": 110.372,
+        "error": 4.372,
+        "verdict": "rejected_returned",
+        "reason": "خطأ 4.372 فريم غلاف > تسامح 2 فريم غلاف في «زر التقاط غلاف PNG»",
+        "position": "صفحة Photo — زر rzCapture"
+       },
+       "attempt2": {
+        "value": 107,
+        "error": 0.966,
+        "verdict": "accepted"
+       },
+       "success": true,
+       "errors": {
+        "round1": 4.372,
+        "round2": 0.966,
+        "round2_quantized": 1
+       },
+       "elapsed_ms_measured": 0.016,
+       "rework_rounds": 1,
+       "checks": {
+        "source_in_program": true,
+        "round1_rejected_below_standard": true,
+        "round2_within_tolerance": true,
+        "round2_quantized": true,
+        "pending_not_applied": true
+       },
+       "control_score": 6.35,
+       "applied": false,
+       "inserted": 0,
+       "published": false
+      }
+     ],
+     "weighted_average": 6.83,
+     "weight_reason": "الأوزان: 3 لبوابة/اعتماد/سلامة لأن خطأها يمرّر دون معيار أو ينفّذ بلا إذن، و2 لأداة وظيفة أساسية، و1 لدعم/تصفير/تصدير JSON؛ المتوسط مرجح بها لا بسيطًا حتى لا تخفي أداة دعم سهلة ضعف أداة بوابة",
+     "weakest_tool": "زر التقاط غلاف PNG",
+     "weakest_score": 6.35,
+     "next_exercise": "تمرين تالٍ محدد على «زر التقاط غلاف PNG» (صفحة Photo — زر rzCapture) ببذرة جديدة OFFICE119-publisher-10-tools-I وتسامح أشد 1.4 فريم غلاف وكمّ 1 وجولتين على الأقل قبل أي حكم جديد",
+     "all_success": true
+    },
+    "checks": {
+     "all_tools_source_verified": true,
+     "all_round1_rejected": true,
+     "all_round2_within_tolerance": true,
+     "pending_zero_applied": true,
+     "weighted_average_measured": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE118-publisher-10-heldout-H-20261222",
+     "criteria": "لكل أداة من أدواتي (زر Add to Render Queue؛ زر مهمة التصدير؛ أمر منصات (platforms)؛ زر غلاف Photo؛ زر تصدير JSON القائمة؛ زر التقاط غلاف PNG): مصدرها موجود حرفيًا في برنامج.py؛ جولة أولى دون المعيار تُرفض بسبب وموضع؛ جولة ثانية داخل التسامح المعلن ومكمّاة بكمّ الأداة؛ أدوات pending بلا تطبيق/إدراج/نشر؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "f1617487cb101e7f14cbe19399373fe3c40120ad9b5dd4655b2216c9e942c208",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "tool": "زر غلاف Photo",
+      "source": "بانل جرافيك/غلاف Photo",
+      "error_ratio_of_tolerance": 0.549
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false,
+    "control_note": "درجة التحكم قياس تمرين موسوم؛ لا ترفع الدرجة الرسمية ولا المستوى"
+   },
+   "fingerprint_sha256": "4c94413791287b09a5a3727d63cbd30a5ba7e6f03d28912c3f8356def0fa292f",
+   "inputs_fingerprint_sha256": "f990fe99faa4dcefb03b508d0e12ec535ae81ebb1b1c9f94571be310879eacbd",
+   "outputs_fingerprint_sha256": "f642201a3458d415a6793b24f44cfec602824509095153f2530d1640df0d746c",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "publish_package",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 6,
+   "position": "زر التقاط غلاف PNG",
+   "self_approved": false
+  }
+ ],
+ "audit": {
+  "supervisor": "manager-00",
+  "supervisor_name": "ناظر نوكس — المدير المشرف",
+  "metrics": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "revisions": 65,
+   "rework_count": 65,
+   "escalations": 3
+  },
+  "returned": [],
+  "escalations": [
+   {
+    "agent_id": "editor-01",
+    "approval_point": {
+     "id": "cut_proposal",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   },
+   {
+    "agent_id": "broll-07",
+    "approval_point": {
+     "id": "broll_proposal",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   },
+   {
+    "agent_id": "publisher-10",
+    "approval_point": {
+     "id": "publish_package",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   }
+  ],
+  "self_approved": false,
+  "final_approval": null
+ },
+ "drills": {
+  "missing_detected": true,
+  "tampered_detected": true,
+  "conflict_detected": true,
+  "all_detected": true
+ },
+ "rejection_proofs": {
+  "manager-00": {
+   "below_standard": {
+    "agent_id": "manager-00",
+    "verdict": "rejected_returned",
+    "returned_to": "ناظر نوكس — المدير المشرف",
+    "problems": [
+     "أداة دون المعيار «أمر حالة (status)»: خطأ جولة2 0.433 > تسامح 2 عند أمر CLI في برنامج.py",
+     "قيمة مزروعة دون المعيار: أداة «أمر حالة (status)» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "أمر اعتماد-جماعي",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "manager-00",
+    "verdict": "accepted",
+    "returned_to": "ناظر نوكس — المدير المشرف",
+    "problems": [],
+    "position": "أمر اعتماد-جماعي",
+    "self_approved": false
+   },
+   "planted": "أداة «أمر حالة (status)» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "producer-01": {
+   "below_standard": {
+    "agent_id": "producer-01",
+    "verdict": "rejected_returned",
+    "returned_to": "مرتّب نوكس — المنتج/المنسق",
+    "problems": [
+     "أداة دون المعيار «أمر استلام (intake)»: خطأ جولة2 0.259 > تسامح 2 عند أمر CLI في برنامج.py",
+     "قيمة مزروعة دون المعيار: أداة «أمر استلام (intake)» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "بانل Media Pool",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "producer-01",
+    "verdict": "accepted",
+    "returned_to": "مرتّب نوكس — المنتج/المنسق",
+    "problems": [],
+    "position": "بانل Media Pool",
+    "self_approved": false
+   },
+   "planted": "أداة «أمر استلام (intake)» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "writer-02": {
+   "below_standard": {
+    "agent_id": "writer-02",
+    "verdict": "rejected_returned",
+    "returned_to": "حكّاء نوكس — الكاتب",
+    "problems": [
+     "أداة دون المعيار «زر عنوان / نص»: خطأ جولة2 0.467 > تسامح 2 عند بانل جرافيك Fusion/Edit",
+     "قيمة مزروعة دون المعيار: أداة «زر عنوان / نص» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "أمر خطة-بطاقات-06",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "writer-02",
+    "verdict": "accepted",
+    "returned_to": "حكّاء نوكس — الكاتب",
+    "problems": [],
+    "position": "أمر خطة-بطاقات-06",
+    "self_approved": false
+   },
+   "planted": "أداة «زر عنوان / نص» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "editor-01": {
+   "below_standard": {
+    "agent_id": "editor-01",
+    "verdict": "rejected_returned",
+    "returned_to": "محرر نوكس — الإيجنت المحرر",
+    "problems": [
+     "أداة دون المعيار «زر قص عند المؤشر»: خطأ جولة2 0.547 > تسامح 2 عند صفحتا Cut/Edit — rzSplit/bSplit",
+     "قيمة مزروعة دون المعيار: أداة «زر قص عند المؤشر» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "أداة Trim تقليم",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "editor-01",
+    "verdict": "accepted",
+    "returned_to": "محرر نوكس — الإيجنت المحرر",
+    "problems": [],
+    "position": "أداة Trim تقليم",
+    "self_approved": false
+   },
+   "planted": "أداة «زر قص عند المؤشر» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "motion-04": {
+   "below_standard": {
+    "agent_id": "motion-04",
+    "verdict": "rejected_returned",
+    "returned_to": "محرّك نوكس — الموشن",
+    "problems": [
+     "أداة دون المعيار «زر Preset موشن عمودي»: خطأ جولة2 0.804 > تسامح 2 عند صفحة Fusion — rzMotionStyleBtn",
+     "قيمة مزروعة دون المعيار: أداة «زر Preset موشن عمودي» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر كي فريم / غراف",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "motion-04",
+    "verdict": "accepted",
+    "returned_to": "محرّك نوكس — الموشن",
+    "problems": [],
+    "position": "زر كي فريم / غراف",
+    "self_approved": false
+   },
+   "planted": "أداة «زر Preset موشن عمودي» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "audio-05": {
+   "below_standard": {
+    "agent_id": "audio-05",
+    "verdict": "rejected_returned",
+    "returned_to": "صدى نوكس — الصوت",
+    "problems": [
+     "أداة دون المعيار «زر كتم / إلغاء كتم»: خطأ جولة2 0.469 > تسامح 2 عند صفحة Fairlight — زر rzMute",
+     "قيمة مزروعة دون المعيار: أداة «زر كتم / إلغاء كتم» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "بانل Dynamics",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "audio-05",
+    "verdict": "accepted",
+    "returned_to": "صدى نوكس — الصوت",
+    "problems": [],
+    "position": "بانل Dynamics",
+    "self_approved": false
+   },
+   "planted": "أداة «زر كتم / إلغاء كتم» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "caption-06": {
+   "below_standard": {
+    "agent_id": "caption-06",
+    "verdict": "rejected_returned",
+    "returned_to": "خطّاط نوكس — الكابشن/الفونت",
+    "problems": [
+     "أداة دون المعيار «زر تحرير نص الكابشن»: خطأ جولة2 0.523 > تسامح 2 عند بانل كابشن Edit",
+     "قيمة مزروعة دون المعيار: أداة «زر تحرير نص الكابشن» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر كابشن متحرك",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "caption-06",
+    "verdict": "accepted",
+    "returned_to": "خطّاط نوكس — الكابشن/الفونت",
+    "problems": [],
+    "position": "زر كابشن متحرك",
+    "self_approved": false
+   },
+   "planted": "أداة «زر تحرير نص الكابشن» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "broll-07": {
+   "below_standard": {
+    "agent_id": "broll-07",
+    "verdict": "rejected_returned",
+    "returned_to": "لاقط نوكس — B-roll/الأصول",
+    "problems": [
+     "أداة دون المعيار «زر B-roll مقترح باعتماد»: خطأ جولة2 0.419 > تسامح 2 عند صفحة Fusion — زر bBroll",
+     "قيمة مزروعة دون المعيار: أداة «زر B-roll مقترح باعتماد» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر معاينة في Source",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "broll-07",
+    "verdict": "accepted",
+    "returned_to": "لاقط نوكس — B-roll/الأصول",
+    "problems": [],
+    "position": "زر معاينة في Source",
+    "self_approved": false
+   },
+   "planted": "أداة «زر B-roll مقترح باعتماد» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "color-08": {
+   "below_standard": {
+    "agent_id": "color-08",
+    "verdict": "rejected_returned",
+    "returned_to": "ملوّن نوكس — التلوين",
+    "problems": [
+     "أداة دون المعيار «زر إعادة ضبط العجلات»: خطأ جولة2 0.506 > تسامح 2 عند صفحة Color — عجلات التلوين",
+     "قيمة مزروعة دون المعيار: أداة «زر إعادة ضبط العجلات» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر تفعيل Power Window",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "color-08",
+    "verdict": "accepted",
+    "returned_to": "ملوّن نوكس — التلوين",
+    "problems": [],
+    "position": "زر تفعيل Power Window",
+    "self_approved": false
+   },
+   "planted": "أداة «زر إعادة ضبط العجلات» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "qc-09": {
+   "below_standard": {
+    "agent_id": "qc-09",
+    "verdict": "rejected_returned",
+    "returned_to": "فاحص نوكس — QC/proof",
+    "problems": [
+     "أداة دون المعيار «زر Proof»: خطأ جولة2 0.169 > تسامح 0.5 عند صفحة Deliver — زر bProof",
+     "قيمة مزروعة دون المعيار: أداة «زر Proof» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر جودة Q1-Q7",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "qc-09",
+    "verdict": "accepted",
+    "returned_to": "فاحص نوكس — QC/proof",
+    "problems": [],
+    "position": "زر جودة Q1-Q7",
+    "self_approved": false
+   },
+   "planted": "أداة «زر Proof» قُدّمت ناجحة وهي دون المعيار"
+  },
+  "publisher-10": {
+   "below_standard": {
+    "agent_id": "publisher-10",
+    "verdict": "rejected_returned",
+    "returned_to": "ناشر نوكس — الناشر",
+    "problems": [
+     "أداة دون المعيار «زر Add to Render Queue»: خطأ جولة2 0.789 > تسامح 2 عند صفحة Deliver — قائمة رندر",
+     "قيمة مزروعة دون المعيار: أداة «زر Add to Render Queue» قُدّمت ناجحة وهي دون المعيار"
+    ],
+    "position": "زر التقاط غلاف PNG",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "publisher-10",
+    "verdict": "accepted",
+    "returned_to": "ناشر نوكس — الناشر",
+    "problems": [],
+    "position": "زر التقاط غلاف PNG",
+    "self_approved": false
+   },
+   "planted": "أداة «زر Add to Render Queue» قُدّمت ناجحة وهي دون المعيار"
+  }
+ },
+ "rejection_proven_all_11": true,
+ "reports": [
+  "[ناظر نوكس — المدير المشرف] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): أمر حالة (status) 7.95/10 (وزن2)؛ أمر مشغل-فريق-11 8.65/10 (وزن3)؛ أمر اعتماد-جماعي 7.59/10 (وزن3)؛ أمر بوابة-تم-Q7-02 8.18/10 (وزن3)؛ زر حفظ المراجعة 8.13/10 (وزن2)؛ زر لوحة Regression 8.34/10 (وزن2)؛ متوسطي المرجح 8.14/10؛ أضعف أداة «أمر اعتماد-جماعي» 7.59/10 وتمرينها التالي: تمرين تالٍ محدد على «أمر اعتماد-جماعي» (أمر CLI في برنامج.py) ببذرة جديدة OFFICE119-manager-00-tools-I وتسامح أشد 1.4 عنصر اعتماد وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من المستخدم — صاحب المهمة إلى مرتّب نوكس — المنتج/المنسق؛ بوابة محتجزة ببذرة جديدة OFFICE118-manager-00-heldout-H-20261222 معايير مجمدة 4e15a6cbcf0189df… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى مرتّب نوكس — المنتج/المنسق ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 8.14/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.5 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[مرتّب نوكس — المنتج/المنسق] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): أمر استلام (intake) 8.47/10 (وزن3)؛ زر مشروع جديد 8.53/10 (وزن2)؛ زر إضافة مصدر 8.08/10 (وزن2)؛ بانل Media Pool 7.13/10 (وزن2)؛ زر In عند المؤشر 7.59/10 (وزن2)؛ أمر مزامنة-كاميرات-05 7.75/10 (وزن2)؛ متوسطي المرجح 7.97/10؛ أضعف أداة «بانل Media Pool» 7.13/10 وتمرينها التالي: تمرين تالٍ محدد على «بانل Media Pool» (بانل Media Pool في Media/Edit) ببذرة جديدة OFFICE119-producer-01-tools-I وتسامح أشد 1.4 كليب في الحوض وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من ناظر نوكس — المدير المشرف إلى حكّاء نوكس — الكاتب؛ بوابة محتجزة ببذرة جديدة OFFICE118-producer-01-heldout-H-20261222 معايير مجمدة b940bcde8bb2388e… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى حكّاء نوكس — الكاتب ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.97/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[حكّاء نوكس — الكاتب] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر عنوان / نص 7.85/10 (وزن2)؛ زر بطاقات مشهد 7.23/10 (وزن2)؛ أمر خطة-بطاقات-06 6.39/10 (وزن2)؛ أمر فصول (chapters) 7.57/10 (وزن1)؛ زر إضافة ملاحظة عند المؤشر 7.7/10 (وزن1)؛ متوسطي المرجح 7.28/10؛ أضعف أداة «أمر خطة-بطاقات-06» 6.39/10 وتمرينها التالي: تمرين تالٍ محدد على «أمر خطة-بطاقات-06» (أمر CLI في برنامج.py) ببذرة جديدة OFFICE119-writer-02-tools-I وتسامح أشد 1.4 بطاقة مخططة وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من مرتّب نوكس — المنتج/المنسق إلى محرر نوكس — الإيجنت المحرر؛ بوابة محتجزة ببذرة جديدة OFFICE118-writer-02-heldout-H-20261222 معايير مجمدة aa87e727d4d3b7d1… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى محرر نوكس — الإيجنت المحرر ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.28/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.5 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[محرر نوكس — الإيجنت المحرر] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر قص عند المؤشر 7.61/10 (وزن3)؛ زر فصل/ربط الصوت 6.95/10 (وزن3)؛ أداة Blade قص 7.97/10 (وزن2)؛ أداة Trim تقليم 5.56/10 (وزن2)؛ زر Linked ربط 8.39/10 (وزن2)؛ زر Snapping مغناطيس 7.55/10 (وزن1)؛ زر تقديم بالترتيب 7.96/10 (وزن1)؛ متوسطي المرجح 7.36/10؛ أضعف أداة «أداة Trim تقليم» 5.56/10 وتمرينها التالي: تمرين تالٍ محدد على «أداة Trim تقليم» (شريط أدوات التايملاين Edit) ببذرة جديدة OFFICE119-editor-01-tools-I وتسامح أشد 1.4 فريم تقليم وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من حكّاء نوكس — الكاتب إلى محرّك نوكس — الموشن؛ بوابة محتجزة ببذرة جديدة OFFICE118-editor-01-heldout-H-20261222 معايير مجمدة 57d7110b28906f55… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى محرّك نوكس — الموشن ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.36/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.5 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[محرّك نوكس — الموشن] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر Preset موشن عمودي 6.84/10 (وزن3)؛ زر ◆ كي فريم عند المؤشر 7.71/10 (وزن2)؛ زر كي فريم / غراف 5.52/10 (وزن2)؛ زر + Transform (عقدة Fusion) 7.86/10 (وزن2)؛ أمر ستايل-موشن 7.97/10 (وزن2)؛ أمر روبريك-موشن-09 7.58/10 (وزن2)؛ زر حذف الكي فريم ◆ المحدد 7.28/10 (وزن1)؛ متوسطي المرجح 7.22/10؛ أضعف أداة «زر كي فريم / غراف» 5.52/10 وتمرينها التالي: تمرين تالٍ محدد على «زر كي فريم / غراف» (بانل جرافيك Fusion/Edit) ببذرة جديدة OFFICE119-motion-04-tools-I وتسامح أشد 1.4 نقطة غراف وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من محرر نوكس — الإيجنت المحرر إلى صدى نوكس — الصوت؛ بوابة محتجزة ببذرة جديدة OFFICE118-motion-04-heldout-H-20261222 معايير مجمدة 90cd201f91f183e1… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى صدى نوكس — الصوت ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.22/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[صدى نوكس — الصوت] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر كتم / إلغاء كتم 7.84/10 (وزن2)؛ زر فحص العلو والجودة 7.32/10 (وزن2)؛ بانل EQ 7.04/10 (وزن2)؛ بانل Dynamics 6.4/10 (وزن2)؛ أمر تنظيف-صوت 7.91/10 (وزن2)؛ زر تصفير EQ 8.45/10 (وزن1)؛ متوسطي المرجح 7.41/10؛ أضعف أداة «بانل Dynamics» 6.4/10 وتمرينها التالي: تمرين تالٍ محدد على «بانل Dynamics» (صفحة Fairlight — بانل Dynamics) ببذرة جديدة OFFICE119-audio-05-tools-I وتسامح أشد 1.4 dB عتبة وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من محرّك نوكس — الموشن إلى خطّاط نوكس — الكابشن/الفونت؛ بوابة محتجزة ببذرة جديدة OFFICE118-audio-05-heldout-H-20261222 معايير مجمدة 14f5da9433e952e0… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى خطّاط نوكس — الكابشن/الفونت ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.41/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[خطّاط نوكس — الكابشن/الفونت] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر تحرير نص الكابشن 7.68/10 (وزن2)؛ زر كابشن متحرك 5.71/10 (وزن2)؛ مفتاح burnCaptions 7.4/10 (وزن2)؛ مفتاح chunked 7.79/10 (وزن1)؛ بانل Captions 7.22/10 (وزن2)؛ متوسطي المرجح 7.09/10؛ أضعف أداة «زر كابشن متحرك» 5.71/10 وتمرينها التالي: تمرين تالٍ محدد على «زر كابشن متحرك» (بانل جرافيك Fusion/Edit) ببذرة جديدة OFFICE119-caption-06-tools-I وتسامح أشد 1.4 فريم دخول وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من صدى نوكس — الصوت إلى لاقط نوكس — B-roll/الأصول؛ بوابة محتجزة ببذرة جديدة OFFICE118-caption-06-heldout-H-20261222 معايير مجمدة b7bf7d44649257f4… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى لاقط نوكس — B-roll/الأصول ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.09/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[لاقط نوكس — B-roll/الأصول] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر B-roll مقترح باعتماد 7.99/10 (وزن3)؛ زر اقتراحات B-roll 7.33/10 (وزن3)؛ زر مكتبة ملحقات 8.01/10 (وزن2)؛ بحث Library 7.67/10 (وزن1)؛ زر معاينة في Source 6.98/10 (وزن2)؛ متوسطي المرجح 7.6/10؛ أضعف أداة «زر معاينة في Source» 6.98/10 وتمرينها التالي: تمرين تالٍ محدد على «زر معاينة في Source» (صفحة Media — معاينة مصدر) ببذرة جديدة OFFICE119-broll-07-tools-I وتسامح أشد 0.7 ثانية معاينة وكمّ 0.5 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من خطّاط نوكس — الكابشن/الفونت إلى ملوّن نوكس — التلوين؛ بوابة محتجزة ببذرة جديدة OFFICE118-broll-07-heldout-H-20261222 معايير مجمدة 17b1578728d99e17… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ملوّن نوكس — التلوين ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.6/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[ملوّن نوكس — التلوين] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر إعادة ضبط العجلات 7.73/10 (وزن2)؛ زر تصفير كل منحنيات التلوين 7.77/10 (وزن1)؛ زر تفعيل Qualifier 6.72/10 (وزن2)؛ زر تفعيل Power Window 5.54/10 (وزن2)؛ زر تصدير LUT ‏.cube 7.71/10 (وزن1)؛ زر Scopes من الفريم 7.0/10 (وزن2)؛ زر + Serial Node 7.23/10 (وزن2)؛ متوسطي المرجح 6.99/10؛ أضعف أداة «زر تفعيل Power Window» 5.54/10 وتمرينها التالي: تمرين تالٍ محدد على «زر تفعيل Power Window» (صفحة Color — بانل Power Window) ببذرة جديدة OFFICE119-color-08-tools-I وتسامح أشد 5.6 بكسل نافذة وكمّ 4 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من لاقط نوكس — B-roll/الأصول إلى فاحص نوكس — QC/proof؛ بوابة محتجزة ببذرة جديدة OFFICE118-color-08-heldout-H-20261222 معايير مجمدة 1a478172540ea60f… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى فاحص نوكس — QC/proof ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 6.99/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[فاحص نوكس — QC/proof] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر Proof 7.22/10 (وزن3)؛ زر جودة Q1-Q7 6.63/10 (وزن3)؛ زر قياس Q1-Q7 7.12/10 (وزن2)؛ أمر بوابة-دمج-Q7 8.32/10 (وزن3)؛ زر شارات Q لكل كليب 7.2/10 (وزن2)؛ متوسطي المرجح 7.32/10؛ أضعف أداة «زر جودة Q1-Q7» 6.63/10 وتمرينها التالي: تمرين تالٍ محدد على «زر جودة Q1-Q7» (صفحات Edit/Color/Deliver — bQuality) ببذرة جديدة OFFICE119-qc-09-tools-I وتسامح أشد 0.35 درجة Q وكمّ 0.25 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من ملوّن نوكس — التلوين إلى ناشر نوكس — الناشر؛ بوابة محتجزة ببذرة جديدة OFFICE118-qc-09-heldout-H-20261222 معايير مجمدة c3d7f1e361525820… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ناشر نوكس — الناشر ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 7.32/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.5 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل",
+  "[ناشر نوكس — الناشر] سوّيت: جردت أدواتي الخاصة من الكود/الواجهة الفعليين وقست تحكمي في كل أداة ببذرة OFFICE118-tools-H-20261222 بجولتين لكل أداة (أولى دون المعيار رفضها ناظر نوكس بسبب وموضع، وثانية داخل التسامح): زر Add to Render Queue 6.88/10 (وزن3)؛ زر مهمة التصدير 6.63/10 (وزن3)؛ أمر منصات (platforms) 7.06/10 (وزن2)؛ زر غلاف Photo 6.55/10 (وزن2)؛ زر تصدير JSON القائمة 8.35/10 (وزن1)؛ زر التقاط غلاف PNG 6.35/10 (وزن2)؛ متوسطي المرجح 6.83/10؛ أضعف أداة «زر التقاط غلاف PNG» 6.35/10 وتمرينها التالي: تمرين تالٍ محدد على «زر التقاط غلاف PNG» (صفحة Photo — زر rzCapture) ببذرة جديدة OFFICE119-publisher-10-tools-I وتسامح أشد 1.4 فريم غلاف وكمّ 1 وجولتين على الأقل قبل أي حكم جديد؛ تسليم مبصوم SHA-256 من فاحص نوكس — QC/proof إلى ناظر نوكس — المدير المشرف؛ بوابة محتجزة ببذرة جديدة OFFICE118-publisher-10-heldout-H-20261222 معايير مجمدة f1617487cb101e7f… حكمها held_pending_human_approval بلا تطبيق ولا إعادة استخدام؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ناظر نوكس — المدير المشرف ثم تمرين أضعف أداة ببذرة جديدة ومهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة تحكم أدواتي 6.83/10 قياس تمرين موسوم على أهداف مركبة لا نقر واجهة حي (بصري unverified لحد R7)؛ درجتي الرسمية ثابتة 8.4 ومستوى L1 ومهام حقيقية 0: لا رفع بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ معالج كودي حتمي لا LLM داخل المشغّل"
+ ],
+ "supervisor_summary": "[ناظر نوكس — المدير المشرف] سوّيت: قياس تحكّم كل إيجنت في أدواته الخاصة بجرد من الكود/الواجهة الفعليين وبذور جديدة OFFICE118-tools-H-20261222 ومعايير مجمدة قبل التشغيل؛ تدقيق سلسلة 11 تسليمًا مبصومًا ناجحًا و0 مرجعًا و0 تعارضًا تنتهي عندي؛ رفضت حالة مزروعة دون المعيار لكل بوابة من الأحد عشر وأرجعت كل واحدة لصاحبها بسبب وموضع محددين ثم قُبلت بعد الإصلاح؛ قص/B-roll/نشر pending باعتمادك فقط بصفر مطبق/مدرج/منشور | قاعد أسوي الآن: جمع تقارير الأحد عشر بلا اعتماد ذاتي | الخطوة الجاية: تمرين أضعف أداة لكل إيجنت ببذرة جديدة ثم خام راوٍ حقيقي موسوم ومراجعة بشرية وفحص هاتف قبل أي رفع درجة/مستوى أو نشر | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط",
+ "collaboration": {
+  "before_office118": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "note": "OFFICE117: تمرين أصعب بلا قياس أدوات منفصل"
+  },
+  "after_office118": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "revisions": 65,
+   "rework_count": 65,
+   "escalations": 3,
+   "drill_detection": {
+    "missing_detected": true,
+    "tampered_detected": true,
+    "conflict_detected": true,
+    "all_detected": true
+   },
+   "rejection_proven_all_11": true,
+   "elapsed_s_measured": 0.07,
+   "note": "OFFICE118: قياس تحكم كل أداة على حدة؛ الدرجات الرسمية ثابتة"
+  }
+ },
+ "grades_before": {
+  "manager-00": 8.5,
+  "producer-01": 8.4,
+  "writer-02": 8.5,
+  "editor-01": 8.5,
+  "motion-04": 8.4,
+  "audio-05": 8.4,
+  "caption-06": 8.4,
+  "broll-07": 8.4,
+  "color-08": 8.4,
+  "qc-09": 8.5,
+  "publisher-10": 8.4
+ },
+ "grades_after": {
+  "manager-00": 8.5,
+  "producer-01": 8.4,
+  "writer-02": 8.5,
+  "editor-01": 8.5,
+  "motion-04": 8.4,
+  "audio-05": 8.4,
+  "caption-06": 8.4,
+  "broll-07": 8.4,
+  "color-08": 8.4,
+  "qc-09": 8.5,
+  "publisher-10": 8.4
+ },
+ "grade_note": "درجة التحكم قياس تمرين موسوم لا ترفع الدرجة الرسمية ولا المستوى بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+ "self_approved": false,
+ "final_approval": null,
+ "publish": "blocked_no_explicit_permission"
+}

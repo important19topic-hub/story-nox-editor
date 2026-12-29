@@ -1,0 +1,138 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "مهمة-النسخة-المطورة-0022-محرر-نوكس",
+  "timeline": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "صدمة",
+            "kind": "video",
+            "source": "../../تطوير-كابشن-وتصدير/قاعدة-نظيفة-0022.mp4",
+            "timeline_start": 0.0,
+            "source_in": 2.06,
+            "source_out": 4.68,
+            "duration": 2.62,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "بداية",
+            "kind": "video",
+            "source": "../../تطوير-كابشن-وتصدير/قاعدة-نظيفة-0022.mp4",
+            "timeline_start": 2.62,
+            "source_in": 0.0,
+            "source_out": 2.06,
+            "duration": 2.06,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "وسط",
+            "kind": "video",
+            "source": "../../تطوير-كابشن-وتصدير/قاعدة-نظيفة-0022.mp4",
+            "timeline_start": 4.68,
+            "source_in": 4.68,
+            "source_out": 13.1,
+            "duration": 8.42,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "نهاية",
+            "kind": "video",
+            "source": "../../تطوير-كابشن-وتصدير/قاعدة-نظيفة-0022.mp4",
+            "timeline_start": 13.1,
+            "source_in": 13.25,
+            "source_out": 33.4,
+            "duration": 20.15,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك-رجع",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 1.26,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.36,
+            "text": "ولا واحد **رجع**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "ك-موت",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 25.34,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 0.84,
+            "text": "جبل **الموت**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "horror_cold",
+  "captions": {
+    "font_scale": 1.0
+  },
+  "audio": {},
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  },
+  "notes": [
+    {
+      "time": 0.0,
+      "text": "مسودة مراجعة فقط — لا نشر دون إذن صريح"
+    }
+  ],
+  "broll": [],
+  "house_spec": {},
+  "edit_requests": [
+    {
+      "text": "فحص بشري: هل الخطاف البارد وقص الصمت أبقيا التوتر؟",
+      "at_seconds": 0.0,
+      "target": "cut",
+      "status": "open"
+    }
+  ],
+  "approvals": {},
+  "provenance": {
+    "converted_from": "editor-01-upgraded-mission",
+    "source": "قاعدة-نظيفة-0022.mp4 (33.40ث)"
+  }
+}

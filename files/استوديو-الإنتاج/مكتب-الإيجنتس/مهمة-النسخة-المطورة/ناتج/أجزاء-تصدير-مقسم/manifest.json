@@ -1,0 +1,59 @@
+{
+ "fingerprint": "88a13deb62f2c74fc174dd4ea3e1ed08849d9b59549cc212f10a004a10798af1",
+ "spec": {
+  "src_sha256": "ee526fdb745f40a978ced11c65ff2238d3e3567934771bd4396773e1d90f1872",
+  "overlay_sha256": "ffdf3d0274ac20b38c436f1cccc96428b49a2403238ad30fdf7af6a7730f4e7c",
+  "chunk_s": 6.0,
+  "preset": "medium",
+  "crf": 18,
+  "audio": "copy",
+  "vf": null,
+  "threads": null,
+  "fps": 30.0,
+  "dur": 33.267
+ },
+ "chunks": {
+  "1": {
+   "sha256": "d02a4549ca6aac1eb4debfbd68ad7b918031430866abeea9748b5542dffd326e",
+   "size": 1375671,
+   "frames": 180,
+   "duration": 6.0,
+   "encode_s": 51.01
+  },
+  "0": {
+   "sha256": "c457503880d9ddff9a958fd0d6c942915c0481afca76012e9e74c694927424f4",
+   "size": 1421547,
+   "frames": 180,
+   "duration": 6.0,
+   "encode_s": 53.68
+  },
+  "3": {
+   "sha256": "1558bd272eb973e03387d6d57bec89cf6f429e55d22442d7fc3602e3e99781c9",
+   "size": 1407942,
+   "frames": 180,
+   "duration": 6.0,
+   "encode_s": 57.29
+  },
+  "2": {
+   "sha256": "dbbe051f39d11a2aa9da8c54adf7b48635e516fae4ed942865d550ce9c2d51c8",
+   "size": 1467431,
+   "frames": 180,
+   "duration": 6.0,
+   "encode_s": 57.78
+  },
+  "5": {
+   "sha256": "6bb230af4cca9175be3b646b0dc21d256cc8be2902505c1f1d252cad7930179a",
+   "size": 1046878,
+   "frames": 99,
+   "duration": 3.3,
+   "encode_s": 26.39
+  },
+  "4": {
+   "sha256": "586b9d26c1abb9de8a347b3bebec4f51ea03def4885e56fd260b4f528fc5b6a3",
+   "size": 1645717,
+   "frames": 180,
+   "duration": 6.0,
+   "encode_s": 39.29
+  }
+ }
+}

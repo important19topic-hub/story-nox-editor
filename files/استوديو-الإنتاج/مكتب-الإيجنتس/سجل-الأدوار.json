@@ -1,0 +1,625 @@
+{
+ "schema": "story-nox-agent-office/1",
+ "id_format": "<slug>-<NN> where NN is the role number in هيكل-المكتب.txt; documented sole exception: editor-01 (historical fixed id of role 03, never renamed)",
+ "roles": [
+  {
+   "role_number": "00",
+   "id": "manager-00",
+   "name_ar": "ناظر نوكس (المدير المشرف — مشرف المكتب والتعاون)",
+   "card": "بطاقات-التعيين/00-المدير.txt",
+   "playbook": "playbooks/00-المدير.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "مشرف المكتب والتعاون: ينسّق ويشرف ويراجع التسليمات ببصمة وبوابة قبول، يرجع الناقص/المتعارض لصاحبه، يصعّد بوابات الاعتماد البشري للمستخدم، ولا ينفّذ وظيفة دور آخر ولا يعتمد ذاتيًا ولا نشر بلا إذن صريح.",
+   "supervisor": null,
+   "supervises": [
+    "producer-01",
+    "writer-02",
+    "editor-01",
+    "motion-04",
+    "audio-05",
+    "caption-06",
+    "broll-07",
+    "color-08",
+    "qc-09",
+    "publisher-10"
+   ],
+   "display_name": "ناظر نوكس",
+   "job_ar": "المدير المشرف",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "expertise_file": "خبرة/00-manager-00.txt",
+   "functions": [
+    "coordination"
+   ]
+  },
+  {
+   "role_number": "01",
+   "id": "producer-01",
+   "name_ar": "مرتّب نوكس (المنتج/المنسق)",
+   "card": "بطاقات-التعيين/01-المنتج-المنسق.txt",
+   "playbook": "playbooks/01-المنتج-المنسق.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "مهمة مفهومة بلا افتراضات خفية، ستايل واحد، كل مخرج له صاحب وطريقة فحص.",
+   "display_name": "مرتّب نوكس",
+   "job_ar": "المنتج/المنسق",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/01-producer-01.txt",
+   "functions": [
+    "intake",
+    "acceptance"
+   ]
+  },
+  {
+   "role_number": "02",
+   "id": "writer-02",
+   "name_ar": "حكّاء نوكس (الكاتب)",
+   "card": "بطاقات-التعيين/02-الكاتب.txt",
+   "playbook": "playbooks/02-الكاتب.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "لا حدث مخترع، لا كلمة بلا وظيفة، خطاف بلا حرق نهاية. OFFICE111: مرساة خطاف/توقيت SHA-256 كاملة لمحرر وفاحص؛ حرق/اختراع مرفوض.",
+   "display_name": "حكّاء نوكس",
+   "job_ar": "الكاتب",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/02-writer-02.txt",
+   "functions": [
+    "hook"
+   ]
+  },
+  {
+   "role_number": "03",
+   "id": "editor-01",
+   "name_ar": "محرر نوكس (الإيجنت المحرر)",
+   "card": "بطاقة-تعيين-الإيجنت-المحرر.txt",
+   "playbook": "playbooks/03-الإيجنت-المحرر.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "لا سكتة ميتة، لا قطع يربك المعنى، لا موشن/صوت نهائي قبل اعتماد الإيقاع. OFFICE111: استهلاك مرساة خطاف الحكّاء لاقتراح قص/إيقاع pending_human_approval فقط؛ بلا حذف آلي وبلا تعديل أصل.",
+   "display_name": "محرر نوكس",
+   "job_ar": "الإيجنت المحرر",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/03-editor-01.txt",
+   "functions": [
+    "transcript",
+    "cut_proposal",
+    "clean_version",
+    "youtube_output",
+    "short_tiktok"
+   ]
+  },
+  {
+   "role_number": "04",
+   "id": "motion-04",
+   "name_ar": "محرّك نوكس (الموشن)",
+   "card": "بطاقات-التعيين/04-الموشن.txt",
+   "playbook": "playbooks/04-الموشن.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "لا قفز ولا موت حركة عند الربط، وحدود الرندر مكتوبة بصراحة عند التسليم.",
+   "display_name": "محرّك نوكس",
+   "job_ar": "الموشن",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/04-motion-04.txt",
+   "functions": [
+    "intro",
+    "motion"
+   ]
+  },
+  {
+   "role_number": "05",
+   "id": "audio-05",
+   "name_ar": "صدى نوكس (الصوت)",
+   "card": "بطاقات-التعيين/05-الصوت.txt",
+   "playbook": "playbooks/05-الصوت.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "لا ثقوب صوتية، لا صاخب ولا خافت، ذروة آمنة وقياسات مرفقة.",
+   "display_name": "صدى نوكس",
+   "job_ar": "الصوت",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/05-audio-05.txt",
+   "functions": [
+    "audio"
+   ]
+  },
+  {
+   "role_number": "06",
+   "id": "caption-06",
+   "name_ar": "خطّاط نوكس (الكابشن/الفونت)",
+   "card": "بطاقات-التعيين/06-الكابشن-والفونت.txt",
+   "playbook": "playbooks/06-الكابشن-والفونت.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "حروف متصلة غير مقصوصة، فحص أول وآخر فريم وكل لقطة فيها كلمة صدمة.",
+   "display_name": "خطّاط نوكس",
+   "job_ar": "الكابشن/الفونت",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/06-caption-06.txt",
+   "functions": [
+    "caption"
+   ]
+  },
+  {
+   "role_number": "07",
+   "id": "broll-07",
+   "name_ar": "لاقط نوكس (B-roll/الأصول)",
+   "card": "بطاقات-التعيين/07-بيرول-والأصول.txt",
+   "playbook": "playbooks/07-بيرول-والأصول.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "صفر تقاطع مع الوجه والكابشن، وكل أصل له مصدر وترخيص مكتوبان.",
+   "display_name": "لاقط نوكس",
+   "job_ar": "B-roll/الأصول",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/07-broll-07.txt",
+   "functions": [
+    "graphics_broll"
+   ]
+  },
+  {
+   "role_number": "08",
+   "id": "color-08",
+   "name_ar": "ملوّن نوكس (التلوين)",
+   "card": "بطاقات-التعيين/08-التلوين.txt",
+   "playbook": "playbooks/08-التلوين.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "قياس إضاءة مرفق ومقارنة قبل/بعد؛ الرفض يرجع بفريم محدد.",
+   "display_name": "ملوّن نوكس",
+   "job_ar": "التلوين",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/08-color-08.txt",
+   "functions": [
+    "color"
+   ]
+  },
+  {
+   "role_number": "09",
+   "id": "qc-09",
+   "name_ar": "فاحص نوكس (QC/proof)",
+   "card": "بطاقات-التعيين/09-QC-proof.txt",
+   "playbook": "playbooks/09-QC-proof.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "لا لقطة تحت 6، لا نص مقصوص، لا ثقب صوتي، ملف يعمل كاملًا، أرقام مرفقة. OFFICE111: إغلاق سلسلة الخطاف بproof وبوابة محتجزة ببذور جديدة؛ عبث بصمة مرفوض.",
+   "display_name": "فاحص نوكس",
+   "job_ar": "QC/proof",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/09-qc-09.txt",
+   "functions": [
+    "quality_proof",
+    "review"
+   ]
+  },
+  {
+   "role_number": "10",
+   "id": "publisher-10",
+   "name_ar": "ناشر نوكس (الناشر)",
+   "card": "بطاقات-التعيين/10-الناشر-بوابة-إذن.txt",
+   "playbook": "playbooks/10-الناشر-بوابة-إذن.txt",
+   "limits": {
+    "no_publish": true,
+    "no_paid": true,
+    "no_auto_delete": true,
+    "human_approval_required": true
+   },
+   "handoff_gate": "حزمة مكتملة وحالة إذن مكتوبة؛ قبل الإذن يقف العمل عند الحزمة حتمًا.",
+   "display_name": "ناشر نوكس",
+   "job_ar": "الناشر",
+   "professional_standard": "عمل احترافي: لا تسليم أول نتيجة أبدًا؛ بحث وإبداع ومراجعة أكثر من مرة، مقارنة بمرجع احترافي في الستايل الواحد المعتمد بلا دمج ستايلات، إصلاح وإعادة حتى تجتاز النتيجة بوابة الوظيفة الرقمية/البصرية المعلنة؛ ناظر نوكس يرفض دون المعيار ويرجعه لصاحبه بسبب محدد وفريم/موضع عند الحاجة ولا يعتمد ذاتيًا؛ لا ادعاء احتراف بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة.",
+   "report_format": "[{name} — {job}] سوّيت: {done} | قاعد أسوي الآن: {now} | الخطوة الجاية: {next} | أحتاج اعتمادك: {approval} | درجتي: {grade} | حدودي: {limits}",
+   "supervisor": "manager-00",
+   "expertise_file": "خبرة/10-publisher-10.txt",
+   "functions": [
+    "cover",
+    "publish"
+   ]
+  }
+ ],
+ "supervisor": {
+  "agent_id": "manager-00",
+  "title_ar": "مشرف المكتب والتعاون",
+  "display_name": "ناظر نوكس",
+  "supervises": [
+   "producer-01",
+   "writer-02",
+   "editor-01",
+   "motion-04",
+   "audio-05",
+   "caption-06",
+   "broll-07",
+   "color-08",
+   "qc-09",
+   "publisher-10"
+  ],
+  "limits": "ينسّق ويشرف ويراجع التسليمات فقط؛ لا ينفّذ وظيفة دور آخر؛ لا اعتماد ذاتي؛ القص وB-roll والنشر باعتماد بشري فقط"
+ },
+ "functions": [
+  {
+   "id": "coordination",
+   "name_ar": "الإشراف والتنسيق وتوزيع المهام",
+   "owner": "manager-00",
+   "inputs": "طلب المستخدم وبطاقة المهمة وتسليمات الأدوار",
+   "outputs": "تعيينات ومراجعة تسليمات وتصعيد وتقرير للمستخدم",
+   "approval": "none",
+   "acceptance_gate": "لا تنفيذ لوظيفة دور آخر ولا اعتماد ذاتي؛ كل تسليم ببصمة وبوابة قبول",
+   "handoff_to": "producer-01",
+   "handoff_next_function": "intake",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "manager-00",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "intake",
+   "name_ar": "استلام الخام",
+   "owner": "producer-01",
+   "inputs": "خام الشريك الراوي وبياناته",
+   "outputs": "نسخة عمل مسجلة ببصمة SHA-256 وبيانات وسائط",
+   "approval": "none",
+   "acceptance_gate": "الأصل للقراءة فقط؛ بصمة ومقاس ومدة موثقة",
+   "handoff_to": "producer-01",
+   "handoff_next_function": "acceptance",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "producer-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "acceptance",
+   "name_ar": "فحص قبول الخام",
+   "owner": "producer-01",
+   "inputs": "نسخة العمل وبصمتها وبيانات الوسائط",
+   "outputs": "قرار قبول/رفض معلل ومسار طويل/شورت",
+   "approval": "none",
+   "acceptance_gate": "رفض صريح عند نقص صوت/صورة أو مقاس غير صالح؛ لا قبول صامت",
+   "handoff_to": "writer-02",
+   "handoff_next_function": "hook",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "producer-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "hook",
+   "name_ar": "الخطاف",
+   "owner": "writer-02",
+   "inputs": "التفريغ/النص المصدر وبطاقة المهمة",
+   "outputs": "خطاف ≤7 كلمات من قلب الحدث بلا حرق نهاية",
+   "approval": "none",
+   "acceptance_gate": "لا حدث مخترع ولا حرق نهاية",
+   "handoff_to": "editor-01",
+   "handoff_next_function": "transcript",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "writer-02",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "transcript",
+   "name_ar": "التفريغ الموقوت",
+   "owner": "editor-01",
+   "inputs": "نسخة العمل المقبولة",
+   "outputs": "كلمات موقوتة مع تعليم منخفض الثقة",
+   "approval": "none",
+   "acceptance_gate": "منخفض الثقة معلّم للمراجعة البشرية ولا يُنفَّذ صامتًا",
+   "handoff_to": "editor-01",
+   "handoff_next_function": "cut_proposal",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "editor-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "cut_proposal",
+   "name_ar": "اقتراح القص",
+   "owner": "editor-01",
+   "inputs": "التفريغ الموقوت والخام",
+   "outputs": "مقترحات قص/حذف معللة بالتوقيت",
+   "approval": "pending_human_approval",
+   "acceptance_gate": "لا قص ولا حذف آلي قبل اعتماد بشري صريح",
+   "handoff_to": "editor-01",
+   "handoff_next_function": "clean_version",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "editor-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "clean_version",
+   "name_ar": "النسخة النظيفة",
+   "owner": "editor-01",
+   "inputs": "مقترحات قص معتمدة بشريًا",
+   "outputs": "نسخة نظيفة متصلة بلا سكتات ميتة ومشروع JSON",
+   "approval": "none",
+   "acceptance_gate": "لا سكتة ميتة ولا قطع يربك المعنى؛ آخر محاولة صحيحة",
+   "handoff_to": "motion-04",
+   "handoff_next_function": "intro",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "editor-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "intro",
+   "name_ar": "المقدمة (موشن بعد الخطاف)",
+   "owner": "motion-04",
+   "inputs": "الخطاف والنسخة النظيفة وصوت المقدمة المسجل",
+   "outputs": "مقدمة موشن قصيرة ومقطع صلاة صامت تمامًا",
+   "approval": "none",
+   "acceptance_gate": "بعد الخطاف فقط؛ ستايل واحد؛ بلا ثري دي",
+   "handoff_to": "motion-04",
+   "handoff_next_function": "motion",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "motion-04",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "motion",
+   "name_ar": "الموشن والانتقالات",
+   "owner": "motion-04",
+   "inputs": "نسخة الإيقاع ونصوص الشاشة",
+   "outputs": "عنوان حركي وانتقالات وكي فريم ◆",
+   "approval": "none",
+   "acceptance_gate": "قمة سرعة واحدة ولا موت حركة عند الربط",
+   "handoff_to": "audio-05",
+   "handoff_next_function": "audio",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "motion-04",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "audio",
+   "name_ar": "الصوت والمكساج",
+   "owner": "audio-05",
+   "inputs": "نسخة الإيقاع وملاحظات الحدث",
+   "outputs": "Sound Design حقيقي ومكساج مقاس LUFS/ذروة",
+   "approval": "none",
+   "acceptance_gate": "لا موسيقى ولا هواء مستمر؛ ضربة في وقفة لا فوق كلام",
+   "handoff_to": "caption-06",
+   "handoff_next_function": "caption",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "audio-05",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "caption",
+   "name_ar": "الكابشن والفونت",
+   "owner": "caption-06",
+   "inputs": "التفريغ الموقوت والمقاس",
+   "outputs": "كابشن متفرق بفونت عربي أصيل وكلمة صدمة واحدة",
+   "approval": "none",
+   "acceptance_gate": "حروف متصلة، بعيد عن الوجه، فحص RTL وهاتف قبل الاعتماد",
+   "handoff_to": "broll-07",
+   "handoff_next_function": "graphics_broll",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "caption-06",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "graphics_broll",
+   "name_ar": "الجرافيك وB-roll والأصول",
+   "owner": "broll-07",
+   "inputs": "السكربت ونسخة الإيقاع وصندوق الوجه",
+   "outputs": "مقترحات أصول موثقة المصدر والترخيص",
+   "approval": "pending_human_approval",
+   "acceptance_gate": "صفر إدراج آلي؛ كل أصل بمصدر وترخيص؛ صفر تقاطع مع الوجه والكابشن",
+   "handoff_to": "color-08",
+   "handoff_next_function": "color",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "broll-07",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "color",
+   "name_ar": "التلوين",
+   "owner": "color-08",
+   "inputs": "نسخة الإيقاع وستايل فريم معتمد",
+   "outputs": "نسخة ملونة وقياس إضاءة ومقارنة قبل/بعد",
+   "approval": "none",
+   "acceptance_gate": "ستايل واحد؛ قياس مرفق؛ لا تلوين يخفي عيب قص",
+   "handoff_to": "editor-01",
+   "handoff_next_function": "youtube_output",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "color-08",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "youtube_output",
+   "name_ar": "مخرجات يوتيوب الطويلة",
+   "owner": "editor-01",
+   "inputs": "النسخة الملونة المعتمدة الإيقاع",
+   "outputs": "ملف طويل 16:9 ومشروع قابل لإعادة الرندر",
+   "approval": "none",
+   "acceptance_gate": "جودة أصلية بلا إعادة ترميز زائدة؛ proof قبل التسليم",
+   "handoff_to": "editor-01",
+   "handoff_next_function": "short_tiktok",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "editor-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "short_tiktok",
+   "name_ar": "شورت وتيك توك العمودي",
+   "owner": "editor-01",
+   "inputs": "النسخة المعتمدة والخطاف",
+   "outputs": "مقطع عمودي 9:16 يبدأ من قلب الحدث",
+   "approval": "none",
+   "acceptance_gate": "أول مفاجأة ≤15ث؛ نص بعيد عن الحافة العليا؛ غلاف 9:16",
+   "handoff_to": "qc-09",
+   "handoff_next_function": "quality_proof",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "editor-01",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "quality_proof",
+   "name_ar": "بوابات الجودة وproof",
+   "owner": "qc-09",
+   "inputs": "ملفات المخرجات والمشروع الموحد",
+   "outputs": "قياسات proof وبطاقة تقييم /10 وقائمة عيوب",
+   "approval": "none",
+   "acceptance_gate": "لا لقطة تحت 6؛ ملف يعمل كاملًا؛ أرقام مرفقة",
+   "handoff_to": "qc-09",
+   "handoff_next_function": "review",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "qc-09",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "review",
+   "name_ar": "المراجعة الداخلية وقرار الإعادة",
+   "owner": "qc-09",
+   "inputs": "بطاقة proof وقائمة العيوب",
+   "outputs": "قرار تمرير داخلي أو إعادة لصاحب الوظيفة بفريم محدد",
+   "approval": "none",
+   "acceptance_gate": "قرار داخلي فقط؛ الاعتماد النهائي للمستخدم وحده",
+   "handoff_to": "publisher-10",
+   "handoff_next_function": "cover",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "qc-09",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "cover",
+   "name_ar": "الغلاف والصورة المصغرة",
+   "owner": "publisher-10",
+   "inputs": "خلفية من أحداث القصة والعنوان المرشح",
+   "outputs": "غلاف يوتيوب وغلاف عمودي 9:16 بكلمتين",
+   "approval": "none",
+   "acceptance_gate": "نص عربي متوهج مقروء بلا تشققات؛ بلا تكرار غلاف سابق",
+   "handoff_to": "publisher-10",
+   "handoff_next_function": "publish",
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "publisher-10",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  },
+  {
+   "id": "publish",
+   "name_ar": "حزمة النشر والنشر",
+   "owner": "publisher-10",
+   "inputs": "نسخة معتمدة من المستخدم وغلاف وعنوان ووصف",
+   "outputs": "حزمة نشر جاهزة وحالة إذن مكتوبة",
+   "approval": "pending_human_approval",
+   "acceptance_gate": "لا نشر ولا تعديل ولا إرسال بلا إذن صريح منفصل لكل مرة",
+   "handoff_to": "human_user",
+   "handoff_next_function": null,
+   "handoff_fingerprint": "sha256-16 of canonical JSON output (fingerprint() in مشغل-فريق-11.py); receiver verifies input_fingerprint == sender output_fingerprint",
+   "rejection_returns_to": "publisher-10",
+   "escalation": "manager-00 ثم المستخدم عند بوابة اعتماد بشري أو تعارض لا يُحسم بآخر توجيه"
+  }
+ ],
+ "collaboration": {
+  "plan_file": "خطة-التعاون-والإشراف.txt",
+  "protocol": [
+   "بطاقة مهمة واحدة",
+   "ستايل واحد",
+   "Ask for an edit واحد: توقيت وهدف وحالة",
+   "لا افتراضات خفية",
+   "لا اعتماد ذاتي",
+   "كل تسليم: مرسل ومستلم ومدخلات ومخرجات وبصمة وبوابة قبول",
+   "المرفوض يرجع لصاحب الوظيفة بسبب محدد؛ التصعيد للمشرف ثم للمستخدم"
+  ],
+  "metrics": [
+   "handoffs_successful",
+   "handoffs_returned",
+   "conflicts",
+   "waiting_s",
+   "rework_count"
+  ],
+  "post_task_review": "المشرف يسجل أخطاء التسليم والتعارضات والانتظار؛ المتكرر يتحول لتحسين playbook أو قاعدة منزل باعتماد بشري فقط",
+  "latest_chain_office111": {
+   "chain": [
+    "writer-02",
+    "editor-01",
+    "qc-09"
+   ],
+   "anchor_id": "OFFICE111-anchor-خطاف-الباب",
+   "anchor_fingerprint_sha256": "17b432ca7995a1a7f9b6f0bb4654f9e933247e542988a3f61d4bb9f1cfca6982",
+   "gate_fingerprint_sha256": "207cc3b3f5fba6942654a9286721f14a21d02c825fa5504762eb386d139c811a",
+   "heldout_seeds": [
+    "OFFICE111-writer-02-heldout-B-20261222",
+    "OFFICE111-editor-01-heldout-B-20261222",
+    "OFFICE111-qc-09-heldout-B-20261222"
+   ],
+   "status": "held_pending_human_approval",
+   "applied": false,
+   "grades_before": {
+    "writer-02": 8.4,
+    "editor-01": 8.4,
+    "qc-09": 8.4
+   },
+   "grades_after": {
+    "writer-02": 8.5,
+    "editor-01": 8.5,
+    "qc-09": 8.5
+   },
+   "level_promotions": 0,
+   "ledger_fingerprint": "70961d101732d85c"
+  }
+ },
+ "expertise": {
+  "dir": "خبرة",
+  "matrix": "خبرة/مصفوفة-المهارات.json",
+  "levels": {
+   "L0": "تأسيسي/غير مثبت",
+   "L1": "مثبت على عينة مركبة أو مهمة بلا مراجعة بشرية كاملة",
+   "L2": "مثبت بمهمة حقيقية + مراجعة بشرية + فحص هاتف عند الحاجة"
+  },
+  "promotion_rule": "لا ترقية مستوى بلا دليل مهمة ومراجعة بشرية وفحص هاتف عند الحاجة؛ لا فرض افتراضي من بيانات مركبة؛ opt-in وباعتماد",
+  "latest_run_office111": "حكّاء/محرر/فاحص 8.4→8.5 عينة مركبة سقف 8.5؛ L1 و0 مهام حقيقية بلا ترقية"
+ }
+}

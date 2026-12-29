@@ -1,0 +1,818 @@
+{
+ "editor": "محرر نوكس (editor-01)",
+ "operations": [
+  {
+   "label": "ترتيب خطاف بارد",
+   "request": {
+    "op": "reorder",
+    "track_id": "رئيسي",
+    "order": [
+     "صدمة",
+     "بداية",
+     "وسط",
+     "نهاية"
+    ]
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "reorder",
+    "track_id": "رئيسي",
+    "order": [
+     "صدمة",
+     "بداية",
+     "وسط",
+     "نهاية"
+    ],
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  },
+  {
+   "label": "قص صمت مقاس",
+   "request": {
+    "op": "trim",
+    "clip_id": "وسط",
+    "edge": "end",
+    "delta": -0.15
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "trim",
+    "clip_id": "وسط",
+    "edge": "end",
+    "applied_delta": -0.15,
+    "start": 4.68,
+    "duration": 8.42,
+    "source_in": 4.68,
+    "source_out": 13.1,
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  },
+  {
+   "label": "إغلاق فجوة القص ripple",
+   "request": {
+    "op": "reorder",
+    "track_id": "رئيسي",
+    "order": [
+     "صدمة",
+     "بداية",
+     "وسط",
+     "نهاية"
+    ]
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "reorder",
+    "track_id": "رئيسي",
+    "order": [
+     "صدمة",
+     "بداية",
+     "وسط",
+     "نهاية"
+    ],
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  },
+  {
+   "label": "نقل كابشن رجع لموضعه الجديد",
+   "request": {
+    "op": "move",
+    "clip_id": "ك-رجع",
+    "start": 1.26
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "move",
+    "clip_id": "ك-رجع",
+    "track_id": "كابشن",
+    "start": 1.26,
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  },
+  {
+   "label": "نقل كابشن جبل الموت بعد القص",
+   "request": {
+    "op": "move",
+    "clip_id": "ك-موت",
+    "start": 25.19
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "move",
+    "clip_id": "ك-موت",
+    "track_id": "كابشن",
+    "start": 25.19,
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  },
+  {
+   "label": "تراجع إثباتي",
+   "request": {
+    "op": "undo"
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "undo",
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": true
+   }
+  },
+  {
+   "label": "إعادة إثباتية",
+   "request": {
+    "op": "redo"
+   },
+   "http": 200,
+   "ok": true,
+   "detail": {
+    "op": "redo",
+    "saved": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json",
+    "backup": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/مشروع-0022-محرر-نوكس.json.bak",
+    "can_undo": true,
+    "can_redo": false
+   }
+  }
+ ],
+ "timeline_after_edit": {
+  "duration": 33.25,
+  "validation_errors": [],
+  "clips": [
+   [
+    "صدمة",
+    0.0,
+    2.62
+   ],
+   [
+    "بداية",
+    2.62,
+    4.68
+   ],
+   [
+    "وسط",
+    4.68,
+    13.1
+   ],
+   [
+    "نهاية",
+    13.1,
+    33.25
+   ],
+   [
+    "ك-رجع",
+    1.26,
+    2.62
+   ],
+   [
+    "ك-موت",
+    25.19,
+    26.03
+   ]
+  ]
+ },
+ "export_http": 200,
+ "export": {
+  "ok": true,
+  "project": "مهمة-النسخة-المطورة-0022-محرر-نوكس",
+  "source_kind": "موحّد",
+  "convert_warnings": [],
+  "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-بكابشن.mp4",
+  "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/تقرير-الخط-الموحد.json",
+  "stages": [
+   {
+    "name": "تحقق-وقواعد",
+    "ok": true,
+    "skipped_resume": false
+   },
+   {
+    "name": "كابشن-ass",
+    "ok": true,
+    "skipped_resume": true
+   },
+   {
+    "name": "رندر-هرمي",
+    "ok": true,
+    "skipped_resume": true
+   },
+   {
+    "name": "حرق-كابشن",
+    "ok": true,
+    "skipped_resume": true
+   },
+   {
+    "name": "بوابات-وproof",
+    "ok": true,
+    "skipped_resume": false
+   }
+  ],
+  "proof_gate": {
+   "decode_ok": true,
+   "duration": 33.25,
+   "lufs": -16.48,
+   "true_peak": -1.52,
+   "pass": true,
+   "أسباب": []
+  },
+  "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+  "export_options": {
+   "chunked": true,
+   "word_captions": true,
+   "words_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/كلمات-بعد-التحرير.json",
+   "chunk_seconds": 6.0,
+   "workers": 4,
+   "preset": "medium",
+   "crf": 18
+  },
+  "variant": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4",
+  "encode": {
+   "fingerprint": "88a13deb62f2c74f",
+   "chunks_total": 6,
+   "encoded_this_run": [],
+   "skipped_valid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "interrupted": false,
+   "elapsed_s": 1.56,
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4",
+   "out_size": 8910193,
+   "out_duration": 33.25,
+   "out_frames": 996,
+   "fps_effective": 636.5,
+   "mode": "chunked",
+   "workdir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/أجزاء-تصدير-مقسم",
+   "manifest": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/أجزاء-تصدير-مقسم/manifest.json"
+  },
+  "word_caption": {
+   "count": 80,
+   "timing": "file",
+   "sources": {
+    "asr": 72,
+    "interpolated": 8
+   },
+   "meta": {
+    "المصدر": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينة-0022-النهائية/عينة-0022-النهائية.mp4",
+    "مدة_ثانية": 33.408,
+    "نموذج": "faster-whisper small int8 cpu",
+    "زمن_تفريغ_ثانية": 28.4,
+    "كلمات_مصححة": 80,
+    "كلمات_asr_خام": 82,
+    "توقيت_مباشر_من_asr": 72,
+    "مستوفاة_بين_مراسي": 8,
+    "مجموعات_عرض": 24,
+    "تصريح": "النص من كابشن الجملة المصحح بشريًا؛ التوقيت من ASR لكل كلمة مطابقة، والمستوفاة معلّمة interpolated",
+    "تحويل_التحرير": "خطاف بارد: صدمة 2.06-4.68 أولًا ثم بداية 0-2.06، وقص صمت 0.15ث عند 13.10-13.25؛ التوقيت ASR الأصلي محفوظ في orig_start/orig_end",
+    "مدة_بعد_التحرير": 33.25
+   },
+   "words_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/كلمات-بعد-التحرير.json",
+   "track": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/كابشن-كلمة/مسار-كابشن-كلمة.mov",
+   "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/كابشن-كلمة/كابشن-كلمة.ass",
+   "chunks": 24,
+   "states": 81,
+   "width": 720,
+   "height": 1280,
+   "fps": 30.0
+  },
+  "proof": {
+   "verdict": "pass",
+   "حكم": "ناجح",
+   "درجة_من_10": 10.0,
+   "مدة_ثانية": 33.25,
+   "علو": {
+    "LUFS": -16.48,
+    "ذروة_dBTP": -1.52,
+    "LRA": 3.9
+   },
+   "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+   "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-بكابشن-proof.json",
+   "أسباب_الفشل": [],
+   "تحذيرات": []
+  },
+  "house_violations": [
+   "R12"
+  ]
+ },
+ "proof_http": 200,
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 10.0,
+  "مدة_ثانية": 33.25,
+  "علو": {
+   "LUFS": -16.48,
+   "ذروة_dBTP": -1.52,
+   "LRA": 3.9
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/مكتب-الإيجنتس/مهمة-النسخة-المطورة/ناتج/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "quality_http": 200,
+ "quality": {
+  "file": "نهائي-بكابشن.mp4",
+  "duration": 33.25,
+  "width": 720,
+  "height": 1280,
+  "gates": [
+   {
+    "id": "Q1",
+    "name": "جودة تصدير",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "width",
+      "value": 720,
+      "threshold": ">=720",
+      "pass": true
+     },
+     {
+      "metric": "height",
+      "value": 1280,
+      "threshold": ">=1280",
+      "pass": true
+     },
+     {
+      "metric": "fps",
+      "value": 30.0,
+      "threshold": "23..61",
+      "pass": true
+     },
+     {
+      "metric": "bitrate_kbps",
+      "value": 2144,
+      "threshold": ">=166",
+      "pass": true
+     },
+     {
+      "metric": "sharpness_lap_var_median",
+      "value": 799.275,
+      "threshold": ">=80",
+      "pass": true
+     },
+     {
+      "metric": "black_frame_ratio",
+      "value": 0.0,
+      "threshold": "<=0.35",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "duration": 33.25,
+     "size": 8910193,
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "bitrate_kbps": 2144,
+     "has_audio": true,
+     "audio_rate": 48000
+    },
+    "proof": {
+     "frames_sampled": 66,
+     "black_intervals": []
+    }
+   },
+   {
+    "id": "Q2",
+    "name": "جرافيك",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "saturation_median",
+      "value": 39.6,
+      "threshold": ">=2.5 (رعب داكن أحادي مقبول، رمادي صرف مرفوض)",
+      "pass": true
+     },
+     {
+      "metric": "edge_density",
+      "value": 0.0465,
+      "threshold": "0.008..0.30",
+      "pass": true
+     },
+     {
+      "metric": "edge_map_change",
+      "value": 0.0589,
+      "threshold": ">=0.002",
+      "pass": true
+     },
+     {
+      "metric": "contrast_std_median",
+      "value": 64.225,
+      "threshold": ">=18",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "saturation_median": 39.6,
+     "edge_density": 0.0465,
+     "edge_map_change": 0.0589
+    },
+    "proof": {
+     "frames_compared": 24
+    }
+   },
+   {
+    "id": "Q3",
+    "name": "صوت",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "peak_dBFS",
+      "value": -1.52,
+      "threshold": "-12..-0.3",
+      "pass": true
+     },
+     {
+      "metric": "rms_dBFS",
+      "value": -19.28,
+      "threshold": "-32..-10",
+      "pass": true
+     },
+     {
+      "metric": "clipping_ratio",
+      "value": 0.0,
+      "threshold": "<=0.001",
+      "pass": true
+     },
+     {
+      "metric": "silence_ratio",
+      "value": 0.066,
+      "threshold": "<=0.45",
+      "pass": true
+     },
+     {
+      "metric": "dynamic_range_dB",
+      "value": 28.53,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "peak_dBFS": -1.52,
+     "rms_dBFS": -19.28,
+     "clipping_ratio": 0.0,
+     "silence_ratio": 0.066,
+     "dynamic_range_dB": 28.53,
+     "samples": 532139
+    },
+    "proof": {}
+   },
+   {
+    "id": "Q4",
+    "name": "موشن",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "median_motion",
+      "value": 0.04788,
+      "threshold": "0.0015..0.08",
+      "pass": true
+     },
+     {
+      "metric": "freeze_ratio",
+      "value": 0.0,
+      "threshold": "<=0.45",
+      "pass": true
+     },
+     {
+      "metric": "longest_freeze_s",
+      "value": 0.0,
+      "threshold": "<=3.0",
+      "pass": true
+     },
+     {
+      "metric": "motion_jerk_median",
+      "value": 0.01533,
+      "threshold": "<=0.02",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "median_motion": 0.04788,
+     "freeze_ratio": 0.0,
+     "longest_freeze_s": 0.0,
+     "motion_jerk_median": 0.01533
+    },
+    "proof": {
+     "freeze_intervals": []
+    }
+   },
+   {
+    "id": "Q5",
+    "name": "انتقالات",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "cuts_detected",
+      "value": 0,
+      "threshold": "معلومة",
+      "pass": true
+     },
+     {
+      "metric": "black_at_cut",
+      "value": 0,
+      "threshold": "==0",
+      "pass": true
+     },
+     {
+      "metric": "flash_frames",
+      "value": 0,
+      "threshold": "==0",
+      "pass": true
+     },
+     {
+      "metric": "cuts_per_min",
+      "value": 0.0,
+      "threshold": "<=30",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "cuts_detected": 0,
+     "black_at_cut": 0,
+     "flash_frames": 0,
+     "cuts_per_min": 0.0
+    },
+    "proof": {
+     "cut_times_s": []
+    }
+   },
+   {
+    "id": "Q6",
+    "name": "زوم",
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     {
+      "metric": "median_zoom_pct_s",
+      "value": 0.0,
+      "threshold": "|rate|<=0.4 أو 0.4..10",
+      "pass": true
+     },
+     {
+      "metric": "sign_consistency",
+      "value": 0.5,
+      "threshold": ">=0.7",
+      "pass": false
+     },
+     {
+      "metric": "zoom_jerk_pct_s",
+      "value": 2.305,
+      "threshold": "<=8",
+      "pass": true
+     },
+     {
+      "metric": "pairs_measured",
+      "value": 66,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -9.524,
+      4.0,
+      0.0,
+      0.0
+     ],
+     "median_rate": 0.0,
+     "sign_consistency": 0.5,
+     "jerk": 2.305
+    },
+    "proof": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -9.524,
+      4.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "Q7",
+    "name": "كابشن آمن",
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     {
+      "metric": "caption_score",
+      "value": 9.49,
+      "threshold": ">=6",
+      "pass": true
+     },
+     {
+      "metric": "caption_present_ratio",
+      "value": 1.0,
+      "threshold": ">=0.5",
+      "pass": true
+     },
+     {
+      "metric": "bottom_margin_edge",
+      "value": 0.0711,
+      "threshold": "<=0.05",
+      "pass": false
+     },
+     {
+      "metric": "top_margin_edge",
+      "value": 0.0037,
+      "threshold": "<=0.08",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "caption_score": 9.49,
+     "caption_present_ratio": 1.0,
+     "bottom_margin_edge": 0.0711,
+     "top_margin_edge": 0.0037,
+     "median_caption_edge": 0.0398
+    },
+    "proof": {}
+   }
+  ],
+  "passed": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5"
+  ],
+  "failed": [
+   "Q6",
+   "Q7"
+  ],
+  "overall_pass": false,
+  "rubric_overall": 9.9,
+  "method": "قياس فريمات RGB/رمادية + عينات صوتية، عتبات معلنة، لا مراجع"
+ },
+ "words": {
+  "count": 80,
+  "meta": {
+   "المصدر": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينة-0022-النهائية/عينة-0022-النهائية.mp4",
+   "مدة_ثانية": 33.408,
+   "نموذج": "faster-whisper small int8 cpu",
+   "زمن_تفريغ_ثانية": 28.4,
+   "كلمات_مصححة": 80,
+   "كلمات_asr_خام": 82,
+   "توقيت_مباشر_من_asr": 72,
+   "مستوفاة_بين_مراسي": 8,
+   "مجموعات_عرض": 24,
+   "تصريح": "النص من كابشن الجملة المصحح بشريًا؛ التوقيت من ASR لكل كلمة مطابقة، والمستوفاة معلّمة interpolated",
+   "تحويل_التحرير": "خطاف بارد: صدمة 2.06-4.68 أولًا ثم بداية 0-2.06، وقص صمت 0.15ث عند 13.10-13.25؛ التوقيت ASR الأصلي محفوظ في orig_start/orig_end",
+   "مدة_بعد_التحرير": 33.25
+  }
+ }
+}

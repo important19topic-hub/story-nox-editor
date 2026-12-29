@@ -1,0 +1,133 @@
+{
+  "connectors": [
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "runway",
+      "local_fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+      "name": "Runway",
+      "paid": true,
+      "roles": [
+        "video_generation",
+        "video_editing",
+        "image_generation",
+        "audio_sfx",
+        "speech",
+        "upscale",
+        "background_removal"
+      ],
+      "status": "connected_reserve",
+      "status_ar": "متصل — احتياطي فقط، بلا استهلاك مدفوع دون إذن",
+      "office_roles": "framing_broll/sound/motion"
+    },
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "vidiq",
+      "local_fallback": "تحليل محلي من بيانات القناة المتاحة يدويًا + قواعد العناوين المتعلمة في قواعد-متعلمة.json",
+      "name": "vidIQ",
+      "paid": true,
+      "roles": [
+        "youtube_analytics",
+        "title_ideas"
+      ],
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "office_roles": "publisher/script/thumbnail"
+    },
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "canva",
+      "local_fallback": "توليد الصور المصغرة والأغلفة محليًا بـPillow/ffmpeg داخل الاستوديو",
+      "name": "Canva",
+      "paid": true,
+      "roles": [
+        "thumbnail_design",
+        "cover_design"
+      ],
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "office_roles": "thumbnail"
+    },
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "descript",
+      "local_fallback": "تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS",
+      "name": "Descript",
+      "paid": true,
+      "roles": [
+        "transcription",
+        "text_cutting"
+      ],
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "office_roles": "captions/lead_editor"
+    },
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "krea",
+      "local_fallback": "B-roll من مكتبة الملحقات المحلية ولقطات الفيديو نفسه + تركيب ffmpeg",
+      "name": "Krea",
+      "paid": true,
+      "roles": [
+        "image_generation",
+        "broll_generation"
+      ],
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "office_roles": "framing_broll/thumbnail"
+    },
+    {
+      "activation": "متصل الآن في Muse؛ الاستخدام داخل أدوار مكتب الإيجنتس فقط، وأي استهلاك مدفوع يحتاج إذنًا صريحًا لكل استدعاء، وإلا البديل المحلي.",
+      "id": "woopsocial",
+      "local_fallback": "تجهيز المقاطع والأوصاف والهاشتاقات محليًا كملفات جاهزة للنشر اليدوي",
+      "name": "WoopSocial",
+      "paid": true,
+      "roles": [
+        "social_publishing",
+        "social_scheduling"
+      ],
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "office_roles": "publisher"
+    },
+    {
+      "id": "agentman_skills",
+      "name": "Agentman Skills",
+      "status": "connected",
+      "status_ar": "متصل — مكتبة مهارات كود",
+      "paid": false,
+      "roles": [
+        "code_skills"
+      ],
+      "office_roles": "manager/lead_editor",
+      "local_fallback": "مهاراتنا المحلية واختبارات النواة",
+      "activation": "متصل الآن؛ يُستخدم لرفع جودة كود الأساس داخل أدوار المكتب فقط."
+    }
+  ],
+  "local_fallbacks": {
+    "audio_sfx": "مكتبة المؤثرات المحلية (CC0) + مزج ffmpeg",
+    "background_removal": "عزل/قص محلي داخل الاستوديو حيث أمكن، وإلا إبقاء اللقطة كما هي",
+    "broll_generation": "مكتبة الملحقات المحلية ولقطات الفيديو نفسه",
+    "cover_design": "Pillow/ffmpeg محليًا بنسبة 9:16",
+    "image_generation": "مكتبة الملحقات المحلية + Pillow",
+    "social_publishing": "ملفات جاهزة للنشر اليدوي بإذن صريح",
+    "social_scheduling": "خطة نشر محلية مكتوبة، بلا إرسال تلقائي",
+    "speech": "تسجيل الراوي الأصلي؛ لا تعليق مولّد دون إذن",
+    "text_cutting": "اقتراحات قص تفريغ-وقص.py مع مراجعة بشرية",
+    "thumbnail_design": "Pillow/ffmpeg محليًا",
+    "title_ideas": "قواعد العناوين المتعلمة محليًا",
+    "transcription": "تفريغ-وقص.py (faster-whisper محلي)",
+    "upscale": "ffmpeg scale محليًا",
+    "video_editing": "محرر.py + حلول-العوائق.py محليًا",
+    "video_generation": "موشن وتركيب محلي بـffmpeg ومحرك الاستوديو (بلا توليد مدفوع)",
+    "youtube_analytics": "بيانات القناة المتاحة يدويًا + قواعد-متعلمة.json",
+    "code_skills": "مهاراتنا المحلية واختبارات النواة"
+  },
+  "policy": {
+    "local_first": true,
+    "note": "أي استدعاء مدفوع ممنوع افتراضيًا. لا يمر إلا بإذن صريح لكل استدعاء على حدة يمرَّر وقت التنفيذ، ولا يُحفظ الإذن في هذا الملف.",
+    "paid_calls_default": "blocked",
+    "require_explicit_permission_per_call": true
+  },
+  "schema": 1,
+  "وصف": "أماكن ربط الموصلات الخارجية لاستوديو الإنتاج. لا أسرار هنا إطلاقًا: لا مفاتيح ولا رموز ولا كلمات مرور؛ الربط يتم من إعدادات Muse/الخدمة نفسها، وهذا الملف يصف الحالة والأدوار والبديل المحلي فقط."
+}

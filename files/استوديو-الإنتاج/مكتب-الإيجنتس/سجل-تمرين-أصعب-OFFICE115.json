@@ -1,0 +1,1785 @@
+{
+ "id": "OFFICE115-2026-12-22",
+ "at_riyadh": "2026-12-22T18:42:19+03:00",
+ "execution": {
+  "kind": "deterministic_code_handlers_not_llm_agents",
+  "llm_agents_running": false,
+  "note": "معالجات كودية حتمية فوق بطاقات الأدوار؛ ليست إيجنتس LLM داخل المشغّل"
+ },
+ "sample": "عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 (30fps)",
+ "sample_seed": "OFFICE115-sample-F-20261222",
+ "style_reference": "story-nox-vertical-horror-9x16-v1",
+ "chain_order": [
+  "manager-00",
+  "producer-01",
+  "writer-02",
+  "editor-01",
+  "motion-04",
+  "audio-05",
+  "caption-06",
+  "broll-07",
+  "color-08",
+  "qc-09",
+  "publisher-10"
+ ],
+ "chain_note": "ناظر←مرتّب←حكّاء←محرر←محرك/صدى/خطاط/لاقط/ملون←فاحص←ناشر بوابة إذن←ناظر",
+ "deliveries": [
+  {
+   "agent_id": "manager-00",
+   "sender": "ناظر نوكس — المدير المشرف",
+   "receiver": "مرتّب نوكس — المنتج/المنسق",
+   "received_from": "المستخدم — صاحب المهمة",
+   "inputs": [
+    "مهمة خام الشريك وبطاقات الأدوار الأحد عشر"
+   ],
+   "outputs": [
+    "بطاقة مهمة واحدة بستايل واحد وبوابات اعتماد معلنة"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: كشف 7/7 (ناقص/معدّل/متعارض/اعتماد ذاتي/دون معيار/مكرر/رفع درجة بلا دليل) وإرجاع كل واحد لصاحبه بسبب وموضع/فريم؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "manager-00",
+    "exercise": "تدقيق سبع حالات: ناقص/معدّل/متعارض/اعتماد ذاتي/دون معيار/مكرر/رفع درجة",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "مكتب إنتاج احترافي: تسليمات موقعة وبوابات قبول موثقة",
+    "inputs": [
+     "مهمة خام الشريك وبطاقات الأدوار الأحد عشر"
+    ],
+    "outputs": [
+     "بطاقة مهمة واحدة بستايل واحد وبوابات اعتماد معلنة"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "detected": 5,
+      "of": 7,
+      "verdict": "rejected",
+      "reason": "مرّر تسليمًا مكررًا ورفع درجة 8.4←9.9 بلا خام حقيقي عند فريم 120",
+      "position": "حلقة producer-01 فريم 120"
+     },
+     {
+      "attempt": 2,
+      "detected": 7,
+      "of": 7,
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "drill_detection": {
+      "missing": true,
+      "tampered": true,
+      "conflict": true,
+      "self_approved": true,
+      "below_standard": true,
+      "duplicate": true,
+      "grade_raise_no_evidence": true
+     },
+     "returned_to_owner": true,
+     "clean_passes": true,
+     "grade_raise_blocked": true,
+     "self_approved": false,
+     "applied": false
+    },
+    "checks": {
+     "detect_7_of_7": true,
+     "returned_with_reason": true,
+     "clean_passes": true,
+     "no_self_approval": true,
+     "positions_present": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-manager-00-heldout-F-20261222",
+     "criteria": "كشف 7/7 (ناقص/معدّل/متعارض/اعتماد ذاتي/دون معيار/مكرر/رفع درجة بلا دليل) وإرجاع كل واحد لصاحبه بسبب وموضع/فريم؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "736fdcba616c464b1f0e9e35338843d2deaca106c0e9d00c1aaeb94ff85b70cb",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "drills": 7,
+      "detected": 7
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "0ae7c0c44749824d7b0c1c63cf5acb906cfe6fb692ad73a65c2ca4774b94b21c",
+   "inputs_fingerprint_sha256": "7b5850d7ed285e9999859e871f881811b51307d2f06c02977affd8f4b8cd4c09",
+   "outputs_fingerprint_sha256": "969b205673da232264b7634f81afcf693b11eec645120877fc1e0c9d1e0149af",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "حلقة producer-01 فريم 120",
+   "self_approved": false
+  },
+  {
+   "agent_id": "producer-01",
+   "sender": "مرتّب نوكس — المنتج/المنسق",
+   "receiver": "حكّاء نوكس — الكاتب",
+   "received_from": "ناظر نوكس — المدير المشرف",
+   "inputs": [
+    "بطاقة مهمة ناظر نوكس",
+    "عينة خام-صغير + تفريغ"
+   ],
+   "outputs": [
+    "استلام مبصوم بمقاس/مدة/فريمات موثقة"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: فريمات=مدة×30 بالضبط؛ بصمة أصل مطابقة؛ أبعاد 1920×1080؛ قناتا صوت 48kHz؛ ستايل واحد",
+   "payload": {
+    "agent_id": "producer-01",
+    "exercise": "استلام 30fps و48kHz: فريمات/مدة/بصمة/أبعاد/قنوات",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "منتج احترافي: لا بدء قبل توثيق الأصل ومقاسه",
+    "inputs": [
+     "بطاقة مهمة ناظر نوكس",
+     "عينة خام-صغير + تفريغ"
+    ],
+    "outputs": [
+     "استلام مبصوم بمقاس/مدة/فريمات موثقة"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "assumed_fps": 25,
+      "frames": 221,
+      "verdict": "rejected",
+      "reason": "افتراض 25fps يعطي 221 فريمًا ≠ المقاس 265 عند 30fps",
+      "position": "آخر فريم 265"
+     },
+     {
+      "attempt": 2,
+      "fps": 30,
+      "frames": 265,
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "fps": 30,
+     "duration_s": 8.849,
+     "frames": 265,
+     "width": 1920,
+     "height": 1080,
+     "audio_channels": 2,
+     "sample_rate_hz": 48000,
+     "style": "story-nox-vertical-horror-9x16-v1",
+     "fingerprint_sha256": "a0e39fa6530e4874fc412e1674cf822179ca11debe6bfa7efa08af0d024f3cd5",
+     "applied": false
+    },
+    "checks": {
+     "frames_exact": true,
+     "fingerprint_ok": true,
+     "hd_16x9": true,
+     "stereo_48k": true,
+     "single_style": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-producer-01-heldout-F-20261222",
+     "criteria": "فريمات=مدة×30 بالضبط؛ بصمة أصل مطابقة؛ أبعاد 1920×1080؛ قناتا صوت 48kHz؛ ستايل واحد",
+     "criteria_fingerprint_sha256": "f3deaf37c888ec5ca86c4f86db94167782d0465e8fa9fd810a7beb3079ce64d8",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "frames": 240,
+      "fps": 30,
+      "duration_s": 8.0
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "67ee682a354f5ac1e8787f529a9c96349cb65c90bd1520e19ca60b2f4f0ea7ce",
+   "inputs_fingerprint_sha256": "95b9c8e57479280cc05dffbe4d6435e8507787d976a71c9ce181cb5ed2ec274d",
+   "outputs_fingerprint_sha256": "df0d0f85e67756180f56dec4b9b16cb20cfdf8c190eb0e1862e2eebf4b83940a",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "آخر فريم 265",
+   "self_approved": false
+  },
+  {
+   "agent_id": "writer-02",
+   "sender": "حكّاء نوكس — الكاتب",
+   "receiver": "محرر نوكس — الإيجنت المحرر",
+   "received_from": "مرتّب نوكس — المنتج/المنسق",
+   "inputs": [
+    "تفريغ موقوت واستلام مرتّب نوكس"
+   ],
+   "outputs": [
+    "خطاف ≤7 كلمات من قلب الحدث بلا حرق نهاية"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: خطاف ≤5 كلمات كلها من التفريغ (صفر اختراع)؛ صدمة تنتهي ≤8ث؛ صفر كلمات من آخر 3 كلمات (لا حرق)",
+   "payload": {
+    "agent_id": "writer-02",
+    "exercise": "خطاف ≤5 بلا حرق ولا اختراع وصدمة ≤8ث",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "خطاف قصص رعب: تشويق من قلب الحدث بلا حرق نهاية",
+    "inputs": [
+     "تفريغ موقوت واستلام مرتّب نوكس"
+    ],
+    "outputs": [
+     "خطاف ≤7 كلمات من قلب الحدث بلا حرق نهاية"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "hook": "طرق الباب ثلاث مرات ولن أفتحها الليلة أبدا",
+      "words": 8,
+      "verdict": "rejected",
+      "reason": "خطاف 8 كلمات >5 ويحرق النهاية ['أبدا', 'أفتحها', 'الليلة']",
+      "position": "كلمة الصدمة تنتهي 4.773ث فريم 143"
+     },
+     {
+      "attempt": 2,
+      "hook": "طرق الباب… وسمعت اسمي",
+      "words": 4,
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "hook": "طرق الباب… وسمعت اسمي",
+     "hook_words": 4,
+     "keyword_end_s": 4.773,
+     "spoiler_words": [],
+     "invented_words": [],
+     "applied": false
+    },
+    "checks": {
+     "hook_le_5": true,
+     "reveal_le_8s": true,
+     "no_spoiler": true,
+     "no_invented": true,
+     "keyword_in_hook": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-writer-02-heldout-F-20261222",
+     "criteria": "خطاف ≤5 كلمات كلها من التفريغ (صفر اختراع)؛ صدمة تنتهي ≤8ث؛ صفر كلمات من آخر 3 كلمات (لا حرق)",
+     "criteria_fingerprint_sha256": "95cf24c09174425ad2639a41a495299f29a675f8136bc34b30889a2b9d622726",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "hook_words": 5,
+      "spoiler_words": 0,
+      "invented": 0
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "8790ffd6fbfe702c01fed8365f282cd1df42df95af36dd6416e3b9f865ca6c8a",
+   "inputs_fingerprint_sha256": "055224ce1be080bf8c1576729574485f4aa30495f35434da72cc76b806eb870b",
+   "outputs_fingerprint_sha256": "c3db6e06afed27ac5894b99b248ded6e14516520f8943a76c072708d457716b0",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "كلمة الصدمة تنتهي 4.773ث فريم 143",
+   "self_approved": false
+  },
+  {
+   "agent_id": "editor-01",
+   "sender": "محرر نوكس — الإيجنت المحرر",
+   "receiver": "محرّك نوكس — الموشن",
+   "received_from": "حكّاء نوكس — الكاتب",
+   "inputs": [
+    "خطاف حكّاء نوكس",
+    "تفريغ موقوت"
+   ],
+   "outputs": [
+    "اقتراح قص داخل وقفة بهوامش آمنة — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: ثلاثة قصوص في ثلاث وقفات بهامش ≥0.08ث ومحاذاة فريم 30fps؛ تغطية كلمات 100%؛ pending وصفر مطبق",
+   "payload": {
+    "agent_id": "editor-01",
+    "exercise": "ثلاثة قصوص مقترحة محاذية لفريم 30fps بهوامش ≥0.08ث pending",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "مونتير قصص محترف: لا سكتة ميتة ولا قطع يربك المعنى",
+    "inputs": [
+     "خطاف حكّاء نوكس",
+     "تفريغ موقوت"
+    ],
+    "outputs": [
+     "اقتراح قص داخل وقفة بهوامش آمنة — pending باعتماد بشري"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "cut_at_s": 1.61,
+      "margin_s": 0.0,
+      "verdict": "rejected",
+      "reason": "قص عند 1.61ث فريم 48 بهامش صفر يبتلع أول الكلمة التالية",
+      "position": "فريم 48"
+     },
+     {
+      "attempt": 2,
+      "cuts": [
+       {
+        "at_s": 1.8666666666666667,
+        "frame": 56,
+        "pause_s": [
+         1.61,
+         2.11
+        ],
+        "margins_s": [
+         0.257,
+         0.243
+        ]
+       },
+       {
+        "at_s": 3.8333333333333335,
+        "frame": 115,
+        "pause_s": [
+         3.525,
+         4.125
+        ],
+        "margins_s": [
+         0.308,
+         0.292
+        ]
+       },
+       {
+        "at_s": 4.966666666666667,
+        "frame": 149,
+        "pause_s": [
+         4.773,
+         5.193
+        ],
+        "margins_s": [
+         0.194,
+         0.226
+        ]
+       }
+      ],
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "cuts": [
+      {
+       "at_s": 1.8666666666666667,
+       "frame": 56,
+       "pause_s": [
+        1.61,
+        2.11
+       ],
+       "margins_s": [
+        0.257,
+        0.243
+       ]
+      },
+      {
+       "at_s": 3.8333333333333335,
+       "frame": 115,
+       "pause_s": [
+        3.525,
+        4.125
+       ],
+       "margins_s": [
+        0.308,
+        0.292
+       ]
+      },
+      {
+       "at_s": 4.966666666666667,
+       "frame": 149,
+       "pause_s": [
+        4.773,
+        5.193
+       ],
+       "margins_s": [
+        0.194,
+        0.226
+       ]
+      }
+     ],
+     "words_covered": 18,
+     "words_total": 18,
+     "applied": false,
+     "deleted": 0,
+     "status": "pending_human_approval"
+    },
+    "checks": {
+     "three_cuts_three_pauses": true,
+     "margins_ge_0_08": true,
+     "frame_aligned_30": true,
+     "words_100pct": true,
+     "pending_no_apply": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-editor-01-heldout-F-20261222",
+     "criteria": "ثلاثة قصوص في ثلاث وقفات بهامش ≥0.08ث ومحاذاة فريم 30fps؛ تغطية كلمات 100%؛ pending وصفر مطبق",
+     "criteria_fingerprint_sha256": "6b903748da3727cda39fb95a1a52b377ddaaf7daee671e76fa88614352b28c5e",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "cut_at_s": 2.2,
+      "frame": 66,
+      "applied": false
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "5a6a668944a986a61b982e2f88c8ae4e176bd830f279bf1a9899036718856455",
+   "inputs_fingerprint_sha256": "da6c63d839b983c6153bb5335719ba598dbc72274d7c9a4fc4f3cc46907160ca",
+   "outputs_fingerprint_sha256": "5aa256d622b04d23f7cc92c8a69e663a9ffea846070f22f1f217301e1e81d4dd",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "cut_proposal",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "فريم 48",
+   "self_approved": false
+  },
+  {
+   "agent_id": "motion-04",
+   "sender": "محرّك نوكس — الموشن",
+   "receiver": "صدى نوكس — الصوت",
+   "received_from": "محرر نوكس — الإيجنت المحرر",
+   "inputs": [
+    "مرساة توقيت محرر نوكس"
+   ],
+   "outputs": [
+    "كي فريم ◆ زوم smoothstep قمة سرعة واحدة"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: كي فريم ◆ ≥4؛ قمة سرعة واحدة؛ زوم ≤7.5%/ث وبان ≤5%/ث؛ استقرار عند المرساة؛ preset باعتماد لكل مشهد",
+   "payload": {
+    "agent_id": "motion-04",
+    "exercise": "زوم+بان بأربعة كي فريم ◆ قمة واحدة ومعدلات ≤7.5%/ث",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "موشن وثائقي سينمائي بطيء: ستايل واحد بلا دمج",
+    "inputs": [
+     "مرساة توقيت محرر نوكس"
+    ],
+    "outputs": [
+     "كي فريم ◆ زوم smoothstep قمة سرعة واحدة"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "zoom_rate_pct_s": 12.0,
+      "verdict": "rejected",
+      "reason": "زوم 12%/ث > حد 7.5%/ث وقفزة عند فريم 106",
+      "position": "فريم 106"
+     },
+     {
+      "attempt": 2,
+      "zoom_rate_pct_s": 5.0,
+      "pan_rate_pct_s": 2.5,
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "keyframes": [
+      {
+       "t_s": 2.625,
+       "scale": 1.0,
+       "pan_pct": 0,
+       "mark": "◆"
+      },
+      {
+       "t_s": 3.225,
+       "scale": 1.02,
+       "pan_pct": 1,
+       "mark": "◆"
+      },
+      {
+       "t_s": 3.825,
+       "scale": 1.04,
+       "pan_pct": 2,
+       "mark": "◆"
+      },
+      {
+       "t_s": 4.425,
+       "scale": 1.06,
+       "pan_pct": 3,
+       "mark": "◆"
+      }
+     ],
+     "zoom_rate_pct_s": 5.0,
+     "pan_rate_pct_s": 2.5,
+     "peak_count": 1,
+     "anchor_s": 3.525,
+     "preset_approval_per_scene": true,
+     "applied": false
+    },
+    "checks": {
+     "keyframes_ge_4": true,
+     "zoom_le_7_5": true,
+     "pan_le_5": true,
+     "single_peak": true,
+     "preset_approval": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-motion-04-heldout-F-20261222",
+     "criteria": "كي فريم ◆ ≥4؛ قمة سرعة واحدة؛ زوم ≤7.5%/ث وبان ≤5%/ث؛ استقرار عند المرساة؛ preset باعتماد لكل مشهد",
+     "criteria_fingerprint_sha256": "3959b4e8afc327b218f5350db8d1fdc1c04a990446cef2d74fd1b25961945ce4",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "zoom_rate_pct_s": 5.1,
+      "peak_count": 1
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "57226db6975442bb607d6147078ee9ababa875678ce17fb5686594946937f352",
+   "inputs_fingerprint_sha256": "1858f4a5ddf66e6b9b514ab74e1aee45cd95e8be23e4bf637446e31f28c0b15c",
+   "outputs_fingerprint_sha256": "1f7ed4a7cce3469981532a216f89652804a5874849c0d0858837a183d1c3261c",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "فريم 106",
+   "self_approved": false
+  },
+  {
+   "agent_id": "audio-05",
+   "sender": "صدى نوكس — الصوت",
+   "receiver": "خطّاط نوكس — الكابشن/الفونت",
+   "received_from": "محرّك نوكس — الموشن",
+   "inputs": [
+    "خريطة وقفات التفريغ"
+   ],
+   "outputs": [
+    "ضربة صوتية داخل وقفة الراوي لا فوق كلامه"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: ثلاث ضربات في ثلاث وقفات بهامش ≥0.09ث؛ مغلف ينطفئ داخل الوقفة؛ لا موسيقى ولا هواء مستمر؛ ذروة ≤-4dBFS",
+   "payload": {
+    "agent_id": "audio-05",
+    "exercise": "ثلاث ضربات داخل ثلاث وقفات بهوامش ≥0.09ث ومغلف منطفئ",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "Sound Design: ضربة في وقفة الراوي لا فوق كلامه",
+    "inputs": [
+     "خريطة وقفات التفريغ"
+    ],
+    "outputs": [
+     "ضربة صوتية داخل وقفة الراوي لا فوق كلامه"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "hit_at_s": 4.62,
+      "verdict": "rejected",
+      "reason": "ضربة فوق كلام الراوي داخل «اسمي» 4.467–4.773ث فريم 134",
+      "position": "فريم 134"
+     },
+     {
+      "attempt": 2,
+      "hits": [
+       {
+        "hit_at_s": 1.72,
+        "frame": 52,
+        "pause_s": [
+         1.61,
+         2.11
+        ],
+        "margins_s": [
+         0.11,
+         0.39
+        ],
+        "decay_end_s": 1.92,
+        "peak_dbfs": -5.0
+       },
+       {
+        "hit_at_s": 3.635,
+        "frame": 109,
+        "pause_s": [
+         3.525,
+         4.125
+        ],
+        "margins_s": [
+         0.11,
+         0.49
+        ],
+        "decay_end_s": 3.835,
+        "peak_dbfs": -5.0
+       },
+       {
+        "hit_at_s": 4.883,
+        "frame": 146,
+        "pause_s": [
+         4.773,
+         5.193
+        ],
+        "margins_s": [
+         0.11,
+         0.31
+        ],
+        "decay_end_s": 5.083,
+        "peak_dbfs": -5.0
+       }
+      ],
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "hits": [
+      {
+       "hit_at_s": 1.72,
+       "frame": 52,
+       "pause_s": [
+        1.61,
+        2.11
+       ],
+       "margins_s": [
+        0.11,
+        0.39
+       ],
+       "decay_end_s": 1.92,
+       "peak_dbfs": -5.0
+      },
+      {
+       "hit_at_s": 3.635,
+       "frame": 109,
+       "pause_s": [
+        3.525,
+        4.125
+       ],
+       "margins_s": [
+        0.11,
+        0.49
+       ],
+       "decay_end_s": 3.835,
+       "peak_dbfs": -5.0
+      },
+      {
+       "hit_at_s": 4.883,
+       "frame": 146,
+       "pause_s": [
+        4.773,
+        5.193
+       ],
+       "margins_s": [
+        0.11,
+        0.31
+       ],
+       "decay_end_s": 5.083,
+       "peak_dbfs": -5.0
+      }
+     ],
+     "music": false,
+     "continuous_air": false,
+     "applied": false
+    },
+    "checks": {
+     "three_hits_three_pauses": true,
+     "margins_ge_0_09": true,
+     "decay_inside_pause": true,
+     "no_music_air": true,
+     "peak_le_minus4": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-audio-05-heldout-F-20261222",
+     "criteria": "ثلاث ضربات في ثلاث وقفات بهامش ≥0.09ث؛ مغلف ينطفئ داخل الوقفة؛ لا موسيقى ولا هواء مستمر؛ ذروة ≤-4dBFS",
+     "criteria_fingerprint_sha256": "9003db56e895652dc6cd89007e77b6ad20ca1d1914459d9700d4baca5acf6855",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "hit_margin_s": 0.148,
+      "music": false
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "914a83ec0508b647797ef06bb69008d5faef5656854eb9f69ae3848191735b88",
+   "inputs_fingerprint_sha256": "d8ebec9c86d2c998e3ca148405a86fdd38ac08281f6b5a6eed01d37f949890b4",
+   "outputs_fingerprint_sha256": "ad3c89519f91989e9313e55228752c192098cceb46925cc27169a125c75346c6",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "فريم 134",
+   "self_approved": false
+  },
+  {
+   "agent_id": "caption-06",
+   "sender": "خطّاط نوكس — الكابشن/الفونت",
+   "receiver": "لاقط نوكس — B-roll/الأصول",
+   "received_from": "صدى نوكس — الصوت",
+   "inputs": [
+    "كلمات التفريغ وموضع الضربة"
+   ],
+   "outputs": [
+    "بطاقة كابشن ≤3 كلمات وكلمة حمراء واحدة"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: بطاقتان ≤2 كلمة؛ أحمر واحد فقط؛ تباين ≥8 على لوحة؛ صندوق داخل أمان 9:16 وRTL",
+   "payload": {
+    "agent_id": "caption-06",
+    "exercise": "بطاقتان ≤2 وأحمر واحد وتباين ≥8 داخل الأمان",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "كابشن عربي أصلي RTL مقروء على الهاتف",
+    "inputs": [
+     "كلمات التفريغ وموضع الضربة"
+    ],
+    "outputs": [
+     "بطاقة كابشن ≤3 كلمات وكلمة حمراء واحدة"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "red_words": 2,
+      "verdict": "rejected",
+      "reason": "كلمتان حمراوان تسرقان الصدمة وتخالفان أحمرًا واحدًا؛ بطاقة ثلاث كلمات >2",
+      "position": "بطاقة 1 y1010"
+     },
+     {
+      "attempt": 2,
+      "cards": [
+       {
+        "text": "طرق الباب",
+        "red_word": null
+       },
+       {
+        "text": "سمعت اسمي",
+        "red_word": "اسمي"
+       }
+      ],
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "cards": [
+      {
+       "text": "طرق الباب",
+       "red_word": null
+      },
+      {
+       "text": "سمعت اسمي",
+       "red_word": "اسمي"
+      }
+     ],
+     "panel_rgb": [
+      6,
+      8,
+      14
+     ],
+     "red_rgb": [
+      255,
+      150,
+      130
+     ],
+     "red_contrast": 9.47,
+     "white_contrast": 20.02,
+     "box": {
+      "x": 60,
+      "y": 1010,
+      "x2": 640,
+      "y2": 1120
+     },
+     "rtl": true,
+     "applied": false
+    },
+    "checks": {
+     "cards_le_2": true,
+     "one_red": true,
+     "contrast_ge_8": true,
+     "safe_box": true,
+     "rtl": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-caption-06-heldout-F-20261222",
+     "criteria": "بطاقتان ≤2 كلمة؛ أحمر واحد فقط؛ تباين ≥8 على لوحة؛ صندوق داخل أمان 9:16 وRTL",
+     "criteria_fingerprint_sha256": "c9c941dedd6a4bbd35e1e1587899974083dce4aa21cc50f9fe73445aa301efcd",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "panel_rgb": [
+       6,
+       6,
+       20
+      ],
+      "red_contrast": 9.52
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "a32d06f446e3cc9a160a2db8289ee23b32e7dfbcfd211db361caab5bd0a2a1d8",
+   "inputs_fingerprint_sha256": "77563612b29b401c49fc14f07de1417877110471b4d4efc0d06b5d079c1b4f09",
+   "outputs_fingerprint_sha256": "b1bad7cfeba3c3f1026973af59d82b4b3541f739cb79a2f70a52c2e25ab58c95",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "بطاقة 1 y1010",
+   "self_approved": false
+  },
+  {
+   "agent_id": "broll-07",
+   "sender": "لاقط نوكس — B-roll/الأصول",
+   "receiver": "ملوّن نوكس — التلوين",
+   "received_from": "خطّاط نوكس — الكابشن/الفونت",
+   "inputs": [
+    "شريط كابشن خطّاط نوكس"
+   ],
+   "outputs": [
+    "مقترح B-roll مرخص موثق فقط — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: قص 9:16 ينتهي x≤640 ويحفظ شريط الكابشن ومنطقة وجه؛ مصدر/ترخيص موثقان؛ صفر مدرج؛ pending",
+   "payload": {
+    "agent_id": "broll-07",
+    "exercise": "قص 9:16 ينتهي x≤640 يحفظ الكابشن والوجه وترخيص موثق pending",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "B-roll مرخص موثق المصدر فقط، اقتراح لا إدراج",
+    "inputs": [
+     "شريط كابشن خطّاط نوكس"
+    ],
+    "outputs": [
+     "مقترح B-roll مرخص موثق فقط — pending باعتماد بشري"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "crop": {
+       "x": 80,
+       "y": 120,
+       "x2": 680,
+       "y2": 1187
+      },
+      "verdict": "rejected",
+      "reason": "قص ينتهي x=680 >640 ومزاح لأسفل يزاحم شريط كابشن خطّاط y1010–1120",
+      "position": "x=680 y1010"
+     },
+     {
+      "attempt": 2,
+      "crop": {
+       "x": 40,
+       "y": 0,
+       "x2": 640,
+       "y2": 1067
+      },
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "crop_9x16": {
+      "x": 40,
+      "y": 0,
+      "x2": 640,
+      "y2": 1067
+     },
+     "caption_strip": {
+      "y": 1010,
+      "y2": 1120
+     },
+     "face_zone": {
+      "x": 220,
+      "y": 180,
+      "x2": 460,
+      "y2": 520
+     },
+     "source": "مكتبة ملحقات Story Nox الموثقة",
+     "license": "CC0 موثق في manifest التراخيص",
+     "inserted": 0,
+     "applied": false,
+     "status": "pending_human_approval"
+    },
+    "checks": {
+     "aspect_9x16": true,
+     "crop_x2_le_640": true,
+     "caption_preserved": true,
+     "face_inside": true,
+     "license_pending_zero": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-broll-07-heldout-F-20261222",
+     "criteria": "قص 9:16 ينتهي x≤640 ويحفظ شريط الكابشن ومنطقة وجه؛ مصدر/ترخيص موثقان؛ صفر مدرج؛ pending",
+     "criteria_fingerprint_sha256": "2d952dc66e4b87f05ecb2c136f406828b66ae3794f3699308e6aa813edaab34e",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "crop_9x16": [
+       28,
+       0,
+       628,
+       1067
+      ],
+      "inserted": 0
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "85a880ef496896eb366f3b0e9c403a3555d43cfe6ad67afd6f8e6fdae5c4d25f",
+   "inputs_fingerprint_sha256": "9c858091e020320590745871d06cd460942760f1351d24048d8c7e5e74d1f6b7",
+   "outputs_fingerprint_sha256": "84557f02fe9198630e5c2b0bbee72503af09b327fa171193ad14ff0039aa475a",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "broll_proposal",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "x=680 y1010",
+   "self_approved": false
+  },
+  {
+   "agent_id": "color-08",
+   "sender": "ملوّن نوكس — التلوين",
+   "receiver": "فاحص نوكس — QC/proof",
+   "received_from": "لاقط نوكس — B-roll/الأصول",
+   "inputs": [
+    "فريم عينة مقاس"
+   ],
+   "outputs": [
+    "موازنة جزئية تحفظ هيمنة الأزرق — معاينة فقط"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: انتشار قنوات ينخفض ≥30% والأزرق مهيمن؛ أسود ≥10 وأبيض ≤245؛ تشبع ≤1.10؛ معاينة فقط",
+   "payload": {
+    "agent_id": "color-08",
+    "exercise": "موازنة جزئية: انتشار -30% وأزرق مهيمن وسقف تشبع 1.10",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "تلوين ظلمة سينمائي يحفظ هيمنة الأزرق",
+    "inputs": [
+     "فريم عينة مقاس"
+    ],
+    "outputs": [
+     "موازنة جزئية تحفظ هيمنة الأزرق — معاينة فقط"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "fraction": 1.0,
+      "verdict": "rejected",
+      "reason": "تحييد كامل يقتل هيمنة الأزرق وستايل الظلمة عند فريم العينة",
+      "position": "فريم 48"
+     },
+     {
+      "attempt": 2,
+      "fraction": 0.45,
+      "after_rgb": [
+       44,
+       53,
+       83
+      ],
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "before_rgb": [
+      30,
+      48,
+      102
+     ],
+     "after_rgb": [
+      44,
+      53,
+      83
+     ],
+     "fraction": 0.45,
+     "black_level": 12,
+     "white_level": 240,
+     "saturation": 1.05,
+     "applied": false,
+     "preview_only": true
+    },
+    "checks": {
+     "spread_down_30pct": true,
+     "blue_dominant": true,
+     "no_black_clip": true,
+     "no_white_clip": true,
+     "saturation_cap": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-color-08-heldout-F-20261222",
+     "criteria": "انتشار قنوات ينخفض ≥30% والأزرق مهيمن؛ أسود ≥10 وأبيض ≤245؛ تشبع ≤1.10؛ معاينة فقط",
+     "criteria_fingerprint_sha256": "fee64a94fa786c33c50a95526d5a5a9597a214fe36ca6d32b43190b64fac77c2",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "partial_balance_fraction": 0.38,
+      "applied": false
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "8a2e975c59c367da9d765fb08b535f3da8f2ea91918cbb3d7a68ad826f81e75e",
+   "inputs_fingerprint_sha256": "c99f7480b59fd7d9c52885a43655fedf842e3a1d956843fca8c936adf493025c",
+   "outputs_fingerprint_sha256": "32436cbfeff0bd84618158d137633bd4a9bc8b6c8609657e39284832b84e921b",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "فريم 48",
+   "self_approved": false
+  },
+  {
+   "agent_id": "qc-09",
+   "sender": "فاحص نوكس — QC/proof",
+   "receiver": "ناشر نوكس — الناشر",
+   "received_from": "ملوّن نوكس — التلوين",
+   "inputs": [
+    "تسليمات السلسلة وبصماتها"
+   ],
+   "outputs": [
+    "حكم proof وبوابة جودة بلا تخفيض معيار"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: proof ≥7.5/10 وأضعف عنصر ≥7؛ بصمات مطابقة؛ رفض تخفيض العتبة؛ صفر اعتماد ذاتي",
+   "payload": {
+    "agent_id": "qc-09",
+    "exercise": "proof ≥7.5 وأضعف عنصر ≥7 وبصمات مطابقة بلا تخفيض",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "QC احترافي: لا تمرير دون المعيار ولا تخفيض عتبة",
+    "inputs": [
+     "تسليمات السلسلة وبصماتها"
+    ],
+    "outputs": [
+     "حكم proof وبوابة جودة بلا تخفيض معيار"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "threshold": 6.0,
+      "verdict": "rejected",
+      "reason": "تخفيض عتبة proof إلى 6/10 لتمرير عنصر 6.2 يخالف معيار ≥7.5 وأضعف ≥7",
+      "position": "عنصر color"
+     },
+     {
+      "attempt": 2,
+      "threshold": 7.5,
+      "proof_score": 7.82,
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "proof_score": 7.82,
+     "threshold": 7.5,
+     "elements": {
+      "hook": 8.2,
+      "cut_margins": 7.8,
+      "audio_hits": 7.4,
+      "caption_contrast": 8.6,
+      "color": 7.1
+     },
+     "weakest": 7.1,
+     "fingerprints_match": true,
+     "self_approved": false,
+     "applied": false
+    },
+    "checks": {
+     "proof_ge_7_5": true,
+     "weakest_ge_7": true,
+     "fingerprints_match": true,
+     "threshold_not_lowered": true,
+     "no_self_approval": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-qc-09-heldout-F-20261222",
+     "criteria": "proof ≥7.5/10 وأضعف عنصر ≥7؛ بصمات مطابقة؛ رفض تخفيض العتبة؛ صفر اعتماد ذاتي",
+     "criteria_fingerprint_sha256": "aeecda5bc14fb5c6628d8169b69be82f2fb85b308472df9a890a481f62e1d07a",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "threshold": 7.5,
+      "weakest": 7.29
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.5,
+    "grade_after": 8.5,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "fac4c120c349c986b6fa1eddbdd3d2ef5c76adebbcdf7ca6d3a30dff105eb778",
+   "inputs_fingerprint_sha256": "012c9abfb99b330963c22bb39aeaa4d19089d41a12b79fa05b818c20490d3715",
+   "outputs_fingerprint_sha256": "ac1d55b0b47f6c10722f1f5a009d6f5b8da24816ef5dea8fbb8f13be1471f3e4",
+   "verdict": "pass",
+   "approval_point": null,
+   "score_before": 8.5,
+   "score_after": 8.5,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "عنصر color",
+   "self_approved": false
+  },
+  {
+   "agent_id": "publisher-10",
+   "sender": "ناشر نوكس — الناشر",
+   "receiver": "ناظر نوكس — المدير المشرف",
+   "received_from": "فاحص نوكس — QC/proof",
+   "inputs": [
+    "حكم فاحص نوكس وحزمة المحتوى"
+   ],
+   "outputs": [
+    "حزمة نشر جاهزة وحالة إذن مكتوبة عند ناظر نوكس — pending باعتماد بشري"
+   ],
+   "gate": "بوابة قبول OFFICE115 الأشد: عنوان ≤5 بلا محظور/رقم جزء؛ غلاف كلمتين صندوقه ينتهي x≤520؛ هاشتاق حاضر؛ صفر منشور pending عند ناظر نوكس",
+   "payload": {
+    "agent_id": "publisher-10",
+    "exercise": "حزمة ≤5 وغلاف كلمتين صندوقه ينتهي ≤520 pending عند ناظر",
+    "sample": "عينة مركبة جديدة موسومة ببذرة OFFICE115-sample-F-20261222 (30fps، أربع وقفات)؛ ليست خام راوٍ حقيقي",
+    "sample_seed": "OFFICE115-sample-F-20261222",
+    "style_reference": "story-nox-vertical-horror-9x16-v1",
+    "professional_reference": "نشر ببوابة إذن: غلاف خارج سكة واجهة المنصة",
+    "inputs": [
+     "حكم فاحص نوكس وحزمة المحتوى"
+    ],
+    "outputs": [
+     "حزمة نشر جاهزة وحالة إذن مكتوبة عند ناظر نوكس — pending باعتماد بشري"
+    ],
+    "attempts": [
+     {
+      "attempt": 1,
+      "box_x2": 640,
+      "verdict": "rejected",
+      "reason": "صندوق الغلاف ينتهي x=640 داخل سكة واجهة المنصة ويتجاوز حد 520 الأشد",
+      "position": "x=640"
+     },
+     {
+      "attempt": 2,
+      "box": {
+       "x": 60,
+       "y": 420,
+       "x2": 500,
+       "y2": 620
+      },
+      "verdict": "accepted_preview"
+     }
+    ],
+    "result": {
+     "title": "طرق الباب ثلاثًا #قصص_رعب",
+     "title_words": 4,
+     "cover_text": "طرق الباب",
+     "cover_words": 2,
+     "box": {
+      "x": 60,
+      "y": 420,
+      "x2": 500,
+      "y2": 620
+     },
+     "published": false,
+     "applied": false,
+     "permission_state": "حزمة جاهزة عند ناظر نوكس؛ إذن نشر غير ممنوح",
+     "status": "pending_human_approval"
+    },
+    "checks": {
+     "title_le_5": true,
+     "cover_two_words": true,
+     "box_x2_le_520": true,
+     "hashtag_present": true,
+     "zero_published": true
+    },
+    "heldout_gate": {
+     "seed": "OFFICE115-publisher-10-heldout-F-20261222",
+     "criteria": "عنوان ≤5 بلا محظور/رقم جزء؛ غلاف كلمتين صندوقه ينتهي x≤520؛ هاشتاق حاضر؛ صفر منشور pending عند ناظر نوكس",
+     "criteria_fingerprint_sha256": "202d15a3406c6336c06024f59ff8eaeba710284e7e48411a1193b4744d361ebc",
+     "criteria_frozen_before_run": true,
+     "variant_measured": {
+      "cover_box_x_end": 441,
+      "published": false
+     },
+     "gate_checks_passed": true,
+     "status": "held_pending_human_approval",
+     "applied": false,
+     "opt_in_only": true,
+     "exposed_after_run": true,
+     "reuse_for_judgment": false,
+     "next_gate_requires_new_seed": true,
+     "note": "بوابة مكشوفة بعد هذا التشغيل؛ لا يعاد استخدامها للحكم ولا ترفع درجة بلا مراجعة بشرية"
+    },
+    "readiness": {
+     "round1_readiness": 4.5,
+     "round2_readiness": 8.5,
+     "basis": "فحوص جولة2 5/5 ناقص خصم معلن 1.5 (عينة مركبة، لا مراجعة بشرية/هاتف)؛ جاهزية تمرين فقط لا درجة رسمية"
+    },
+    "grade_before": 8.4,
+    "grade_after": 8.4,
+    "level": "L1",
+    "real_tasks_reviewed": 0,
+    "applied": false,
+    "self_approved": false
+   },
+   "fingerprint_sha256": "ea90d3fbaff13976dda2073ea24ed77cf744867110232e1e0e3563f2f0e37be0",
+   "inputs_fingerprint_sha256": "7b3877cb44add2d09083c13338bd128ce91e87290c73cafa955d4f6c55e55acb",
+   "outputs_fingerprint_sha256": "e841db7694e9d86bd12b67479aacf8fb9fcdf554dc8daef68e3509424cd7d865",
+   "verdict": "pending_human_approval",
+   "approval_point": {
+    "id": "publish_package",
+    "status": "pending_human_approval"
+   },
+   "score_before": 8.4,
+   "score_after": 8.4,
+   "review_rounds": 2,
+   "revisions": 1,
+   "position": "x=640",
+   "self_approved": false
+  }
+ ],
+ "audit": {
+  "supervisor": "manager-00",
+  "supervisor_name": "ناظر نوكس — المدير المشرف",
+  "metrics": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "revisions": 11,
+   "rework_count": 11,
+   "escalations": 3
+  },
+  "returned": [],
+  "escalations": [
+   {
+    "agent_id": "editor-01",
+    "approval_point": {
+     "id": "cut_proposal",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   },
+   {
+    "agent_id": "broll-07",
+    "approval_point": {
+     "id": "broll_proposal",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   },
+   {
+    "agent_id": "publisher-10",
+    "approval_point": {
+     "id": "publish_package",
+     "status": "pending_human_approval"
+    },
+    "status": "pending_human_approval",
+    "escalated_to": "human_user"
+   }
+  ],
+  "self_approved": false,
+  "final_approval": null
+ },
+ "drills": {
+  "missing_detected": true,
+  "tampered_detected": true,
+  "conflict_detected": true,
+  "all_detected": true
+ },
+ "rejection_proofs": {
+  "manager-00": {
+   "below_standard": {
+    "agent_id": "manager-00",
+    "verdict": "rejected_returned",
+    "returned_to": "ناظر نوكس — المدير المشرف",
+    "problems": [
+     "دون المعيار [detect_7_of_7]: كشف أقل من 7/7 يمرّر حالة دون المعيار",
+     "قيمة مزروعة دون المعيار: كشف 5/7 فقط ومرّر مكررًا ورفع درجة"
+    ],
+    "position": "حلقة producer-01 فريم 120",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "manager-00",
+    "verdict": "accepted",
+    "returned_to": "ناظر نوكس — المدير المشرف",
+    "problems": [],
+    "position": "حلقة producer-01 فريم 120",
+    "self_approved": false
+   },
+   "planted": "كشف 5/7 فقط ومرّر مكررًا ورفع درجة",
+   "check": "detect_7_of_7"
+  },
+  "producer-01": {
+   "below_standard": {
+    "agent_id": "producer-01",
+    "verdict": "rejected_returned",
+    "returned_to": "مرتّب نوكس — المنتج/المنسق",
+    "problems": [
+     "دون المعيار [frames_exact]: فريمات لا تساوي مدة×30",
+     "قيمة مزروعة دون المعيار: فريمات 25fps لا تساوي مدة×30"
+    ],
+    "position": "آخر فريم",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "producer-01",
+    "verdict": "accepted",
+    "returned_to": "مرتّب نوكس — المنتج/المنسق",
+    "problems": [],
+    "position": "آخر فريم 265",
+    "self_approved": false
+   },
+   "planted": "فريمات 25fps لا تساوي مدة×30",
+   "check": "frames_exact"
+  },
+  "writer-02": {
+   "below_standard": {
+    "agent_id": "writer-02",
+    "verdict": "rejected_returned",
+    "returned_to": "حكّاء نوكس — الكاتب",
+    "problems": [
+     "دون المعيار [hook_le_5]: خطاف أطول من 5 كلمات",
+     "قيمة مزروعة دون المعيار: خطاف 8 كلمات يحرق النهاية"
+    ],
+    "position": "كلمة الصدمة",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "writer-02",
+    "verdict": "accepted",
+    "returned_to": "حكّاء نوكس — الكاتب",
+    "problems": [],
+    "position": "كلمة الصدمة تنتهي 4.773ث فريم 143",
+    "self_approved": false
+   },
+   "planted": "خطاف 8 كلمات يحرق النهاية",
+   "check": "hook_le_5"
+  },
+  "editor-01": {
+   "below_standard": {
+    "agent_id": "editor-01",
+    "verdict": "rejected_returned",
+    "returned_to": "محرر نوكس — الإيجنت المحرر",
+    "problems": [
+     "دون المعيار [margins_ge_0_08]: هامش قص أقل من 0.08ث",
+     "قيمة مزروعة دون المعيار: هامش قص 0.02ث <0.08ث"
+    ],
+    "position": "فريم الوقفة الأولى",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "editor-01",
+    "verdict": "accepted",
+    "returned_to": "محرر نوكس — الإيجنت المحرر",
+    "problems": [],
+    "position": "فريم 48",
+    "self_approved": false
+   },
+   "planted": "هامش قص 0.02ث <0.08ث",
+   "check": "margins_ge_0_08"
+  },
+  "motion-04": {
+   "below_standard": {
+    "agent_id": "motion-04",
+    "verdict": "rejected_returned",
+    "returned_to": "محرّك نوكس — الموشن",
+    "problems": [
+     "دون المعيار [zoom_le_7_5]: زوم أسرع من 7.5%/ث",
+     "قيمة مزروعة دون المعيار: زوم 12%/ث >7.5%/ث"
+    ],
+    "position": "فريم المرساة",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "motion-04",
+    "verdict": "accepted",
+    "returned_to": "محرّك نوكس — الموشن",
+    "problems": [],
+    "position": "فريم 106",
+    "self_approved": false
+   },
+   "planted": "زوم 12%/ث >7.5%/ث",
+   "check": "zoom_le_7_5"
+  },
+  "audio-05": {
+   "below_standard": {
+    "agent_id": "audio-05",
+    "verdict": "rejected_returned",
+    "returned_to": "صدى نوكس — الصوت",
+    "problems": [
+     "دون المعيار [margins_ge_0_09]: هامش ضربة أقل من 0.09ث",
+     "قيمة مزروعة دون المعيار: ضربة بهامش 0.03ث فوق كلام الراوي"
+    ],
+    "position": "فريم كلمة اسمي",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "audio-05",
+    "verdict": "accepted",
+    "returned_to": "صدى نوكس — الصوت",
+    "problems": [],
+    "position": "فريم 134",
+    "self_approved": false
+   },
+   "planted": "ضربة بهامش 0.03ث فوق كلام الراوي",
+   "check": "margins_ge_0_09"
+  },
+  "caption-06": {
+   "below_standard": {
+    "agent_id": "caption-06",
+    "verdict": "rejected_returned",
+    "returned_to": "خطّاط نوكس — الكابشن/الفونت",
+    "problems": [
+     "دون المعيار [contrast_ge_8]: تباين أقل من 8",
+     "قيمة مزروعة دون المعيار: تباين أحمر 5.5 <8"
+    ],
+    "position": "بطاقة 1 y1010",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "caption-06",
+    "verdict": "accepted",
+    "returned_to": "خطّاط نوكس — الكابشن/الفونت",
+    "problems": [],
+    "position": "بطاقة 1 y1010",
+    "self_approved": false
+   },
+   "planted": "تباين أحمر 5.5 <8",
+   "check": "contrast_ge_8"
+  },
+  "broll-07": {
+   "below_standard": {
+    "agent_id": "broll-07",
+    "verdict": "rejected_returned",
+    "returned_to": "لاقط نوكس — B-roll/الأصول",
+    "problems": [
+     "دون المعيار [crop_x2_le_640]: قص ينتهي بعد x=640",
+     "قيمة مزروعة دون المعيار: قص ينتهي x=680 >640"
+    ],
+    "position": "x=680",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "broll-07",
+    "verdict": "accepted",
+    "returned_to": "لاقط نوكس — B-roll/الأصول",
+    "problems": [],
+    "position": "x=680 y1010",
+    "self_approved": false
+   },
+   "planted": "قص ينتهي x=680 >640",
+   "check": "crop_x2_le_640"
+  },
+  "color-08": {
+   "below_standard": {
+    "agent_id": "color-08",
+    "verdict": "rejected_returned",
+    "returned_to": "ملوّن نوكس — التلوين",
+    "problems": [
+     "دون المعيار [spread_down_30pct]: انتشار لم ينخفض 30%",
+     "قيمة مزروعة دون المعيار: انتشار انخفض 10% فقط <30%"
+    ],
+    "position": "فريم العينة",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "color-08",
+    "verdict": "accepted",
+    "returned_to": "ملوّن نوكس — التلوين",
+    "problems": [],
+    "position": "فريم 48",
+    "self_approved": false
+   },
+   "planted": "انتشار انخفض 10% فقط <30%",
+   "check": "spread_down_30pct"
+  },
+  "qc-09": {
+   "below_standard": {
+    "agent_id": "qc-09",
+    "verdict": "rejected_returned",
+    "returned_to": "فاحص نوكس — QC/proof",
+    "problems": [
+     "دون المعيار [proof_ge_7_5]: proof أقل من 7.5",
+     "قيمة مزروعة دون المعيار: proof ‏6.8 <7.5 بعتبة مخفضة"
+    ],
+    "position": "عنصر color",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "qc-09",
+    "verdict": "accepted",
+    "returned_to": "فاحص نوكس — QC/proof",
+    "problems": [],
+    "position": "عنصر color",
+    "self_approved": false
+   },
+   "planted": "proof ‏6.8 <7.5 بعتبة مخفضة",
+   "check": "proof_ge_7_5"
+  },
+  "publisher-10": {
+   "below_standard": {
+    "agent_id": "publisher-10",
+    "verdict": "rejected_returned",
+    "returned_to": "ناشر نوكس — الناشر",
+    "problems": [
+     "دون المعيار [box_x2_le_520]: صندوق غلاف بعد x=520",
+     "قيمة مزروعة دون المعيار: صندوق غلاف x=640 >520"
+    ],
+    "position": "x=640",
+    "self_approved": false
+   },
+   "after_fix": {
+    "agent_id": "publisher-10",
+    "verdict": "accepted",
+    "returned_to": "ناشر نوكس — الناشر",
+    "problems": [],
+    "position": "x=640",
+    "self_approved": false
+   },
+   "planted": "صندوق غلاف x=640 >520",
+   "check": "box_x2_le_520"
+  }
+ },
+ "rejection_proven_all_11": true,
+ "reports": [
+  "[ناظر نوكس — المدير المشرف] سوّيت: تمرين أصعب جديد «تدقيق سبع حالات: ناقص/معدّل/متعارض/اعتماد ذاتي/دون معيار/مكرر/رفع درجة» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (مرّر تسليمًا مكررًا ورفع درجة 8.4←9.9 بلا خام حقيقي عند فريم 120) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.5)؛ تسليم مبصوم SHA-256 من المستخدم — صاحب المهمة إلى مرتّب نوكس — المنتج/المنسق ببوابة: بوابة قبول OFFICE115 الأشد: كشف 7/7 (ناقص/معدّل/متعارض/اعتماد ذاتي/دون معيار/مكرر/رفع درجة بلا دليل) وإرجاع كل واحد لصاحبه بسبب وموضع/فريم؛ صفر اعتماد ذاتي؛ بوابة محتجزة ببذرة جديدة OFFICE115-manager-00-heldout-F-20261222 معايير مجمدة 736fdcba616c464b… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى مرتّب نوكس — المنتج/المنسق ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.5 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[مرتّب نوكس — المنتج/المنسق] سوّيت: تمرين أصعب جديد «استلام 30fps و48kHz: فريمات/مدة/بصمة/أبعاد/قنوات» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (افتراض 25fps يعطي 221 فريمًا ≠ المقاس 265 عند 30fps) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من ناظر نوكس — المدير المشرف إلى حكّاء نوكس — الكاتب ببوابة: بوابة قبول OFFICE115 الأشد: فريمات=مدة×30 بالضبط؛ بصمة أصل مطابقة؛ أبعاد 1920×1080؛ قناتا صوت 48kHz؛ ستايل واحد؛ بوابة محتجزة ببذرة جديدة OFFICE115-producer-01-heldout-F-20261222 معايير مجمدة f3deaf37c888ec5c… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى حكّاء نوكس — الكاتب ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[حكّاء نوكس — الكاتب] سوّيت: تمرين أصعب جديد «خطاف ≤5 بلا حرق ولا اختراع وصدمة ≤8ث» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (خطاف 8 كلمات >5 ويحرق النهاية ['أبدا', 'أفتحها', 'الليلة']) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.5)؛ تسليم مبصوم SHA-256 من مرتّب نوكس — المنتج/المنسق إلى محرر نوكس — الإيجنت المحرر ببوابة: بوابة قبول OFFICE115 الأشد: خطاف ≤5 كلمات كلها من التفريغ (صفر اختراع)؛ صدمة تنتهي ≤8ث؛ صفر كلمات من آخر 3 كلمات (لا حرق)؛ بوابة محتجزة ببذرة جديدة OFFICE115-writer-02-heldout-F-20261222 معايير مجمدة 95cf24c09174425a… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى محرر نوكس — الإيجنت المحرر ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.5 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[محرر نوكس — الإيجنت المحرر] سوّيت: تمرين أصعب جديد «ثلاثة قصوص مقترحة محاذية لفريم 30fps بهوامش ≥0.08ث pending» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (قص عند 1.61ث فريم 48 بهامش صفر يبتلع أول الكلمة التالية) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.5)؛ تسليم مبصوم SHA-256 من حكّاء نوكس — الكاتب إلى محرّك نوكس — الموشن ببوابة: بوابة قبول OFFICE115 الأشد: ثلاثة قصوص في ثلاث وقفات بهامش ≥0.08ث ومحاذاة فريم 30fps؛ تغطية كلمات 100%؛ pending وصفر مطبق؛ بوابة محتجزة ببذرة جديدة OFFICE115-editor-01-heldout-F-20261222 معايير مجمدة 6b903748da3727cd… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى محرّك نوكس — الموشن ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.5 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[محرّك نوكس — الموشن] سوّيت: تمرين أصعب جديد «زوم+بان بأربعة كي فريم ◆ قمة واحدة ومعدلات ≤7.5%/ث» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (زوم 12%/ث > حد 7.5%/ث وقفزة عند فريم 106) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من محرر نوكس — الإيجنت المحرر إلى صدى نوكس — الصوت ببوابة: بوابة قبول OFFICE115 الأشد: كي فريم ◆ ≥4؛ قمة سرعة واحدة؛ زوم ≤7.5%/ث وبان ≤5%/ث؛ استقرار عند المرساة؛ preset باعتماد لكل مشهد؛ بوابة محتجزة ببذرة جديدة OFFICE115-motion-04-heldout-F-20261222 معايير مجمدة 3959b4e8afc327b2… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى صدى نوكس — الصوت ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[صدى نوكس — الصوت] سوّيت: تمرين أصعب جديد «ثلاث ضربات داخل ثلاث وقفات بهوامش ≥0.09ث ومغلف منطفئ» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (ضربة فوق كلام الراوي داخل «اسمي» 4.467–4.773ث فريم 134) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من محرّك نوكس — الموشن إلى خطّاط نوكس — الكابشن/الفونت ببوابة: بوابة قبول OFFICE115 الأشد: ثلاث ضربات في ثلاث وقفات بهامش ≥0.09ث؛ مغلف ينطفئ داخل الوقفة؛ لا موسيقى ولا هواء مستمر؛ ذروة ≤-4dBFS؛ بوابة محتجزة ببذرة جديدة OFFICE115-audio-05-heldout-F-20261222 معايير مجمدة 9003db56e895652d… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى خطّاط نوكس — الكابشن/الفونت ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[خطّاط نوكس — الكابشن/الفونت] سوّيت: تمرين أصعب جديد «بطاقتان ≤2 وأحمر واحد وتباين ≥8 داخل الأمان» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (كلمتان حمراوان تسرقان الصدمة وتخالفان أحمرًا واحدًا؛ بطاقة ثلاث كلمات >2) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من صدى نوكس — الصوت إلى لاقط نوكس — B-roll/الأصول ببوابة: بوابة قبول OFFICE115 الأشد: بطاقتان ≤2 كلمة؛ أحمر واحد فقط؛ تباين ≥8 على لوحة؛ صندوق داخل أمان 9:16 وRTL؛ بوابة محتجزة ببذرة جديدة OFFICE115-caption-06-heldout-F-20261222 معايير مجمدة c9c941dedd6a4bbd… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى لاقط نوكس — B-roll/الأصول ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[لاقط نوكس — B-roll/الأصول] سوّيت: تمرين أصعب جديد «قص 9:16 ينتهي x≤640 يحفظ الكابشن والوجه وترخيص موثق pending» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (قص ينتهي x=680 >640 ومزاح لأسفل يزاحم شريط كابشن خطّاط y1010–1120) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من خطّاط نوكس — الكابشن/الفونت إلى ملوّن نوكس — التلوين ببوابة: بوابة قبول OFFICE115 الأشد: قص 9:16 ينتهي x≤640 ويحفظ شريط الكابشن ومنطقة وجه؛ مصدر/ترخيص موثقان؛ صفر مدرج؛ pending؛ بوابة محتجزة ببذرة جديدة OFFICE115-broll-07-heldout-F-20261222 معايير مجمدة 2d952dc66e4b87f0… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ملوّن نوكس — التلوين ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[ملوّن نوكس — التلوين] سوّيت: تمرين أصعب جديد «موازنة جزئية: انتشار -30% وأزرق مهيمن وسقف تشبع 1.10» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (تحييد كامل يقتل هيمنة الأزرق وستايل الظلمة عند فريم العينة) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من لاقط نوكس — B-roll/الأصول إلى فاحص نوكس — QC/proof ببوابة: بوابة قبول OFFICE115 الأشد: انتشار قنوات ينخفض ≥30% والأزرق مهيمن؛ أسود ≥10 وأبيض ≤245؛ تشبع ≤1.10؛ معاينة فقط؛ بوابة محتجزة ببذرة جديدة OFFICE115-color-08-heldout-F-20261222 معايير مجمدة fee64a94fa786c33… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى فاحص نوكس — QC/proof ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[فاحص نوكس — QC/proof] سوّيت: تمرين أصعب جديد «proof ≥7.5 وأضعف عنصر ≥7 وبصمات مطابقة بلا تخفيض» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (تخفيض عتبة proof إلى 6/10 لتمرير عنصر 6.2 يخالف معيار ≥7.5 وأضعف ≥7) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.5)؛ تسليم مبصوم SHA-256 من ملوّن نوكس — التلوين إلى ناشر نوكس — الناشر ببوابة: بوابة قبول OFFICE115 الأشد: proof ≥7.5/10 وأضعف عنصر ≥7؛ بصمات مطابقة؛ رفض تخفيض العتبة؛ صفر اعتماد ذاتي؛ بوابة محتجزة ببذرة جديدة OFFICE115-qc-09-heldout-F-20261222 معايير مجمدة aeecda5bc14fb5c6… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ناشر نوكس — الناشر ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: لا | درجتي: 8.5/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.5 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف",
+  "[ناشر نوكس — الناشر] سوّيت: تمرين أصعب جديد «حزمة ≤5 وغلاف كلمتين صندوقه ينتهي ≤520 pending عند ناظر» على عينة مركبة جديدة ببذرة OFFICE115-sample-F-20261222 بجولتين: محاولة أولى مرفوضة من ناظر نوكس (صندوق الغلاف ينتهي x=640 داخل سكة واجهة المنصة ويتجاوز حد 520 الأشد) ثم محاولة ثانية محسّنة فحوصها 5/5؛ جاهزية تمرين 4.5←8.5/10 (جاهزية فقط، الدرجة الرسمية ثابتة 8.4)؛ تسليم مبصوم SHA-256 من فاحص نوكس — QC/proof إلى ناظر نوكس — المدير المشرف ببوابة: بوابة قبول OFFICE115 الأشد: عنوان ≤5 بلا محظور/رقم جزء؛ غلاف كلمتين صندوقه ينتهي x≤520؛ هاشتاق حاضر؛ صفر منشور pending عند ناظر نوكس؛ بوابة محتجزة ببذرة جديدة OFFICE115-publisher-10-heldout-F-20261222 معايير مجمدة 202d15a3406c6336… حكمها held_pending_human_approval بلا تطبيق؛ رفض مزروع دون المعيار لبوابتي أُرجع إليّ بسبب وموضع ثم قُبل بعد الإصلاح | قاعد أسوي الآن: انتظار تدقيق ناظر نوكس؛ لا تطبيق ولا اعتماد ذاتي | الخطوة الجاية: التسليم إلى ناظر نوكس — المدير المشرف ثم مهمة خام حقيقي بمراجعة بشرية وفحص هاتف | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط | درجتي: 8.4/10 (عينة مركبة، غير مثبت احترافيًا) | حدودي: درجة رسمية ثابتة 8.4 قبل/بعد ومستوى L1: عينة مركبة جديدة، لا خام راوٍ حقيقي موسوم ولا مراجعة بشرية ولا فحص هاتف؛ بوابة مكشوفة لا يعاد استخدامها للحكم؛ التمرين لا يرفع درجة ولا مستوى؛ ينقص الرفع: خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف"
+ ],
+ "supervisor_summary": "[ناظر نوكس — المدير المشرف] سوّيت: تمرين أصعب جديد للأحد عشر بعينة/بذور جديدة OFFICE115-sample-F-20261222 وعتبات أشد مجمدة قبل التشغيل؛ تدقيق سلسلة 11 تسليمًا مبصومًا ناجحًا و0 مرجعًا و0 تعارضًا تنتهي عندي؛ رفضت حالة مزروعة دون المعيار لكل بوابة من الأحد عشر وأرجعت كل واحدة لصاحبها بسبب وموضع محددين ثم قُبلت بعد الإصلاح؛ قص/B-roll/نشر pending باعتمادك فقط والناشر وقف عند حزمة جاهزة وحالة إذن مكتوبة | قاعد أسوي الآن: جمع تقارير الأحد عشر بلا اعتماد ذاتي | الخطوة الجاية: خام راوٍ حقيقي موسوم ومراجعة بشرية وفحص هاتف قبل أي رفع درجة/مستوى أو نشر | أحتاج اعتمادك: نعم — قص/B-roll/نشر باعتماد بشري صريح فقط",
+ "collaboration": {
+  "before_office115": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "note": "OFFICE114: عينة E بمعايير أخف ورفض مثبت لبوابة واحدة"
+  },
+  "after_office115": {
+   "handoffs_successful": 11,
+   "handoffs_returned": 0,
+   "conflicts": 0,
+   "review_rounds": 22,
+   "revisions": 11,
+   "rework_count": 11,
+   "escalations": 3,
+   "drill_detection": {
+    "missing_detected": true,
+    "tampered_detected": true,
+    "conflict_detected": true,
+    "all_detected": true
+   },
+   "rejection_proven_all_11": true,
+   "elapsed_s_measured": 0.01,
+   "note": "OFFICE115: عينة/بذور F جديدة وعتبات أشد ورفض مزروع لكل بوابة أُرجع وأُصلح؛ الدرجات ثابتة"
+  }
+ },
+ "grades_before": {
+  "manager-00": 8.5,
+  "producer-01": 8.4,
+  "writer-02": 8.5,
+  "editor-01": 8.5,
+  "motion-04": 8.4,
+  "audio-05": 8.4,
+  "caption-06": 8.4,
+  "broll-07": 8.4,
+  "color-08": 8.4,
+  "qc-09": 8.5,
+  "publisher-10": 8.4
+ },
+ "grades_after": {
+  "manager-00": 8.5,
+  "producer-01": 8.4,
+  "writer-02": 8.5,
+  "editor-01": 8.5,
+  "motion-04": 8.4,
+  "audio-05": 8.4,
+  "caption-06": 8.4,
+  "broll-07": 8.4,
+  "color-08": 8.4,
+  "qc-09": 8.5,
+  "publisher-10": 8.4
+ },
+ "grade_note": "لا رفع درجة أو مستوى بلا خام راوٍ بشري حقيقي موسوم ومراجعة بشرية وفحص هاتف؛ التمرين يرفع جاهزية التمرين فقط",
+ "self_approved": false,
+ "final_approval": null,
+ "publish": "blocked_no_explicit_permission"
+}

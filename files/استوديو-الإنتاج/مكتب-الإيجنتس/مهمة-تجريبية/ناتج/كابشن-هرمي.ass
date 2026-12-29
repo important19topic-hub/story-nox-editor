@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV, BorderStyle, Outline, Shadow
+Style: Cap,Noto Kufi Arabic,63,&H00FFFFFF,&H0000D7FF,&H00000000,&H64000000,-1,2,50,50,205,1,4,2
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.27,0:00:04.97,Cap,,0,0,0,,{\fad(60,60)\kf51}ولا {\fad(60,60)\kf68}واحد {\fad(60,60)\c&H0000FF&\kf51}رجع{\r}
+Dialogue: 0,0:00:07.87,0:00:10.17,Cap,,0,0,0,,{\fad(60,60)\kf71}جنّن {\fad(60,60)\c&H0000FF&\kf106}العالم{\r} {\fad(60,60)\kf53}كله

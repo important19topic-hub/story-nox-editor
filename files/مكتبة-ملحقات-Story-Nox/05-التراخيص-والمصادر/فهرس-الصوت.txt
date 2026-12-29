@@ -1,0 +1,308 @@
+‏فهرس الصوت — مكتبة ملحقات Story Nox (قسم 01-الصوت)
+‏تاريخ التنزيل لكل الأصول: 2026-12-18
+‏ملاحظة: حاولنا Pixabay أولًا فحجبه Cloudflare من جهاز العمل؛ فاستُخدمت مصادر CC0/ملك عام واضحة فقط، بلا شراء وبلا حقوق غامضة.
+‏تنبيه ترخيص: CC0/الملك العام يسمح بالاستخدام التجاري دون نسبة، لكن احتفظ بهذا الفهرس دليلًا للمصدر. ملفات Freesound هنا معاينة MP3 عالية الجودة والأصل يتطلب حسابًا.
+
+‏== الرايزرز (risers) — 5 ملفًا ==
+‏- الاسم: 01-الصوت/risers/riser-noise-pulse-01.wav
+‏  الوظيفة: رايزر نبضي متسارع قبل ضربة/قطع
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 6.44 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 1855218 بايت
+‏- الاسم: 01-الصوت/risers/riser-supersaw-01.wav
+‏  الوظيفة: رايزر صاعد طويل لتصعيد التوتر
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 9.45 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 2722290 بايت
+‏- الاسم: 01-الصوت/risers/riser-reverse-swell-01.wav
+‏  الوظيفة: انتفاخ معكوس قصير قبل الكشف
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 3.34 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 962844 بايت
+‏- الاسم: 01-الصوت/risers/riser-filter-sweep-01.wav
+‏  الوظيفة: مسح ضجيج صاعد للانتقالات
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 5.05 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 1455876 بايت
+‏- الاسم: 01-الصوت/risers/riser-swoosh-reverb-01.wav
+‏  الوظيفة: صعود قصير ينتهي بصدى للعناوين
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 5.45 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 1568790 بايت
+
+‏== الووش والسحب العكسي (whooshes) — 7 ملفًا ==
+‏- الاسم: 01-الصوت/whooshes/whoosh-deep-heavy-01.wav
+‏  الوظيفة: ووش عميق ثقيل لقطع سينمائي
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 3.00 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 864288 بايت
+‏- الاسم: 01-الصوت/whooshes/whoosh-fast-passby-01.wav
+‏  الوظيفة: ووش سريع عابر لقطع/تمرير
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 1.31 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 377778 بايت
+‏- الاسم: 01-الصوت/whooshes/whoosh-flyby-doppler-01.wav
+‏  الوظيفة: ووش طيران طويل بتأثير دوبلر
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 3.21 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 924444 بايت
+‏- الاسم: 01-الصوت/whooshes/suckback-downlifter-01.wav
+‏  الوظيفة: سحب عكسي/هبوط قبل ضربة
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 4.62 ثانية | الصيغة wav | الترميز pcm_s24le | 48000Hz | قنوات 2 | الحجم 1331832 بايت
+‏- الاسم: 01-الصوت/whooshes/whoosh-air-01.wav
+‏  الوظيفة: ووش هوائي طبيعي
+‏  المصدر: OpenGameArt — Air whoosh
+‏  الرابط: https://opengameart.org/content/air-whoosh
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 5.25 ثانية | الصيغة wav | الترميز pcm_s16le | 44100Hz | قنوات 2 | الحجم 925662 بايت
+‏- الاسم: 01-الصوت/whooshes/whoosh-deep-02.mp3
+‏  الوظيفة: ووش عميق للانتقالات
+‏  المصدر: Freesound — Kinoton — Deep Whoosh #1 (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)
+‏  الرابط: https://freesound.org/people/Kinoton/sounds/351256
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 3.16 ثانية | الصيغة mp3 | الترميز mp3 | 44100Hz | قنوات 2 | الحجم 69196 بايت
+‏- الاسم: 01-الصوت/whooshes/swish-short-01.wav
+‏  الوظيفة: سويش قصير لحركة سريعة
+‏  المصدر: OpenGameArt — Swishes Sound Pack
+‏  الرابط: https://opengameart.org/content/swishes-sound-pack
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.13 ثانية | الصيغة wav | الترميز pcm_s24le | 44100Hz | قنوات 2 | الحجم 34138 بايت
+
+‏== الضربات والنبض (hits) — 8 ملفًا ==
+‏- الاسم: 01-الصوت/hits/hit-metal-heavy-01.ogg
+‏  الوظيفة: ضربة معدنية ثقيلة
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.17 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 6110 بايت
+‏- الاسم: 01-الصوت/hits/hit-wood-heavy-01.ogg
+‏  الوظيفة: ضربة خشب ثقيلة/باب
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.31 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 6233 بايت
+‏- الاسم: 01-الصوت/hits/hit-glass-heavy-01.ogg
+‏  الوظيفة: تحطم/ضربة زجاج
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.24 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 7403 بايت
+‏- الاسم: 01-الصوت/hits/hit-bell-heavy-01.ogg
+‏  الوظيفة: ضربة جرس ثقيلة منذرة
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 1.48 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 13915 بايت
+‏- الاسم: 01-الصوت/hits/hit-soft-heavy-01.ogg
+‏  الوظيفة: ضربة ناعمة عميقة تحت العنوان
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.51 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 6570 بايت
+‏- الاسم: 01-الصوت/hits/hit-metal-02.ogg
+‏  الوظيفة: ضربة معدنية إضافية
+‏  المصدر: OpenGameArt — 100 CC0 SFX #2
+‏  الرابط: https://opengameart.org/content/100-cc0-sfx-2
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.81 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 13340 بايت
+‏- الاسم: 01-الصوت/hits/heartbeat-slow-01.wav
+‏  الوظيفة: نبض قلب بطيء للتوتر
+‏  المصدر: OpenGameArt — Heartbeat sounds
+‏  الرابط: https://opengameart.org/content/heartbeat-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 1.80 ثانية | الصيغة wav | الترميز pcm_f32le | 44100Hz | قنوات 2 | الحجم 635216 بايت
+‏- الاسم: 01-الصوت/hits/heartbeat-60bpm-01.mp3
+‏  الوظيفة: نبض قلب 60 نبضة/دقيقة (30 ثانية)
+‏  المصدر: Freesound — loudernoises — heartbeat-60bpm (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)
+‏  الرابط: https://freesound.org/people/loudernoises/sounds/332821
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 30.00 ثانية | الصيغة mp3 | الترميز mp3 | 44100Hz | قنوات 1 | الحجم 427486 بايت
+
+‏== الأبواب (doors) — 9 ملفًا ==
+‏- الاسم: 01-الصوت/doors/door-knock-01.mp3
+‏  الوظيفة: دق باب غاضب/قوي
+‏  المصدر: Freesound — Macif — Door knocking (Angry) (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)
+‏  الرابط: https://freesound.org/people/Macif/sounds/194365
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 2.12 ثانية | الصيغة mp3 | الترميز mp3 | 44100Hz | قنوات 2 | الحجم 51663 بايت
+‏- الاسم: 01-الصوت/doors/door-knock-02.mp3
+‏  الوظيفة: دق باب متكرر
+‏  المصدر: Freesound — altfuture — Door Knocking (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)
+‏  الرابط: https://freesound.org/people/altfuture/sounds/174640
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 9.01 ثانية | الصيغة mp3 | الترميز mp3 | 48000Hz | قنوات 2 | الحجم 217920 بايت
+‏- الاسم: 01-الصوت/doors/door-knock-03.wav
+‏  الوظيفة: دق على باب (تسجيل حقيقي)
+‏  المصدر: Wikimedia Commons
+‏  الرابط: https://commons.wikimedia.org/wiki/File:Knock_on_door.wav
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 3.71 ثانية | الصيغة wav | الترميز pcm_s16le | 48000Hz | قنوات 1 | الحجم 356430 بايت
+‏- الاسم: 01-الصوت/doors/door-knock-04.ogg
+‏  الوظيفة: دق على خشب/باب (تسجيل حقيقي)
+‏  المصدر: Wikimedia Commons
+‏  الرابط: https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg
+‏  الترخيص: Public domain | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 6.24 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 155680 بايت
+‏- الاسم: 01-الصوت/doors/door-open-01.ogg
+‏  الوظيفة: فتح باب
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.92 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 22848 بايت
+‏- الاسم: 01-الصوت/doors/door-open-02.ogg
+‏  الوظيفة: فتح باب (بديل)
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 1.41 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 30280 بايت
+‏- الاسم: 01-الصوت/doors/door-close-01.ogg
+‏  الوظيفة: إغلاق باب
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.68 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 18564 بايت
+‏- الاسم: 01-الصوت/doors/door-creak-01.ogg
+‏  الوظيفة: صرير باب/خشب
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.66 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 15761 بايت
+‏- الاسم: 01-الصوت/doors/door-creak-02.ogg
+‏  الوظيفة: صرير أطول (بديل)
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.83 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 19012 بايت
+
+‏== الخطوات (footsteps) — 6 ملفًا ==
+‏- الاسم: 01-الصوت/footsteps/footstep-wood-01.ogg
+‏  الوظيفة: خطوة على خشب
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.25 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 5949 بايت
+‏- الاسم: 01-الصوت/footsteps/footstep-concrete-01.ogg
+‏  الوظيفة: خطوة على خرسانة
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.11 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 5808 بايت
+‏- الاسم: 01-الصوت/footsteps/footstep-grass-01.ogg
+‏  الوظيفة: خطوة على عشب
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.78 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 8290 بايت
+‏- الاسم: 01-الصوت/footsteps/footstep-carpet-01.ogg
+‏  الوظيفة: خطوة مكتومة على سجاد
+‏  المصدر: Kenney — Impact Sounds
+‏  الرابط: https://kenney.nl/assets/impact-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.14 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 6353 بايت
+‏- الاسم: 01-الصوت/footsteps/footstep-generic-01.ogg
+‏  الوظيفة: خطوة عامة
+‏  المصدر: Kenney — RPG Audio
+‏  الرابط: https://kenney.nl/assets/rpg-audio
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.25 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 9475 بايت
+‏- الاسم: 01-الصوت/footsteps/footstep-wet-01.ogg
+‏  الوظيفة: خطوة مبللة/طين
+‏  المصدر: OpenGameArt — 100 CC0 SFX #2
+‏  الرابط: https://opengameart.org/content/100-cc0-sfx-2
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.28 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 8079 بايت
+
+‏== الأجواء (ambience) — 7 ملفًا ==
+‏- الاسم: 01-الصوت/ambience/ambience-rain-01.ogg
+‏  الوظيفة: مطر غزير (تسجيل حقيقي)
+‏  المصدر: Wikimedia Commons
+‏  الرابط: https://commons.wikimedia.org/wiki/File:Rain_(1).ogg
+‏  الترخيص: Public domain | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 44.96 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 585522 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-rain-window-01.ogg
+‏  الوظيفة: مطر على نافذة (تسجيل حقيقي)
+‏  المصدر: Wikimedia Commons
+‏  الرابط: https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
+‏  الترخيص: Public domain | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 81.66 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 1208332 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-rain-gutter-01.mp3
+‏  الوظيفة: مطر/مزراب قابل للتكرار
+‏  المصدر: OpenGameArt — Rain in the Gutter Loop
+‏  الرابط: https://opengameart.org/content/rain-gutter-loop
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 61.60 ثانية | الصيغة mp3 | الترميز mp3 | 44100Hz | قنوات 2 | الحجم 1482418 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-rain-thunder-01.ogg
+‏  الوظيفة: مطر مع رعد طويل
+‏  المصدر: OpenGameArt — Rain + Long Thunder
+‏  الرابط: https://opengameart.org/content/rain-long-thunder
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 44.37 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 875624 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-wind-01.ogg
+‏  الوظيفة: ريح/هواء خارجي
+‏  المصدر: OpenGameArt — windy ambient noise
+‏  الرابط: https://opengameart.org/content/windy-ambient-noise
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 170.55 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 8245184 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-night-crickets-01.mp3
+‏  الوظيفة: ليل وصراصير ليل (تسجيل حقيقي)
+‏  المصدر: Freesound — kyles — crickets night short, Montreal (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)
+‏  الرابط: https://freesound.org/people/kyles/sounds/455685
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 16.87 ثانية | الصيغة mp3 | الترميز mp3 | 48000Hz | قنوات 2 | الحجم 396288 بايت
+‏- الاسم: 01-الصوت/ambience/ambience-wind-howling-01.ogg
+‏  الوظيفة: عويل ريح (مُصنّع، للرعب)
+‏  المصدر: Qvantor (itch.io) — Whooshes, Transitions and Wind
+‏  الرابط: https://qvantor.itch.io/whooshes-transitions-wind
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 32.76 ثانية | الصيغة ogg | الترميز vorbis | 48000Hz | قنوات 2 | الحجم 716626 بايت
+
+‏== الواجهة والهاتف (ui) — 6 ملفًا ==
+‏- الاسم: 01-الصوت/ui/ui-click-01.ogg
+‏  الوظيفة: نقرة واجهة
+‏  المصدر: Kenney — Interface Sounds
+‏  الرابط: https://kenney.nl/assets/interface-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.10 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 4876 بايت
+‏- الاسم: 01-الصوت/ui/ui-confirmation-01.ogg
+‏  الوظيفة: تأكيد/تنبيه إيجابي
+‏  المصدر: Kenney — Interface Sounds
+‏  الرابط: https://kenney.nl/assets/interface-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.29 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 8968 بايت
+‏- الاسم: 01-الصوت/ui/ui-error-01.ogg
+‏  الوظيفة: تنبيه خطأ
+‏  المصدر: Kenney — Interface Sounds
+‏  الرابط: https://kenney.nl/assets/interface-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.16 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 7373 بايت
+‏- الاسم: 01-الصوت/ui/ui-open-01.ogg
+‏  الوظيفة: فتح/توسيع واجهة (ووش قصير)
+‏  المصدر: Kenney — Interface Sounds
+‏  الرابط: https://kenney.nl/assets/interface-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.26 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 12111 بايت
+‏- الاسم: 01-الصوت/ui/ui-bong-01.ogg
+‏  الوظيفة: تنبيه منخفض
+‏  المصدر: Kenney — Interface Sounds
+‏  الرابط: https://kenney.nl/assets/interface-sounds
+‏  الترخيص: CC0 1.0 | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 0.12 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 1 | الحجم 4848 بايت
+‏- الاسم: 01-الصوت/ui/phone-dial-01.ogg
+‏  الوظيفة: طلب رقم هاتف (تسجيل حقيقي)
+‏  المصدر: Wikimedia Commons
+‏  الرابط: https://commons.wikimedia.org/wiki/File:Tone_dialling_phone_germany.ogg
+‏  الترخيص: Public domain | تاريخ التنزيل: 2026-12-18
+‏  الفحص (ffprobe): المدة 20.32 ثانية | الصيغة ogg | الترميز vorbis | 44100Hz | قنوات 2 | الحجم 558702 بايت
+
+‏ما تعذّر: همس واضح الترخيص لم يُعثر عليه بثقة فلم يُضف؛ ورنين هاتف كلاسيكي CC0/ملك عام لم يتوفر (المتاح CC BY-SA فاستُبعد التزامًا بشرط CC0/الواضح فقط) فأُضيف صوت طلب رقم هاتف ملك عام بدلًا منه؛ وأجواء غرفة (room tone) صريحة لم تُضف لعدم العثور على ملف CC0 مناسب مؤكد.

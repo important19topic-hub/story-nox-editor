@@ -1,0 +1,507 @@
+{
+  "silence_detector": {
+    "threshold": "-35dB d=0.35",
+    "intervals": 27,
+    "segment_accuracy": "25/32",
+    "false_keep": [
+      {
+        "id": 4,
+        "kind": "cut-retake-stutter",
+        "truth": "cut",
+        "silence_frac": 0.025,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 8,
+        "kind": "cut-noise",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 13,
+        "kind": "cut-retake-duplicate",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 15,
+        "kind": "cut-stutter",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 20,
+        "kind": "cut-retake-wrong",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 27,
+        "kind": "cut-retake-after-good",
+        "truth": "cut",
+        "silence_frac": 0.027,
+        "detector_keep": true,
+        "correct": false
+      }
+    ],
+    "false_cut": [
+      {
+        "id": 7,
+        "kind": "keep-quiet",
+        "truth": "keep",
+        "silence_frac": 0.612,
+        "detector_keep": false,
+        "correct": false
+      }
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "kind": "cut-silence",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 2,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.04,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 3,
+        "kind": "cut-silence",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 4,
+        "kind": "cut-retake-stutter",
+        "truth": "cut",
+        "silence_frac": 0.025,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 5,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.022,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 6,
+        "kind": "cut-silence-long",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 7,
+        "kind": "keep-quiet",
+        "truth": "keep",
+        "silence_frac": 0.612,
+        "detector_keep": false,
+        "correct": false
+      },
+      {
+        "id": 8,
+        "kind": "cut-noise",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 9,
+        "kind": "keep-loud",
+        "truth": "keep",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 10,
+        "kind": "keep-faint-sfx",
+        "truth": "keep",
+        "silence_frac": 0.026,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 11,
+        "kind": "cut-black",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 12,
+        "kind": "keep-dark",
+        "truth": "keep",
+        "silence_frac": 0.017,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 13,
+        "kind": "cut-retake-duplicate",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 14,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 15,
+        "kind": "cut-stutter",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 16,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.023,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 17,
+        "kind": "cut-silence",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 18,
+        "kind": "keep-ramp",
+        "truth": "keep",
+        "silence_frac": 0.286,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 19,
+        "kind": "keep-noise-under",
+        "truth": "keep",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 20,
+        "kind": "cut-retake-wrong",
+        "truth": "cut",
+        "silence_frac": 0.0,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 21,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.023,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 22,
+        "kind": "cut-silence",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 23,
+        "kind": "keep-loud",
+        "truth": "keep",
+        "silence_frac": 0.017,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 24,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.027,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 25,
+        "kind": "cut-faint-sfx-only",
+        "truth": "cut",
+        "silence_frac": 0.969,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 26,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.018,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 27,
+        "kind": "cut-retake-after-good",
+        "truth": "cut",
+        "silence_frac": 0.027,
+        "detector_keep": true,
+        "correct": false
+      },
+      {
+        "id": 28,
+        "kind": "cut-silence-long",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      },
+      {
+        "id": 29,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.017,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 30,
+        "kind": "keep-quiet",
+        "truth": "keep",
+        "silence_frac": 0.463,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 31,
+        "kind": "keep",
+        "truth": "keep",
+        "silence_frac": 0.027,
+        "detector_keep": true,
+        "correct": true
+      },
+      {
+        "id": 32,
+        "kind": "cut-silence",
+        "truth": "cut",
+        "silence_frac": 1.0,
+        "detector_keep": false,
+        "correct": true
+      }
+    ]
+  },
+  "final_levels": {
+    "file": "نهائي-التدريب.mp4",
+    "spread_db": 7.43,
+    "per_sentence": [
+      {
+        "manifest_id": 2,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          0.0,
+          4.85
+        ],
+        "rms_db": -14.514074
+      },
+      {
+        "manifest_id": 5,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          4.85,
+          9.7
+        ],
+        "rms_db": -15.218632
+      },
+      {
+        "manifest_id": 7,
+        "kind": "keep-quiet",
+        "gain_db": -18,
+        "timeline": [
+          9.7,
+          14.55
+        ],
+        "rms_db": -18.065697
+      },
+      {
+        "manifest_id": 9,
+        "kind": "keep-loud",
+        "gain_db": 7,
+        "timeline": [
+          14.55,
+          19.4
+        ],
+        "rms_db": -13.030152
+      },
+      {
+        "manifest_id": 10,
+        "kind": "keep-faint-sfx",
+        "gain_db": 0,
+        "timeline": [
+          19.4,
+          24.25
+        ],
+        "rms_db": -14.217713
+      },
+      {
+        "manifest_id": 12,
+        "kind": "keep-dark",
+        "gain_db": 0,
+        "timeline": [
+          24.25,
+          29.1
+        ],
+        "rms_db": -14.367603
+      },
+      {
+        "manifest_id": 14,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          29.1,
+          33.95
+        ],
+        "rms_db": -14.590321
+      },
+      {
+        "manifest_id": 16,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          33.95,
+          38.8
+        ],
+        "rms_db": -14.492664
+      },
+      {
+        "manifest_id": 18,
+        "kind": "keep-ramp",
+        "gain_db": -12,
+        "timeline": [
+          38.8,
+          43.65
+        ],
+        "rms_db": -20.456564
+      },
+      {
+        "manifest_id": 19,
+        "kind": "keep-noise-under",
+        "gain_db": 0,
+        "timeline": [
+          43.65,
+          48.5
+        ],
+        "rms_db": -14.265447
+      },
+      {
+        "manifest_id": 21,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          48.5,
+          53.35
+        ],
+        "rms_db": -14.365372
+      },
+      {
+        "manifest_id": 23,
+        "kind": "keep-loud",
+        "gain_db": 6,
+        "timeline": [
+          53.35,
+          57.7
+        ],
+        "rms_db": -13.164077
+      },
+      {
+        "manifest_id": 24,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          57.7,
+          62.55
+        ],
+        "rms_db": -14.282228
+      },
+      {
+        "manifest_id": 26,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          62.55,
+          67.4
+        ],
+        "rms_db": -14.625614
+      },
+      {
+        "manifest_id": 29,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          67.4,
+          72.25
+        ],
+        "rms_db": -14.578793
+      },
+      {
+        "manifest_id": 30,
+        "kind": "keep-quiet",
+        "gain_db": -16,
+        "timeline": [
+          72.25,
+          77.1
+        ],
+        "rms_db": -17.406558
+      },
+      {
+        "manifest_id": 31,
+        "kind": "keep",
+        "gain_db": 0,
+        "timeline": [
+          77.1,
+          81.95
+        ],
+        "rms_db": -14.291304
+      }
+    ]
+  },
+  "editorial_cut": {
+    "kept_clips": 17,
+    "kept_duration": 81.95,
+    "raw_duration": 137.0,
+    "note": "قص المشروع مطابق للبيان بالبناء؛ قيمة الاختبار في الكاشف والمحاذاة والصوت لا في قص يدوي معلوم"
+  }
+}

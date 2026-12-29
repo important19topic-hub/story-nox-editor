@@ -1,0 +1,1065 @@
+{
+ "seed": 99146090,
+ "duration_s": 1246.51,
+ "utterances": 134,
+ "words": 1137,
+ "events": [
+  {
+   "type": "whisper",
+   "start": 66.042,
+   "end": 69.636,
+   "rel_db": -78.5
+  },
+  {
+   "type": "shout_clipped",
+   "start": 73.836,
+   "end": 76.537,
+   "rel_db": 59.0,
+   "clip_ratio": 0.9916
+  },
+  {
+   "type": "quiet",
+   "start": 154.932,
+   "end": 158.215,
+   "rel_db": -63.0
+  },
+  {
+   "type": "whisper2",
+   "start": 213.352,
+   "end": 216.03,
+   "rel_db": -81.5
+  },
+  {
+   "type": "whisper3",
+   "start": 292.909,
+   "end": 294.738,
+   "rel_db": -77.5
+  },
+  {
+   "type": "whisper4",
+   "start": 309.817,
+   "end": 312.087,
+   "rel_db": -82.5
+  },
+  {
+   "type": "whisper5",
+   "start": 374.087,
+   "end": 375.814,
+   "rel_db": -79.5
+  },
+  {
+   "type": "whisper6",
+   "start": 532.069,
+   "end": 534.393,
+   "rel_db": -81.0
+  },
+  {
+   "type": "blocked_line",
+   "start": 559.583,
+   "end": 561.948,
+   "rel_db": -47.0,
+   "note": "منطوق مدفون تحت صياح حيوان"
+  },
+  {
+   "type": "whisper7",
+   "start": 586.921,
+   "end": 588.61,
+   "rel_db": -83.5
+  },
+  {
+   "type": "whisper8",
+   "start": 702.61,
+   "end": 704.785,
+   "rel_db": -84.5
+  },
+  {
+   "type": "whisper9",
+   "start": 760.664,
+   "end": 762.998,
+   "rel_db": -83.5
+  },
+  {
+   "type": "whisper10",
+   "start": 860.247,
+   "end": 861.753,
+   "rel_db": -84.5
+  },
+  {
+   "type": "whisper11",
+   "start": 870.753,
+   "end": 872.538,
+   "rel_db": -83.0
+  },
+  {
+   "type": "whisper12",
+   "start": 929.371,
+   "end": 931.77,
+   "rel_db": -85.0
+  },
+  {
+   "type": "blocked_line2",
+   "start": 984.847,
+   "end": 987.911,
+   "rel_db": -49.0,
+   "note": "منطوق مدفون تحت صياح حيوان"
+  },
+  {
+   "type": "whisper13",
+   "start": 1004.168,
+   "end": 1005.984,
+   "rel_db": -85.5
+  },
+  {
+   "type": "blocked_line3",
+   "start": 1156.763,
+   "end": 1159.208,
+   "rel_db": -51.0,
+   "note": "منطوق مدفون تحت صياح حيوان"
+  },
+  {
+   "type": "whisper14",
+   "start": 1167.208,
+   "end": 1169.305,
+   "rel_db": -84.5
+  },
+  {
+   "type": "whisper15",
+   "start": 1228.264,
+   "end": 1230.186,
+   "rel_db": -86.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 1.2,
+   "end": 1.75,
+   "rel_db": -4.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 3.4,
+   "end": 3.95,
+   "rel_db": -4.0
+  },
+  {
+   "type": "lead_breath",
+   "start": 5.6,
+   "end": 6.15,
+   "rel_db": -4.0
+  },
+  {
+   "type": "pause_breath",
+   "start": 211.452,
+   "end": 211.952,
+   "rel_db": -5.0
+  },
+  {
+   "type": "pause_breath",
+   "start": 371.887,
+   "end": 372.487,
+   "rel_db": -5.0
+  },
+  {
+   "type": "laugh",
+   "start": 62.142,
+   "end": 63.492,
+   "rel_db": 32.0
+  },
+  {
+   "type": "cry",
+   "start": 70.336,
+   "end": 72.036,
+   "rel_db": 20.0
+  },
+  {
+   "type": "overlap_voice",
+   "start": 147.483,
+   "end": 150.889,
+   "rel_db": 18.0
+  },
+  {
+   "type": "laugh_overlap",
+   "start": 150.932,
+   "end": 151.932,
+   "rel_db": 28.0
+  },
+  {
+   "type": "overlap_voice2",
+   "start": 226.479,
+   "end": 229.217,
+   "rel_db": 20.0
+  },
+  {
+   "type": "cry_overlap",
+   "start": 230.629,
+   "end": 231.829,
+   "rel_db": 21.0
+  },
+  {
+   "type": "overlap_voice3",
+   "start": 548.029,
+   "end": 550.775,
+   "rel_db": 22.0
+  },
+  {
+   "type": "laugh_pause",
+   "start": 591.61,
+   "end": 592.71,
+   "rel_db": 30.0
+  },
+  {
+   "type": "animal_duck_pause",
+   "start": 536.393,
+   "end": 537.493,
+   "rel_db": 25.0
+  },
+  {
+   "type": "animal_goose_pause",
+   "start": 745.528,
+   "end": 747.228,
+   "rel_db": 27.0
+  },
+  {
+   "type": "animal_duck_over_whisper",
+   "start": 702.81,
+   "end": 703.71,
+   "rel_db": 23.0
+  },
+  {
+   "type": "animal_goose_blocking",
+   "start": 559.483,
+   "end": 561.683,
+   "rel_db": 38.0
+  },
+  {
+   "type": "animal_duck_blocking",
+   "start": 561.183,
+   "end": 562.583,
+   "rel_db": 35.0
+  },
+  {
+   "type": "animal_goose_blocking2",
+   "start": 560.748,
+   "end": 562.548,
+   "rel_db": 37.0
+  },
+  {
+   "type": "animal_goose_blocking3",
+   "start": 984.747,
+   "end": 987.147,
+   "rel_db": 40.0
+  },
+  {
+   "type": "animal_duck_blocking3",
+   "start": 986.647,
+   "end": 988.147,
+   "rel_db": 37.0
+  },
+  {
+   "type": "cry_pause",
+   "start": 863.753,
+   "end": 865.053,
+   "rel_db": 23.0
+  },
+  {
+   "type": "laugh_over_whisper",
+   "start": 870.953,
+   "end": 872.153,
+   "rel_db": 29.0
+  },
+  {
+   "type": "animal_duck_pause2",
+   "start": 857.247,
+   "end": 858.447,
+   "rel_db": 26.0
+  },
+  {
+   "type": "animal_goose_pause2",
+   "start": 873.538,
+   "end": 875.038,
+   "rel_db": 28.0
+  },
+  {
+   "type": "overlap_voice4",
+   "start": 1143.782,
+   "end": 1147.436,
+   "rel_db": 23.0
+  },
+  {
+   "type": "laugh_pause2",
+   "start": 1151.763,
+   "end": 1152.963,
+   "rel_db": 31.0
+  },
+  {
+   "type": "animal_goose_blocking4",
+   "start": 1156.663,
+   "end": 1159.263,
+   "rel_db": 42.0
+  },
+  {
+   "type": "animal_duck_blocking4",
+   "start": 1158.663,
+   "end": 1160.263,
+   "rel_db": 39.0
+  },
+  {
+   "type": "animal_duck_pause3",
+   "start": 1171.305,
+   "end": 1172.505,
+   "rel_db": 27.0
+  },
+  {
+   "type": "animal_goose_over_whisper",
+   "start": 1228.464,
+   "end": 1229.864,
+   "rel_db": 29.0
+  },
+  {
+   "type": "white_noise_varying",
+   "start": 0.0,
+   "end": 1246.507,
+   "white_db_range": [
+    -46.0,
+    187.0
+   ],
+   "swell_window": [
+    143.83,
+    217.03
+   ],
+   "hiss_db": 12.0,
+   "fan_db_range": [
+    -39.0,
+    55.0
+   ],
+   "hum_db": 5.0,
+   "drone_db": 8.0,
+   "pink_db": 6.0,
+   "blue_db_range": [
+    -42.0,
+    118.0
+   ],
+   "jumps_db": "+54 white x20, +52 blue x15, swell +59"
+  },
+  {
+   "type": "reverb",
+   "start": 0.0,
+   "end": 1246.507,
+   "taps": [
+    {
+     "delay_s": 0.05,
+     "gain_db": 0.0
+    },
+    {
+     "delay_s": 0.11,
+     "gain_db": -1.0
+    },
+    {
+     "delay_s": 0.2,
+     "gain_db": -2.5
+    },
+    {
+     "delay_s": 0.35,
+     "gain_db": -4.5
+    },
+    {
+     "delay_s": 0.55,
+     "gain_db": -6.5
+    },
+    {
+     "delay_s": 0.85,
+     "gain_db": -9.0
+    },
+    {
+     "delay_s": 1.2,
+     "gain_db": -12.0
+    },
+    {
+     "delay_s": 1.7,
+     "gain_db": -15.0
+    },
+    {
+     "delay_s": 2.6,
+     "gain_db": -18.0
+    },
+    {
+     "delay_s": 3.4,
+     "gain_db": -19.0
+    },
+    {
+     "delay_s": 4.2,
+     "gain_db": -22.5
+    },
+    {
+     "delay_s": 5.0,
+     "gain_db": -25.5
+    },
+    {
+     "delay_s": 6.0,
+     "gain_db": -28.5
+    },
+    {
+     "delay_s": 7.5,
+     "gain_db": -31.5
+    },
+    {
+     "delay_s": 9.0,
+     "gain_db": -34.0
+    },
+    {
+     "delay_s": 10.5,
+     "gain_db": -36.5
+    },
+    {
+     "delay_s": 12.5,
+     "gain_db": -39.0
+    },
+    {
+     "delay_s": 14.0,
+     "gain_db": -41.5
+    },
+    {
+     "delay_s": 16.0,
+     "gain_db": -43.0
+    },
+    {
+     "delay_s": 18.0,
+     "gain_db": -45.0
+    },
+    {
+     "delay_s": 20.0,
+     "gain_db": -47.0
+    },
+    {
+     "delay_s": 22.0,
+     "gain_db": -49.0
+    },
+    {
+     "delay_s": 24.0,
+     "gain_db": -51.0
+    },
+    {
+     "delay_s": 26.0,
+     "gain_db": -53.0
+    },
+    {
+     "delay_s": 28.0,
+     "gain_db": -55.0
+    },
+    {
+     "delay_s": 30.0,
+     "gain_db": -57.0
+    },
+    {
+     "delay_s": 32.0,
+     "gain_db": -59.0
+    },
+    {
+     "delay_s": 34.0,
+     "gain_db": -61.0
+    },
+    {
+     "delay_s": 36.0,
+     "gain_db": -63.0
+    }
+   ]
+  }
+ ],
+ "guard": {
+  "hybrid26_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-hybrid-السادس-والعشرون.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": true,
+   "gate_score": "16/16",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "slip11_no_optin": {
+   "exit": 0,
+   "candidate": "opt-in-انزلاق-لاحق-حادي-عشر.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": true,
+   "gate_score": "21/21",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "peak_later_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-ذروة-ضجيج-لاحق.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": false,
+   "gate_score": "29/30",
+   "auto_delete": false,
+   "auto_apply": false
+  }
+ },
+ "standing": {
+  "label": "القائم الافتراضي: مسار موحد v5 + محاولات + محاذاة راوي واقعي (بلا أي opt-in)",
+  "whisper_cov": {
+   "whisper": 0.0,
+   "whisper2": 0.0,
+   "whisper3": 0.0,
+   "whisper4": 0.0,
+   "whisper5": 0.0,
+   "whisper6": 0.0,
+   "whisper7": 0.0,
+   "whisper8": 0.0,
+   "whisper9": 0.0,
+   "whisper10": 0.0,
+   "whisper11": 0.0,
+   "whisper12": 0.0,
+   "whisper13": 0.0,
+   "whisper14": 0.0,
+   "whisper15": 0.0
+  },
+  "whisper_cov_mean": 0.0,
+  "false_island_s": 74.329,
+  "islands": 9,
+  "retakes": {
+   "expected": [
+    3,
+    6,
+    8,
+    10,
+    22,
+    26,
+    28,
+    42,
+    44,
+    51,
+    58,
+    64,
+    66,
+    68,
+    86,
+    90,
+    95,
+    104,
+    106,
+    108
+   ],
+   "proposed_cut_first": [
+    8,
+    10,
+    12,
+    22,
+    37,
+    76,
+    114,
+    124,
+    126
+   ],
+   "tp": 3,
+   "fp": 6,
+   "fn": 17,
+   "trap_fp": 6,
+   "proposals_total": 9,
+   "review_flags": 9
+  },
+  "silence": {
+   "proposals": 10,
+   "speech_eaten_s": 350.0,
+   "whisper_eaten_s": 32.145,
+   "breath_eaten_s": 2.75,
+   "long_pauses": 83,
+   "hit": 80
+  },
+  "alignment": {
+   "mae_start_s": 44.9218,
+   "mae_end_s": 44.5948,
+   "median_start_s": 39.653,
+   "p90_start_s": 94.0976,
+   "max_start_s": 136.871,
+   "within_100ms": 0.002,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "nonverbal": {
+   "laugh": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "cry": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "overlap_voice": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "overlap_voice2": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "overlap_voice3": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "laugh_overlap": {
+    "flagged": false,
+    "island_coverage": 1.0
+   },
+   "cry_overlap": {
+    "flagged": false,
+    "island_coverage": 0.342
+   },
+   "laugh_pause": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "cry_pause": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "laugh_over_whisper": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "overlap_voice4": {
+    "flagged": false,
+    "island_coverage": 0.0
+   },
+   "laugh_pause2": {
+    "flagged": false,
+    "island_coverage": 0.0
+   }
+  },
+  "nonverbal_flagged": "0/12",
+  "scorecard": {
+   "dimensions": {
+    "محاذاة": 0,
+    "محاولات_وتصحيح": 0,
+    "صمت_ونفس": 0,
+    "همس_تحت_أبيض_متغير": 0,
+    "تداخل_وغير_كلامي": 0.0,
+    "أمان_الاقتراحات": 10.0
+   },
+   "weights": {
+    "محاذاة": 2,
+    "محاولات_وتصحيح": 2,
+    "صمت_ونفس": 1.5,
+    "همس_تحت_أبيض_متغير": 1.5,
+    "تداخل_وغير_كلامي": 1,
+    "أمان_الاقتراحات": 1
+   },
+   "overall_training": 1.11
+  },
+  "vad_state": "بانتظار اعتماد",
+  "review_flags": 2,
+  "dynamics_proposals": 6,
+  "auto_delete": false,
+  "auto_apply": false,
+  "alignment_peak": {
+   "swell_window": [
+    143.83,
+    217.03
+   ],
+   "white_db_range": [
+    -46.0,
+    187.0
+   ],
+   "blue_db_range": [
+    -42.0,
+    118.0
+   ],
+   "words_in_peak": 51,
+   "mae_in_peak_s": 14.6607,
+   "mae_outside_peak_s": 46.3429
+  },
+  "animal": {
+   "animal_duck_pause": {
+    "start": 536.393,
+    "end": 537.493,
+    "rel_db": 25.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_pause": {
+    "start": 745.528,
+    "end": 747.228,
+    "rel_db": 27.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_duck_over_whisper": {
+    "start": 702.81,
+    "end": 703.71,
+    "rel_db": 23.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_blocking": {
+    "start": 559.483,
+    "end": 561.683,
+    "rel_db": 38.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_duck_blocking": {
+    "start": 561.183,
+    "end": 562.583,
+    "rel_db": 35.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_blocking2": {
+    "start": 560.748,
+    "end": 562.548,
+    "rel_db": 37.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_duck_pause2": {
+    "start": 857.247,
+    "end": 858.447,
+    "rel_db": 26.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_pause2": {
+    "start": 873.538,
+    "end": 875.038,
+    "rel_db": 28.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_blocking4": {
+    "start": 1156.663,
+    "end": 1159.263,
+    "rel_db": 42.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_duck_blocking4": {
+    "start": 1158.663,
+    "end": 1160.263,
+    "rel_db": 39.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_duck_pause3": {
+    "start": 1171.305,
+    "end": 1172.505,
+    "rel_db": 27.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   },
+   "animal_goose_over_whisper": {
+    "start": 1228.464,
+    "end": 1229.864,
+    "rel_db": 29.0,
+    "island_coverage": 0.0,
+    "flagged": false
+   }
+  },
+  "animal_flagged": "0/12",
+  "blocked_slip": {
+   "blocked_line": {
+    "start": 559.583,
+    "end": 561.948,
+    "text": "المفتاح الثاني مدفون تحت حجر البير الشرقي",
+    "rel_db": -47.0
+   },
+   "words_before": 467,
+   "words_during": 7,
+   "words_after": 663,
+   "mae_before_s": 36.1031,
+   "mae_during_s": 33.757,
+   "mae_after_s": 51.2513,
+   "median_signed_before_s": -17.333,
+   "median_signed_after_s": -46.92,
+   "slip_median_after_minus_before_s": -29.587,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 32,
+     "median_signed_s": -27.5005,
+     "mae_s": 27.4451
+    },
+    "30-60s": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    },
+    "60-120s": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    },
+    "120-ends": {
+     "words": 631,
+     "median_signed_s": -50.01,
+     "mae_s": 52.4586
+    }
+   }
+  },
+  "blocked_slip2": {
+   "blocked_line": {
+    "start": 984.847,
+    "end": 987.911,
+    "text": "الرسالة الثانية مخبأة داخل صندوق المحطة الأسود",
+    "rel_db": -49.0
+   },
+   "words_before": 869,
+   "words_during": 7,
+   "words_after": 261,
+   "mae_before_s": 53.1897,
+   "mae_during_s": 28.2884,
+   "mae_after_s": 17.8397,
+   "median_signed_before_s": -51.014,
+   "median_signed_after_s": 3.858,
+   "slip_median_after_minus_before_s": 54.872,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 27,
+     "median_signed_s": -26.222,
+     "mae_s": 26.695
+    },
+    "30-60s": {
+     "words": 43,
+     "median_signed_s": -17.144,
+     "mae_s": 18.1339
+    },
+    "60-120s": {
+     "words": 74,
+     "median_signed_s": 2.4045,
+     "mae_s": 6.7573
+    },
+    "120-ends": {
+     "words": 117,
+     "median_signed_s": 19.494,
+     "mae_s": 22.6974
+    }
+   }
+  },
+  "blocked_slip3": {
+   "blocked_line": {
+    "start": 1156.763,
+    "end": 1159.208,
+    "text": "المفتاح الثالث مدفون تحت حجر البوابة الغربي",
+    "rel_db": -51.0
+   },
+   "words_before": 1096,
+   "words_during": 7,
+   "words_after": 34,
+   "mae_before_s": 45.9673,
+   "mae_during_s": 48.1574,
+   "mae_after_s": 10.5516,
+   "median_signed_before_s": -34.2705,
+   "median_signed_after_s": 2.297,
+   "slip_median_after_minus_before_s": 36.5675,
+   "rescue_windows_after": {
+    "0-30s": {
+     "words": 6,
+     "median_signed_s": 45.7245,
+     "mae_s": 45.7373
+    },
+    "30-60s": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    },
+    "60-120s": {
+     "words": 28,
+     "median_signed_s": 1.2065,
+     "mae_s": 3.0118
+    },
+    "120-ends": {
+     "words": 0,
+     "median_signed_s": null,
+     "mae_s": null
+    }
+   }
+  },
+  "filler_bare_traps": {
+   "trap_filler_bare_a": {
+    "index": 84,
+    "text": "يعني آآ طيب خلني أقول لك",
+    "next_text": "هو كان واقف عند باب المحطة القديمة ينتظرنا",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare2_a": {
+    "index": 88,
+    "text": "آآ يعني شوف اسمعني زين",
+    "next_text": "هي كانت تنادينا من آخر الممر الطويل",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare3_a": {
+    "index": 92,
+    "text": "طيب آآ يعني يعني لحظة",
+    "next_text": "ذاك اللي شفناه عند السلم ما تحرك أبدا",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_bare4_a": {
+    "index": 97,
+    "text": "يعني آآ آآ خلاص اسمع",
+    "next_text": "هو نفسه رجع بعد ساعة ووقف عند الباب",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_mono_a": {
+    "index": 120,
+    "text": "يعني آآ هو واقف",
+    "next_text": "هو واقف عند باب النفق",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_mono2_a": {
+    "index": 122,
+    "text": "طيب يعني هي تنادي",
+    "next_text": "هي تنادي من آخر الممر",
+    "proposed_cut_fp": false
+   },
+   "trap_filler_high_a": {
+    "index": 124,
+    "text": "يعني هو واقف عند باب النفق ينتظرنا",
+    "next_text": "هو واقف عند باب النفق ينتظرنا بصمت",
+    "proposed_cut_fp": true
+   },
+   "trap_filler_high2_a": {
+    "index": 126,
+    "text": "آآ هي كانت تنادينا من آخر الممر الطويل",
+    "next_text": "هي كانت تنادينا من آخر الممر الطويل بصوت خافت",
+    "proposed_cut_fp": true
+   }
+  },
+  "filler_bare_fp": "2/8",
+  "animal_blocking3_coverage": {
+   "animal_goose_blocking3": 0.0,
+   "animal_duck_blocking3": 0.0,
+   "animal_goose_blocking4": 0.0,
+   "animal_duck_blocking4": 0.0
+  }
+ },
+ "standing_status": "مقاس بالقائم الافتراضي فقط دون أي --opt-in؛ لا مرشح شُغّل إطلاقًا",
+ "cli_standing": {
+  "unified": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "retakes": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "align": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": null,
+   "error": null
+  }
+ },
+ "dark": {
+  "black_frozen": {
+   "truth": [
+    84.15,
+    88.15
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": true
+  },
+  "freeze_bright": {
+   "truth": [
+    146.13,
+    150.13
+   ],
+   "cli_exit": 0,
+   "verdict": "ليس-داكنًا",
+   "confidence": 0.8,
+   "proposal": false
+  },
+  "dark_alive_candle": {
+   "truth": [
+    231.63,
+    236.63
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false
+  },
+  "dark_frozen": {
+   "truth": [
+    256.22,
+    260.22
+   ],
+   "cli_exit": 0,
+   "verdict": "مجمّد-ملون",
+   "confidence": 0.92,
+   "proposal": true
+  },
+  "dark_alive_breath": {
+   "truth": [
+    269.31,
+    274.31
+   ],
+   "cli_exit": 0,
+   "verdict": "داكن-حي",
+   "confidence": 1.0,
+   "proposal": false
+  },
+  "dramatic_black": {
+   "truth": [
+    312.49,
+    313.09
+   ],
+   "cli_exit": 0,
+   "verdict": "سواد-ثابت-تمامًا",
+   "confidence": 0.92,
+   "proposal": false
+  }
+ },
+ "dark_checks": {
+  "black_frozen_proposed": true,
+  "dark_frozen_proposed": true,
+  "candle_no_proposal": true,
+  "breath_no_proposal": true,
+  "dramatic_no_proposal": true,
+  "freeze_bright_verdict": "ليس-داكنًا"
+ },
+ "dark_score": 10.0,
+ "sample": {
+  "file": "عينة-نهائية-simulated_proposal.mp4",
+  "duration_s": 121.16,
+  "keeps": 9,
+  "source": "standing",
+  "label": "simulated_proposal_not_approved"
+ },
+ "proof_sample": {
+  "exit": 1,
+  "verdict": "fail",
+  "score": 5.0,
+  "LUFS": -15.08,
+  "peak_dbtp": -1.77,
+  "failures": [
+   "صمت صوتي 89% من المدة"
+  ],
+  "warnings": [
+   "معدل عينة غير معتاد: 96000Hz (المتوقع 48000)"
+  ]
+ },
+ "quality_sample": {
+  "exit": 1,
+  "failed": [
+   "Q1",
+   "Q3",
+   "Q4",
+   "Q5"
+  ]
+ },
+ "auto_delete_or_apply_any": false,
+ "proposals_only": true,
+ "needs_human_approval": true,
+ "b_roll_proposed": false
+}

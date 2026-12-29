@@ -1,0 +1,137 @@
+{
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "6064c6fd0abe0456",
+      "skipped_resume": false,
+      "result": {
+        "valid": true,
+        "house_violations": [
+          "R12"
+        ]
+      }
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "f9e30f67f18243a7",
+      "skipped_resume": false,
+      "result": {
+        "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/قياس-قبل-0/كابشن-هرمي.ass",
+        "events": 2,
+        "bytes": 720,
+        "caption_gate": {
+          "ok": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "name": "رندر-هرمي",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 1.25,
+      "fingerprint": "a713b7f75ed62db0",
+      "skipped_resume": false,
+      "result": {
+        "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/قياس-قبل-0/رندر-هرمي-بلا-كابشن.mp4",
+        "expected_duration_s": 4.0,
+        "actual_duration_s": 4.0,
+        "tracks": 4,
+        "clips": 6,
+        "z_order": [
+          [
+            "رئيسي",
+            0
+          ],
+          [
+            "سرد",
+            0
+          ],
+          [
+            "تراكب",
+            10
+          ],
+          [
+            "كابشن",
+            20
+          ]
+        ],
+        "embedded_audio_mirrored": 0
+      }
+    },
+    {
+      "name": "حرق-كابشن",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.53,
+      "fingerprint": "16e510c3f74a350a",
+      "skipped_resume": false,
+      "result": {
+        "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/قياس-قبل-0/نهائي-بكابشن.mp4",
+        "bytes": 128226,
+        "burned": true,
+        "zone_diff": {
+          "at_s": 1.2,
+          "zone": [
+            0,
+            396,
+            360,
+            640
+          ],
+          "changed_px": 1704,
+          "changed_ratio": 0.0194,
+          "visible": true
+        }
+      }
+    },
+    {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.75,
+      "fingerprint": "fa55ceb5e0e7c7b5",
+      "skipped_resume": false,
+      "result": {
+        "quality_gate_b": {
+          "حكم": "warn",
+          "أسباب_الفشل": [],
+          "تحذيرات": [
+            "LUFS -27.86 خارج (-19.0, -13.0) (الهدف -16.0)"
+          ],
+          "علو": {
+            "LUFS": -27.86,
+            "ذروة_dBTP": -23.48
+          },
+          "تجميد_ثانية": 0
+        },
+        "mean_luma": 0.4051,
+        "feedback_dark_p15": {
+          "dark": false,
+          "mean_luma": 0.4051,
+          "action": "إضاءة مقبولة"
+        },
+        "feedback_sfx_p14": {
+          "too_low": false,
+          "gap_db": 12.0,
+          "action": "مستوى مقبول"
+        },
+        "proof": {
+          "decode_ok": true,
+          "duration": 4.0,
+          "lufs": -27.86,
+          "true_peak": -23.48,
+          "pass": true,
+          "أسباب": []
+        }
+      }
+    }
+  ],
+  "ok": true,
+  "تحذيرات": []
+}

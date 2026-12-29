@@ -1,0 +1,197 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "عينة-متسلسل",
+  "prompt_layer": {
+    "prompts": 16,
+    "agents": 16,
+    "playbook_steps": 10,
+    "skills": 10,
+    "job": "إيجنت محرر فيديو"
+  },
+  "house_consult": {
+    "نسخة_القواعد": 2,
+    "قواعد_منطبقة": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13"
+    ],
+    "مخالفات": [
+      {
+        "id": "R12",
+        "قاعدة": "لا نشر دون إذن صريح من المستخدم"
+      }
+    ],
+    "مسموح_بالبدء": false
+  },
+  "core_pipeline": {
+    "stages": 11,
+    "agents": 11,
+    "errors": []
+  },
+  "captions": {
+    "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/كابشن-هرمي.ass",
+    "events": 2,
+    "bytes": 721,
+    "caption_gate": {
+      "ok": true,
+      "reasons": []
+    }
+  },
+  "render": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/رندر-هرمي-بلا-كابشن.mp4",
+    "expected_duration_s": 6.0,
+    "actual_duration_s": 6.0,
+    "tracks": 4,
+    "clips": 7,
+    "z_order": [
+      [
+        "رئيسي",
+        0
+      ],
+      [
+        "سرد",
+        0
+      ],
+      [
+        "صوت-سرد-مصلح",
+        0
+      ],
+      [
+        "كابشن",
+        20
+      ]
+    ],
+    "embedded_audio_mirrored": 0
+  },
+  "burn": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/نهائي-بكابشن.mp4",
+    "bytes": 1071469,
+    "burned": true,
+    "zone_diff": {
+      "at_s": 1.2,
+      "zone": [
+        0,
+        793,
+        720,
+        1280
+      ],
+      "changed_px": 9925,
+      "changed_ratio": 0.02831,
+      "visible": true
+    }
+  },
+  "gates": {
+    "quality_gate_b": {
+      "حكم": "warn",
+      "أسباب_الفشل": [],
+      "تحذيرات": [
+        "LUFS -21.31 خارج (-19.0, -13.0) (الهدف -16.0)"
+      ],
+      "علو": {
+        "LUFS": -21.31,
+        "ذروة_dBTP": -11.45
+      },
+      "تجميد_ثانية": 0
+    },
+    "mean_luma": 0.407,
+    "feedback_dark_p15": {
+      "dark": false,
+      "mean_luma": 0.407,
+      "action": "إضاءة مقبولة"
+    },
+    "feedback_sfx_p14": {
+      "too_low": false,
+      "gap_db": 12.0,
+      "action": "مستوى مقبول"
+    },
+    "proof": {
+      "decode_ok": true,
+      "duration": 6.0,
+      "lufs": -21.31,
+      "true_peak": -11.45,
+      "pass": true,
+      "أسباب": []
+    }
+  },
+  "pipeline_ok": true,
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "رندر-هرمي",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "حرق-كابشن",
+      "ok": true,
+      "skipped_resume": false
+    },
+    {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "skipped_resume": false
+    }
+  ],
+  "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/نهائي-بكابشن.mp4",
+  "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+  "prompts_12_16": {
+    "p12_phone_approval": {
+      "approved": [],
+      "pending": [],
+      "publish_permission": false
+    },
+    "p13_keep_going": "محدود بمعيار وقوف وحدّ جولات (برومبتات-12-16)",
+    "p14_p15_feedback": {
+      "p14_sfx": {
+        "too_low": false,
+        "gap_db": 12.0,
+        "action": "مستوى مقبول"
+      },
+      "p15_dark": {
+        "dark": false,
+        "mean_luma": 0.407,
+        "action": "إضاءة مقبولة"
+      }
+    },
+    "p16_twenty_lists": {
+      "features_total": 20,
+      "ui_total": 20
+    }
+  },
+  "q7_evidence": {
+    "change": "تشغيل خط موحّد: عينة-متسلسل",
+    "why": "Q7: برهان مرفق لكل تغيير بلا تراجع اختبارات",
+    "proof": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/نهائي-بكابشن.mp4",
+    "proof_sha256_16": "08e572516fdeb06f",
+    "proof_bytes": 1071469,
+    "tests_before": {
+      "passed": 45,
+      "failed": 0
+    },
+    "tests_after": {
+      "passed": 45,
+      "failed": 0
+    },
+    "regression": false,
+    "accepted": true
+  }
+}

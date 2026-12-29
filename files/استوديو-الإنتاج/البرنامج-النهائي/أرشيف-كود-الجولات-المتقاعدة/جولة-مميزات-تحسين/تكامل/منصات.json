@@ -1,0 +1,66 @@
+{
+ "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/عينة-نهائية-مميزات.mp4",
+ "src_info": {
+  "width": 720,
+  "height": 1280,
+  "duration": 4.0,
+  "has_audio": true
+ },
+ "fingerprint": "f90387bb180855e5",
+ "params": {
+  "mode": "blurpad",
+  "crf": 20,
+  "preset": "veryfast",
+  "fps_cap": 30,
+  "loudnorm": false,
+  "size_override": {}
+ },
+ "results": [
+  {
+   "platform": "يوتيوب",
+   "label": "YouTube 16:9",
+   "out": "جولة-مميزات-تحسين/تكامل/منصات/يوتيوب-1920x1080.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration": 4.01,
+   "bytes": 378140,
+   "ok": true,
+   "skipped": false
+  },
+  {
+   "platform": "شورتس",
+   "label": "Shorts 9:16",
+   "out": "جولة-مميزات-تحسين/تكامل/منصات/شورتس-1080x1920.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration": 4.01,
+   "bytes": 351235,
+   "ok": true,
+   "skipped": false
+  },
+  {
+   "platform": "تيك-توك",
+   "label": "TikTok 9:16",
+   "out": "جولة-مميزات-تحسين/تكامل/منصات/تيك-توك-1080x1920.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration": 4.01,
+   "bytes": 351235,
+   "ok": true,
+   "skipped": false
+  },
+  {
+   "platform": "مربع",
+   "label": "مربع 1:1",
+   "out": "جولة-مميزات-تحسين/تكامل/منصات/مربع-1080x1080.mp4",
+   "width": 1080,
+   "height": 1080,
+   "duration": 4.01,
+   "bytes": 290268,
+   "ok": true,
+   "skipped": false
+  }
+ ],
+ "ok": true,
+ "manifest": "جولة-مميزات-تحسين/تكامل/منصات/منصات.json"
+}

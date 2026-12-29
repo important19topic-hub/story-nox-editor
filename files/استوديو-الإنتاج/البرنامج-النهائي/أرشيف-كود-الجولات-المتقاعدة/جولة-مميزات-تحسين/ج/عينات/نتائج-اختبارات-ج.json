@@ -1,0 +1,127 @@
+{
+ "total": 24,
+ "passed": 24,
+ "failed": [],
+ "checks": [
+  {
+   "name": "HTML القائم فيه <script> متداخل (2 فتح/1 إغلاق)",
+   "ok": true,
+   "extra": "2/1"
+  },
+  {
+   "name": "JS القائم يفشل تحليلًا بـnode --check (الواجهة ميتة فعليًا)",
+   "ok": true,
+   "extra": "{'ok': False, 'blocks': 1, 'results': [{'block': 0, 'ok': False, 'error': 'Node.js v24.22.1'}]}"
+  },
+  {
+   "name": "patch_html أزال المتداخل واستبدل السحب",
+   "ok": true,
+   "extra": "{'nested_script_removed': 1, 'drag_replaced': True, 'drag_inserted': False, 'already_patched': False, 'script_open': 1, 'script_close': 1, 'has_fixed_drag': True, 'has_old_lane_at_point': False}"
+  },
+  {
+   "name": "JS بعد الإصلاح يمر node --check",
+   "ok": true,
+   "extra": "{'ok': True, 'blocks': 1, 'results': [{'block': 0, 'ok': True, 'error': ''}]}"
+  },
+  {
+   "name": "patch_html idempotent",
+   "ok": true,
+   "extra": ""
+  },
+  {
+   "name": "محاكاة DOM للسحب/القص (19/19)",
+   "ok": true,
+   "extra": "[]"
+  },
+  {
+   "name": "HTTP: الصفحة المقدَّمة تحمل عيب <script> المتداخل نفسه",
+   "ok": true,
+   "extra": "2"
+  },
+  {
+   "name": "HTTP: تايملاين العينة (رئيسي/تراكب/كابشن)",
+   "ok": true,
+   "extra": "{'رئيسي': ['خام-1'], 'تراكب': ['باب'], 'كابشن': ['ك1', 'ك2']}"
+  },
+  {
+   "name": "HTTP move_track صورة إلى مسار فيديو آخر",
+   "ok": true,
+   "extra": "{'ok': True, 'op': 'move_track', 'clip_id': 'باب', 'from_track': 'تراكب', 'track_id': 'رئيسي', 'start': 0.3, 'duration': 3.4, 'overlaps': [{'with': 'خام-1', 'seconds': 3.7}], 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/مشروع-صغير.json', 'backup':"
+  },
+  {
+   "name": "HTTP trim نهاية applied=-0.5 ومدة 3.5",
+   "ok": true,
+   "extra": "{'ok': True, 'op': 'trim', 'clip_id': 'خام-1', 'edge': 'end', 'applied_delta': -0.5, 'start': 0.0, 'duration': 3.5, 'source_in': 0.0, 'source_out': 3.5, 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/مشروع-صغير.json', 'backup': '/home/hatch/workspac"
+  },
+  {
+   "name": "HTTP undo يعيد القص",
+   "ok": true,
+   "extra": "{'ok': True, 'op': 'undo', 'saved': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/مشروع-صغير.json', 'backup': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/مشروع-صغير.json.bak', 'can_undo': True, 'can_redo': True, "
+  },
+  {
+   "name": "HTTP: باب على رئيسي وخام-1 عاد 4ث بعد undo",
+   "ok": true,
+   "extra": "[{'id': 'خام-1', 'kind': 'video', 'track_id': 'رئيسي', 'start': 0.0, 'end': 4.0, 'duration': 4.0, 'source_in': 0.0, 'source_out': 4.0, 'label': 'خام-صغير.mp4', 'source': 'خام-صغير.mp4', 'text': ''}, {'id': 'باب', 'kind': 'image', 'track_id': 'رئيسي', 'start': 0.3, 'end': 3.7, 'duration': 3.4, 'sourc"
+  },
+  {
+   "name": "فصول: 4 فصول (بداية/صمت/صريح/صمت)",
+   "ok": true,
+   "extra": "[{'start': 0.0, 'end': 12.0, 'duration': 12.0, 'title': 'لا تفتح الباب مهما سمعت', 'reason': 'بداية'}, {'start': 12.0, 'end': 23.6, 'duration': 11.6, 'title': 'بعدها سمعت خطوات في الممر', 'reason': 'صمت 2.5ث'}, {'start': 23.6, 'end': 37.5, 'duration': 13.9, 'title': 'من يقف خلف الباب', 'reason': 'عن"
+  },
+  {
+   "name": "فصول: أول فصل 0 وعنوان صريح محفوظ وكل فصل ≥10ث",
+   "ok": true,
+   "extra": "[{'start': 0.0, 'end': 12.0, 'duration': 12.0, 'title': 'لا تفتح الباب مهما سمعت', 'reason': 'بداية'}, {'start': 12.0, 'end': 23.6, 'duration': 11.6, 'title': 'بعدها سمعت خطوات في الممر', 'reason': 'صمت 2.5ث'}, {'start': 23.6, 'end': 37.5, 'duration': 13.9, 'title': 'من يقف خلف الباب', 'reason': 'عن"
+  },
+  {
+   "name": "فصول يوتيوب نصية تبدأ 00:00",
+   "ok": true,
+   "extra": "00:00 لا تفتح الباب مهما سمعت\n00:12 بعدها سمعت خطوات في الممر\n00:23 من يقف خلف الباب\n00:37 فجأة انطفأ نور الممر كله\n"
+  },
+  {
+   "name": "لا تحذيرات فصول على عينة سليمة",
+   "ok": true,
+   "extra": "[]"
+  },
+  {
+   "name": "فصول قصيرة: تحذير <3 فصول صريح لا إخفاء",
+   "ok": true,
+   "extra": "['فصل «لا تفتح الباب مهما سمعت» أقصر من 10ث (9.5ث) — يوتيوب قد يرفضه', '1 فصل فقط — يوتيوب يشترط 3 فأكثر لعرض الفصول؛ خفّض min_chapter أو أضف عناوين صريحة']"
+  },
+  {
+   "name": "كابشن من dict مشروع موحّد (كليبان نصيان)",
+   "ok": true,
+   "extra": "[{'start': 0.2, 'end': 1.9, 'text': 'لا تفتح الباب', 'raw': 'لا تفتح **الباب**'}, {'start': 2.1, 'end': 3.8, 'text': 'الطرقة تعرف اسمك', 'raw': '**الطرقة** تعرف اسمك'}]"
+  },
+  {
+   "name": "دمج فصول ffmetadata في mp4 والتحقق ffprobe (4 عناوين)",
+   "ok": true,
+   "extra": "{'out': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/نهائي-بفصول.mp4', 'embedded': 4, 'titles': ['لا تفتح الباب مهما سمعت', 'بعدها سمعت خطوات في الممر', 'من يقف خلف الباب', 'فجأة انطفأ نور الممر كله']}"
+  },
+  {
+   "name": "منصات blurpad: 4 نسخ ok بمقاسات مطابقة",
+   "ok": true,
+   "extra": "[{'platform': 'يوتيوب', 'label': 'YouTube 16:9', 'out': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/يوتيوب-640x360.mp4', 'width': 640, 'height': 360, 'duration': 4.01, 'bytes': 115532, 'ok': True, 'skipped': False}, {'platform': 'شورتس', 'label': 'S"
+  },
+  {
+   "name": "منصات إعادة تشغيل: الكل skipped بالبصمة",
+   "ok": true,
+   "extra": "[{'platform': 'يوتيوب', 'label': 'YouTube 16:9', 'out': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/يوتيوب-640x360.mp4', 'width': 640, 'height': 360, 'duration': 4.01, 'bytes': 115532, 'ok': True, 'skipped': True}, {'platform': 'شورتس', 'label': 'Sh"
+  },
+  {
+   "name": "منصات crop: نسخة واحدة ok",
+   "ok": true,
+   "extra": "[{'platform': 'شورتس', 'label': 'Shorts 9:16', 'out': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات-قص/شورتس-360x640.mp4', 'width': 360, 'height': 640, 'duration': 4.01, 'bytes': 127424, 'ok': True, 'skipped': False}]"
+  },
+  {
+   "name": "منصة مجهولة تُرفض",
+   "ok": true,
+   "extra": ""
+  },
+  {
+   "name": "feature_op بلا ماستر يُرفض",
+   "ok": true,
+   "extra": ""
+  }
+ ]
+}

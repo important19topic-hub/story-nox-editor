@@ -1,0 +1,464 @@
+{
+  "sample": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-سواد-مزروع.mp4",
+  "dramatic_planted_s": [
+    7.0,
+    7.7
+  ],
+  "black_planted_s": [
+    13.0,
+    18.0
+  ],
+  "periods": [
+    {
+      "id": 1,
+      "start_s": 7.0,
+      "end_s": 7.75,
+      "duration_s": 0.75,
+      "position": "وسط",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "audio_rms_db": -23.99,
+      "audio_active_fraction": 0.125,
+      "narration_likely": false,
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.75ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 2,
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "position": "وسط",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "audio_rms_db": -19.71,
+      "audio_active_fraction": 0.82,
+      "narration_likely": true,
+      "kind": "تجميد-سواد-يُفشل-Q4",
+      "confidence": 0.9,
+      "actionable": true,
+      "reason": "تجميد سواد 5.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده؛ سرد حاضر فوقه فالتغطية تحفظ الصوت والقص يحذفه"
+    }
+  ],
+  "refusal_without_approval": {
+    "exit_code": 2,
+    "stdout": "{\n  \"refused\": \"لا اعتماد صريح: مرّر --approve مع رقم الاقتراح. لم يُلمس أي ملف.\",\n  \"source_sha256_before\": \"40eea430bdb3f9824e42833675d59a15fb33bcb8936e8712b602058c30ab0105\",\n  \"source_sha256_after\": \"40eea430bdb3f9824e42833675d59a15fb33bcb8936e8712b602058c30ab0105\",\n  \"source_unchanged\": true,\n  \"output_existed_before\": false,\n  \"output_unchanged\": true\n}",
+    "output_created": false
+  },
+  "variants": {
+    "cut": {
+      "proposal_id": 1,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-بعد-القص-المعتمد.mp4",
+      "duration_before_s": 26.0,
+      "duration_after_s": 21.0,
+      "q4_before": {
+        "pass": false,
+        "score": 7.5,
+        "measured": {
+          "median_motion": 0.00775,
+          "freeze_ratio": 0.1765,
+          "longest_freeze_s": 4.5,
+          "motion_jerk_median": 0.00189
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00775,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.1765,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 4.5,
+            "threshold": "<=3.0",
+            "pass": false
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00189,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [
+          [
+            13.5,
+            18.0
+          ]
+        ],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "q4_after": {
+        "pass": true,
+        "score": 10.0,
+        "measured": {
+          "median_motion": 0.00837,
+          "freeze_ratio": 0.0,
+          "longest_freeze_s": 0.0,
+          "motion_jerk_median": 0.00198
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00837,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.0,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 0.0,
+            "threshold": "<=3.0",
+            "pass": true
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00198,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "warnings": [
+        "سرد حاضر فوق الفترة: القص يحذف 5.00ث من الصوت مع الصورة ويقرّب ما قبلها مما بعدها",
+        "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+      ]
+    },
+    "title_card": {
+      "proposal_id": 2,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-بعد-بطاقة-العنوان.mp4",
+      "duration_before_s": 26.0,
+      "duration_after_s": 26.0,
+      "q4_before": {
+        "pass": false,
+        "score": 7.5,
+        "measured": {
+          "median_motion": 0.00775,
+          "freeze_ratio": 0.1765,
+          "longest_freeze_s": 4.5,
+          "motion_jerk_median": 0.00189
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00775,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.1765,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 4.5,
+            "threshold": "<=3.0",
+            "pass": false
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00189,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [
+          [
+            13.5,
+            18.0
+          ]
+        ],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "q4_after": {
+        "pass": true,
+        "score": 10.0,
+        "measured": {
+          "median_motion": 0.00835,
+          "freeze_ratio": 0.0,
+          "longest_freeze_s": 0.0,
+          "motion_jerk_median": 0.00197
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00835,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.0,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 0.0,
+            "threshold": "<=3.0",
+            "pass": true
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00197,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "warnings": []
+    },
+    "freeze_last": {
+      "proposal_id": 3,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-بعد-تجميد-آخر-فريم.mp4",
+      "duration_before_s": 26.0,
+      "duration_after_s": 26.0,
+      "q4_before": {
+        "pass": false,
+        "score": 7.5,
+        "measured": {
+          "median_motion": 0.00775,
+          "freeze_ratio": 0.1765,
+          "longest_freeze_s": 4.5,
+          "motion_jerk_median": 0.00189
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00775,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.1765,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 4.5,
+            "threshold": "<=3.0",
+            "pass": false
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00189,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [
+          [
+            13.5,
+            18.0
+          ]
+        ],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "q4_after": {
+        "pass": false,
+        "score": 7.5,
+        "measured": {
+          "median_motion": 0.00724,
+          "freeze_ratio": 0.1765,
+          "longest_freeze_s": 4.5,
+          "motion_jerk_median": 0.00188
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00724,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.1765,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 4.5,
+            "threshold": "<=3.0",
+            "pass": false
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00188,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [
+          [
+            13.5,
+            18.0
+          ]
+        ],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "warnings": [
+        "تغطية مجمّدة 5.00ث تتجاوز حد Q4 (3.0ث): تُخفي السواد لكن Q4 يبقى فاشلًا بأطول تجميد — الدفع أو البطاقة المتحركة يصلحانه"
+      ]
+    },
+    "push_last": {
+      "proposal_id": 4,
+      "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-بعد-الدفع-المعتمد.mp4",
+      "duration_before_s": 26.0,
+      "duration_after_s": 26.0,
+      "q4_before": {
+        "pass": false,
+        "score": 7.5,
+        "measured": {
+          "median_motion": 0.00775,
+          "freeze_ratio": 0.1765,
+          "longest_freeze_s": 4.5,
+          "motion_jerk_median": 0.00189
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00775,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.1765,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 4.5,
+            "threshold": "<=3.0",
+            "pass": false
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00189,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [
+          [
+            13.5,
+            18.0
+          ]
+        ],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "q4_after": {
+        "pass": true,
+        "score": 10.0,
+        "measured": {
+          "median_motion": 0.00893,
+          "freeze_ratio": 0.0,
+          "longest_freeze_s": 0.0,
+          "motion_jerk_median": 0.00188
+        },
+        "acceptance": [
+          {
+            "metric": "median_motion",
+            "value": 0.00893,
+            "threshold": "0.0015..0.08",
+            "pass": true
+          },
+          {
+            "metric": "freeze_ratio",
+            "value": 0.0,
+            "threshold": "<=0.45",
+            "pass": true
+          },
+          {
+            "metric": "longest_freeze_s",
+            "value": 0.0,
+            "threshold": "<=3.0",
+            "pass": true
+          },
+          {
+            "metric": "motion_jerk_median",
+            "value": 0.00188,
+            "threshold": "<=0.02",
+            "pass": true
+          }
+        ],
+        "freeze_intervals": [],
+        "thresholds": {
+          "median_motion": "0.0015..0.08",
+          "freeze_ratio": "<=0.45",
+          "longest_freeze_s": "<=3.0",
+          "motion_jerk_median": "<=0.02"
+        },
+        "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+      },
+      "warnings": []
+    }
+  }
+}

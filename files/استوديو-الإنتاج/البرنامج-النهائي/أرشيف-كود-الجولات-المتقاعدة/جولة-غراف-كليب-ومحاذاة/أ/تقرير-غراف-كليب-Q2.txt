@@ -1,0 +1,276 @@
+مسار أ — غراف لكل كليب + Q2 كامل
+==================================================
+[ناجح] خطة: مدة كليب speed من التكامل 2.333ث — [{'id': 'a', 'output_duration': 2.3333, 'timeline_start': 0.0, 'timeline_end': 2.3333, 'has_curve': True}, {'id': 'b', 'output_duration': 3.0, 'timeline_start': 2.3333, 'timeline_end': 5.3333, 'has_curve': False}, {'id': 'c', 'output_duration': 3.0, 'timeline_start': 5.3333, 'timeline_end': 8.3333, 'has_curve': True}]
+[ناجح] خطة: كليب بلا منحنى has_curve=False والمنحنية True
+[ناجح] خطة: تداخل مواضع يُرفض
+[ناجح] دفع مقسّم: استمرارية قيمة عند الحدود وتغطية كاملة — [(1.0, 1.033333), (1.033333, 1.066667), (1.066667, 1.1)]
+[ناجح] رندر: مدة نهائية = مجموع مدد الكليبات (speed قصّر a) — 8.362 مقابل 8.3333
+[ناجح] بكسل: وسيط كليب بلا منحنى مطابق للمصدر تمامًا (crf0) — {'mean_abs_diff': 0.0, 'max_abs_diff': 0, 'pct_pixels_diff_gt12': 0.0, 'identical': True}
+[ناجح] بكسل: كليب منحنى تغيّر فعليًا (scale/x/opacity/speed) — {'mean_abs_diff': 16.4687, 'max_abs_diff': 234, 'pct_pixels_diff_gt12': 12.4839, 'identical': False}
+[ناجح] بكسل: كليب آخر لم يتغير بمنحنيات جيرانه (فرق ترميز فقط) — {'mean_abs_diff': 0.0163, 'max_abs_diff': 11, 'pct_pixels_diff_gt12': 0.0, 'identical': False}
+[ناجح] بكسل: منطقة كابشن ثابتة لم تتحرك أثناء كليب a — mean=0.0118 shift=[0.0, 0.0] bbox=[40, 528, 350, 558] مقابل [40, 528, 350, 558]
+[ناجح] بكسل: منطقة كابشن ثابتة لم تتحرك أثناء كليب c — mean=0.0113 shift=[0.0, 0.0] bbox=[40, 528, 350, 558] مقابل [40, 528, 350, 558]
+[ناجح] CLI: plan يعمل ويطبع خطة JSON
+[ناجح] Q2 كامل: دفع مقسّم 8 كليبات 1.00←1.10 على كامل المدة ثم كابشن ASS ثابت فوقه — مدة 82.048 مقابل 81.958، رندر 120.8ث
+[ناجح] Q2 كامل: كابشن لم يتحرك بالدفع (مركز/صندوق/IoU مقابل تحكم) — shift=[0.08800000000002228, 0.028999999999996362] IoU=0.998 bbox=[211, 1031, 508, 1059] مقابل [211, 1031, 508, 1059] (قبل محروق [179, 998, 539, 1041])
+[ناجح] Q2 كامل: مشهد متأخر (75ث) تغيّر بالدفع فعلًا — {'mean_abs_diff': 2.3371, 'max_abs_diff': 54, 'pct_pixels_diff_gt12': 4.0943, 'identical': False}
+[ناجح] جودة: Q2 تفشل — قبل كامل (نهائي-التدريب) — score=7.5 scene_edge=6e-05 verdict=dark_alive_moderate failed=['Q2']
+[ناجح] جودة: Q2 تنجح — بعد دفع مقسّم كامل — score=10.0 scene_edge=0.00363 verdict=dark_alive_strong failed=['Q4']
+[ناجح] جودة: Q2 تفشل — جرافيك ميت مقصود — score=7.5 scene_edge=0.0 verdict=dark_alive_moderate failed=['Q1', 'Q2', 'Q3', 'Q4']
+[ناجح] جودة: Q2 تفشل — سواد حقيقي مقصود — score=0.0 scene_edge=0.0 verdict=true_black failed=['Q1', 'Q2', 'Q3', 'Q4', 'Q7']
+[ناجح] جودة: تغيّر حواف المشهد ارتفع >=5x على الكامل — 6e-05 -> 0.00363
+المجموع: 19 ناجح، 0 فاشل
+
+{
+ "plan": [
+  {
+   "id": "a",
+   "output_duration": 2.3333,
+   "timeline_start": 0.0,
+   "timeline_end": 2.3333,
+   "has_curve": true
+  },
+  {
+   "id": "b",
+   "output_duration": 3.0,
+   "timeline_start": 2.3333,
+   "timeline_end": 5.3333,
+   "has_curve": false
+  },
+  {
+   "id": "c",
+   "output_duration": 3.0,
+   "timeline_start": 5.3333,
+   "timeline_end": 8.3333,
+   "has_curve": true
+  }
+ ],
+ "synthetic_duration": 8.362,
+ "clip_b_intermediate_vs_source": {
+  "mean_abs_diff": 0.0,
+  "max_abs_diff": 0,
+  "pct_pixels_diff_gt12": 0.0,
+  "identical": true
+ },
+ "clip_a_curved_vs_source": {
+  "mean_abs_diff": 16.4687,
+  "max_abs_diff": 234,
+  "pct_pixels_diff_gt12": 12.4839,
+  "identical": false
+ },
+ "clip_b_final_curved_vs_control": {
+  "mean_abs_diff": 0.0163,
+  "max_abs_diff": 11,
+  "pct_pixels_diff_gt12": 0.0,
+  "identical": false
+ },
+ "caption_region_a": {
+  "diff": {
+   "mean_abs_diff": 0.0118,
+   "max_abs_diff": 3,
+   "pct_pixels_diff_gt12": 0.0,
+   "identical": false
+  },
+  "centroid_shift_px": [
+   0.0,
+   0.0
+  ],
+  "bbox_curved": [
+   40,
+   528,
+   350,
+   558
+  ],
+  "bbox_control": [
+   40,
+   528,
+   350,
+   558
+  ]
+ },
+ "caption_region_c": {
+  "diff": {
+   "mean_abs_diff": 0.0113,
+   "max_abs_diff": 3,
+   "pct_pixels_diff_gt12": 0.0,
+   "identical": false
+  },
+  "centroid_shift_px": [
+   0.0,
+   0.0
+  ],
+  "bbox_curved": [
+   40,
+   528,
+   350,
+   558
+  ],
+  "bbox_control": [
+   40,
+   528,
+   350,
+   558
+  ]
+ },
+ "q2_render_seconds": 120.8,
+ "q2_output_probe": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-كليب-ومحاذاة/أ/نهائي-Q2-كامل-دفع-مقسّم.mp4",
+  "duration": 82.048,
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "video_duration": 82.041667,
+  "has_audio": true,
+  "audio_duration": 82.048,
+  "video_codec": "h264",
+  "audio_codec": "aac"
+ },
+ "q2_caption": {
+  "after": {
+   "count": 1602,
+   "centroid": [
+    357.788,
+    1043.597
+   ],
+   "bbox": [
+    211,
+    1031,
+    508,
+    1059
+   ]
+  },
+  "control_no_push": {
+   "count": 1600,
+   "centroid": [
+    357.7,
+    1043.626
+   ],
+   "bbox": [
+    211,
+    1031,
+    508,
+    1059
+   ]
+  },
+  "before_full_burned": {
+   "count": 3897,
+   "centroid": [
+    364.585,
+    1020.946
+   ],
+   "bbox": [
+    179,
+    998,
+    539,
+    1041
+   ]
+  },
+  "centroid_shift_px": [
+   0.08800000000002228,
+   0.028999999999996362
+  ],
+  "mask_iou": 0.9975
+ },
+ "q2_scene_late_diff": {
+  "mean_abs_diff": 2.3371,
+  "max_abs_diff": 54,
+  "pct_pixels_diff_gt12": 4.0943,
+  "identical": false
+ },
+ "quality_قبل كامل (نهائي-التدريب)": {
+  "exit": 1,
+  "q2_pass": false,
+  "q2_score": 7.5,
+  "scene_edge_change": 6e-05,
+  "scene_dist": {
+   "mean": 0.00124,
+   "p75": 0.00028,
+   "active_share": 0.087,
+   "pairs": 23
+  },
+  "verdict": "dark_alive_moderate",
+  "passed": [
+   "Q1",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7"
+  ],
+  "failed": [
+   "Q2"
+  ]
+ },
+ "quality_بعد دفع مقسّم كامل": {
+  "exit": 1,
+  "q2_pass": true,
+  "q2_score": 10.0,
+  "scene_edge_change": 0.00363,
+  "scene_dist": {
+   "mean": 0.00447,
+   "p75": 0.00736,
+   "active_share": 0.957,
+   "pairs": 23
+  },
+  "verdict": "dark_alive_strong",
+  "passed": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q5",
+   "Q6",
+   "Q7"
+  ],
+  "failed": [
+   "Q4"
+  ]
+ },
+ "quality_جرافيك ميت مقصود": {
+  "exit": 1,
+  "q2_pass": false,
+  "q2_score": 7.5,
+  "scene_edge_change": 0.0,
+  "scene_dist": {
+   "mean": 1e-05,
+   "p75": 0.0,
+   "active_share": 0.0,
+   "pairs": 23
+  },
+  "verdict": "dark_alive_moderate",
+  "passed": [
+   "Q5",
+   "Q6",
+   "Q7"
+  ],
+  "failed": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ]
+ },
+ "quality_سواد حقيقي مقصود": {
+  "exit": 1,
+  "q2_pass": false,
+  "q2_score": 0.0,
+  "scene_edge_change": 0.0,
+  "scene_dist": {
+   "mean": 0.0,
+   "p75": 0.0,
+   "active_share": 0.0,
+   "pairs": 23
+  },
+  "verdict": "true_black",
+  "passed": [
+   "Q5",
+   "Q6"
+  ],
+  "failed": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q7"
+  ]
+ }
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "تدريب-خام-مركب-أصعب-ج",
+  "timeline": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "جملة-01",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 0.0,
+            "source_in": 2.0,
+            "source_out": 6.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-02",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 4.85,
+            "source_in": 11.0,
+            "source_out": 15.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-03",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 9.7,
+            "source_in": 22.0,
+            "source_out": 26.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 14.4,
+            "scale": 1
+          },
+          {
+            "id": "جملة-04",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 14.55,
+            "source_in": 31.0,
+            "source_out": 35.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": -5.6,
+            "scale": 1
+          },
+          {
+            "id": "جملة-05",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 19.4,
+            "source_in": 36.0,
+            "source_out": 40.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-06",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 24.25,
+            "source_in": 44.0,
+            "source_out": 48.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-07",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 29.1,
+            "source_in": 54.0,
+            "source_out": 58.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-08",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 33.95,
+            "source_in": 61.5,
+            "source_out": 66.35,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-09",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 38.8,
+            "source_in": 70.5,
+            "source_out": 75.35,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 6.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-10",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 43.65,
+            "source_in": 75.5,
+            "source_out": 80.35,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-11",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 48.5,
+            "source_in": 83.5,
+            "source_out": 88.35,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-12",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 53.35,
+            "source_in": 90.5,
+            "source_out": 94.85,
+            "duration": 4.35,
+            "text": "",
+            "opacity": 1,
+            "gain_db": -4.8,
+            "scale": 1
+          },
+          {
+            "id": "جملة-13",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 57.7,
+            "source_in": 95.0,
+            "source_out": 99.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-14",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 62.55,
+            "source_in": 103.0,
+            "source_out": 107.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-15",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 67.4,
+            "source_in": 120.0,
+            "source_out": 124.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          },
+          {
+            "id": "جملة-16",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 72.25,
+            "source_in": 125.0,
+            "source_out": 129.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 12.8,
+            "scale": 1
+          },
+          {
+            "id": "جملة-17",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+            "timeline_start": 77.1,
+            "source_in": 130.0,
+            "source_out": 134.85,
+            "duration": 4.85,
+            "text": "",
+            "opacity": 1,
+            "gain_db": 0.0,
+            "scale": 1
+          }
+        ]
+      },
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك1",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 3.185,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 2.025,
+            "text": "الباب يتحرك **وحده**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          },
+          {
+            "id": "ك2",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 22.317,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 2.293,
+            "text": "من خلف **الجدار**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          },
+          {
+            "id": "ك3",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 27.435,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 2.025,
+            "text": "عند نهاية **الممر**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          },
+          {
+            "id": "ك4",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 60.617,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 2.293,
+            "text": "اسمي بصوت **أمي**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          },
+          {
+            "id": "ك5",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 70.585,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 2.025,
+            "text": "يكن صوتها **أبدا**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          },
+          {
+            "id": "ك6",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 80.017,
+            "source_in": 0,
+            "source_out": null,
+            "duration": 1.933,
+            "text": "تتجه نحو **غرفتي**",
+            "opacity": 1,
+            "gain_db": 0,
+            "scale": 1
+          }
+        ]
+      }
+    ]
+  },
+  "style": "horror_cold",
+  "captions": {
+    "font_scale": 1.0
+  },
+  "audio": {},
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  },
+  "notes": [
+    {
+      "time": 0,
+      "text": "مسودة تدريب خام مركب — لا نشر دون إذن، لا B-roll بلا اعتماد"
+    }
+  ],
+  "broll": [],
+  "house_spec": {},
+  "edit_requests": [],
+  "approvals": {},
+  "provenance": {
+    "source": "خام مركب أصعب عامل ج — لا راوٍ حقيقي"
+  }
+}

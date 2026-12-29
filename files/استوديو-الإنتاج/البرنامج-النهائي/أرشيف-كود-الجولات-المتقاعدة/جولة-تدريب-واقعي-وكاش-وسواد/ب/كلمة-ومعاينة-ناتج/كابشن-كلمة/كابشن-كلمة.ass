@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 360
+PlayResY: 640
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV
+Style: Word,Almarai ExtraBold,46,&H003CC9FF,&H00FFFFFF,&H00000000,&H96000000,1,2,36,36,150
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.10,Word,,0,0,0,,{\k33}لا {\k66}تفتح {\k82}الباب
+Dialogue: 0,0:00:02.30,0:00:03.80,Word,,0,0,0,,{\k82}الطرقة {\k27}لا {\k41}ترد

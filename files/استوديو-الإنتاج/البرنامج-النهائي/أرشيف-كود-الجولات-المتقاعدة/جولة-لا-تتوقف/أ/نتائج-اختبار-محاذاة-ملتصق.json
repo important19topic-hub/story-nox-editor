@@ -1,0 +1,213 @@
+{
+ "truth_words": 129,
+ "before_v2": {
+  "errors": {
+   "n": 129,
+   "start_mae": 1.0504,
+   "start_median": 0.714,
+   "start_p90": 1.878,
+   "start_max": 2.157,
+   "start_within_50ms": 0.155,
+   "start_within_100ms": 0.155,
+   "end_mae": 1.0883
+  },
+  "stats": {
+   "count": 129,
+   "overlaps": 0,
+   "glued_lt_20ms": 34,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.0,
+   "min_dur_s": 0.355
+  },
+  "speech_segments": [
+   [
+    0.05,
+    81.94
+   ]
+  ]
+ },
+ "after_islands": {
+  "method": "word_islands_dp",
+  "errors": {
+   "n": 129,
+   "start_mae": 0.0196,
+   "start_median": 0.01,
+   "start_p90": 0.0832,
+   "start_max": 0.123,
+   "start_within_50ms": 0.868,
+   "start_within_100ms": 0.984,
+   "end_mae": 0.0179
+  },
+  "stats": {
+   "count": 129,
+   "overlaps": 0,
+   "glued_lt_20ms": 0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02,
+   "min_dur_s": 0.32
+  },
+  "islands": 129,
+  "threshold_db": -29.7,
+  "timing_repair": {
+   "before": {
+    "count": 129,
+    "overlaps": 9,
+    "glued_lt_20ms": 21,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": -0.01,
+    "min_dur_s": 0.35
+   },
+   "after": {
+    "count": 129,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.32
+   },
+   "repairs": {
+    "trimmed_tail": 21,
+    "shifted_start": 0,
+    "extended_dur": 0,
+    "capped_end": 0
+   },
+   "min_gap_s": 0.02,
+   "min_dur_s": 0.08
+  }
+ },
+ "after_anchored": {
+  "method": "sentence_anchored_islands",
+  "errors": {
+   "n": 129,
+   "start_mae": 0.011,
+   "start_median": 0.01,
+   "start_p90": 0.015,
+   "start_max": 0.037,
+   "start_within_50ms": 1.0,
+   "start_within_100ms": 1.0,
+   "end_mae": 0.0215
+  },
+  "stats": {
+   "count": 129,
+   "overlaps": 0,
+   "glued_lt_20ms": 0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.07,
+   "min_dur_s": 0.28
+  }
+ },
+ "file_repair": {
+  "words": [
+   {
+    "word": "الباب",
+    "start": 0.0,
+    "end": 0.48,
+    "sent": 0,
+    "source": "file"
+   },
+   {
+    "word": "يتحرك",
+    "start": 0.5,
+    "end": 1.38,
+    "sent": 0,
+    "source": "file"
+   },
+   {
+    "word": "وحده",
+    "start": 1.4,
+    "end": 2.0,
+    "sent": 0,
+    "source": "file"
+   }
+  ],
+  "repair": {
+   "before": {
+    "count": 3,
+    "overlaps": 1,
+    "glued_lt_20ms": 2,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": -0.4,
+    "min_dur_s": 0.6
+   },
+   "after": {
+    "count": 3,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.48
+   },
+   "repairs": {
+    "trimmed_tail": 2,
+    "shifted_start": 0,
+    "extended_dur": 0,
+    "capped_end": 0
+   },
+   "min_gap_s": 0.02,
+   "min_dur_s": 0.08
+  }
+ },
+ "checks": [
+  {
+   "check": "قبل: المشكلة موجودة (MAE بداية >0.5ث على الملتصق)",
+   "pass": true,
+   "detail": "MAE=1.0504ث"
+  },
+  {
+   "check": "قبل: كلمات ملتصقة موجودة (فجوة <20ms)",
+   "pass": true,
+   "detail": "ملتصق=34"
+  },
+  {
+   "check": "بعد: MAE بداية <0.08ث (كان >1ث)",
+   "pass": true,
+   "detail": "1.0504 ← 0.0196ث"
+  },
+  {
+   "check": "بعد: p90 خطأ البداية <0.15ث",
+   "pass": true,
+   "detail": "p90=0.0832ث أقصى=0.123ث"
+  },
+  {
+   "check": "بعد: صفر تداخل وصفر التصاق وفجوة دنيا >=20ms",
+   "pass": true,
+   "detail": "{\"count\": 129, \"overlaps\": 0, \"glued_lt_20ms\": 0, \"nonmonotonic_starts\": 0, \"min_gap_s\": 0.02, \"min_dur_s\": 0.32}"
+  },
+  {
+   "check": "مراسٍ جمل: MAE بداية <0.08ث وصفر تداخل/التصاق",
+   "pass": true,
+   "detail": "MAE=0.011ث مراسٍ=17"
+  },
+  {
+   "check": "مراسٍ من مشروع التدريب (17 كليبًا = 17 سطرًا)",
+   "pass": true,
+   "detail": "مراسٍ=17"
+  },
+  {
+   "check": "لا مراسٍ مخمّنة لسكربت سطر واحد بلا تغطية كابشن",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ملف كلمات متداخل/ملتصق يُفكّ بلا تحريك البدايات",
+   "pass": true,
+   "detail": "{\"count\": 3, \"overlaps\": 0, \"glued_lt_20ms\": 0, \"nonmonotonic_starts\": 0, \"min_gap_s\": 0.02, \"min_dur_s\": 0.48}"
+  },
+  {
+   "check": "كابشن تناسبي: صفر التصاق بعد الفك",
+   "pass": true,
+   "detail": "{\"count\": 6, \"overlaps\": 0, \"glued_lt_20ms\": 0, \"nonmonotonic_starts\": 0, \"min_gap_s\": 0.02, \"min_dur_s\": 0.289}"
+  },
+  {
+   "check": "صمت: الجزر مرفوضة معلنة (رجوع v2 لا اختراع)",
+   "pass": true,
+   "detail": "جزر 0 مقابل 6 كلمة (نسبة 0.00 خارج (0.6, 1.5)) — رجوع للمحاذاة الطيفية"
+  },
+  {
+   "check": "نغمة متصلة بلا فجوات: الجزر مرفوضة معلنة",
+   "pass": true,
+   "detail": "جزر=None نسبة=0.0"
+  }
+ ],
+ "passed": "12/12"
+}

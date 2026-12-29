@@ -1,0 +1,174 @@
+{
+ "folder": "جولة-غراف-وتمديد-وجلد",
+ "original_location": "جولة-غراف-وتمديد-وجلد",
+ "canonical_module": "البرنامج-النهائي/غراف-لكل-كليب.py + البرنامج-النهائي/تمديد-وجلد.py",
+ "archived_at_utc": "2026-12-20T14:34:15.876868+00:00",
+ "files": [
+  {
+   "rel": "proof-نهائي.json",
+   "sha256": "d5b0bef81b7e39826f8420a628a410f252ef2c1ad296bbe63362ac254df7b811",
+   "bytes": 2307
+  },
+  {
+   "rel": "بيان-مرجعي.json",
+   "sha256": "b60899e0ccdaab1ba884a126f72b814b25b34124d5d4336f486d3aa46ab960c5",
+   "bytes": 46340
+  },
+  {
+   "rel": "تصدير-رئيسي.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "rel": "تصدير-رئيسي.json",
+   "sha256": "35bf7c818f6ecb920a1aca85734a87f3616a8b1a4a53879c7b6593d97a7a4594",
+   "bytes": 20800
+  },
+  {
+   "rel": "تصدير-غراف.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "rel": "تصدير-غراف.json",
+   "sha256": "baa36b600ebf466d1ddb4ae45cf7ffff4bee34d40d25af5f9f8b0d35992cec5c",
+   "bytes": 6343
+  },
+  {
+   "rel": "تقرير-التدريب-ج.txt",
+   "sha256": "64062ba2d86e15f5568eb3dd9b2f44fbf3f3881ef975cfa6ba9d851c65ca16da",
+   "bytes": 5564
+  },
+  {
+   "rel": "تنظيف-صوت.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "rel": "تنظيف-صوت.json",
+   "sha256": "ad871f889f0be94a3b925f10fbb2e5b0988ceecbe6136ea1c7143c268bf74dcb",
+   "bytes": 1506
+  },
+  {
+   "rel": "توليد-وتدريب-ج.py",
+   "sha256": "038a55efc5cf7af4163c76ac9e89f360ef6a44a0694f403408f14d84dfded1f2",
+   "bytes": 11121
+  },
+  {
+   "rel": "جودة-Q.json",
+   "sha256": "b3cfc86a1f01c4c4f66cd7a8a5b97e9c264cebbc8890dce35dd0f0ed2bd1ad21",
+   "bytes": 23010
+  },
+  {
+   "rel": "سكربت-المحفوظ.txt",
+   "sha256": "be72c34e661627911f66cfd238ea54f30a53986638e4c6bc08de5a4f8101b56e",
+   "bytes": 1161
+  },
+  {
+   "rel": "محاذاة-كلمات.json",
+   "sha256": "9e1b49b0b8448d1d2e476c0f2618dd311e94d3704ac36cb243efa24776698a57",
+   "bytes": 1216
+  },
+  {
+   "rel": "مشروع-التدريب.json",
+   "sha256": "16d10a27baa2f99309385e956138ad052d8182864d4b428c65a7744c5a2e037e",
+   "bytes": 11496
+  },
+  {
+   "rel": "مشروع-غراف-دمج.json",
+   "sha256": "ff12a4fb8df75c03b4e46b81e95d19e2c75d34db2b4b9ceb79cc664464995290",
+   "bytes": 2634
+  },
+  {
+   "rel": "مقارنة-بالبيان.json",
+   "sha256": "52cdb4f08336952d82dbba19528e902fcf735b2eafc0e189037975611c0350c4",
+   "bytes": 10639
+  },
+  {
+   "rel": "مقارنة-بالبيان.py",
+   "sha256": "1c8cdf69843f6fe98fe5040e6ad5b56625378fbf5a6e8735734b7f2b599d9eea",
+   "bytes": 3482
+  },
+  {
+   "rel": "ناتج/أجزاء-تصدير-مقسم/manifest.json",
+   "sha256": "193135a97c618a03cfa2d54f8ca388b32f6d7eaee3ccfc070ffe7007bfec2e00",
+   "bytes": 1932
+  },
+  {
+   "rel": "ناتج/أجزاء-تصدير-مقسم/وصل.txt",
+   "sha256": "0ea0be62ccf4baf707778d4b20e59d66929fb4680deb48d45b63f5bf2ad08305",
+   "bytes": 1602
+  },
+  {
+   "rel": "ناتج/تقرير-الخط-الموحد.json",
+   "sha256": "c57bb07722ef303134cf80e8a6af6c2d320de02d01445e0dbb10c3f80f4f590d",
+   "bytes": 4814
+  },
+  {
+   "rel": "ناتج/حالة-الخط.json",
+   "sha256": "0fe077a1d42ffb3706d28036aeb70bd0e168bbf30ff22ddc6186de0c425fd9fe",
+   "bytes": 3413
+  },
+  {
+   "rel": "ناتج/سجل-برهان.jsonl",
+   "sha256": "e7091d00f770aa6c65f2377204a38098f74532e0ad4366c6ddafc82a8e05a8a5",
+   "bytes": 1572
+  },
+  {
+   "rel": "ناتج/كابشن-طبقي.ass",
+   "sha256": "d94993f52b569a7185825e4593556bf3bdaa25f33e69dc76ddc2888a9d19f62c",
+   "bytes": 933
+  },
+  {
+   "rel": "ناتج/كابشن-طبقي.srt",
+   "sha256": "48e5bbba22738f7948d99fdb90284595e59c413d8d4bb457aa09ad8c705b3f14",
+   "bytes": 361
+  },
+  {
+   "rel": "ناتج/كابشن-طبقي.vtt",
+   "sha256": "26ee1023ca7897225d43bc434a279a19c8291b5d24c9fd1816b4aae43b01fc70",
+   "bytes": 357
+  },
+  {
+   "rel": "ناتج/كابشن-هرمي.ass",
+   "sha256": "7b555361f2f5ebd16d80b3218d049c312c92968760cedf076d1b923790d5ea3f",
+   "bytes": 1296
+  },
+  {
+   "rel": "ناتج/نهائي-بكابشن-proof.json",
+   "sha256": "0214269f488c1997c76a69695df153f6d71634359690ccf650a6f518845a0a7e",
+   "bytes": 2334
+  },
+  {
+   "rel": "ناتج-غراف/تقرير-الخط-الموحد.json",
+   "sha256": "30faa147c53af14a7a3de2a1536b4b02e51ac800afcec3501ac26180c454285b",
+   "bytes": 4761
+  },
+  {
+   "rel": "ناتج-غراف/حالة-الخط.json",
+   "sha256": "f8f342d742538062adb7a6381b3cca9a1dcb8b253fcf2404539739bb26e70315",
+   "bytes": 3376
+  },
+  {
+   "rel": "ناتج-غراف/سجل-برهان.jsonl",
+   "sha256": "497188daa7512a3e808c94077b0d755ae125475e07fe4e9f8370599d58b5cee3",
+   "bytes": 534
+  },
+  {
+   "rel": "ناتج-غراف/كابشن-هرمي.ass",
+   "sha256": "5b1ca310b07705c03621cf71e7f79ae09cc8b1abd5955e773793734b379e4cb0",
+   "bytes": 727
+  },
+  {
+   "rel": "ناتج-غراف/نهائي-بكابشن-proof.json",
+   "sha256": "0e8b2c1c08d9f6ac73e1cf0e2dce7573d59f3b836cbb2b90f2820e7b3d008b1f",
+   "bytes": 2079
+  },
+  {
+   "rel": "نهائي-التدريب-proof.json",
+   "sha256": "0e110ace84de43415be6bd446528e060ca90a24b4be44d26beef6688c8831112",
+   "bytes": 2135
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

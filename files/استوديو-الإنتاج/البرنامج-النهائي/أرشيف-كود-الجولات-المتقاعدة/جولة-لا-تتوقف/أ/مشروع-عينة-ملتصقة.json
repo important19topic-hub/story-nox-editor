@@ -1,0 +1,82 @@
+{
+ "schema": "story-nox-unified/2",
+ "name": "عينة-محاذاة-نهائي-ملتصق",
+ "timeline": {
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "tracks": [
+   {
+    "id": "رئيسي",
+    "kind": "video",
+    "z_order": 0,
+    "muted": false,
+    "hidden": false,
+    "clips": [
+     {
+      "id": "جملة-01",
+      "kind": "video",
+      "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+      "timeline_start": 0.0,
+      "source_in": 2.0,
+      "source_out": 6.85,
+      "duration": 4.85,
+      "text": "",
+      "opacity": 1,
+      "gain_db": 0.0,
+      "scale": 1
+     },
+     {
+      "id": "جملة-02",
+      "kind": "video",
+      "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+      "timeline_start": 4.85,
+      "source_in": 11.0,
+      "source_out": 15.85,
+      "duration": 4.85,
+      "text": "",
+      "opacity": 1,
+      "gain_db": 0.0,
+      "scale": 1
+     },
+     {
+      "id": "جملة-03",
+      "kind": "video",
+      "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+      "timeline_start": 9.7,
+      "source_in": 22.0,
+      "source_out": 26.85,
+      "duration": 4.85,
+      "text": "",
+      "opacity": 1,
+      "gain_db": 14.4,
+      "scale": 1
+     }
+    ]
+   }
+  ]
+ },
+ "style": "horror_cold",
+ "captions": {
+  "font_scale": 1.0
+ },
+ "audio": {},
+ "export": {
+  "targets": [
+   "draft"
+  ]
+ },
+ "notes": [
+  {
+   "time": 0,
+   "text": "مسودة تدريب خام مركب — لا نشر دون إذن، لا B-roll بلا اعتماد"
+  }
+ ],
+ "broll": [],
+ "house_spec": {},
+ "edit_requests": [],
+ "approvals": {},
+ "provenance": {
+  "source": "خام مركب أصعب عامل ج — لا راوٍ حقيقي"
+ }
+}

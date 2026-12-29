@@ -1,0 +1,15 @@
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/فارغة.png'
+duration 0.300
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-001.png'
+duration 0.327
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-002.png'
+duration 0.655
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-003.png'
+duration 1.018
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-004.png'
+duration 0.818
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-005.png'
+duration 0.273
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-006.png'
+duration 0.609
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-كلمة-متراكب/كابشن-كلمة/صور-حالات/حالة-006.png'

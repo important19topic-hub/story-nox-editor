@@ -1,0 +1,102 @@
+{
+ "x": {
+  "property": "x",
+  "points": [
+   {
+    "t": 0,
+    "value": -130,
+    "interp": "bezier"
+   },
+   {
+    "t": 2,
+    "value": 130,
+    "interp": "bezier"
+   },
+   {
+    "t": 4,
+    "value": -40,
+    "interp": "linear"
+   }
+  ]
+ },
+ "y": {
+  "property": "y",
+  "points": [
+   {
+    "t": 0,
+    "value": 90,
+    "interp": "bezier"
+   },
+   {
+    "t": 2,
+    "value": -110,
+    "interp": "bezier"
+   },
+   {
+    "t": 4,
+    "value": 20,
+    "interp": "linear"
+   }
+  ]
+ },
+ "scale": {
+  "property": "scale",
+  "points": [
+   {
+    "t": 0,
+    "value": 0.65,
+    "interp": "bezier"
+   },
+   {
+    "t": 2,
+    "value": 1.55,
+    "interp": "bezier"
+   },
+   {
+    "t": 4,
+    "value": 1.0,
+    "interp": "linear"
+   }
+  ]
+ },
+ "opacity": {
+  "property": "opacity",
+  "points": [
+   {
+    "t": 0,
+    "value": 0.35,
+    "interp": "linear"
+   },
+   {
+    "t": 1,
+    "value": 1.0,
+    "interp": "linear"
+   },
+   {
+    "t": 4,
+    "value": 0.85,
+    "interp": "linear"
+   }
+  ]
+ },
+ "speed": {
+  "property": "speed",
+  "points": [
+   {
+    "t": 0,
+    "value": 0.6,
+    "interp": "bezier"
+   },
+   {
+    "t": 2,
+    "value": 2.2,
+    "interp": "bezier"
+   },
+   {
+    "t": 4,
+    "value": 1.0,
+    "interp": "linear"
+   }
+  ]
+ }
+}

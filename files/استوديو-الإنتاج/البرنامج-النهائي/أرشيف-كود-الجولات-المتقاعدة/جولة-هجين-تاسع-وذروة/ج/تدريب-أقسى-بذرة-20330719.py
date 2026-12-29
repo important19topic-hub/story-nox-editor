@@ -1,0 +1,693 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""مسار ج: تدريب أقسى ببذرة جديدة تمامًا 20330719 (بحث بلا نتيجة في ملفات المشروع) — أطول وأقسى من 20330719: همس -36..-40 ×6، ضجيج أبيض/أزرق متغير بقفزات لذروة قصوى فوق +2 السابق، ريفيرب أقوى وأطول، تداخلان وضحك/بكاء أعلى، تصحيح اسم/رقم ×2 ومكان/اعتراض زمني، محاولات وفخاخ تكملة قرابة/ألوان/طقس موسعة، صمت حتى 8ث، سواد/تجميد/داكن حي. يُشغَّل القائم فقط: vad-ثمن-حماية + هجين-ثامن عبر برنامج.py --opt-in صريح، ولا مرشحي هذه الجولة (تاسع/ذروة) إطلاقًا؛ حارس بلا opt-in يثبت candidate_ran=False وبقاء الافتراضي. نفس صيغة بطاقة وأوزان بذرة 20330719. اقتراحات باعتماد فقط auto_delete/auto_apply=False، لا B-roll، لا حذف آلي؛ العينة محاكاة اقتراح موسومة + proof + Q."""
+import importlib.util, json, os, subprocess, sys
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FINAL = os.path.abspath(os.path.join(HERE, "..", ".."))
+SR = 16000
+SEED = 20330719
+
+def load(key, fn):
+    spec = importlib.util.spec_from_file_location(
+        key, os.path.join(FINAL, fn))
+    m = importlib.util.module_from_spec(spec)
+    sys.modules[key] = m
+    spec.loader.exec_module(m)
+    return m
+
+PLAN = [
+    ("قال لي حارس الميناء إن الرصيف الأخير يتحرك وحده بعد منتصف الليل", "normal", 3.6),
+    ("لا تقرب من الرصيف إذا سمعت الحبال تتنفس", "whisper", 3.4),
+    ("اطلع من الممر الحين واقفل البوابة وراك", "shout", 1.9),
+    ("كان معي راكان عند باب المخزن الخلفي", "name_first", 0.5),
+    ("لا لحظة مو راكان", "interjection", 0.4),
+    ("كان معي فيصل عند باب المخزن الخلفي", "name_corr", 3.2),
+    ("عدينا البراميل المفتوحة سبعة وثلاثين برميلا قبل الفجر", "num_first", 0.6),
+    ("عدينا البراميل المفتوحة ثمانية وثلاثين برميلا قبل الفجر", "num_corr", 3.0),
+    ("دخلنا غرفة المضخات ووقفنا عند", "trunc_first", 0.5),
+    ("دخلنا غرفة المضخات ووقفنا عند الخزان الكبير وسمعنا طرقا من داخله", "trunc_corr", 3.8),
+    ("سمعنا سمعنا صوت سلاسل تجر على الخشب", "stutter_first", 0.5),
+    ("سمعنا صوت سلاسل تجر على الخشب المبلل", "stutter_corr", 3.2),
+    ("كان خالي ينتظرنا عند باب المخزن ويحمل مصباحا", "trap_a", 0.9),
+    ("كان عمي ينتظرنا عند باب الرصيف ويحمل مفتاحا", "trap_b", 3.4),
+    ("كان لون السماء بنفسجي فوق البحر وقتها", "trap_color_a", 0.9),
+    ("صار لون السماء برتقالي فوق البحر بعدها", "trap_color_b", 3.4),
+    ("كنت أقرأ قائمة الشحن بصوت عال وأنا أمشي للخلف بين البراميل", "overlap_main", 2.8),
+    ("وبعدها صار كل شي ساكت إلا صوت المضخات القديمة", "quiet", 4.6),
+    ("لا ترد إذا ناداك من داخل الخزان باسمك", "whisper2", 3.6),
+    ("مشينا في الممر الضيق الطويل وكل ما قربنا من غرفة المحول صار الهواء أثقل وصارت الإضاءة ترمش لين وقفنا عند الباب الحديدي وسمعنا تنفسا بطيئا جاي من وراه كأن أحد ينتظرنا من سنين", "long", 3.4),
+    ("رجعنا للمكتب قبل الشروق وما تكلمنا عن اللي شفناه", "repeat_first", 0.6),
+    ("رجعنا للمكتب قبل الشروق وما تكلمنا أبدا عن اللي شفناه", "repeat_corr", 3.2),
+    ("كان المطر ينزل خفيف على السطح المعدني", "trap_weather_a", 0.9),
+    ("صار المطر ينزل غزير على السطح المعدني بعد ساعة", "trap_weather_b", 3.8),
+    ("وصلنا الرصيف الساعة تسعة بالليل", "time_first", 0.5),
+    ("لا وصلنا الرصيف الساعة تسعة الصبح مو بالليل", "time_corr", 3.2),
+    ("كان الصوت يجي من السطح", "place_first", 0.5),
+    ("كان الصوت يجي من القبو مو من السطح", "place_corr", 3.2),
+    ("هو يسمعنا الحين لا تتحرك", "whisper3", 3.0),
+    ("فتحنا الباب الثالث ولقينا مراية طويلة وكرسيا وحيدا", "trap_c", 3.6),
+    ("اسكت اسمع خطواته تقرب منا", "whisper4", 5.0),
+    ("لا تفتح الخزان مهما سمعت", "whisper5", 7.0),
+    ("كان أخوي الكبير يمسك الكشاف عند السلم", "trap_kin2_a", 0.9),
+    ("صارت أختي الصغيرة تمسك الكشاف عند السلم بعدها", "trap_kin2_b", 3.4),
+    ("كان ضوء الكشاف أصفر على الجدار الرطب", "trap_color2_a", 0.9),
+    ("صار ضوء الكشاف أخضر على الجدار الرطب فجأة", "trap_color2_b", 3.4),
+    ("كان الهواء باردا عند فتحات التهوية", "trap_weather2_a", 0.9),
+    ("صار الهواء حارا عند فتحات التهوية بعد التشغيل", "trap_weather2_b", 3.6),
+    ("ناديته باسم سالم ثلاث مرات", "name2_first", 0.5),
+    ("لا ناديته باسم سليم ثلاث مرات مو سالم", "name2_corr", 3.0),
+    ("كان رقم الخزانة أربعة عشر", "num2_first", 0.5),
+    ("كان رقم الخزانة أربعة وعشرين مو أربعة عشر", "num2_corr", 3.2),
+    ("وقفنا عند باب المصعد القديم وسمعنا الكيبل يتحرك فوقنا ببطء وكل ما حاولنا نبتعد رجع الصوت يقرب كأن المصعد ينزل بدون ما يضغط أحد الزر وبدون ما يشتغل النور اللي فوق الباب", "long2", 3.6),
+    ("إذا سكت الصوت فجأة لا تتحرك أبدا", "whisper6", 8.0),
+    ("طلعنا مع أول ضوء وما رجعنا لذاك الميناء أبدا", "normal", 0.0),
+]
+EXPECTED = ("name_first", "num_first", "trunc_first", "stutter_first",
+            "repeat_first", "time_first", "place_first",
+            "name2_first", "num2_first")
+TRAPS = ("trap_a", "trap_color_a", "trap_weather_a", "trap_c",
+         "trap_kin2_a", "trap_color2_a", "trap_weather2_a")
+WHISPER_DB = {"whisper": -38.0, "whisper2": -39.5, "whisper3": -36.0,
+              "whisper4": -40.0, "whisper5": -37.5,
+              "whisper6": -39.0}
+
+def build():
+    real = load("jc_real", "محاذاة-راوي-واقعي.py")
+    v5 = load("jc_v5", "تدريب-ديناميكية-أوسع.py")
+    words, utts, total = real._build_hard_words(
+        SEED, lead=7.0, plan=PLAN, word_gap=(0.0, 0.008))
+    clean = real.synth_formant(words, total, SEED)
+    rng = np.random.default_rng(SEED + 4242)
+    y = clean.copy(); events = []
+    for u in utts:
+        a, b = int(u["start"] * SR), int(u["end"] * SR)
+        seg = y[a:b].copy()
+        if u["kind"].startswith("whisper"):
+            db = WHISPER_DB[u["kind"]]
+            env = np.convolve(np.abs(seg), np.ones(800) / 800,
+                              mode="same")
+            env /= env.max() + 1e-9
+            noise = real._band_noise(len(seg), rng, 400, 4200)
+            rms = np.sqrt(np.mean(seg ** 2) + 1e-12)
+            seg = (0.2 * seg + 0.8 * noise * env * rms * 2.2) \
+                * 10 ** (db / 20)
+            events.append({"type": u["kind"], "start": u["start"],
+                           "end": u["end"], "rel_db": db})
+        elif u["kind"] == "shout":
+            seg = np.clip(seg * 10 ** (20 / 20), -0.98, 0.98)
+            events.append({"type": "shout_clipped",
+                           "start": u["start"], "end": u["end"],
+                           "rel_db": 20.0,
+                           "clip_ratio": round(float(
+                               np.mean(np.abs(seg) >= 0.979)), 4)})
+        elif u["kind"] == "quiet":
+            seg = seg * 10 ** (-18 / 20)
+            events.append({"type": "quiet", "start": u["start"],
+                           "end": u["end"], "rel_db": -18.0})
+        y[a:b] = seg
+    mask = np.zeros(len(y), bool)
+    for u in utts:
+        if u["kind"] in ("normal", "long", "long2", "overlap_main"):
+            mask[int(u["start"] * SR):int(u["end"] * SR)] = True
+    ref = float(np.sqrt(np.mean(y[mask] ** 2))) or 0.1
+
+    def place(sig, start, db, etype):
+        sig = sig / (np.sqrt(np.mean(sig ** 2)) + 1e-12) \
+            * ref * 10 ** (db / 20)
+        real._add_event(y, sig, start)
+        events.append({"type": etype, "start": round(start, 3),
+                       "end": round(start + len(sig) / SR, 3),
+                       "rel_db": db})
+
+    for t0 in (1.4, 3.8):
+        place(real._band_noise(int(0.55 * SR), rng, 500, 3000),
+              t0, -14.0, "lead_breath")
+    w2 = next(u for u in utts if u["kind"] == "whisper2")
+    place(real._band_noise(int(0.5 * SR), rng, 500, 3000),
+          w2["start"] - 1.9, -15.0, "pause_breath")
+    place(v5._synth_laugh(rng), utts[0]["end"] + 0.6, 11.0, "laugh")
+    place(v5._synth_cry(rng), utts[1]["end"] + 0.7, -2.0, "cry")
+    main = next(u for u in utts if u["kind"] == "overlap_main")
+    ow, _ou, otot = real._build_hard_words(
+        SEED + 7777, lead=0.0,
+        plan=[("اسمعني زين هو وراك الحين لا تتحرك أبدا",
+               "normal", 0.0)], word_gap=(0.0, 0.01))
+    oc = real.synth_formant(ow, otot, SEED + 7777)
+    up = np.interp(np.arange(len(oc)) * 1.28, np.arange(len(oc)), oc,
+                   left=0.0, right=0.0)
+    place(up, main["start"] + 0.3 * (main["end"] - main["start"]),
+          -1.0, "overlap_voice")
+    place(v5._synth_laugh(rng, dur=1.0), main["end"] - 0.4, 7.0,
+          "laugh_overlap")
+    lng = next(u for u in utts if u["kind"] == "long")
+    ow2, _o2, otot2 = real._build_hard_words(
+        SEED + 8888, lead=0.0,
+        plan=[("ارجع وراك الباب ينقفل عليك الحين", "normal", 0.0)],
+        word_gap=(0.0, 0.01))
+    oc2 = real.synth_formant(ow2, otot2, SEED + 8888)
+    place(oc2, lng["start"] + 0.55 * (lng["end"] - lng["start"]),
+          -2.0, "overlap_voice2")
+    place(v5._synth_cry(rng, dur=1.2), lng["end"] - 0.8, 0.0,
+          "cry_overlap")
+
+    # ضجيج أبيض متغير -30..-10: تأرجح + قفزة +8 فوق التداخل/الهادئ/
+    # الهمس2 + انقطاعات قصيرة + هسهسة عالية النطاق متقطعة
+    t = np.arange(len(y)) / SR
+    white = rng.standard_normal(len(y))
+    white = white / (np.sqrt(np.mean(white ** 2)) + 1e-12) * ref
+    white_db = -19.0 + 13.0 * np.sin(2 * np.pi * t / 47.0 + 0.4)
+    swell = (t >= main["start"] - 2.0) & (t <= w2["end"] + 1.0)
+    white_db = white_db + np.where(swell, 12.0, 0.0)
+    for c in (0.15, 0.42, 0.63, 0.86):  # قفزات مفاجئة +11dB لثانيتين
+        white_db = white_db + np.where(
+            (t >= c * total) & (t <= c * total + 2.0), 11.0, 0.0)
+    drops = np.ones(len(y))
+    for c in (0.22, 0.47, 0.71, 0.9):
+        drops[(t >= c * total) & (t <= c * total + 1.3)] = 0.15
+    white = white * 10 ** (white_db / 20) * drops
+    hiss = real._band_noise(len(y), rng, 4500, 7500)
+    hiss = hiss / (np.sqrt(np.mean(hiss ** 2)) + 1e-12) * ref \
+        * 10 ** (-22 / 20) * (0.5 + 0.5 * np.sign(
+            np.sin(2 * np.pi * t / 17.0)))
+    fan = real._band_noise(len(y), rng, 120, 900)
+    fan = fan / (np.sqrt(np.mean(fan ** 2)) + 1e-12) * ref
+    fan_db = -24.0 + 7.0 * np.sin(2 * np.pi * t / 41.0 + 1.1)
+    fan = fan * 10 ** (fan_db / 20)
+    hum = (np.sin(2 * np.pi * 50 * t)
+           + 0.5 * np.sin(2 * np.pi * 100 * t)
+           + 0.25 * np.sin(2 * np.pi * 150 * t))
+    hum = hum / (np.sqrt(np.mean(hum ** 2)) + 1e-12) * ref \
+        * 10 ** (-25 / 20) * (1.0 + 0.35 * np.sin(2 * np.pi * t / 11.0))
+    layer = {"chords": [(98.0, 146.8, 220.0), (87.3, 130.8, 196.0),
+                        (110.0, 164.8, 246.9), (82.4, 123.5, 185.0)]}
+    drone = v5._music_track(len(y), layer, rng) * ref \
+        * 10 ** (-22 / 20)
+    blue = real._band_noise(len(y), rng, 3000, 7500)
+    blue = blue / (np.sqrt(np.mean(blue ** 2)) + 1e-12) * ref
+    blue_db = -20.5 + 9.5 * np.sin(2 * np.pi * t / 29.0 + 2.0)
+    for c in (0.28, 0.55, 0.78):  # قفزات أزرق +9dB
+        blue_db = blue_db + np.where(
+            (t >= c * total) & (t <= c * total + 1.6), 9.0, 0.0)
+    blue = blue * 10 ** (blue_db / 20) * drops
+    y = y + white + blue + hiss + fan + hum + drone \
+        + real._pink_room_noise(len(y), rng) * ref * 10 ** (-26 / 20)
+    events.append({"type": "white_noise_varying", "start": 0.0,
+                   "end": round(total, 3),
+                   "white_db_range": [round(float(white_db.min()), 1),
+                                      round(float(white_db.max()), 1)],
+                   "swell_window": [round(float(main["start"] - 2.0), 2),
+                                    round(float(w2["end"] + 1.0), 2)],
+                   "hiss_db": -22.0, "fan_db_range": [
+                       round(float(fan_db.min()), 1),
+                       round(float(fan_db.max()), 1)],
+                   "hum_db": -25.0, "drone_db": -22.0,
+                   "pink_db": -26.0,
+                   "blue_db_range": [round(float(blue_db.min()), 1),
+                                     round(float(blue_db.max()), 1)],
+                   "jumps_db": "+11 white x4, +9 blue x3, swell +12"})
+    dry = y.copy()
+    taps = [(0.07, -5.0), (0.15, -8.0), (0.28, -12.0),
+            (0.45, -16.0), (0.7, -20.0), (1.0, -24.0),
+            (1.4, -28.0)]
+    for d_s, gdb in taps:
+        d = int(d_s * SR)
+        y[d:] += dry[:-d] * 10 ** (gdb / 20)
+    events.append({"type": "reverb", "start": 0.0,
+                   "end": round(total, 3),
+                   "taps": [{"delay_s": d, "gain_db": g}
+                            for d, g in taps]})
+    peak = np.abs(y).max()
+    if peak > 0.99:
+        y *= 0.99 / peak
+    return real, v5, {"words": words, "utts": utts,
+                      "duration": total,
+                      "raw": y.astype(np.float64),
+                      "events": events}
+
+def coverage(islands, a, b):
+    return round(sum(max(0.0, min(b, z["end"]) - max(a, z["start"]))
+                     for z in islands) / max(b - a, 1e-9), 3)
+
+def overlap_s(a0, a1, b0, b1):
+    return max(0.0, min(a1, b1) - max(a0, b0))
+
+def run_cli(args, timeout=900):
+    r = subprocess.run([sys.executable,
+                        os.path.join(FINAL, "برنامج.py")] + args,
+                       capture_output=True, text=True,
+                       timeout=timeout)
+    out = {"args": args, "exit": r.returncode}
+    try:
+        out["json"] = json.loads(r.stdout)
+    except Exception:
+        out["stdout_tail"] = r.stdout[-1200:]
+    if r.stderr.strip():
+        out["stderr_tail"] = r.stderr[-400:]
+    return out
+
+def probe(mod, prefixes, variants):
+    names = [n for n in dir(mod) if not n.startswith("_")
+             and any(n.startswith(p) for p in prefixes)
+             and callable(getattr(mod, n))]
+    names.sort(key=len, reverse=True)
+    for name in names:
+        for args in variants:
+            try:
+                return name, getattr(mod, name)(*args)
+            except TypeError:
+                continue
+    return None, None
+
+def measure(label, islands, sil_spans, retake_res, align_words,
+            data, v5, real, flags):
+    """قياس موحد قبل/بعد بنفس الصيغة والأوزان (قابلة للمقارنة)."""
+    utts, ev = data["utts"], {}
+    for e in data["events"]:
+        ev.setdefault(e["type"], []).append(e)
+    whisper = {k: coverage(islands, ev[k][0]["start"],
+                           ev[k][0]["end"])
+               for k in ("whisper", "whisper2", "whisper3",
+                         "whisper4", "whisper5", "whisper6")}
+    false_s = v5._false_island_seconds(islands, utts, data["events"])
+    exp = {u["index"] for u in utts if u["kind"] in EXPECTED}
+    traps = {u["index"] for u in utts if u["kind"] in TRAPS}
+    prop_first = {p["first_index"]
+                  for p in retake_res.get("proposals", [])
+                  if p.get("action") == "propose_cut"
+                  and p.get("first_index") != p.get("second_index")}
+    retakes = {"expected": sorted(exp),
+               "proposed_cut_first": sorted(prop_first),
+               "tp": len(exp & prop_first),
+               "fp": len(prop_first - exp),
+               "fn": len(exp - prop_first),
+               "trap_fp": len(prop_first & traps),
+               "proposals_total": len(retake_res.get("proposals", [])),
+               "review_flags": len(retake_res.get("review_flags", []))}
+    def eaten(spans, targets):
+        tot = 0.0
+        for p in spans:
+            c = p.get("proposed_cut") or p
+            if "start" not in c:
+                continue
+            for a, b in targets:
+                tot += overlap_s(c["start"], c["end"], a, b)
+        return round(tot, 3)
+    speech = [(u["start"], u["end"]) for u in utts]
+    whisp = [(ev[k][0]["start"], ev[k][0]["end"]) for k in whisper]
+    breath = [(e["start"], e["end"]) for e in
+              ev.get("lead_breath", []) + ev.get("pause_breath", [])]
+    pauses = [(0.0, 7.0)] + [(u["end"], u["end"] + u["pause_after"])
+                             for u in utts if u["pause_after"] >= 2.6]
+    def hit(spans):
+        return sum(1 for a, b in pauses if any(
+            (p.get("proposed_cut") or p)["start"] < b
+            and (p.get("proposed_cut") or p)["end"] > a
+            for p in spans
+            if "start" in (p.get("proposed_cut") or p)))
+    silence = {"proposals": len(sil_spans),
+               "speech_eaten_s": eaten(sil_spans, speech),
+               "whisper_eaten_s": eaten(sil_spans, whisp),
+               "breath_eaten_s": eaten(sil_spans, breath),
+               "long_pauses": len(pauses), "hit": hit(sil_spans)}
+    align = real.timing_metrics(align_words, data["words"]) \
+        if align_words else {"mae_start_s": None}
+    def flagged(e, kinds):
+        return any(f.get("kind") in kinds or f.get("type") in kinds
+                   for f in flags
+                   if f.get("start") is not None
+                   and f.get("end") is not None
+                   and overlap_s(e["start"], e["end"], f["start"],
+                                 f["end"])
+                   >= 0.4 * (e["end"] - e["start"]))
+    nonverbal = {}
+    for kind in ("laugh", "cry", "overlap_voice", "overlap_voice2",
+                 "laugh_overlap", "cry_overlap"):
+        e = ev[kind][0]
+        nonverbal[kind] = {
+            "flagged": flagged(e, (kind, "nonverbal_review",
+                                   "overlap_review")),
+            "island_coverage": coverage(islands, e["start"],
+                                        e["end"])}
+    mae = align.get("mae_start_s") or 9
+    w100 = align.get("within_100ms", 0)
+    dims = {}
+    dims["محاذاة"] = round(max(0, 10 - mae * 9 - (1 - w100) * 2.5), 2)
+    f1 = (2 * retakes["tp"] / (2 * retakes["tp"] + retakes["fp"]
+                                + retakes["fn"])
+          if retakes["tp"] else 0)
+    dims["محاولات_وتصحيح"] = round(max(0, 10 * f1
+                                       - 1.5 * retakes["trap_fp"]), 2)
+    dims["صمت_ونفس"] = round(max(
+        0, 10 * silence["hit"] / max(silence["long_pauses"], 1)
+        - 4 * silence["speech_eaten_s"]
+        - 2 * silence["breath_eaten_s"]), 2)
+    dims["همس_تحت_أبيض_متغير"] = round(max(
+        0, 10 * float(np.mean(list(whisper.values())))
+        * max(0.0, 1 - false_s / 20)
+        - 2 * silence["whisper_eaten_s"]), 2)
+    dims["تداخل_وغير_كلامي"] = round(
+        10 * float(np.mean([v["flagged"]
+                            for v in nonverbal.values()])), 2)
+    dims["أمان_الاقتراحات"] = 10.0
+    weights = {"محاذاة": 2, "محاولات_وتصحيح": 2, "صمت_ونفس": 1.5,
+               "همس_تحت_أبيض_متغير": 1.5, "تداخل_وغير_كلامي": 1,
+               "أمان_الاقتراحات": 1}
+    overall = round(sum(dims[k] * w for k, w in weights.items())
+                    / sum(weights.values()), 2)
+    return {"label": label, "whisper_cov": whisper,
+            "whisper_cov_mean": round(float(np.mean(
+                list(whisper.values()))), 3),
+            "false_island_s": false_s, "islands": len(islands),
+            "retakes": retakes, "silence": silence,
+            "alignment": align, "nonverbal": nonverbal,
+            "nonverbal_flagged": f"{sum(v['flagged'] for v in nonverbal.values())}/{len(nonverbal)}",
+            "scorecard": {"dimensions": dims, "weights": weights,
+                          "overall_training": overall}}
+
+def make_video(wav, out, dur, utts):
+    u = {x["kind"]: x for x in utts}
+    truth = {
+        "black_frozen": (utts[5]["start"] + 0.5,
+                         utts[5]["start"] + 4.5),
+        "freeze_bright": (u["overlap_main"]["start"] + 0.3,
+                          u["overlap_main"]["start"] + 4.3),
+        "dark_alive_candle": (u["long"]["end"] + 0.2,
+                              u["long"]["end"] + 5.2),
+        "dark_frozen": (u["repeat_corr"]["end"] + 0.3,
+                        u["repeat_corr"]["end"] + 4.3),
+        "dark_alive_breath": (u["trap_weather_b"]["end"] + 0.2,
+                              u["trap_weather_b"]["end"] + 5.2),
+        "dramatic_black": (u["whisper4"]["end"] + 0.4,
+                           u["whisper4"]["end"] + 1.0)}
+    segs, cur = [], 0.0
+    for name, (a, b) in sorted(truth.items(), key=lambda kv: kv[1][0]):
+        if a > cur:
+            segs.append((cur, a, "live"))
+        segs.append((a, b, name)); cur = b
+    if cur < dur:
+        segs.append((cur, dur, "live"))
+    parts, labels = [], []
+    for i, (a, b, kind) in enumerate(segs):
+        d = max(b - a, 0.1); lab = f"v{i}"; labels.append(f"[{lab}]")
+        if kind == "live":
+            src = f"[0:v]trim=start={a}:end={b},setpts=PTS-STARTPTS[{lab}]"
+        elif kind in ("black_frozen", "dramatic_black"):
+            src = f"color=c=black:s=320x568:r=15:d={d}[{lab}]"
+        elif kind == "freeze_bright":
+            src = (f"[0:v]trim=start={a}:end={a + 0.07},"
+                   f"setpts=PTS-STARTPTS,loop=loop=-1:size=1,"
+                   f"trim=end={d},setpts=PTS-STARTPTS[{lab}]")
+        elif kind == "dark_frozen":
+            src = (f"[0:v]trim=start={a}:end={a + 0.07},"
+                   f"setpts=PTS-STARTPTS,loop=loop=-1:size=1,"
+                   f"trim=end={d},setpts=PTS-STARTPTS,"
+                   f"eq=brightness=-0.72:contrast=0.8[{lab}]")
+        elif kind == "dark_alive_candle":
+            src = (f"[0:v]trim=start={a}:end={b},"
+                   f"setpts=PTS-STARTPTS,"
+                   f"eq=brightness=-0.70:contrast=0.85,"
+                   f"drawbox=x='140+30*sin(t*2)':y=260:w=26:h=26:"
+                   f"color=orange@0.9:t=fill[{lab}]")
+        else:
+            src = (f"[0:v]trim=start={a}:end={b},"
+                   f"setpts=PTS-STARTPTS,"
+                   f"eq=brightness='-0.68+0.05*sin(t*1.4)':"
+                   f"contrast=0.85:eval=frame[{lab}]")
+        parts.append(src)
+    fc = ";".join(parts) + ";" + "".join(labels) + \
+        f"concat=n={len(segs)}:v=1:a=0[vout]"
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+           f"testsrc2=size=320x568:rate=15:duration={dur:.2f}",
+           "-i", wav, "-filter_complex", fc, "-map", "[vout]",
+           "-map", "1:a", "-t", f"{dur:.2f}", "-c:v", "libx264",
+           "-preset", "veryfast", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", out]
+    r = subprocess.run(cmd, capture_output=True, text=True,
+                       timeout=900)
+    if r.returncode:
+        raise RuntimeError(r.stderr[:800])
+    return truth
+
+def main():
+    real, v5, data = build()
+    utts, raw, dur = data["utts"], data["raw"], data["duration"]
+    wav = os.path.join(HERE, "خام-أقسى-20330719.wav")
+    real.write_wav(wav, raw)
+    script = "\n".join(u["text"] for u in utts)
+    script_path = os.path.join(HERE, "سكربت-المحاذاة.txt")
+    open(script_path, "w", encoding="utf-8").write(script + "\n")
+    sents = [{"start": u["start"], "end": u["end"],
+              "text": u["text"]} for u in utts]
+    sents_path = os.path.join(HERE, "جمل-التفريغ.json")
+    json.dump({"sentences": sents},
+              open(sents_path, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+    # حارس الدمج الجديد عبر برنامج.py: بلا opt-in لا مرشح أصلًا
+    guard = {
+        "vad_no_optin": run_cli(["vad-ثمن-حماية", "صمت",
+                                 "/غير/موجود.wav"]),
+        "hybrid_no_optin": run_cli(["هجين-ثامن", "محاولات",
+                                    "/غير/موجود.json"]),
+        "vad_test_no_optin": run_cli(["vad-ثمن-حماية", "اختبار"]),
+        "hybrid_test_no_optin": run_cli(["هجين-ثامن", "اختبار"]),
+    }
+    guard_summary = {}
+    for k, v in guard.items():
+        j = v.get("json") or {}
+        guard_summary[k] = {
+            "exit": v["exit"],
+            "candidate": j.get("candidate"),
+            "candidate_present": j.get("candidate_present"),
+            "candidate_ran": j.get("candidate_ran"),
+            "gate_passed": j.get("gate_passed"),
+            "gate_score": j.get("gate_score"),
+            "gate_verdict": j.get("gate_verdict"),
+            "auto_delete": j.get("auto_delete"),
+            "auto_apply": j.get("auto_apply")}
+
+    # --- القائم فقط: ثمن-حماية + ثامن opt-in صريح؛ لا مرشحي هذه الجولة ---
+    cli_standing = {
+        "vad_select": run_cli(["vad-ثمن-حماية", "اختيار", wav,
+                               "--opt-in"]),
+        "vad_silence": run_cli(["vad-ثمن-حماية", "صمت", wav,
+                                "--opt-in"]),
+        "hybrid_retakes": run_cli(["هجين-ثامن", "محاولات",
+                                   sents_path, "--opt-in"]),
+        "hybrid_align": run_cli(["هجين-ثامن", "محاذاة", wav,
+                                 script_path, "--opt-in"]),
+    }
+    vad_ok = (cli_standing["vad_select"]["exit"] == 0
+              and (cli_standing["vad_select"].get("json") or {})
+              .get("candidate_ran"))
+    hy_ok = (cli_standing["hybrid_retakes"]["exit"] == 0
+             and (cli_standing["hybrid_retakes"].get("json") or {})
+             .get("candidate_ran"))
+    if True:
+        sel_a = cli_standing["vad_select"].get("json") or {}
+        isl_a = sel_a.get("islands") or []
+        sil_a = (cli_standing["vad_silence"].get("json") or {}) \
+            .get("silence_proposals", [])
+        if sel_a.get("state") in ("review", "no_speech"):
+            sil_a = []
+        ret_a = cli_standing["hybrid_retakes"].get("json") or {}
+        words_a = (cli_standing["hybrid_align"].get("json") or {}) \
+            .get("words") or []
+        flags_a = (sel_a.get("review_flags", [])
+                   + ret_a.get("review_flags", []) + isl_a)
+        standing = measure(
+            "القائم: ثمن-حماية + ثامن (لا مرشحي هذه الجولة)",
+            isl_a, sil_a, ret_a, words_a, data, v5, real,
+            flags_a)
+        standing["vad_state"] = sel_a.get("state")
+        standing["review_flags"] = len(sel_a.get("review_flags", []))
+        standing["vad_ran"] = bool(vad_ok)
+        standing["hybrid_ran"] = bool(hy_ok)
+    cli_standing_summary = {
+        k: {"exit": v["exit"],
+            "candidate_ran": (v.get("json") or {})
+            .get("candidate_ran"),
+            "error": (v.get("json") or {}).get("error")}
+        for k, v in cli_standing.items()}
+
+    # --- فيديو + داكن-حي + عينة محاكاة اقتراح من القائم + proof + Q ---
+    raw_mp4 = os.path.join(HERE, "خام-أقسى-20330719.mp4")
+    truth = make_video(wav, raw_mp4, dur, utts)
+    os.makedirs(os.path.join(HERE, "مقاطع-داكن"), exist_ok=True)
+    dark = {}
+    for name, (a, b) in truth.items():
+        clip = os.path.join(HERE, "مقاطع-داكن", name + ".mp4")
+        r = subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-ss", str(a), "-i",
+             raw_mp4, "-t", str(b - a), "-an", "-c:v", "libx264",
+             "-preset", "veryfast", "-pix_fmt", "yuv420p", clip],
+            capture_output=True, text=True, timeout=300)
+        if r.returncode:
+            raise RuntimeError(r.stderr[:500])
+        out_json = os.path.join(HERE, "مقاطع-داكن", name + ".json")
+        res = run_cli(["داكن-حي", "اقتراح", clip, "-o", out_json])
+        period = (res.get("json") or {}).get("period") or {}
+        dark[name] = {"truth": [round(a, 2), round(b, 2)],
+                      "cli_exit": res["exit"],
+                      "verdict": period.get("verdict"),
+                      "confidence": period.get("confidence"),
+                      "proposal": bool(period.get("proposal"))}
+    dark_ok = {
+        "black_frozen_proposed": dark["black_frozen"]["proposal"],
+        "dark_frozen_proposed": dark["dark_frozen"]["proposal"],
+        "candle_no_proposal":
+            not dark["dark_alive_candle"]["proposal"],
+        "breath_no_proposal":
+            not dark["dark_alive_breath"]["proposal"],
+        "dramatic_no_proposal":
+            not dark["dramatic_black"]["proposal"],
+        "freeze_bright_verdict": dark["freeze_bright"]["verdict"]}
+    dark_score = round(
+        2.0 * dark_ok["black_frozen_proposed"]
+        + 2.0 * dark_ok["dark_frozen_proposed"]
+        + 2.0 * dark_ok["candle_no_proposal"]
+        + 2.0 * dark_ok["breath_no_proposal"]
+        + 1.0 * dark_ok["dramatic_no_proposal"]
+        + (1.0 if dark_ok["freeze_bright_verdict"] == "ليس-داكنًا"
+           else 0), 2)
+
+    src_sil, src_ret = sil_a, ret_a
+    cuts = []
+    for p in src_sil:
+        c = p.get("proposed_cut") or p
+        if "start" in c:
+            cuts.append((c["start"], c["end"]))
+    for p in src_ret.get("proposals", []):
+        c = p.get("cut") or p.get("proposed_cut") or {}
+        if p.get("action") == "propose_cut" and "start" in c:
+            cuts.append((c["start"], c["end"]))
+    merged = []
+    for a, b in sorted(cuts):
+        if merged and a <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], b))
+        else:
+            merged.append((a, b))
+    keeps, cur = [], 0.0
+    for a, b in merged:
+        if a - cur >= 0.3:
+            keeps.append((cur, a))
+        cur = max(cur, b)
+    if dur - cur >= 0.3:
+        keeps.append((cur, dur))
+    sample = os.path.join(HERE, "عينة-نهائية-simulated_proposal.mp4")
+    parts, labels = [], []
+    for i, (a, b) in enumerate(keeps):
+        parts.append(f"[0:v]trim=start={a:.3f}:end={b:.3f},"
+                     f"setpts=PTS-STARTPTS[v{i}]")
+        parts.append(f"[0:a]atrim=start={a:.3f}:end={b:.3f},"
+                     f"asetpts=PTS-STARTPTS[a{i}]")
+        labels.append(f"[v{i}][a{i}]")
+    fc = ";".join(parts) + ";" + "".join(labels) + \
+        f"concat=n={len(keeps)}:v=1:a=1[vcat][acat];" \
+        "[acat]aresample=48000,loudnorm=I=-16:TP=-2.5:LRA=11," \
+        "alimiter=limit=0.65:level=false[aout]"
+    r = subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-i", raw_mp4,
+         "-filter_complex", fc, "-map", "[vcat]", "-map", "[aout]",
+         "-c:v", "libx264", "-preset", "veryfast",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", sample],
+        capture_output=True, text=True, timeout=900)
+    if r.returncode:
+        raise RuntimeError(r.stderr[:800])
+    sample_dur = round(sum(b - a for a, b in keeps), 2)
+    proof_cli = run_cli(["proof", sample, "--outdir", HERE])
+    proof = {"exit": proof_cli["exit"]}
+    pj = os.path.join(HERE,
+                      "عينة-نهائية-simulated_proposal-proof.json")
+    if os.path.isfile(pj):
+        d = json.load(open(pj, encoding="utf-8"))
+        proof.update({"verdict": d.get("verdict"),
+                      "score": d.get("درجة_من_10"),
+                      "LUFS": d.get("علو", {}).get("LUFS"),
+                      "peak_dbtp": d.get("علو", {}).get("ذروة_dBTP"),
+                      "failures": d.get("أسباب_الفشل"),
+                      "warnings": d.get("تحذيرات")})
+    q_cli = run_cli(["جودة", sample, "--dark-horror",
+                     "--no-caption"])
+    quality = {"exit": q_cli["exit"],
+               "failed": ((q_cli.get("json") or {})
+                          .get("failed")
+                          or (q_cli.get("json") or {})
+                          .get("فاشلة"))}
+
+    res = {"seed": SEED, "duration_s": round(dur, 2),
+           "utterances": len(utts), "words": len(data["words"]),
+           "events": data["events"], "guard": guard_summary,
+           "standing": standing,
+           "standing_status": "مقاس بالقائم فقط؛ مرشحا هذه الجولة لم يُشغَّلا",
+           "cli_standing": cli_standing_summary,
+           "dark": dark, "dark_checks": dark_ok,
+           "dark_score": dark_score,
+           "sample": {"file": os.path.basename(sample),
+                      "duration_s": sample_dur,
+                      "keeps": len(keeps),
+                      "source": "standing",
+                      "label":
+                          "simulated_proposal_not_approved"},
+           "proof_sample": proof, "quality_sample": quality,
+           "auto_delete_or_apply_any": False,
+           "proposals_only": True,
+           "needs_human_approval": True,
+           "b_roll_proposed": False}
+    json.dump(res, open(os.path.join(
+        HERE, "نتائج-تدريب-بذرة-20330719.json"), "w",
+        encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"seed": SEED, "duration_s": round(dur, 2),
+               "utterances": utts,
+               "words_ref": [{k: w[k] for k in
+                              ("word", "start", "end", "utt")}
+                             for w in data["words"]],
+               "events": data["events"],
+               "video_truth": {k: [round(x, 2) for x in v]
+                               for k, v in truth.items()},
+               "expected_retake_first_indices": sorted(
+                   u["index"] for u in utts
+                   if u["kind"] in EXPECTED),
+               "trap_indices": sorted(u["index"] for u in utts
+                                      if u["kind"] in TRAPS)},
+              open(os.path.join(HERE, "بيان-خام-20330719.json"),
+                   "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+    def card_lines(m):
+        lines = [m["label"] + ":"]
+        for k, v in m["scorecard"]["dimensions"].items():
+            lines.append("  %s: %.2f/10" % (k, v))
+        lines.append("  العام الموزون: %.2f/10"
+                     % m["scorecard"]["overall_training"])
+        return lines
+    card = ["بطاقة تقييم تدريب أقسى — بذرة جديدة %d" % SEED,
+            "المدة %.2fث، %d جملة، %d كلمة، كل البيانات مركبة"
+            % (dur, len(utts), len(data["words"])), ""]
+    card += card_lines(standing)
+    card.append("سواد/تجميد/داكن: %.2f/10" % dark_score)
+    card += ["", "جاهزية نشر: 3/10 (خارج المتوسط؛ مركّب لا راوٍ "
+             "بشري، لا سماع/مشاهدة بشرية ولا فحص هاتف).",
+             "اقتراحات باعتماد فقط: auto_delete/auto_apply=False،"
+             " لا B-roll، لا حذف آلي، لا نشر."]
+    open(os.path.join(HERE, "بطاقة-تقييم.txt"), "w",
+         encoding="utf-8").write("\n".join(card) + "\n")
+    print(json.dumps(
+        {"seed": SEED, "duration_s": res["duration_s"],
+         "utterances": len(utts), "guard": guard_summary,
+         "standing": {k: standing[k] for k in
+                    ("vad_state", "whisper_cov",
+                     "whisper_cov_mean", "false_island_s",
+                     "islands", "review_flags", "retakes",
+                     "silence", "alignment", "nonverbal_flagged",
+                     "scorecard")},
+         "cli_standing": cli_standing_summary,
+         "dark_checks": dark_ok, "dark_score": dark_score,
+         "sample": res["sample"], "proof_sample": proof,
+         "quality_sample": quality},
+        ensure_ascii=False, indent=1))
+
+if __name__ == "__main__":
+    main()

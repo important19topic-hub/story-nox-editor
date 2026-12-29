@@ -1,0 +1,74 @@
+{
+ "passed": 4,
+ "total": 4,
+ "all_pass": true,
+ "checks": [
+  {
+   "name": "candidate_self_tests_exposed",
+   "pass": true,
+   "detail": "22/22"
+  },
+  {
+   "name": "gate_consistency",
+   "pass": true,
+   "detail": "7/7 gate_passed=False"
+  },
+  {
+   "name": "gate_seeds_unused_elsewhere",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "proposals_only_interface",
+   "pass": true,
+   "detail": "[0]"
+  }
+ ],
+ "candidate": {
+  "passed": 22,
+  "total": 22
+ },
+ "gate_consistency": {
+  "passed": 7,
+  "total": 7,
+  "all_pass": true,
+  "checks": [
+   {
+    "name": "fingerprint_matches_declared",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fingerprint_frozen_before_run_file",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "candidate_hash_frozen",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "criteria_match_declared",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "passed_matches_checks",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "decision_matches_gate",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "no_auto_delete_in_results",
+    "pass": true,
+    "detail": ""
+   }
+  ],
+  "gate_passed": false
+ }
+}

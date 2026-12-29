@@ -1,0 +1,184 @@
+إصلاح Q2 — قبل/بعد واختبارات
+==================================================
+[ناجح] وحدة alive: Q2 تنجح رغم إعلان dark_horror — score=10.0 verdict=dark_alive_strong scene_edge=0.01149 full_edge=0.00819 scene_dist={'mean': 0.00855, 'p75': 0.01149, 'active_share': 1.0, 'pairs': 23}
+[ناجح] وحدة trap: Q2 تفشل رغم إعلان dark_horror — score=5.0 verdict=dark_alive_moderate scene_edge=0.0 full_edge=0.00291 scene_dist={'mean': 0.0, 'p75': 0.0, 'active_share': 0.0, 'pairs': 23}
+[ناجح] وحدة dead: Q2 تفشل رغم إعلان dark_horror — score=0 verdict=dead_graphic scene_edge=0.0 full_edge=0.0 scene_dist={'mean': 0.0, 'p75': 0.0, 'active_share': 0.0, 'pairs': 23}
+[ناجح] وحدة dead: تصنيف dead_graphic — dead_graphic
+[ناجح] وحدة black: Q2 تفشل رغم إعلان dark_horror — score=0 verdict=true_black scene_edge=0.0 full_edge=0.0 scene_dist={'mean': 0.0, 'p75': 0.0, 'active_share': 0.0, 'pairs': 23}
+[ناجح] وحدة black: تصنيف true_black — true_black
+[ناجح] فخ الكابشن: متوسط كامل يخدع ووسيط مشهد يكشف — full_mean=0.00291 scene_median=0.0
+[ناجح] ملف قبل: Q2 فاشلة ببند تغيّر حواف المشهد — score=7.5 scene=6e-05
+[ناجح] ملف بعد: Q2 ناجحة 10 وكل Q1-Q7 ناجحة — scene=0.00193 passed=['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7']
+[ناجح] تغيّر حواف المشهد ارتفع >=10x بالدفع — 6e-05 -> 0.00193
+[ناجح] ملف ميت مقصود: Q2 فاشلة رغم إعلان dark_horror — score=7.5 verdict=dark_alive_moderate scene=0.0
+[ناجح] ملف سواد مقصود: Q2 فاشلة رغم إعلان dark_horror — score=0.0 verdict=true_black scene=0.0
+
+المجموع: 12 ناجح، 0 فاشل
+{
+ "قبل (نفس 20ث)": {
+  "file": "قبل-Q2-20ث.mp4",
+  "exit": 1,
+  "q2": {
+   "pass": false,
+   "score": 7.5,
+   "failed_checks": [
+    [
+     "edge_map_change_scene_adaptive",
+     6e-05
+    ]
+   ],
+   "scene_edge_change": 6e-05,
+   "full_edge_change": 4e-05,
+   "scene_dist": {
+    "mean": 8e-05,
+    "p75": 8e-05,
+    "active_share": 0.0,
+    "pairs": 23
+   },
+   "full_dist": {
+    "mean": 0.00084,
+    "p75": 0.00012,
+    "active_share": 0.087,
+    "pairs": 23
+   },
+   "verdict": "dark_alive_moderate",
+   "all_passed": [
+    "Q1",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7"
+   ],
+   "all_failed": [
+    "Q2"
+   ]
+  }
+ },
+ "بعد الدفع": {
+  "file": "عينة-Q2-بعد-الإصلاح.mp4",
+  "exit": 0,
+  "q2": {
+   "pass": true,
+   "score": 10.0,
+   "failed_checks": [],
+   "scene_edge_change": 0.00193,
+   "full_edge_change": 0.00132,
+   "scene_dist": {
+    "mean": 0.00196,
+    "p75": 0.00258,
+    "active_share": 0.913,
+    "pairs": 23
+   },
+   "full_dist": {
+    "mean": 0.00212,
+    "p75": 0.00179,
+    "active_share": 0.87,
+    "pairs": 23
+   },
+   "verdict": "dark_alive_strong",
+   "all_passed": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7"
+   ],
+   "all_failed": []
+  }
+ },
+ "ميت مقصود": {
+  "file": "فاشل-مقصود-جرافيك-ميت.mp4",
+  "exit": 1,
+  "q2": {
+   "pass": false,
+   "score": 7.5,
+   "failed_checks": [
+    [
+     "edge_map_change_scene_adaptive",
+     0.0
+    ]
+   ],
+   "scene_edge_change": 0.0,
+   "full_edge_change": 0.0,
+   "scene_dist": {
+    "mean": 1e-05,
+    "p75": 0.0,
+    "active_share": 0.0,
+    "pairs": 23
+   },
+   "full_dist": {
+    "mean": 0.00112,
+    "p75": 0.00297,
+    "active_share": 0.304,
+    "pairs": 23
+   },
+   "verdict": "dark_alive_moderate",
+   "all_passed": [
+    "Q5",
+    "Q6",
+    "Q7"
+   ],
+   "all_failed": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ]
+  }
+ },
+ "سواد مقصود": {
+  "file": "فاشل-مقصود-سواد-حقيقي.mp4",
+  "exit": 1,
+  "q2": {
+   "pass": false,
+   "score": 0.0,
+   "failed_checks": [
+    [
+     "saturation_median",
+     0.0
+    ],
+    [
+     "edge_density",
+     0.0
+    ],
+    [
+     "edge_map_change",
+     0.0
+    ],
+    [
+     "contrast_std_median",
+     0.47
+    ]
+   ],
+   "scene_edge_change": 0.0,
+   "full_edge_change": 0.0,
+   "scene_dist": {
+    "mean": 0.0,
+    "p75": 0.0,
+    "active_share": 0.0,
+    "pairs": 23
+   },
+   "full_dist": {
+    "mean": 0.0,
+    "p75": 0.0,
+    "active_share": 0.0,
+    "pairs": 23
+   },
+   "verdict": "true_black",
+   "all_passed": [
+    "Q5",
+    "Q6"
+   ],
+   "all_failed": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q7"
+   ]
+  }
+ }
+}

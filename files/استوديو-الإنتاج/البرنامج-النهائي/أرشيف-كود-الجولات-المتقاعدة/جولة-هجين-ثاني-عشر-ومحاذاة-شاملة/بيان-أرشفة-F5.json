@@ -1,0 +1,74 @@
+{
+ "folder": "جولة-هجين-ثاني-عشر-ومحاذاة-شاملة",
+ "original_location": "جولة-هجين-ثاني-عشر-ومحاذاة-شاملة",
+ "canonical_module": "البرنامج-النهائي/مرشح-hybrid-الثاني-عشر.py + البرنامج-النهائي/مرشح-محاذاة-شاملة-وهمس-أخفت.py",
+ "archived_at_utc": "2026-12-20T14:34:16.004928+00:00",
+ "files": [
+  {
+   "rel": "ج/بطاقة-تقييم.txt",
+   "sha256": "bae66ef55b9bfe3667dcaf413ec333c54505c24a0a7158ae3848c212ac40e7b7",
+   "bytes": 855
+  },
+  {
+   "rel": "ج/بيان-خام-20661947.json",
+   "sha256": "97b61319d7febd03a749b565534126101eee7802127f554bd000486f278fe13c",
+   "bytes": 52647
+  },
+  {
+   "rel": "ج/تدريب-أقسى-بذرة-20661947.py",
+   "sha256": "2f07f49c3fc9fa47e7082414511b2cf7f6c74e8270e4e94c3408bccb9f0e648b",
+   "bytes": 39197
+  },
+  {
+   "rel": "ج/جمل-التفريغ.json",
+   "sha256": "ae2968cca8f10b22871c68ce8fb205c49516f080b85bbd6dc28ed1598e31bde1",
+   "bytes": 7469
+  },
+  {
+   "rel": "ج/سكربت-المحاذاة.txt",
+   "sha256": "89ecd01099e5077d17a774375b0001a12a25eaf2eb84332e60510de288978e0c",
+   "bytes": 4202
+  },
+  {
+   "rel": "ج/عينة-نهائية-simulated_proposal-proof.json",
+   "sha256": "d296157f6786ec3090eb94c57adbd1c251f77a90fe5cca12e2f91731db6ec50b",
+   "bytes": 2739
+  },
+  {
+   "rel": "ج/مقاطع-داكن/black_frozen.json",
+   "sha256": "2f5976a4fe4aa082c8ecde9a28baef6e67456210b8eb7e247c1fe53aea39c12c",
+   "bytes": 2399
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_breath.json",
+   "sha256": "4e877fcd6164bf6d164b5afd9f1450d4a8a990acbd7e09f061d18f4b8da7185a",
+   "bytes": 2166
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_alive_candle.json",
+   "sha256": "3db11dbd85bafc4ce041be7d62503e5c485818597a6ff138557a9f90cd6c5d56",
+   "bytes": 2178
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dark_frozen.json",
+   "sha256": "a390ba82a42272dcd664c59b053658e73af1cbd07517a807b2129b2ecca07243",
+   "bytes": 2384
+  },
+  {
+   "rel": "ج/مقاطع-داكن/dramatic_black.json",
+   "sha256": "e12ac8490eafeb2d104f81b2be0387b749ecd8300669223bd32d05e23671bed3",
+   "bytes": 2154
+  },
+  {
+   "rel": "ج/مقاطع-داكن/freeze_bright.json",
+   "sha256": "ab1c5c4cd9ccac1f62e6122acbf69c3803b4e4aad8eee5af1075d62a66ee3265",
+   "bytes": 2174
+  },
+  {
+   "rel": "ج/نتائج-تدريب-بذرة-20661947.json",
+   "sha256": "5a082f40fc793c9887304b91c9edfa7699d7bdd5001ef1e6b049323966eea9e2",
+   "bytes": 8855
+  }
+ ],
+ "note": "نصي/كود فقط؛ الوسائط والخام سليمة في مجلد التقاعد بـexports"
+}

@@ -1,0 +1,542 @@
+{
+  "before": {
+    "module": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/ب/وحدة-قبل-التحسين.py",
+    "boundary": [
+      {
+        "clip": "حدود",
+        "gt": [
+          3.2667,
+          8.3667
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": -0.0167,
+        "end_err_s": -0.1167,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.9,
+        "proposals": 4
+      },
+      {
+        "clip": "حدود",
+        "gt": [
+          11.0,
+          11.6333
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.1167,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "confidence": 0.25,
+        "proposals": 0
+      },
+      {
+        "clip": "حدود",
+        "gt": [
+          14.1,
+          16.6
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": -0.1,
+        "end_err_s": -0.1,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "شبه-مجمّد",
+        "gt": [
+          1.0,
+          6.0
+        ],
+        "gt_actionable": true,
+        "found": false
+      },
+      {
+        "clip": "شبه-مجمّد",
+        "gt": [
+          7.0,
+          12.0
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.9,
+        "proposals": 4
+      }
+    ],
+    "dark_live": {
+      "periods_reported": 6,
+      "actionable_periods": 0,
+      "proposals": 0,
+      "kinds": [
+        "سواد-متحرك",
+        "سواد-متحرك",
+        "سواد-متحرك",
+        "سواد-متحرك",
+        "سواد-متحرك",
+        "سواد-متحرك"
+      ]
+    },
+    "audio": [
+      {
+        "case": "كلامي",
+        "expect_narration": true,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.43,
+        "correct": true
+      },
+      {
+        "case": "كلامي-هادئ",
+        "expect_narration": true,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -36.29,
+        "correct": true
+      },
+      {
+        "case": "كلامي-وضجيج",
+        "expect_narration": true,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.59,
+        "correct": true
+      },
+      {
+        "case": "نغمة-220",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.0,
+        "correct": false
+      },
+      {
+        "case": "همهمة",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.0,
+        "correct": false
+      },
+      {
+        "case": "ضجيج-أبيض",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -21.85,
+        "correct": false
+      },
+      {
+        "case": "رنين-منخفض",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.0,
+        "correct": false
+      },
+      {
+        "case": "موسيقى-أربيجو",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -20.01,
+        "correct": false
+      },
+      {
+        "case": "ووش",
+        "expect_narration": false,
+        "narration_likely": true,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -23.97,
+        "correct": false
+      },
+      {
+        "case": "صمت",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": null,
+        "audio_preserve_likely": null,
+        "audio_rms_db": -180.0,
+        "correct": true
+      }
+    ],
+    "dramatic": [
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          1.0,
+          1.5
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "confidence": 0.25,
+        "proposals": 0
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          3.0,
+          3.9
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.1,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          5.4,
+          6.5
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.1,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          8.0,
+          10.9
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.1,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          12.4,
+          15.6
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.1,
+        "end_err_s": -0.1,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      }
+    ],
+    "summary": {
+      "boundary_found": "9/10",
+      "start_mae_s": 0.0352,
+      "end_mae_s": 0.0704,
+      "start_max_abs_s": 0.1,
+      "end_max_abs_s": 0.1167,
+      "actionable_correct": "8/9",
+      "dark_live_false_alarms": 0,
+      "audio_correct": "4/10"
+    }
+  },
+  "after": {
+    "module": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/ب/../../البرنامج-النهائي/معالجة-تجميد-سواد.py",
+    "boundary": [
+      {
+        "clip": "حدود",
+        "gt": [
+          3.2667,
+          8.3667
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0003,
+        "end_err_s": 0.0003,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.9,
+        "proposals": 4
+      },
+      {
+        "clip": "حدود",
+        "gt": [
+          11.0,
+          11.6333
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": -0.0003,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "confidence": 0.25,
+        "proposals": 0
+      },
+      {
+        "clip": "حدود",
+        "gt": [
+          14.1,
+          16.6
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "شبه-مجمّد",
+        "gt": [
+          1.0,
+          6.0
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "شبه-سواد-مجمّد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.72,
+        "proposals": 4
+      },
+      {
+        "clip": "شبه-مجمّد",
+        "gt": [
+          7.0,
+          12.0
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.9,
+        "proposals": 4
+      }
+    ],
+    "dark_live": {
+      "periods_reported": 8,
+      "actionable_periods": 0,
+      "proposals": 0,
+      "kinds": [
+        "سواد-جزئي-حي",
+        "سواد-جزئي-حي",
+        "شبه-سواد-داكن-حي",
+        "شبه-سواد-داكن-حي",
+        "سواد-قاع-فيد",
+        "سواد-جزئي-حي",
+        "سواد-به-عنصر-حي",
+        "سواد-به-عنصر-حي"
+      ]
+    },
+    "audio": [
+      {
+        "case": "كلامي",
+        "expect_narration": true,
+        "narration_likely": true,
+        "narration_score": 0.934,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.43,
+        "correct": true
+      },
+      {
+        "case": "كلامي-هادئ",
+        "expect_narration": true,
+        "narration_likely": true,
+        "narration_score": 0.935,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -36.29,
+        "correct": true
+      },
+      {
+        "case": "كلامي-وضجيج",
+        "expect_narration": true,
+        "narration_likely": false,
+        "narration_score": 0.41,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.59,
+        "correct": false
+      },
+      {
+        "case": "نغمة-220",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.39,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.0,
+        "correct": true
+      },
+      {
+        "case": "همهمة",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.367,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.0,
+        "correct": true
+      },
+      {
+        "case": "ضجيج-أبيض",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.37,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -21.85,
+        "correct": true
+      },
+      {
+        "case": "رنين-منخفض",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.251,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.0,
+        "correct": true
+      },
+      {
+        "case": "موسيقى-أربيجو",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.39,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -20.01,
+        "correct": true
+      },
+      {
+        "case": "ووش",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.181,
+        "audio_preserve_likely": true,
+        "audio_rms_db": -23.97,
+        "correct": true
+      },
+      {
+        "case": "صمت",
+        "expect_narration": false,
+        "narration_likely": false,
+        "narration_score": 0.0,
+        "audio_preserve_likely": false,
+        "audio_rms_db": -180.0,
+        "correct": true
+      }
+    ],
+    "dramatic": [
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          1.0,
+          1.5
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "confidence": 0.25,
+        "proposals": 0
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          3.0,
+          3.9
+        ],
+        "gt_actionable": false,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "confidence": 0.25,
+        "proposals": 0
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          5.4,
+          6.5
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          8.0,
+          10.9
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-ضمن-سماح-Q4",
+        "actionable": true,
+        "confidence": 0.45,
+        "proposals": 4
+      },
+      {
+        "clip": "درامي-حدود",
+        "gt": [
+          12.4,
+          15.6
+        ],
+        "gt_actionable": true,
+        "found": true,
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "confidence": 0.9,
+        "proposals": 4
+      }
+    ],
+    "summary": {
+      "boundary_found": "10/10",
+      "start_mae_s": 0.0,
+      "end_mae_s": 0.0001,
+      "start_max_abs_s": 0.0003,
+      "end_max_abs_s": 0.0003,
+      "actionable_correct": "10/10",
+      "dark_live_false_alarms": 0,
+      "audio_correct": "9/10"
+    }
+  }
+}

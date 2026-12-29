@@ -1,0 +1,136 @@
+{
+  "schema": "black-freeze-proposals/1",
+  "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/ب/عينة-سواد-مزروع.mp4",
+  "source_sha256": "40eea430bdb3f9824e42833675d59a15fb33bcb8936e8712b602058c30ab0105",
+  "duration_s": 26.0,
+  "width": 540,
+  "height": 960,
+  "fps": 24.0,
+  "has_audio": true,
+  "thresholds": {
+    "black_pixel_luma_lt": 16,
+    "black_frame_ratio_gt": 0.92,
+    "freeze_motion_lt": 0.002,
+    "dramatic_max_s": 1.0,
+    "q4": {
+      "median_motion": "0.0015..0.08",
+      "freeze_ratio": "<=0.45",
+      "longest_freeze_s": "<=3.0",
+      "motion_jerk_median": "<=0.02"
+    }
+  },
+  "detect_sample_fps": 4.0,
+  "periods": [
+    {
+      "id": 1,
+      "start_s": 7.0,
+      "end_s": 7.75,
+      "duration_s": 0.75,
+      "position": "وسط",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "audio_rms_db": -23.99,
+      "audio_active_fraction": 0.125,
+      "narration_likely": false,
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.75ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 2,
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "position": "وسط",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "audio_rms_db": -19.71,
+      "audio_active_fraction": 0.82,
+      "narration_likely": true,
+      "kind": "تجميد-سواد-يُفشل-Q4",
+      "confidence": 0.9,
+      "actionable": true,
+      "reason": "تجميد سواد 5.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده؛ سرد حاضر فوقه فالتغطية تحفظ الصوت والقص يحذفه"
+    }
+  ],
+  "proposals": [
+    {
+      "id": 1,
+      "period_id": 2,
+      "type": "cut",
+      "label": "قص الفترة",
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.55,
+      "recommended": false,
+      "preserves_duration": false,
+      "preserves_audio": false,
+      "expected_q4_effect": "يزيل التجميد ويقصّر المدة",
+      "title": "",
+      "warnings": [
+        "سرد حاضر فوق الفترة: القص يحذف 5.00ث من الصوت مع الصورة ويقرّب ما قبلها مما بعدها",
+        "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+      ]
+    },
+    {
+      "id": 2,
+      "period_id": 2,
+      "type": "title_card",
+      "label": "تغطية ببطاقة عنوان متحركة",
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.95,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+      "title": "اللي يناديني بصوت أمي",
+      "warnings": []
+    },
+    {
+      "id": 3,
+      "period_id": 2,
+      "type": "freeze_last",
+      "label": "تغطية بتجميد آخر فريم حي",
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.6,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "expected_q4_effect": "يخفي السواد لكنه تجميد بذاته: أطول تجميد يبقى كما هو",
+      "title": "",
+      "warnings": [
+        "تغطية مجمّدة 5.00ث تتجاوز حد Q4 (3.0ث): تُخفي السواد لكن Q4 يبقى فاشلًا بأطول تجميد — الدفع أو البطاقة المتحركة يصلحانه"
+      ]
+    },
+    {
+      "id": 4,
+      "period_id": 2,
+      "type": "push_last",
+      "label": "دفع بطيء على آخر فريم حي",
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "duration_s": 5.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.95,
+      "recommended": true,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "expected_q4_effect": "يستبدل السواد بحركة حقيقية (دفع) فيزيل التجميد",
+      "title": "",
+      "warnings": []
+    }
+  ],
+  "freeze_only_alerts": [],
+  "note": "كل الاقتراحات بانتظار اعتماد صريح برقمها؛ لا حذف آلي ولا grain"
+}

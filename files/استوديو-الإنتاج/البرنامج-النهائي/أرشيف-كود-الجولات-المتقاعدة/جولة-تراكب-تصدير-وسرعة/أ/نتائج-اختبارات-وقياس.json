@@ -1,0 +1,303 @@
+{
+  "checks": [
+    {
+      "name": "كشف تداخل=True",
+      "ok": true,
+      "detail": "[{'a': 'قاعدة', 'b': 'وسطى', 'overlap_seconds': 2.5}, {'a': 'قاعدة', 'b': 'عليا-مكررة', 'overlap_seconds': 2.5}, {'a': 'وسطى', 'b': 'عليا-مكررة', 'overlap_seconds': 2.0}]"
+    },
+    {
+      "name": "كشف تداخل=False",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "opacity 0.5 فوق الأحمر = بنفسجي تقريبي",
+      "ok": true,
+      "detail": "[125, 0, 126]"
+    },
+    {
+      "name": "خارج الطبقة المصغّرة يرى ما تحتها (أحمر)",
+      "ok": true,
+      "detail": "[253, 0, 0]"
+    },
+    {
+      "name": "كليب بلا منحنى مطابق للمصدر (crf0)",
+      "ok": true,
+      "detail": "mean_diff=0.0000"
+    },
+    {
+      "name": "طبقة مكررة تُبنى مرة واحدة",
+      "ok": true,
+      "detail": "{'segment_hits': 0, 'segment_misses': 2, 'unique_curved': 1, 'segment_seconds': 6.187, 'compose_seconds': 11.588, 'hash_seconds': 0.033}"
+    },
+    {
+      "name": "إعادة نفس التركيب من كاش التركيب",
+      "ok": true,
+      "detail": "0.54s مقابل 21.57s"
+    },
+    {
+      "name": "تعديل موضع فقط يصيب كاش الطبقات",
+      "ok": true,
+      "detail": "hits=2 11.135s"
+    },
+    {
+      "name": "بروكسي معاينة 360x640",
+      "ok": true,
+      "detail": "360x640 4.1s"
+    },
+    {
+      "name": "تصدير متراكب عبر CLI",
+      "ok": true,
+      "detail": "rc=0 42.66s proof=pass "
+    },
+    {
+      "name": "مسار متراكب الصحيح",
+      "ok": true,
+      "detail": "overlay_per_clip_in_export"
+    },
+    {
+      "name": "نهائي متراكب 720x1280 بصوت",
+      "ok": true,
+      "detail": "720x1280 4.00s"
+    },
+    {
+      "name": "صوت سرد الخط محفوظ (pipeline)",
+      "ok": true,
+      "detail": "pipeline"
+    },
+    {
+      "name": "بروكسي معاينة من التصدير",
+      "ok": true,
+      "detail": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/معاينة-تراكب.mp4"
+    },
+    {
+      "name": "كابشن ثابت مرئي فوق التراكب",
+      "ok": true,
+      "detail": "{'at_s': 1.0, 'zone': [0, 793, 720, 1280], 'changed_px': 5962, 'changed_ratio': 0.017, 'visible': True}"
+    },
+    {
+      "name": "إعادة تصدير متراكب تصيب كاش التركيب",
+      "ok": true,
+      "detail": "hit=True 24.66s"
+    },
+    {
+      "name": "تصدير متسلسل عبر CLI",
+      "ok": true,
+      "detail": "rc=0 19.26s proof=pass "
+    },
+    {
+      "name": "مسار متسلسل الصحيح",
+      "ok": true,
+      "detail": "sequential_no_overlap"
+    },
+    {
+      "name": "نهائي متسلسل 720x1280 بصوت",
+      "ok": true,
+      "detail": "720x1280 6.00s"
+    }
+  ],
+  "benchmark": {
+    "sample": "720x1280/30fps/6s قاعدة + طبقة منحنية مكررة مرتين",
+    "before_direct_seconds": 21.57,
+    "after_cold_seconds": 18.102,
+    "after_warm_segment_hit_seconds": 11.135,
+    "after_repeat_composition_hit_seconds": 0.54,
+    "cold": {
+      "segment_hits": 0,
+      "segment_misses": 2,
+      "unique_curved": 1,
+      "segment_seconds": 6.187,
+      "compose_seconds": 11.588,
+      "hash_seconds": 0.033
+    },
+    "warm_segment_hits": 2,
+    "repeat_composition_hit": true
+  },
+  "export_overlap": {
+    "seconds_first": 42.66,
+    "summary_overlay": {
+      "applied": true,
+      "mode": "overlay_per_clip_in_export",
+      "overlaps": [
+        {
+          "a": "قاعدة",
+          "b": "وسطى",
+          "overlap_seconds": 2.5
+        },
+        {
+          "a": "قاعدة",
+          "b": "عليا-مكررة",
+          "overlap_seconds": 2.5
+        },
+        {
+          "a": "وسطى",
+          "b": "عليا-مكررة",
+          "overlap_seconds": 2.0
+        }
+      ],
+      "layers": [
+        {
+          "id": "قاعدة",
+          "track_id": "رئيسي",
+          "z_order": 0,
+          "kind": "video",
+          "timeline_start": 0.0,
+          "timeline_duration": 4.0
+        },
+        {
+          "id": "وسطى",
+          "track_id": "تراكب",
+          "z_order": 10,
+          "kind": "video",
+          "timeline_start": 0.5,
+          "timeline_duration": 2.5
+        },
+        {
+          "id": "عليا-مكررة",
+          "track_id": "تراكب",
+          "z_order": 10,
+          "kind": "video",
+          "timeline_start": 1.0,
+          "timeline_duration": 2.5
+        }
+      ],
+      "audio_mode": "pipeline",
+      "caption_fixed_on_top": true,
+      "caption_burn": {
+        "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/نهائي-بكابشن.mp4",
+        "preset": "medium",
+        "crf": 18
+      },
+      "render": {
+        "version": "overlay-export/1",
+        "width": 720,
+        "height": 1280,
+        "fps": 30.0,
+        "duration": 4.0,
+        "layers": 3,
+        "curved_layers": 2,
+        "unique_curved": 1,
+        "hash_seconds": 0.013,
+        "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/كاش-تراكب",
+        "composition_key": "0a0015daf257ebaacb6b2971eee27d8e",
+        "composition_cache_hit": false,
+        "segment_hits": 0,
+        "segment_misses": 2,
+        "segment_seconds": 3.054,
+        "compose_seconds": 8.345,
+        "segment_reports": {
+          "bb8873f519d2e60b05cf508204a209fa": {
+            "id": "وسطى",
+            "frames": 75,
+            "identity_path": false,
+            "freeze_seconds": 0.0,
+            "warnings": [],
+            "approx_max_error": {
+              "scale": 0.0,
+              "x": 7.105427357601002e-15
+            },
+            "pad": {
+              "pad": [
+                1334,
+                2372
+              ],
+              "pad_capped": false
+            },
+            "bytes": 22485775
+          }
+        },
+        "ffmpeg_commands": 1,
+        "video_encodes": 1,
+        "total_frames": 120,
+        "total_seconds": 11.628,
+        "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/عمل-تراكب/تراكب-بلا-كابشن.mp4",
+        "bytes": 1489192
+      },
+      "preview": {
+        "version": "overlay-export/1",
+        "width": 360,
+        "height": 640,
+        "fps": 30.0,
+        "duration": 4.0,
+        "layers": 3,
+        "curved_layers": 2,
+        "unique_curved": 1,
+        "hash_seconds": 0.051,
+        "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/كاش-تراكب",
+        "composition_key": "300a8920875dbf2f8b94d924a597994d",
+        "composition_cache_hit": false,
+        "segment_hits": 0,
+        "segment_misses": 2,
+        "segment_seconds": 1.785,
+        "compose_seconds": 2.195,
+        "segment_reports": {
+          "5c89687eb0baeda484682e01b0fc037c": {
+            "id": "وسطى",
+            "frames": 75,
+            "identity_path": false,
+            "freeze_seconds": 0.0,
+            "warnings": [],
+            "approx_max_error": {
+              "scale": 0.0,
+              "x": 3.552713678800501e-15
+            },
+            "pad": {
+              "pad": [
+                666,
+                1184
+              ],
+              "pad_capped": false
+            },
+            "bytes": 11785029
+          }
+        },
+        "ffmpeg_commands": 1,
+        "video_encodes": 1,
+        "total_frames": 120,
+        "total_seconds": 4.308,
+        "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/معاينة-تراكب.mp4",
+        "bytes": 206963,
+        "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/معاينة-تراكب.mp4",
+        "proxy": true,
+        "note": "بروكسي معاينة فقط، لا يدخل النهائي"
+      }
+    },
+    "proof": {
+      "verdict": "pass",
+      "حكم": "ناجح",
+      "درجة_من_10": 10.0,
+      "مدة_ثانية": 4.0,
+      "علو": {
+        "LUFS": -16.0,
+        "ذروة_dBTP": -9.44,
+        "LRA": 0.1
+      },
+      "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/نهائي-بكابشن-كونتاكت.jpg",
+      "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متراكب/نهائي-بكابشن-proof.json",
+      "أسباب_الفشل": [],
+      "تحذيرات": []
+    }
+  },
+  "export_sequential": {
+    "seconds": 19.26,
+    "proof": {
+      "verdict": "pass",
+      "حكم": "ناجح",
+      "درجة_من_10": 8.7,
+      "مدة_ثانية": 6.0,
+      "علو": {
+        "LUFS": -21.31,
+        "ذروة_dBTP": -11.45,
+        "LRA": 0.6
+      },
+      "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/نهائي-بكابشن-كونتاكت.jpg",
+      "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-تصدير-وسرعة/أ/تصدير-متسلسل/نهائي-بكابشن-proof.json",
+      "أسباب_الفشل": [],
+      "تحذيرات": [
+        "LUFS -21.31 خارج نطاق التحذير (-19.0, -13.0) (الهدف -16.0)"
+      ]
+    }
+  },
+  "passed": 19,
+  "total": 19
+}

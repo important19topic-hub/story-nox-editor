@@ -1,0 +1,2076 @@
+{
+  "total_duration": 137.0,
+  "kept_duration": 81.95,
+  "kept_count": 17,
+  "cut_count": 15,
+  "caption_sparse_ratio": 0.158,
+  "segments": [
+    {
+      "id": 1,
+      "kind": "cut-silence",
+      "start": 0.0,
+      "end": 2.0,
+      "duration": 2.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "صمت بداية",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 2,
+      "kind": "keep",
+      "start": 2.0,
+      "end": 7.0,
+      "duration": 5.0,
+      "text": "في آخر الليل سمعت صوت الباب يتحرك وحده",
+      "gain_db": 0,
+      "note": "خطاف",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "في",
+          "start": 2.06,
+          "end": 2.535
+        },
+        {
+          "word": "آخر",
+          "start": 2.685,
+          "end": 3.16
+        },
+        {
+          "word": "الليل",
+          "start": 3.31,
+          "end": 3.785
+        },
+        {
+          "word": "سمعت",
+          "start": 3.935,
+          "end": 4.41
+        },
+        {
+          "word": "صوت",
+          "start": 4.56,
+          "end": 5.035
+        },
+        {
+          "word": "الباب",
+          "start": 5.185,
+          "end": 5.66
+        },
+        {
+          "word": "يتحرك",
+          "start": 5.81,
+          "end": 6.285
+        },
+        {
+          "word": "وحده",
+          "start": 6.435,
+          "end": 6.91
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "kind": "cut-silence",
+      "start": 7.0,
+      "end": 8.0,
+      "duration": 1.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 4,
+      "kind": "cut-retake-stutter",
+      "start": 8.0,
+      "end": 11.0,
+      "duration": 3.0,
+      "text": "كنت كنت أظن أن الصوت من الشارع",
+      "gain_db": 0,
+      "note": "محاولة متعثرة مكررة البداية",
+      "decision": "cut",
+      "words": [
+        {
+          "word": "كنت",
+          "start": 8.06,
+          "end": 8.339
+        },
+        {
+          "word": "كنت",
+          "start": 8.489,
+          "end": 8.767
+        },
+        {
+          "word": "أظن",
+          "start": 8.917,
+          "end": 9.196
+        },
+        {
+          "word": "أن",
+          "start": 9.346,
+          "end": 9.624
+        },
+        {
+          "word": "الصوت",
+          "start": 9.774,
+          "end": 10.053
+        },
+        {
+          "word": "من",
+          "start": 10.203,
+          "end": 10.481
+        },
+        {
+          "word": "الشارع",
+          "start": 10.631,
+          "end": 10.91
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "kind": "keep",
+      "start": 11.0,
+      "end": 16.0,
+      "duration": 5.0,
+      "text": "كنت أظن أن الصوت من الشارع لكن الشارع كان فارغا",
+      "gain_db": 0,
+      "note": "المحاولة الصحيحة",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "كنت",
+          "start": 11.06,
+          "end": 11.41
+        },
+        {
+          "word": "أظن",
+          "start": 11.56,
+          "end": 11.91
+        },
+        {
+          "word": "أن",
+          "start": 12.06,
+          "end": 12.41
+        },
+        {
+          "word": "الصوت",
+          "start": 12.56,
+          "end": 12.91
+        },
+        {
+          "word": "من",
+          "start": 13.06,
+          "end": 13.41
+        },
+        {
+          "word": "الشارع",
+          "start": 13.56,
+          "end": 13.91
+        },
+        {
+          "word": "لكن",
+          "start": 14.06,
+          "end": 14.41
+        },
+        {
+          "word": "الشارع",
+          "start": 14.56,
+          "end": 14.91
+        },
+        {
+          "word": "كان",
+          "start": 15.06,
+          "end": 15.41
+        },
+        {
+          "word": "فارغا",
+          "start": 15.56,
+          "end": 15.91
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "kind": "cut-silence-long",
+      "start": 16.0,
+      "end": 22.0,
+      "duration": 6.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "صمت طويل",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 7,
+      "kind": "keep-quiet",
+      "start": 22.0,
+      "end": 27.0,
+      "duration": 5.0,
+      "text": "اقتربت من الباب وقلبي يدق بسرعة كبيرة",
+      "gain_db": -18,
+      "note": "خفت شديد يجب رفعه لا قصه",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "اقتربت",
+          "start": 22.06,
+          "end": 22.624
+        },
+        {
+          "word": "من",
+          "start": 22.774,
+          "end": 23.339
+        },
+        {
+          "word": "الباب",
+          "start": 23.489,
+          "end": 24.053
+        },
+        {
+          "word": "وقلبي",
+          "start": 24.203,
+          "end": 24.767
+        },
+        {
+          "word": "يدق",
+          "start": 24.917,
+          "end": 25.481
+        },
+        {
+          "word": "بسرعة",
+          "start": 25.631,
+          "end": 26.196
+        },
+        {
+          "word": "كبيرة",
+          "start": 26.346,
+          "end": 26.91
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "kind": "cut-noise",
+      "start": 27.0,
+      "end": 31.0,
+      "duration": 4.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "ضجيج مروحة وهمهمة بلا كلام",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 9,
+      "kind": "keep-loud",
+      "start": 31.0,
+      "end": 36.0,
+      "duration": 5.0,
+      "text": "وفجأة انطفأ النور في كل البيت دفعة واحدة",
+      "gain_db": 7,
+      "note": "علو قريب من القص",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "وفجأة",
+          "start": 31.06,
+          "end": 31.535
+        },
+        {
+          "word": "انطفأ",
+          "start": 31.685,
+          "end": 32.16
+        },
+        {
+          "word": "النور",
+          "start": 32.31,
+          "end": 32.785
+        },
+        {
+          "word": "في",
+          "start": 32.935,
+          "end": 33.41
+        },
+        {
+          "word": "كل",
+          "start": 33.56,
+          "end": 34.035
+        },
+        {
+          "word": "البيت",
+          "start": 34.185,
+          "end": 34.66
+        },
+        {
+          "word": "دفعة",
+          "start": 34.81,
+          "end": 35.285
+        },
+        {
+          "word": "واحدة",
+          "start": 35.435,
+          "end": 35.91
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "kind": "keep-faint-sfx",
+      "start": 36.0,
+      "end": 41.0,
+      "duration": 5.0,
+      "text": "سمعت ثلاث طرقات خفيفة من خلف الجدار",
+      "gain_db": 0,
+      "note": "مؤثر طرق خافت تحت الكلام",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "سمعت",
+          "start": 36.06,
+          "end": 36.624
+        },
+        {
+          "word": "ثلاث",
+          "start": 36.774,
+          "end": 37.339
+        },
+        {
+          "word": "طرقات",
+          "start": 37.489,
+          "end": 38.053
+        },
+        {
+          "word": "خفيفة",
+          "start": 38.203,
+          "end": 38.767
+        },
+        {
+          "word": "من",
+          "start": 38.917,
+          "end": 39.481
+        },
+        {
+          "word": "خلف",
+          "start": 39.631,
+          "end": 40.196
+        },
+        {
+          "word": "الجدار",
+          "start": 40.346,
+          "end": 40.91
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "kind": "cut-black",
+      "start": 41.0,
+      "end": 44.0,
+      "duration": 3.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "سواد كامل بلا كلام",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 12,
+      "kind": "keep-dark",
+      "start": 44.0,
+      "end": 49.0,
+      "duration": 5.0,
+      "text": "في الظلمة رأيت ظلا يقف عند نهاية الممر",
+      "gain_db": 0,
+      "note": "ظلمة بصرية مع كلام صحيح",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "في",
+          "start": 44.06,
+          "end": 44.535
+        },
+        {
+          "word": "الظلمة",
+          "start": 44.685,
+          "end": 45.16
+        },
+        {
+          "word": "رأيت",
+          "start": 45.31,
+          "end": 45.785
+        },
+        {
+          "word": "ظلا",
+          "start": 45.935,
+          "end": 46.41
+        },
+        {
+          "word": "يقف",
+          "start": 46.56,
+          "end": 47.035
+        },
+        {
+          "word": "عند",
+          "start": 47.185,
+          "end": 47.66
+        },
+        {
+          "word": "نهاية",
+          "start": 47.81,
+          "end": 48.285
+        },
+        {
+          "word": "الممر",
+          "start": 48.435,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "kind": "cut-retake-duplicate",
+      "start": 49.0,
+      "end": 54.0,
+      "duration": 5.0,
+      "text": "لم أتحرك ولم أستطع أن أنادي أحدا أبدا",
+      "gain_db": 0,
+      "note": "محاولة أولى ستعاد",
+      "decision": "cut",
+      "words": [
+        {
+          "word": "لم",
+          "start": 49.06,
+          "end": 49.535
+        },
+        {
+          "word": "أتحرك",
+          "start": 49.685,
+          "end": 50.16
+        },
+        {
+          "word": "ولم",
+          "start": 50.31,
+          "end": 50.785
+        },
+        {
+          "word": "أستطع",
+          "start": 50.935,
+          "end": 51.41
+        },
+        {
+          "word": "أن",
+          "start": 51.56,
+          "end": 52.035
+        },
+        {
+          "word": "أنادي",
+          "start": 52.185,
+          "end": 52.66
+        },
+        {
+          "word": "أحدا",
+          "start": 52.81,
+          "end": 53.285
+        },
+        {
+          "word": "أبدا",
+          "start": 53.435,
+          "end": 53.91
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "kind": "keep",
+      "start": 54.0,
+      "end": 59.0,
+      "duration": 5.0,
+      "text": "لم أتحرك ولم أستطع أن أنادي أحدا أبدا",
+      "gain_db": 0,
+      "note": "إعادة صحيحة مطابقة",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "لم",
+          "start": 54.06,
+          "end": 54.535
+        },
+        {
+          "word": "أتحرك",
+          "start": 54.685,
+          "end": 55.16
+        },
+        {
+          "word": "ولم",
+          "start": 55.31,
+          "end": 55.785
+        },
+        {
+          "word": "أستطع",
+          "start": 55.935,
+          "end": 56.41
+        },
+        {
+          "word": "أن",
+          "start": 56.56,
+          "end": 57.035
+        },
+        {
+          "word": "أنادي",
+          "start": 57.185,
+          "end": 57.66
+        },
+        {
+          "word": "أحدا",
+          "start": 57.81,
+          "end": 58.285
+        },
+        {
+          "word": "أبدا",
+          "start": 58.435,
+          "end": 58.91
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "kind": "cut-stutter",
+      "start": 59.0,
+      "end": 61.5,
+      "duration": 2.5,
+      "text": "أ أ أ أنا أنا",
+      "gain_db": 0,
+      "note": "تعثر مقاطع",
+      "decision": "cut",
+      "words": [
+        {
+          "word": "أ",
+          "start": 59.06,
+          "end": 59.41
+        },
+        {
+          "word": "أ",
+          "start": 59.56,
+          "end": 59.91
+        },
+        {
+          "word": "أ",
+          "start": 60.06,
+          "end": 60.41
+        },
+        {
+          "word": "أنا",
+          "start": 60.56,
+          "end": 60.91
+        },
+        {
+          "word": "أنا",
+          "start": 61.06,
+          "end": 61.41
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "kind": "keep",
+      "start": 61.5,
+      "end": 66.5,
+      "duration": 5.0,
+      "text": "أنا متأكد أن الظل كان ينظر إلي مباشرة",
+      "gain_db": 0,
+      "note": "",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "أنا",
+          "start": 61.56,
+          "end": 62.035
+        },
+        {
+          "word": "متأكد",
+          "start": 62.185,
+          "end": 62.66
+        },
+        {
+          "word": "أن",
+          "start": 62.81,
+          "end": 63.285
+        },
+        {
+          "word": "الظل",
+          "start": 63.435,
+          "end": 63.91
+        },
+        {
+          "word": "كان",
+          "start": 64.06,
+          "end": 64.535
+        },
+        {
+          "word": "ينظر",
+          "start": 64.685,
+          "end": 65.16
+        },
+        {
+          "word": "إلي",
+          "start": 65.31,
+          "end": 65.785
+        },
+        {
+          "word": "مباشرة",
+          "start": 65.935,
+          "end": 66.41
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "kind": "cut-silence",
+      "start": 66.5,
+      "end": 70.5,
+      "duration": 4.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 18,
+      "kind": "keep-ramp",
+      "start": 70.5,
+      "end": 75.5,
+      "duration": 5.0,
+      "text": "بدأ الصوت يقترب خطوة بعد خطوة ببطء",
+      "gain_db": -12,
+      "note": "يبدأ خافتا ويرتفع",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "بدأ",
+          "start": 70.56,
+          "end": 71.124
+        },
+        {
+          "word": "الصوت",
+          "start": 71.274,
+          "end": 71.839
+        },
+        {
+          "word": "يقترب",
+          "start": 71.989,
+          "end": 72.553
+        },
+        {
+          "word": "خطوة",
+          "start": 72.703,
+          "end": 73.267
+        },
+        {
+          "word": "بعد",
+          "start": 73.417,
+          "end": 73.981
+        },
+        {
+          "word": "خطوة",
+          "start": 74.131,
+          "end": 74.696
+        },
+        {
+          "word": "ببطء",
+          "start": 74.846,
+          "end": 75.41
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "kind": "keep-noise-under",
+      "start": 75.5,
+      "end": 80.5,
+      "duration": 5.0,
+      "text": "حاولت فتح هاتفي لكن الشاشة بقيت سوداء",
+      "gain_db": 0,
+      "note": "ضجيج خفيف تحت الكلام",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "حاولت",
+          "start": 75.56,
+          "end": 76.124
+        },
+        {
+          "word": "فتح",
+          "start": 76.274,
+          "end": 76.839
+        },
+        {
+          "word": "هاتفي",
+          "start": 76.989,
+          "end": 77.553
+        },
+        {
+          "word": "لكن",
+          "start": 77.703,
+          "end": 78.267
+        },
+        {
+          "word": "الشاشة",
+          "start": 78.417,
+          "end": 78.981
+        },
+        {
+          "word": "بقيت",
+          "start": 79.131,
+          "end": 79.696
+        },
+        {
+          "word": "سوداء",
+          "start": 79.846,
+          "end": 80.41
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "kind": "cut-retake-wrong",
+      "start": 80.5,
+      "end": 83.5,
+      "duration": 3.0,
+      "text": "ركضت نحو المطبخ ثم توقفت فجأة",
+      "gain_db": 0,
+      "note": "كلمة خاطئة وتوقف",
+      "decision": "cut",
+      "words": [
+        {
+          "word": "ركضت",
+          "start": 80.56,
+          "end": 80.91
+        },
+        {
+          "word": "نحو",
+          "start": 81.06,
+          "end": 81.41
+        },
+        {
+          "word": "المطبخ",
+          "start": 81.56,
+          "end": 81.91
+        },
+        {
+          "word": "ثم",
+          "start": 82.06,
+          "end": 82.41
+        },
+        {
+          "word": "توقفت",
+          "start": 82.56,
+          "end": 82.91
+        },
+        {
+          "word": "فجأة",
+          "start": 83.06,
+          "end": 83.41
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "kind": "keep",
+      "start": 83.5,
+      "end": 88.5,
+      "duration": 5.0,
+      "text": "ركضت نحو الباب ثم توقفت فجأة عند المقبض",
+      "gain_db": 0,
+      "note": "الصحيحة",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "ركضت",
+          "start": 83.56,
+          "end": 84.035
+        },
+        {
+          "word": "نحو",
+          "start": 84.185,
+          "end": 84.66
+        },
+        {
+          "word": "الباب",
+          "start": 84.81,
+          "end": 85.285
+        },
+        {
+          "word": "ثم",
+          "start": 85.435,
+          "end": 85.91
+        },
+        {
+          "word": "توقفت",
+          "start": 86.06,
+          "end": 86.535
+        },
+        {
+          "word": "فجأة",
+          "start": 86.685,
+          "end": 87.16
+        },
+        {
+          "word": "عند",
+          "start": 87.31,
+          "end": 87.785
+        },
+        {
+          "word": "المقبض",
+          "start": 87.935,
+          "end": 88.41
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "kind": "cut-silence",
+      "start": 88.5,
+      "end": 90.5,
+      "duration": 2.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 23,
+      "kind": "keep-loud",
+      "start": 90.5,
+      "end": 95.0,
+      "duration": 4.5,
+      "text": "كان المقبض باردا كأنه قطعة من الثلج",
+      "gain_db": 6,
+      "note": "علو",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "كان",
+          "start": 90.56,
+          "end": 91.053
+        },
+        {
+          "word": "المقبض",
+          "start": 91.203,
+          "end": 91.696
+        },
+        {
+          "word": "باردا",
+          "start": 91.846,
+          "end": 92.339
+        },
+        {
+          "word": "كأنه",
+          "start": 92.489,
+          "end": 92.981
+        },
+        {
+          "word": "قطعة",
+          "start": 93.131,
+          "end": 93.624
+        },
+        {
+          "word": "من",
+          "start": 93.774,
+          "end": 94.267
+        },
+        {
+          "word": "الثلج",
+          "start": 94.417,
+          "end": 94.91
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "kind": "keep",
+      "start": 95.0,
+      "end": 100.0,
+      "duration": 5.0,
+      "text": "ومن خلف الباب سمعت اسمي بصوت أمي",
+      "gain_db": 0,
+      "note": "ذروة",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "ومن",
+          "start": 95.06,
+          "end": 95.624
+        },
+        {
+          "word": "خلف",
+          "start": 95.774,
+          "end": 96.339
+        },
+        {
+          "word": "الباب",
+          "start": 96.489,
+          "end": 97.053
+        },
+        {
+          "word": "سمعت",
+          "start": 97.203,
+          "end": 97.767
+        },
+        {
+          "word": "اسمي",
+          "start": 97.917,
+          "end": 98.481
+        },
+        {
+          "word": "بصوت",
+          "start": 98.631,
+          "end": 99.196
+        },
+        {
+          "word": "أمي",
+          "start": 99.346,
+          "end": 99.91
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "kind": "cut-faint-sfx-only",
+      "start": 100.0,
+      "end": 103.0,
+      "duration": 3.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "طرق خافت وحده بلا كلام: فخ كاشف الطاقة",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 26,
+      "kind": "keep",
+      "start": 103.0,
+      "end": 108.0,
+      "duration": 5.0,
+      "text": "لكن أمي كانت نائمة في الغرفة المجاورة",
+      "gain_db": 0,
+      "note": "",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "لكن",
+          "start": 103.06,
+          "end": 103.624
+        },
+        {
+          "word": "أمي",
+          "start": 103.774,
+          "end": 104.339
+        },
+        {
+          "word": "كانت",
+          "start": 104.489,
+          "end": 105.053
+        },
+        {
+          "word": "نائمة",
+          "start": 105.203,
+          "end": 105.767
+        },
+        {
+          "word": "في",
+          "start": 105.917,
+          "end": 106.481
+        },
+        {
+          "word": "الغرفة",
+          "start": 106.631,
+          "end": 107.196
+        },
+        {
+          "word": "المجاورة",
+          "start": 107.346,
+          "end": 107.91
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "kind": "cut-retake-after-good",
+      "start": 108.0,
+      "end": 113.0,
+      "duration": 5.0,
+      "text": "لكن أمي كانت نائمة في الغرفة المجاورة",
+      "gain_db": 0,
+      "note": "تكرار بعد الصحيحة يجب قصه",
+      "decision": "cut",
+      "words": [
+        {
+          "word": "لكن",
+          "start": 108.06,
+          "end": 108.624
+        },
+        {
+          "word": "أمي",
+          "start": 108.774,
+          "end": 109.339
+        },
+        {
+          "word": "كانت",
+          "start": 109.489,
+          "end": 110.053
+        },
+        {
+          "word": "نائمة",
+          "start": 110.203,
+          "end": 110.767
+        },
+        {
+          "word": "في",
+          "start": 110.917,
+          "end": 111.481
+        },
+        {
+          "word": "الغرفة",
+          "start": 111.631,
+          "end": 112.196
+        },
+        {
+          "word": "المجاورة",
+          "start": 112.346,
+          "end": 112.91
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "kind": "cut-silence-long",
+      "start": 113.0,
+      "end": 120.0,
+      "duration": 7.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "صمت طويل جدا",
+      "decision": "cut",
+      "words": []
+    },
+    {
+      "id": 29,
+      "kind": "keep",
+      "start": 120.0,
+      "end": 125.0,
+      "duration": 5.0,
+      "text": "عندها عرفت أن الصوت لم يكن صوتها أبدا",
+      "gain_db": 0,
+      "note": "",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "عندها",
+          "start": 120.06,
+          "end": 120.535
+        },
+        {
+          "word": "عرفت",
+          "start": 120.685,
+          "end": 121.16
+        },
+        {
+          "word": "أن",
+          "start": 121.31,
+          "end": 121.785
+        },
+        {
+          "word": "الصوت",
+          "start": 121.935,
+          "end": 122.41
+        },
+        {
+          "word": "لم",
+          "start": 122.56,
+          "end": 123.035
+        },
+        {
+          "word": "يكن",
+          "start": 123.185,
+          "end": 123.66
+        },
+        {
+          "word": "صوتها",
+          "start": 123.81,
+          "end": 124.285
+        },
+        {
+          "word": "أبدا",
+          "start": 124.435,
+          "end": 124.91
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "kind": "keep-quiet",
+      "start": 125.0,
+      "end": 130.0,
+      "duration": 5.0,
+      "text": "فتحت الباب ببطء ولم أجد أحدا هناك",
+      "gain_db": -16,
+      "note": "خفت",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "فتحت",
+          "start": 125.06,
+          "end": 125.624
+        },
+        {
+          "word": "الباب",
+          "start": 125.774,
+          "end": 126.339
+        },
+        {
+          "word": "ببطء",
+          "start": 126.489,
+          "end": 127.053
+        },
+        {
+          "word": "ولم",
+          "start": 127.203,
+          "end": 127.767
+        },
+        {
+          "word": "أجد",
+          "start": 127.917,
+          "end": 128.481
+        },
+        {
+          "word": "أحدا",
+          "start": 128.631,
+          "end": 129.196
+        },
+        {
+          "word": "هناك",
+          "start": 129.346,
+          "end": 129.91
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "kind": "keep",
+      "start": 130.0,
+      "end": 135.0,
+      "duration": 5.0,
+      "text": "إلا آثار أقدام مبللة تتجه نحو غرفتي",
+      "gain_db": 0,
+      "note": "خاتمة",
+      "decision": "keep",
+      "words": [
+        {
+          "word": "إلا",
+          "start": 130.06,
+          "end": 130.624
+        },
+        {
+          "word": "آثار",
+          "start": 130.774,
+          "end": 131.339
+        },
+        {
+          "word": "أقدام",
+          "start": 131.489,
+          "end": 132.053
+        },
+        {
+          "word": "مبللة",
+          "start": 132.203,
+          "end": 132.767
+        },
+        {
+          "word": "تتجه",
+          "start": 132.917,
+          "end": 133.481
+        },
+        {
+          "word": "نحو",
+          "start": 133.631,
+          "end": 134.196
+        },
+        {
+          "word": "غرفتي",
+          "start": 134.346,
+          "end": 134.91
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "kind": "cut-silence",
+      "start": 135.0,
+      "end": 137.0,
+      "duration": 2.0,
+      "text": "",
+      "gain_db": 0,
+      "note": "ذيل",
+      "decision": "cut",
+      "words": []
+    }
+  ],
+  "kept_map": [
+    {
+      "manifest_id": 2,
+      "kind": "keep",
+      "raw_start": 2.0,
+      "raw_end": 7.0,
+      "timeline_start": 0.0,
+      "timeline_end": 4.85,
+      "text": "في آخر الليل سمعت صوت الباب يتحرك وحده",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "في",
+          "timeline_start": 0.06,
+          "timeline_end": 0.535
+        },
+        {
+          "word": "آخر",
+          "timeline_start": 0.685,
+          "timeline_end": 1.16
+        },
+        {
+          "word": "الليل",
+          "timeline_start": 1.31,
+          "timeline_end": 1.785
+        },
+        {
+          "word": "سمعت",
+          "timeline_start": 1.935,
+          "timeline_end": 2.41
+        },
+        {
+          "word": "صوت",
+          "timeline_start": 2.56,
+          "timeline_end": 3.035
+        },
+        {
+          "word": "الباب",
+          "timeline_start": 3.185,
+          "timeline_end": 3.66
+        },
+        {
+          "word": "يتحرك",
+          "timeline_start": 3.81,
+          "timeline_end": 4.285
+        },
+        {
+          "word": "وحده",
+          "timeline_start": 4.435,
+          "timeline_end": 4.91
+        }
+      ]
+    },
+    {
+      "manifest_id": 5,
+      "kind": "keep",
+      "raw_start": 11.0,
+      "raw_end": 16.0,
+      "timeline_start": 4.85,
+      "timeline_end": 9.7,
+      "text": "كنت أظن أن الصوت من الشارع لكن الشارع كان فارغا",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "كنت",
+          "timeline_start": 4.91,
+          "timeline_end": 5.26
+        },
+        {
+          "word": "أظن",
+          "timeline_start": 5.41,
+          "timeline_end": 5.76
+        },
+        {
+          "word": "أن",
+          "timeline_start": 5.91,
+          "timeline_end": 6.26
+        },
+        {
+          "word": "الصوت",
+          "timeline_start": 6.41,
+          "timeline_end": 6.76
+        },
+        {
+          "word": "من",
+          "timeline_start": 6.91,
+          "timeline_end": 7.26
+        },
+        {
+          "word": "الشارع",
+          "timeline_start": 7.41,
+          "timeline_end": 7.76
+        },
+        {
+          "word": "لكن",
+          "timeline_start": 7.91,
+          "timeline_end": 8.26
+        },
+        {
+          "word": "الشارع",
+          "timeline_start": 8.41,
+          "timeline_end": 8.76
+        },
+        {
+          "word": "كان",
+          "timeline_start": 8.91,
+          "timeline_end": 9.26
+        },
+        {
+          "word": "فارغا",
+          "timeline_start": 9.41,
+          "timeline_end": 9.76
+        }
+      ]
+    },
+    {
+      "manifest_id": 7,
+      "kind": "keep-quiet",
+      "raw_start": 22.0,
+      "raw_end": 27.0,
+      "timeline_start": 9.7,
+      "timeline_end": 14.55,
+      "text": "اقتربت من الباب وقلبي يدق بسرعة كبيرة",
+      "gain_db": -18,
+      "words": [
+        {
+          "word": "اقتربت",
+          "timeline_start": 9.76,
+          "timeline_end": 10.324
+        },
+        {
+          "word": "من",
+          "timeline_start": 10.474,
+          "timeline_end": 11.039
+        },
+        {
+          "word": "الباب",
+          "timeline_start": 11.189,
+          "timeline_end": 11.753
+        },
+        {
+          "word": "وقلبي",
+          "timeline_start": 11.903,
+          "timeline_end": 12.467
+        },
+        {
+          "word": "يدق",
+          "timeline_start": 12.617,
+          "timeline_end": 13.181
+        },
+        {
+          "word": "بسرعة",
+          "timeline_start": 13.331,
+          "timeline_end": 13.896
+        },
+        {
+          "word": "كبيرة",
+          "timeline_start": 14.046,
+          "timeline_end": 14.61
+        }
+      ]
+    },
+    {
+      "manifest_id": 9,
+      "kind": "keep-loud",
+      "raw_start": 31.0,
+      "raw_end": 36.0,
+      "timeline_start": 14.55,
+      "timeline_end": 19.4,
+      "text": "وفجأة انطفأ النور في كل البيت دفعة واحدة",
+      "gain_db": 7,
+      "words": [
+        {
+          "word": "وفجأة",
+          "timeline_start": 14.61,
+          "timeline_end": 15.085
+        },
+        {
+          "word": "انطفأ",
+          "timeline_start": 15.235,
+          "timeline_end": 15.71
+        },
+        {
+          "word": "النور",
+          "timeline_start": 15.86,
+          "timeline_end": 16.335
+        },
+        {
+          "word": "في",
+          "timeline_start": 16.485,
+          "timeline_end": 16.96
+        },
+        {
+          "word": "كل",
+          "timeline_start": 17.11,
+          "timeline_end": 17.585
+        },
+        {
+          "word": "البيت",
+          "timeline_start": 17.735,
+          "timeline_end": 18.21
+        },
+        {
+          "word": "دفعة",
+          "timeline_start": 18.36,
+          "timeline_end": 18.835
+        },
+        {
+          "word": "واحدة",
+          "timeline_start": 18.985,
+          "timeline_end": 19.46
+        }
+      ]
+    },
+    {
+      "manifest_id": 10,
+      "kind": "keep-faint-sfx",
+      "raw_start": 36.0,
+      "raw_end": 41.0,
+      "timeline_start": 19.4,
+      "timeline_end": 24.25,
+      "text": "سمعت ثلاث طرقات خفيفة من خلف الجدار",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "سمعت",
+          "timeline_start": 19.46,
+          "timeline_end": 20.024
+        },
+        {
+          "word": "ثلاث",
+          "timeline_start": 20.174,
+          "timeline_end": 20.739
+        },
+        {
+          "word": "طرقات",
+          "timeline_start": 20.889,
+          "timeline_end": 21.453
+        },
+        {
+          "word": "خفيفة",
+          "timeline_start": 21.603,
+          "timeline_end": 22.167
+        },
+        {
+          "word": "من",
+          "timeline_start": 22.317,
+          "timeline_end": 22.881
+        },
+        {
+          "word": "خلف",
+          "timeline_start": 23.031,
+          "timeline_end": 23.596
+        },
+        {
+          "word": "الجدار",
+          "timeline_start": 23.746,
+          "timeline_end": 24.31
+        }
+      ]
+    },
+    {
+      "manifest_id": 12,
+      "kind": "keep-dark",
+      "raw_start": 44.0,
+      "raw_end": 49.0,
+      "timeline_start": 24.25,
+      "timeline_end": 29.1,
+      "text": "في الظلمة رأيت ظلا يقف عند نهاية الممر",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "في",
+          "timeline_start": 24.31,
+          "timeline_end": 24.785
+        },
+        {
+          "word": "الظلمة",
+          "timeline_start": 24.935,
+          "timeline_end": 25.41
+        },
+        {
+          "word": "رأيت",
+          "timeline_start": 25.56,
+          "timeline_end": 26.035
+        },
+        {
+          "word": "ظلا",
+          "timeline_start": 26.185,
+          "timeline_end": 26.66
+        },
+        {
+          "word": "يقف",
+          "timeline_start": 26.81,
+          "timeline_end": 27.285
+        },
+        {
+          "word": "عند",
+          "timeline_start": 27.435,
+          "timeline_end": 27.91
+        },
+        {
+          "word": "نهاية",
+          "timeline_start": 28.06,
+          "timeline_end": 28.535
+        },
+        {
+          "word": "الممر",
+          "timeline_start": 28.685,
+          "timeline_end": 29.16
+        }
+      ]
+    },
+    {
+      "manifest_id": 14,
+      "kind": "keep",
+      "raw_start": 54.0,
+      "raw_end": 59.0,
+      "timeline_start": 29.1,
+      "timeline_end": 33.95,
+      "text": "لم أتحرك ولم أستطع أن أنادي أحدا أبدا",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "لم",
+          "timeline_start": 29.16,
+          "timeline_end": 29.635
+        },
+        {
+          "word": "أتحرك",
+          "timeline_start": 29.785,
+          "timeline_end": 30.26
+        },
+        {
+          "word": "ولم",
+          "timeline_start": 30.41,
+          "timeline_end": 30.885
+        },
+        {
+          "word": "أستطع",
+          "timeline_start": 31.035,
+          "timeline_end": 31.51
+        },
+        {
+          "word": "أن",
+          "timeline_start": 31.66,
+          "timeline_end": 32.135
+        },
+        {
+          "word": "أنادي",
+          "timeline_start": 32.285,
+          "timeline_end": 32.76
+        },
+        {
+          "word": "أحدا",
+          "timeline_start": 32.91,
+          "timeline_end": 33.385
+        },
+        {
+          "word": "أبدا",
+          "timeline_start": 33.535,
+          "timeline_end": 34.01
+        }
+      ]
+    },
+    {
+      "manifest_id": 16,
+      "kind": "keep",
+      "raw_start": 61.5,
+      "raw_end": 66.5,
+      "timeline_start": 33.95,
+      "timeline_end": 38.8,
+      "text": "أنا متأكد أن الظل كان ينظر إلي مباشرة",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "أنا",
+          "timeline_start": 34.01,
+          "timeline_end": 34.485
+        },
+        {
+          "word": "متأكد",
+          "timeline_start": 34.635,
+          "timeline_end": 35.11
+        },
+        {
+          "word": "أن",
+          "timeline_start": 35.26,
+          "timeline_end": 35.735
+        },
+        {
+          "word": "الظل",
+          "timeline_start": 35.885,
+          "timeline_end": 36.36
+        },
+        {
+          "word": "كان",
+          "timeline_start": 36.51,
+          "timeline_end": 36.985
+        },
+        {
+          "word": "ينظر",
+          "timeline_start": 37.135,
+          "timeline_end": 37.61
+        },
+        {
+          "word": "إلي",
+          "timeline_start": 37.76,
+          "timeline_end": 38.235
+        },
+        {
+          "word": "مباشرة",
+          "timeline_start": 38.385,
+          "timeline_end": 38.86
+        }
+      ]
+    },
+    {
+      "manifest_id": 18,
+      "kind": "keep-ramp",
+      "raw_start": 70.5,
+      "raw_end": 75.5,
+      "timeline_start": 38.8,
+      "timeline_end": 43.65,
+      "text": "بدأ الصوت يقترب خطوة بعد خطوة ببطء",
+      "gain_db": -12,
+      "words": [
+        {
+          "word": "بدأ",
+          "timeline_start": 38.86,
+          "timeline_end": 39.424
+        },
+        {
+          "word": "الصوت",
+          "timeline_start": 39.574,
+          "timeline_end": 40.139
+        },
+        {
+          "word": "يقترب",
+          "timeline_start": 40.289,
+          "timeline_end": 40.853
+        },
+        {
+          "word": "خطوة",
+          "timeline_start": 41.003,
+          "timeline_end": 41.567
+        },
+        {
+          "word": "بعد",
+          "timeline_start": 41.717,
+          "timeline_end": 42.281
+        },
+        {
+          "word": "خطوة",
+          "timeline_start": 42.431,
+          "timeline_end": 42.996
+        },
+        {
+          "word": "ببطء",
+          "timeline_start": 43.146,
+          "timeline_end": 43.71
+        }
+      ]
+    },
+    {
+      "manifest_id": 19,
+      "kind": "keep-noise-under",
+      "raw_start": 75.5,
+      "raw_end": 80.5,
+      "timeline_start": 43.65,
+      "timeline_end": 48.5,
+      "text": "حاولت فتح هاتفي لكن الشاشة بقيت سوداء",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "حاولت",
+          "timeline_start": 43.71,
+          "timeline_end": 44.274
+        },
+        {
+          "word": "فتح",
+          "timeline_start": 44.424,
+          "timeline_end": 44.989
+        },
+        {
+          "word": "هاتفي",
+          "timeline_start": 45.139,
+          "timeline_end": 45.703
+        },
+        {
+          "word": "لكن",
+          "timeline_start": 45.853,
+          "timeline_end": 46.417
+        },
+        {
+          "word": "الشاشة",
+          "timeline_start": 46.567,
+          "timeline_end": 47.131
+        },
+        {
+          "word": "بقيت",
+          "timeline_start": 47.281,
+          "timeline_end": 47.846
+        },
+        {
+          "word": "سوداء",
+          "timeline_start": 47.996,
+          "timeline_end": 48.56
+        }
+      ]
+    },
+    {
+      "manifest_id": 21,
+      "kind": "keep",
+      "raw_start": 83.5,
+      "raw_end": 88.5,
+      "timeline_start": 48.5,
+      "timeline_end": 53.35,
+      "text": "ركضت نحو الباب ثم توقفت فجأة عند المقبض",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "ركضت",
+          "timeline_start": 48.56,
+          "timeline_end": 49.035
+        },
+        {
+          "word": "نحو",
+          "timeline_start": 49.185,
+          "timeline_end": 49.66
+        },
+        {
+          "word": "الباب",
+          "timeline_start": 49.81,
+          "timeline_end": 50.285
+        },
+        {
+          "word": "ثم",
+          "timeline_start": 50.435,
+          "timeline_end": 50.91
+        },
+        {
+          "word": "توقفت",
+          "timeline_start": 51.06,
+          "timeline_end": 51.535
+        },
+        {
+          "word": "فجأة",
+          "timeline_start": 51.685,
+          "timeline_end": 52.16
+        },
+        {
+          "word": "عند",
+          "timeline_start": 52.31,
+          "timeline_end": 52.785
+        },
+        {
+          "word": "المقبض",
+          "timeline_start": 52.935,
+          "timeline_end": 53.41
+        }
+      ]
+    },
+    {
+      "manifest_id": 23,
+      "kind": "keep-loud",
+      "raw_start": 90.5,
+      "raw_end": 95.0,
+      "timeline_start": 53.35,
+      "timeline_end": 57.7,
+      "text": "كان المقبض باردا كأنه قطعة من الثلج",
+      "gain_db": 6,
+      "words": [
+        {
+          "word": "كان",
+          "timeline_start": 53.41,
+          "timeline_end": 53.903
+        },
+        {
+          "word": "المقبض",
+          "timeline_start": 54.053,
+          "timeline_end": 54.546
+        },
+        {
+          "word": "باردا",
+          "timeline_start": 54.696,
+          "timeline_end": 55.189
+        },
+        {
+          "word": "كأنه",
+          "timeline_start": 55.339,
+          "timeline_end": 55.831
+        },
+        {
+          "word": "قطعة",
+          "timeline_start": 55.981,
+          "timeline_end": 56.474
+        },
+        {
+          "word": "من",
+          "timeline_start": 56.624,
+          "timeline_end": 57.117
+        },
+        {
+          "word": "الثلج",
+          "timeline_start": 57.267,
+          "timeline_end": 57.76
+        }
+      ]
+    },
+    {
+      "manifest_id": 24,
+      "kind": "keep",
+      "raw_start": 95.0,
+      "raw_end": 100.0,
+      "timeline_start": 57.7,
+      "timeline_end": 62.55,
+      "text": "ومن خلف الباب سمعت اسمي بصوت أمي",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "ومن",
+          "timeline_start": 57.76,
+          "timeline_end": 58.324
+        },
+        {
+          "word": "خلف",
+          "timeline_start": 58.474,
+          "timeline_end": 59.039
+        },
+        {
+          "word": "الباب",
+          "timeline_start": 59.189,
+          "timeline_end": 59.753
+        },
+        {
+          "word": "سمعت",
+          "timeline_start": 59.903,
+          "timeline_end": 60.467
+        },
+        {
+          "word": "اسمي",
+          "timeline_start": 60.617,
+          "timeline_end": 61.181
+        },
+        {
+          "word": "بصوت",
+          "timeline_start": 61.331,
+          "timeline_end": 61.896
+        },
+        {
+          "word": "أمي",
+          "timeline_start": 62.046,
+          "timeline_end": 62.61
+        }
+      ]
+    },
+    {
+      "manifest_id": 26,
+      "kind": "keep",
+      "raw_start": 103.0,
+      "raw_end": 108.0,
+      "timeline_start": 62.55,
+      "timeline_end": 67.4,
+      "text": "لكن أمي كانت نائمة في الغرفة المجاورة",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "لكن",
+          "timeline_start": 62.61,
+          "timeline_end": 63.174
+        },
+        {
+          "word": "أمي",
+          "timeline_start": 63.324,
+          "timeline_end": 63.889
+        },
+        {
+          "word": "كانت",
+          "timeline_start": 64.039,
+          "timeline_end": 64.603
+        },
+        {
+          "word": "نائمة",
+          "timeline_start": 64.753,
+          "timeline_end": 65.317
+        },
+        {
+          "word": "في",
+          "timeline_start": 65.467,
+          "timeline_end": 66.031
+        },
+        {
+          "word": "الغرفة",
+          "timeline_start": 66.181,
+          "timeline_end": 66.746
+        },
+        {
+          "word": "المجاورة",
+          "timeline_start": 66.896,
+          "timeline_end": 67.46
+        }
+      ]
+    },
+    {
+      "manifest_id": 29,
+      "kind": "keep",
+      "raw_start": 120.0,
+      "raw_end": 125.0,
+      "timeline_start": 67.4,
+      "timeline_end": 72.25,
+      "text": "عندها عرفت أن الصوت لم يكن صوتها أبدا",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "عندها",
+          "timeline_start": 67.46,
+          "timeline_end": 67.935
+        },
+        {
+          "word": "عرفت",
+          "timeline_start": 68.085,
+          "timeline_end": 68.56
+        },
+        {
+          "word": "أن",
+          "timeline_start": 68.71,
+          "timeline_end": 69.185
+        },
+        {
+          "word": "الصوت",
+          "timeline_start": 69.335,
+          "timeline_end": 69.81
+        },
+        {
+          "word": "لم",
+          "timeline_start": 69.96,
+          "timeline_end": 70.435
+        },
+        {
+          "word": "يكن",
+          "timeline_start": 70.585,
+          "timeline_end": 71.06
+        },
+        {
+          "word": "صوتها",
+          "timeline_start": 71.21,
+          "timeline_end": 71.685
+        },
+        {
+          "word": "أبدا",
+          "timeline_start": 71.835,
+          "timeline_end": 72.31
+        }
+      ]
+    },
+    {
+      "manifest_id": 30,
+      "kind": "keep-quiet",
+      "raw_start": 125.0,
+      "raw_end": 130.0,
+      "timeline_start": 72.25,
+      "timeline_end": 77.1,
+      "text": "فتحت الباب ببطء ولم أجد أحدا هناك",
+      "gain_db": -16,
+      "words": [
+        {
+          "word": "فتحت",
+          "timeline_start": 72.31,
+          "timeline_end": 72.874
+        },
+        {
+          "word": "الباب",
+          "timeline_start": 73.024,
+          "timeline_end": 73.589
+        },
+        {
+          "word": "ببطء",
+          "timeline_start": 73.739,
+          "timeline_end": 74.303
+        },
+        {
+          "word": "ولم",
+          "timeline_start": 74.453,
+          "timeline_end": 75.017
+        },
+        {
+          "word": "أجد",
+          "timeline_start": 75.167,
+          "timeline_end": 75.731
+        },
+        {
+          "word": "أحدا",
+          "timeline_start": 75.881,
+          "timeline_end": 76.446
+        },
+        {
+          "word": "هناك",
+          "timeline_start": 76.596,
+          "timeline_end": 77.16
+        }
+      ]
+    },
+    {
+      "manifest_id": 31,
+      "kind": "keep",
+      "raw_start": 130.0,
+      "raw_end": 135.0,
+      "timeline_start": 77.1,
+      "timeline_end": 81.95,
+      "text": "إلا آثار أقدام مبللة تتجه نحو غرفتي",
+      "gain_db": 0,
+      "words": [
+        {
+          "word": "إلا",
+          "timeline_start": 77.16,
+          "timeline_end": 77.724
+        },
+        {
+          "word": "آثار",
+          "timeline_start": 77.874,
+          "timeline_end": 78.439
+        },
+        {
+          "word": "أقدام",
+          "timeline_start": 78.589,
+          "timeline_end": 79.153
+        },
+        {
+          "word": "مبللة",
+          "timeline_start": 79.303,
+          "timeline_end": 79.867
+        },
+        {
+          "word": "تتجه",
+          "timeline_start": 80.017,
+          "timeline_end": 80.581
+        },
+        {
+          "word": "نحو",
+          "timeline_start": 80.731,
+          "timeline_end": 81.296
+        },
+        {
+          "word": "غرفتي",
+          "timeline_start": 81.446,
+          "timeline_end": 82.01
+        }
+      ]
+    }
+  ]
+}

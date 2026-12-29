@@ -1,0 +1,102 @@
+{
+ "ok": true,
+ "total": 19,
+ "passed": 19,
+ "checks": [
+  {
+   "name": "عمودي: outline على المسار الهدف أثناء السحب",
+   "ok": true,
+   "extra": "2px dashed #ffd43b"
+  },
+  {
+   "name": "عمودي: الكليب يتحرك بصريًا translateY",
+   "ok": true,
+   "extra": "translateY(41px)"
+  },
+  {
+   "name": "عمودي صرف => move_track بنفس البداية",
+   "ok": true,
+   "extra": "[{\"op\":\"move_track\",\"clip_id\":\"خام-1\",\"track_id\":\"تراكب\",\"start\":1}]"
+  },
+  {
+   "name": "بعد الإفلات يُعاد الشكل (transform/outline)",
+   "ok": true,
+   "extra": ""
+  },
+  {
+   "name": "أفقي يسارًا => move start=2",
+   "ok": true,
+   "extra": "[{\"op\":\"move\",\"clip_id\":\"خام-1\",\"start\":2}]"
+  },
+  {
+   "name": "قطري => move_track كابشن start=2",
+   "ok": true,
+   "extra": "[{\"op\":\"move_track\",\"clip_id\":\"خام-1\",\"track_id\":\"كابشن\",\"start\":2}]"
+  },
+  {
+   "name": "قص بداية delta=0.5",
+   "ok": true,
+   "extra": "[{\"op\":\"trim\",\"clip_id\":\"خام-1\",\"edge\":\"start\",\"delta\":0.5}]"
+  },
+  {
+   "name": "قص بداية مفرط: العرض البصري مقيد",
+   "ok": true,
+   "extra": "45%"
+  },
+  {
+   "name": "قص بداية مفرط => delta=-0.5 (حد source_in)",
+   "ok": true,
+   "extra": "[{\"op\":\"trim\",\"clip_id\":\"خام-1\",\"edge\":\"start\",\"delta\":-0.5}]"
+  },
+  {
+   "name": "قص نهاية delta=1",
+   "ok": true,
+   "extra": "[{\"op\":\"trim\",\"clip_id\":\"خام-1\",\"edge\":\"end\",\"delta\":1}]"
+  },
+  {
+   "name": "قص نهاية مفرط => delta=5 (حتى dur=10)",
+   "ok": true,
+   "extra": "[{\"op\":\"trim\",\"clip_id\":\"خام-1\",\"edge\":\"end\",\"delta\":5}]"
+  },
+  {
+   "name": "pointercancel: لا عملية + شكل معاد",
+   "ok": true,
+   "extra": "[] 10%"
+  },
+  {
+   "name": "Escape: لا عملية",
+   "ok": true,
+   "extra": "[]"
+  },
+  {
+   "name": "إفلات بعيد => move لا move_track",
+   "ok": true,
+   "extra": "[{\"op\":\"move\",\"clip_id\":\"خام-1\",\"start\":2}]"
+  },
+  {
+   "name": "زر أيمن: لا عملية ولا seek",
+   "ok": true,
+   "extra": "[]"
+  },
+  {
+   "name": "نقرة: seek(1) بلا تحرير",
+   "ok": true,
+   "extra": "[1]"
+  },
+  {
+   "name": "نقرة بعد سحب أخير مكتمة",
+   "ok": true,
+   "extra": ""
+  },
+  {
+   "name": "نقرة عادية بعد انتهاء الكتم تمر",
+   "ok": true,
+   "extra": ""
+  },
+  {
+   "name": "مؤشر ثانٍ متجاهل، الأول يكمل move start=2",
+   "ok": true,
+   "extra": "[{\"op\":\"move\",\"clip_id\":\"خام-1\",\"start\":2}]"
+  }
+ ]
+}

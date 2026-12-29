@@ -1,0 +1,309 @@
+{
+ "ok": true,
+ "preflight": {
+  "mode": "fix",
+  "ok": true,
+  "before": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 3,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "جملة-01",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.85,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-02",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 4.85,
+     "timeline_end": 9.7,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-03",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 9.7,
+     "timeline_end": 14.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "after": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 3,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "جملة-01",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.85,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-02",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 4.85,
+     "timeline_end": 9.7,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-03",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 9.7,
+     "timeline_end": 14.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "added_audio_clips": []
+ },
+ "project": "عينة-محاذاة-نهائي-ملتصق",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 14.55,
+  "lufs": -21.83,
+  "true_peak": -10.68,
+  "pass": true,
+  "أسباب": []
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "graph_curves": {
+  "ok": true,
+  "applied": false,
+  "clips": [],
+  "reason": "لا منحنيات Graph Editor في المشروع",
+  "input": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/رندر-هرمي-بلا-كابشن.mp4",
+   "duration": 14.55,
+   "width": 720,
+   "height": 1280,
+   "fps": 24.0,
+   "video_duration": 14.541667,
+   "has_audio": true,
+   "audio_duration": 14.55,
+   "video_codec": "h264",
+   "audio_codec": "aac"
+  },
+  "output": null,
+  "duration_shift_seconds": 0.0
+ },
+ "export_options": {
+  "chunked": false,
+  "word_captions": true,
+  "words_path": null,
+  "align_script_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/سكربت-عينة-ثلاث-جمل.txt",
+  "layered_captions": false,
+  "obstacles_path": null,
+  "auto_obstacles": false,
+  "chunk_seconds": 6.0,
+  "workers": 4,
+  "preset": "veryfast",
+  "crf": 20
+ },
+ "variant": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن-كلمة.mp4",
+ "encode": {
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن-كلمة.mp4",
+  "elapsed_s": 10.7,
+  "out_size": 1454570,
+  "out_duration": 14.583333,
+  "out_frames": 350,
+  "fps_effective": 32.7,
+  "mode": "single_pass_word_caption"
+ },
+ "word_caption": {
+  "count": 25,
+  "timing": "sentence_anchored_islands",
+  "sources": {
+   "word_islands_dp": 25
+  },
+  "meta": {
+   "method": "sentence_anchored_islands",
+   "anchors": 3,
+   "per_sentence": [
+    {
+     "sent": 0,
+     "start": 0.0,
+     "end": 4.85,
+     "method": "word_islands_dp",
+     "islands": 8
+    },
+    {
+     "sent": 1,
+     "start": 4.85,
+     "end": 9.7,
+     "method": "word_islands_dp",
+     "islands": 10
+    },
+    {
+     "sent": 2,
+     "start": 9.7,
+     "end": 14.549999999999999,
+     "method": "word_islands_dp",
+     "islands": 7
+    }
+   ],
+   "vad": {
+    "noise_floor_db": -63.08,
+    "peak_db": -13.17,
+    "vad_threshold_db": -54.08
+   },
+   "audio_duration": 14.571,
+   "speech_segments": [
+    [
+     0.05,
+     14.55
+    ]
+   ],
+   "forced_aligner_available": false,
+   "timing_repair": {
+    "before": {
+     "count": 25,
+     "overlaps": 0,
+     "glued_lt_20ms": 0,
+     "nonmonotonic_starts": 0,
+     "min_gap_s": 0.07,
+     "min_dur_s": 0.28
+    },
+    "after": {
+     "count": 25,
+     "overlaps": 0,
+     "glued_lt_20ms": 0,
+     "nonmonotonic_starts": 0,
+     "min_gap_s": 0.07,
+     "min_dur_s": 0.28
+    },
+    "repairs": {
+     "trimmed_tail": 0,
+     "shifted_start": 0,
+     "extended_dur": 0,
+     "capped_end": 0
+    },
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.08
+   },
+   "note": "محاذاة نهائي ملتصق: جزر كلمات/مراسٍ جمل تمنع تراكم الانحراف، وفك التصاق بفجوة دنيا 20ms؛ ليست محاذاة قسرية فونيمية"
+  },
+  "words_path": null,
+  "timing_repair": {
+   "before": {
+    "count": 25,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.07,
+    "min_dur_s": 0.28
+   },
+   "after": {
+    "count": 25,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.07,
+    "min_dur_s": 0.28
+   },
+   "repairs": {
+    "trimmed_tail": 0,
+    "shifted_start": 0,
+    "extended_dur": 0,
+    "capped_end": 0
+   },
+   "min_gap_s": 0.02,
+   "min_dur_s": 0.08
+  },
+  "align_script_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/سكربت-عينة-ثلاث-جمل.txt",
+  "track": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/كابشن-كلمة/مسار-كابشن-كلمة.mov",
+  "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/كابشن-كلمة/كابشن-كلمة.ass",
+  "chunks": 7,
+  "states": 26,
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0
+ },
+ "layered_caption": null,
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 8.5,
+  "مدة_ثانية": 14.58,
+  "علو": {
+   "LUFS": -21.83,
+   "ذروة_dBTP": -10.68,
+   "LRA": 3.9
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": [
+   "LUFS -21.83 خارج نطاق التحذير (-19.0, -13.0) (الهدف -16.0)"
+  ]
+ },
+ "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/عينة-محاذاة-نهائي-ملتصق.mp4",
+ "house_violations": [
+  "R12"
+ ]
+}

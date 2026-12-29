@@ -1,0 +1,217 @@
+{
+ "ok": true,
+ "preflight": {
+  "mode": "fix",
+  "ok": true,
+  "before": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-صغير.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.0,
+     "duration": 4.0,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "after": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 1,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "خام-1",
+     "source": "خام-صغير.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.0,
+     "duration": 4.0,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "added_audio_clips": []
+ },
+ "project": "عينة-البرنامج-النهائي",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 4.0,
+  "lufs": -15.47,
+  "true_peak": -4.56,
+  "pass": true,
+  "أسباب": []
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "graph_curves": {
+  "ok": true,
+  "applied": true,
+  "clips": [
+   {
+    "version": "graph-render/1",
+    "properties": [
+     "scale",
+     "speed"
+    ],
+    "source_duration": 4.0,
+    "output_duration": 4.0,
+    "source_consumed": 4.8,
+    "speed_integral": 4.8,
+    "freeze_seconds": 0.8,
+    "on_short": "freeze",
+    "warnings": [
+     "تجميد آخر فريم مصدر 0.800ث (on_short=freeze)"
+    ],
+    "ok": true,
+    "output": {
+     "path": "/tmp/graph-final-nl412wyy/rendered0.mp4",
+     "duration": 4.0,
+     "width": 720,
+     "height": 1280,
+     "fps": 24.0,
+     "video_duration": 4.0,
+     "has_audio": true,
+     "audio_duration": 4.0,
+     "video_codec": "h264",
+     "audio_codec": "aac"
+    },
+    "width": 720,
+    "height": 1280,
+    "fps": 24.0,
+    "bg_color": "black",
+    "transform_applied": true,
+    "knots": {
+     "scale": 2
+    },
+    "approx_max_error": {
+     "scale": 0.0
+    },
+    "scale_range": [
+     1.0,
+     1.25
+    ],
+    "max_offset_px": [
+     0.0,
+     0.0
+    ],
+    "pad": [
+     720,
+     1280
+    ],
+    "pad_capped": false,
+    "speed_inverse_knots": 9,
+    "speed_inverse_max_error_seconds": 0.003044,
+    "audio": {
+     "mode": "auto",
+     "present": true,
+     "source_had_audio": true,
+     "chunks": 8,
+     "chunk_seconds": 0.5,
+     "max_sync_deviation_ms": 3.05,
+     "sync": "محفوظ بنفس خريطة السرعة؛ حدود المقاطع دقيقة والانحراف داخل المقطع هو الرقم أعلاه"
+    },
+    "duration_error_seconds": 0.0,
+    "clip_id": "خام-1",
+    "window": [
+     0.0,
+     4.0
+    ]
+   }
+  ],
+  "input": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/نهائي-بكابشن.mp4",
+   "duration": 4.0,
+   "width": 720,
+   "height": 1280,
+   "fps": 24.0,
+   "video_duration": 4.0,
+   "has_audio": true,
+   "audio_duration": 4.0,
+   "video_codec": "h264",
+   "audio_codec": "aac"
+  },
+  "output": {
+   "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/نهائي-بكابشن.mp4.graph.mp4",
+   "duration": 4.0,
+   "width": 720,
+   "height": 1280,
+   "fps": 24.0,
+   "video_duration": 4.0,
+   "has_audio": true,
+   "audio_duration": 4.0,
+   "video_codec": "h264",
+   "audio_codec": "aac"
+  },
+  "duration_shift_seconds": 0.0,
+  "sync_note": "مدة النهائي ثابتة (نوافذ بطول الكليب) فلا إزاحة لما بعد النوافذ؛ speed داخل النافذة يعيد توقيت محتواها فقط وقد يجمّد آخر فريم إن تجاوز تكامله طول النافذة (معلن لكل كليب)",
+  "layer_note": "التحويل على إطار النهائي المركّب داخل النافذة، لا عزل طبقة"
+ },
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 9.8,
+  "مدة_ثانية": 4.0,
+  "علو": {
+   "LUFS": -15.72,
+   "ذروة_dBTP": -4.93,
+   "LRA": 1.1
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج-غراف/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/عينة-نهائية-غراف.mp4",
+ "house_violations": [
+  "R12"
+ ]
+}

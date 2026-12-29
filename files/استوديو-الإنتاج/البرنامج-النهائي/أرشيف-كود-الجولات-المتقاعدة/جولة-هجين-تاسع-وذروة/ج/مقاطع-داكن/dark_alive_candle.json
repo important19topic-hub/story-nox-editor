@@ -1,0 +1,75 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/جولة-هجين-تاسع-وذروة/ج/مقاطع-داكن/dark_alive_candle.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 4.917,
+      "frames": 59,
+      "mean_luma": 37.12,
+      "black_ratio": 0.0655,
+      "p95_luma": 53.58,
+      "structure_std": 14.484,
+      "structure_grad_p95": 15.919,
+      "chroma_mag": 72.233,
+      "noise_sigma": 3.3875,
+      "chroma_noise_sigma": 20.7998,
+      "chroma_noise_ratio": 6.14,
+      "dup_fraction": 0.0,
+      "baseline_return_fraction": 0.0,
+      "coherent_std_b4": 22.1781,
+      "coherent_std_b4_raw": 22.1781,
+      "coherent_std_b8": 14.8846,
+      "coherent_chroma_std": 37.374,
+      "event_max_b4_excess": 44.8967,
+      "event_max_b4_raw": 44.8967,
+      "lag_block_max_excess": 50.699,
+      "lag_chroma_max_excess": 143.7969,
+      "first_last_block_excess": 9.5828,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0022,
+      "global_luma_std": 1.1972,
+      "global_diff_autocorr": 0.726
+    },
+    "alive_score": 1.0,
+    "score_parts": {
+      "coherent_b4": 1.0,
+      "coherent_b8": 1.0,
+      "event_b4": 1.0,
+      "lag_block": 1.0,
+      "first_last": 1.0,
+      "global_breath": 1.0,
+      "chroma_motion": 1.0
+    },
+    "is_dark": true,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "reason": "حركة متماسكة فوق أرضية الضجيج (تنفس/شمعة/انجراف/لون)",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 4.933333,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 4.917,
+    "duration_s": 4.917,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": null,
+    "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

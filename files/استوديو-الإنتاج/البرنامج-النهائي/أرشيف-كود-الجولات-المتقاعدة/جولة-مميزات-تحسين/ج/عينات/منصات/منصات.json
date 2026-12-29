@@ -1,0 +1,82 @@
+{
+ "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/نهائي-صغير.mp4",
+ "src_info": {
+  "width": 720,
+  "height": 1280,
+  "duration": 4.0,
+  "has_audio": true
+ },
+ "fingerprint": "97f4cf353d866c2e",
+ "params": {
+  "mode": "blurpad",
+  "crf": 20,
+  "preset": "veryfast",
+  "fps_cap": 30,
+  "loudnorm": false,
+  "size_override": {
+   "يوتيوب": [
+    640,
+    360
+   ],
+   "شورتس": [
+    360,
+    640
+   ],
+   "تيك-توك": [
+    360,
+    640
+   ],
+   "مربع": [
+    480,
+    480
+   ]
+  }
+ },
+ "results": [
+  {
+   "platform": "يوتيوب",
+   "label": "YouTube 16:9",
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/يوتيوب-640x360.mp4",
+   "width": 640,
+   "height": 360,
+   "duration": 4.01,
+   "bytes": 115532,
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "platform": "شورتس",
+   "label": "Shorts 9:16",
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/شورتس-360x640.mp4",
+   "width": 360,
+   "height": 640,
+   "duration": 4.01,
+   "bytes": 127424,
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "platform": "تيك-توك",
+   "label": "TikTok 9:16",
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/تيك-توك-360x640.mp4",
+   "width": 360,
+   "height": 640,
+   "duration": 4.01,
+   "bytes": 127424,
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "platform": "مربع",
+   "label": "مربع 1:1",
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات/مربع-480x480.mp4",
+   "width": 480,
+   "height": 480,
+   "duration": 4.01,
+   "bytes": 120174,
+   "ok": true,
+   "skipped": true
+  }
+ ],
+ "ok": true
+}

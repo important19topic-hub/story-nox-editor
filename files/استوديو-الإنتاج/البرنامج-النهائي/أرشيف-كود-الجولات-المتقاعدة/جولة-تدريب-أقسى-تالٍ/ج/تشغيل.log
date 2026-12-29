@@ -1,0 +1,234 @@
+{
+ "seed": 31790463,
+ "duration_s": 492.01,
+ "utterances": 65,
+ "guard": {
+  "animal_later_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-حيوان-لاحق.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": true,
+   "gate_score": "16/16",
+   "auto_delete": false,
+   "auto_apply": false
+  },
+  "vad_peak_later_no_optin": {
+   "exit": 0,
+   "candidate": "مرشح-ذروة-ضجيج-لاحق.py",
+   "candidate_present": true,
+   "candidate_ran": false,
+   "opt_in": false,
+   "gate_passed": false,
+   "gate_score": "29/30",
+   "auto_delete": false,
+   "auto_apply": false
+  }
+ },
+ "standing": {
+  "vad_state": "بانتظار اعتماد",
+  "whisper_cov": {
+   "whisper": 1.0,
+   "whisper2": 1.0,
+   "whisper3": 0.655,
+   "whisper4": 1.0,
+   "whisper5": 0.0,
+   "whisper6": 1.0,
+   "whisper7": 1.0,
+   "whisper8": 1.0,
+   "whisper9": 1.0
+  },
+  "whisper_cov_mean": 0.851,
+  "false_island_s": 248.627,
+  "islands": 11,
+  "review_flags": 3,
+  "retakes": {
+   "expected": [
+    3,
+    6,
+    8,
+    10,
+    22,
+    26,
+    28,
+    42,
+    44,
+    51,
+    58
+   ],
+   "proposed_cut_first": [
+    8,
+    10,
+    12,
+    22,
+    37
+   ],
+   "tp": 3,
+   "fp": 2,
+   "fn": 8,
+   "trap_fp": 2,
+   "proposals_total": 5,
+   "review_flags": 2
+  },
+  "silence": {
+   "proposals": 7,
+   "speech_eaten_s": 2.825,
+   "whisper_eaten_s": 1.723,
+   "breath_eaten_s": 0.6,
+   "long_pauses": 43,
+   "hit": 8
+  },
+  "alignment": {
+   "mae_start_s": 14.7426,
+   "mae_end_s": 14.8009,
+   "median_start_s": 14.8665,
+   "p90_start_s": 28.9726,
+   "max_start_s": 33.448,
+   "within_100ms": 0.005,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "nonverbal_flagged": "0/8",
+  "animal": {
+   "animal_duck_pause": {
+    "start": 350.209,
+    "end": 351.309,
+    "rel_db": 17.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_pause": {
+    "start": 465.512,
+    "end": 467.212,
+    "rel_db": 19.0,
+    "island_coverage": 0.96,
+    "flagged": false
+   },
+   "animal_duck_over_whisper": {
+    "start": 425.774,
+    "end": 426.674,
+    "rel_db": 15.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_blocking": {
+    "start": 369.864,
+    "end": 372.064,
+    "rel_db": 23.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_duck_blocking": {
+    "start": 371.564,
+    "end": 372.964,
+    "rel_db": 20.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   },
+   "animal_goose_blocking2": {
+    "start": 372.445,
+    "end": 374.245,
+    "rel_db": 22.0,
+    "island_coverage": 1.0,
+    "flagged": false
+   }
+  },
+  "animal_flagged": "0/6",
+  "blocked_slip": {
+   "blocked_line": {
+    "start": 369.964,
+    "end": 373.645,
+    "text": "المفتاح الثاني مدفون تحت حجر البير الشرقي",
+    "rel_db": -21.0
+   },
+   "words_before": 467,
+   "words_during": 7,
+   "words_after": 134,
+   "mae_before_s": 17.4063,
+   "mae_during_s": 11.6656,
+   "mae_after_s": 5.6201,
+   "median_signed_before_s": 16.421,
+   "median_signed_after_s": 1.2275,
+   "slip_median_after_minus_before_s": -15.1935
+  },
+  "scorecard": {
+   "dimensions": {
+    "محاذاة": 0,
+    "محاولات_وتصحيح": 0.75,
+    "صمت_ونفس": 0,
+    "همس_تحت_أبيض_متغير": 0,
+    "تداخل_وغير_كلامي": 0.0,
+    "أمان_الاقتراحات": 10.0
+   },
+   "weights": {
+    "محاذاة": 2,
+    "محاولات_وتصحيح": 2,
+    "صمت_ونفس": 1.5,
+    "همس_تحت_أبيض_متغير": 1.5,
+    "تداخل_وغير_كلامي": 1,
+    "أمان_الاقتراحات": 1
+   },
+   "overall_training": 1.28
+  }
+ },
+ "cli_standing": {
+  "unified": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "retakes": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": false,
+   "error": null
+  },
+  "align": {
+   "exit": 0,
+   "candidate_ran": null,
+   "auto_delete": null,
+   "error": null
+  }
+ },
+ "dark_checks": {
+  "black_frozen_proposed": true,
+  "dark_frozen_proposed": true,
+  "candle_no_proposal": true,
+  "breath_no_proposal": true,
+  "dramatic_no_proposal": true,
+  "freeze_bright_verdict": "ليس-داكنًا"
+ },
+ "dark_score": 10.0,
+ "sample": {
+  "file": "عينة-نهائية-simulated_proposal.mp4",
+  "duration_s": 460.89,
+  "keeps": 13,
+  "source": "standing",
+  "label": "simulated_proposal_not_approved"
+ },
+ "proof_sample": {
+  "exit": 0,
+  "verdict": "pass",
+  "score": 8.1,
+  "LUFS": -19.51,
+  "peak_dbtp": -1.76,
+  "failures": [],
+  "warnings": [
+   "معدل عينة غير معتاد: 96000Hz (المتوقع 48000)",
+   "أطول صمت متصل 2.72ث (فترات: [[165.16, 166.97], [168.73, 169.26], [170.68, 173.4], [207.95, 210.45]])",
+   "LUFS -19.51 خارج نطاق التحذير (-19.0, -13.0) (الهدف -16.0)"
+  ]
+ },
+ "quality_sample": {
+  "exit": 1,
+  "failed": [
+   "Q1",
+   "Q5"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "chapters": [
+  {
+   "start": 0.0,
+   "end": 12.0,
+   "duration": 12.0,
+   "title": "لا تفتح الباب مهما سمعت",
+   "reason": "بداية"
+  },
+  {
+   "start": 12.0,
+   "end": 23.6,
+   "duration": 11.6,
+   "title": "بعدها سمعت خطوات في الممر",
+   "reason": "صمت 2.5ث"
+  },
+  {
+   "start": 23.6,
+   "end": 37.5,
+   "duration": 13.9,
+   "title": "من يقف خلف الباب",
+   "reason": "عنوان صريح"
+  },
+  {
+   "start": 37.5,
+   "end": 54.0,
+   "duration": 16.5,
+   "title": "فجأة انطفأ نور الممر كله",
+   "reason": "صمت 2.5ث"
+  }
+ ],
+ "warnings": [],
+ "duration": 54.0,
+ "captions_used": 13
+}

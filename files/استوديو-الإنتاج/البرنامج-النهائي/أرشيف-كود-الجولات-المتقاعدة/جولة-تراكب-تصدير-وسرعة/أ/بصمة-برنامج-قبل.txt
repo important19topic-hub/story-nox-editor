@@ -1,0 +1,1 @@
+3f28eed961064d83e19a3d512a58b5f93a22b4e5560e6c796657332e7418f36b  /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/برنامج.py

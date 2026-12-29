@@ -1,0 +1,131 @@
+{
+ "passed": 23,
+ "failed": 0,
+ "results": [
+  {
+   "test": "موسومة 32: دقة كاملة",
+   "ok": true,
+   "detail": "{'pairs': 32, 'tp': 14, 'fp': 0, 'fn': 0, 'tn': 18, 'precision': 1.0, 'recall': 1.0, 'false_alarm_rate': 0.0, 'rows': [{'a': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'b': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'gap': 0.8, 'label_retake': True, 'predicted_cut': True, 'score': 1.0, 'penalties': []}, {"
+  },
+  {
+   "test": "موسومة 32: استدعاء كامل",
+   "ok": true,
+   "detail": "{'pairs': 32, 'tp': 14, 'fp': 0, 'fn': 0, 'tn': 18, 'precision': 1.0, 'recall': 1.0, 'false_alarm_rate': 0.0, 'rows': [{'a': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'b': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'gap': 0.8, 'label_retake': True, 'predicted_cut': True, 'score': 1.0, 'penalties': []}, {"
+  },
+  {
+   "test": "موسومة 32: صفر إنذار كاذب",
+   "ok": true,
+   "detail": "{'pairs': 32, 'tp': 14, 'fp': 0, 'fn': 0, 'tn': 18, 'precision': 1.0, 'recall': 1.0, 'false_alarm_rate': 0.0, 'rows': [{'a': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'b': 'فتحت باب الغرفة ببطء وسمعت صوت خطوات', 'gap': 0.8, 'label_retake': True, 'predicted_cut': True, 'score': 1.0, 'penalties': []}, {"
+  },
+  {
+   "test": "حرفية تُقترح",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "بصياغة تُقترح",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "ناقصة تكتمل تُقترح",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "نفي لا يُقترح",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "أرقام مختلفة لا تُقترح",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "لازمة بعيدة لا تُقترح بل علم",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "لا حذف آلي أبدًا",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "عينة تفريغ: اقتراحان (صياغة+ناقصة)",
+   "ok": true,
+   "detail": "[('محاولة معادة', {'start': 3.0, 'end': 5.2}), ('محاولة ناقصة', {'start': 8.6, 'end': 10.4})]"
+  },
+  {
+   "test": "عينة تفريغ: تُبقى الأخيرة",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "أزواج تعميم/انحدار 10/10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "test": "إعادة داخل الجملة تُقترح بمدى كلمات",
+   "ok": true,
+   "detail": "[{'type': 'إعادة داخل الجملة', 'action': 'propose_cut', 'first_index': 0, 'second_index': 0, 'cut': {'start': 0.0, 'end': 0.8}, 'first': {'start': 0.0, 'end': 0.75, 'text': 'فتحت الباب'}, 'second': {'start': 0.8, 'end': 2.8, 'text': 'فتحت الباب فتحت الباب وشفت ظل واقف'}, 'gap_seconds': 0.0, 'confide"
+  },
+  {
+   "test": "تفريغ تالف لا ينهار",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "طبقة ألفا qtrle",
+   "ok": true,
+   "detail": "{'width': 360, 'height': 640, 'codec': 'qtrle', 'pix_fmt': 'argb', 'duration': 2.0, 'has_audio': False}"
+  },
+  {
+   "test": "عزل بكسل: خارج الألفا ضجيج ترميز فقط",
+   "ok": true,
+   "detail": "{'t': 1.0, 'frame': [360, 640], 'alpha_coverage_ratio': 0.2823, 'diff_inside_alpha_mean': 33.954, 'diff_outside_alpha_mean': 0.013, 'diff_outside_alpha_p99': 0.667, 'outside_pixels_changed_gt12_ratio': 0.0, 'isolated': True}"
+  },
+  {
+   "test": "تغطية ألفا جزئية لا كاملة",
+   "ok": true,
+   "detail": "{'t': 1.0, 'frame': [360, 640], 'alpha_coverage_ratio': 0.2823, 'diff_inside_alpha_mean': 33.954, 'diff_outside_alpha_mean': 0.013, 'diff_outside_alpha_p99': 0.667, 'outside_pixels_changed_gt12_ratio': 0.0, 'isolated': True}"
+  },
+  {
+   "test": "إطفاء الطبقة = الأصل بايتًا",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "إطفاء الموشن وحده يعمل",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "خاصية مجهولة تُرفض",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CLI النهائي غراف-معزول اختبار",
+   "ok": true,
+   "detail": "pairs\": 32,\n  \"tp\": 14,\n  \"fp\": 0,\n  \"fn\": 0,\n  \"tn\": 18,\n  \"precision\": 1.0,\n  \"recall\": 1.0,\n  \"false_alarm_rate\": 0.0\n },\n \"sample_proposals\": 2,\n \"sample_review_flags\": 1,\n \"auto_delete\": false\n}\n"
+  },
+  {
+   "test": "CLI النهائي محاولات",
+   "ok": true,
+   "detail": "ction\": \"review\",\n   \"confidence\": 0.4,\n   \"reason\": \"تكرار بعد فاصل طويل؛ لازمة مقصودة غالبًا، لا قص\"\n  }\n ],\n \"auto_delete\": false,\n \"note\": \"اقتراحات فقط؛ لا حذف دون اعتماد بشري، وتُبقى الأخيرة\"\n}\n"
+  }
+ ],
+ "labeled": {
+  "pairs": 32,
+  "tp": 14,
+  "fp": 0,
+  "fn": 0,
+  "tn": 18,
+  "precision": 1.0,
+  "recall": 1.0,
+  "false_alarm_rate": 0.0
+ }
+}

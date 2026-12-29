@@ -1,0 +1,35 @@
+{
+ "mode": "before",
+ "seconds": 8.41,
+ "exit": 0,
+ "ok": true,
+ "overlay_mode": "overlay_per_clip_in_export",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof": "pass"
+}

@@ -1,0 +1,557 @@
+{
+ "ok": true,
+ "preflight": {
+  "mode": "fix",
+  "ok": true,
+  "before": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 17,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "جملة-01",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.85,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-02",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 4.85,
+     "timeline_end": 9.7,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-03",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 9.7,
+     "timeline_end": 14.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-04",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 14.55,
+     "timeline_end": 19.4,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-05",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 19.4,
+     "timeline_end": 24.25,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-06",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 24.25,
+     "timeline_end": 29.1,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-07",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 29.1,
+     "timeline_end": 33.95,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-08",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 33.95,
+     "timeline_end": 38.8,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-09",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 38.8,
+     "timeline_end": 43.65,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-10",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 43.65,
+     "timeline_end": 48.5,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-11",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 48.5,
+     "timeline_end": 53.35,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-12",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 53.35,
+     "timeline_end": 57.7,
+     "duration": 4.35,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-13",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 57.7,
+     "timeline_end": 62.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-14",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 62.55,
+     "timeline_end": 67.4,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-15",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 67.4,
+     "timeline_end": 72.25,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-16",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 72.25,
+     "timeline_end": 77.1,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-17",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 77.1,
+     "timeline_end": 81.95,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "after": {
+   "narration_drop_risk": false,
+   "sfx_only_trap": false,
+   "active_audio_tracks": [],
+   "audio_clips": 0,
+   "video_clips": 17,
+   "uncovered_narration_seconds": 0.0,
+   "uncovered_video_clips": [],
+   "per_clip": [
+    {
+     "clip_id": "جملة-01",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 0.0,
+     "timeline_end": 4.85,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-02",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 4.85,
+     "timeline_end": 9.7,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-03",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 9.7,
+     "timeline_end": 14.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-04",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 14.55,
+     "timeline_end": 19.4,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-05",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 19.4,
+     "timeline_end": 24.25,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-06",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 24.25,
+     "timeline_end": 29.1,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-07",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 29.1,
+     "timeline_end": 33.95,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-08",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 33.95,
+     "timeline_end": 38.8,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-09",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 38.8,
+     "timeline_end": 43.65,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-10",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 43.65,
+     "timeline_end": 48.5,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-11",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 48.5,
+     "timeline_end": 53.35,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-12",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 53.35,
+     "timeline_end": 57.7,
+     "duration": 4.35,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-13",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 57.7,
+     "timeline_end": 62.55,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-14",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 62.55,
+     "timeline_end": 67.4,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-15",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 67.4,
+     "timeline_end": 72.25,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-16",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 72.25,
+     "timeline_end": 77.1,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    },
+    {
+     "clip_id": "جملة-17",
+     "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/خام-مركب-أصعب.mp4",
+     "timeline_start": 77.1,
+     "timeline_end": 81.95,
+     "duration": 4.85,
+     "uncovered_intervals": [],
+     "uncovered_seconds": 0.0,
+     "exempt": null
+    }
+   ],
+   "assumptions": [],
+   "explanation": "لا خطر: إما لا مسار صوت فعّال (عكس ضمني يغطي الخام) أو كل فيديو مغطى صوتًا صريحًا أو معفى صراحة"
+  },
+  "added_audio_clips": []
+ },
+ "project": "تدريب-خام-مركب-أصعب-ج",
+ "source_kind": "موحّد",
+ "convert_warnings": [],
+ "final": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-بكابشن.mp4",
+ "report_path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/تقرير-الخط-الموحد.json",
+ "stages": [
+  {
+   "name": "تحقق-وقواعد",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "كابشن-ass",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "رندر-هرمي",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "حرق-كابشن",
+   "ok": true,
+   "skipped_resume": false
+  },
+  {
+   "name": "بوابات-وproof",
+   "ok": true,
+   "skipped_resume": false
+  }
+ ],
+ "proof_gate": {
+  "decode_ok": true,
+  "duration": 81.96,
+  "lufs": -20.6,
+  "true_peak": -10.18,
+  "pass": true,
+  "أسباب": []
+ },
+ "publish": "محجوب: مسودة مراجعة، لا نشر دون إذن صريح",
+ "export_options": {
+  "chunked": true,
+  "word_captions": true,
+  "words_path": null,
+  "align_script_path": null,
+  "layered_captions": true,
+  "obstacles_path": null,
+  "auto_obstacles": true,
+  "chunk_seconds": 10.0,
+  "workers": 4,
+  "preset": "veryfast",
+  "crf": 20
+ },
+ "variant": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4",
+ "encode": {
+  "fingerprint": "c5cce6d326bc5c9d",
+  "chunks_total": 9,
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "skipped_valid": [],
+  "interrupted": false,
+  "elapsed_s": 25.96,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-مقسم-بكابشن-كلمة.mp4",
+  "out_size": 7896801,
+  "out_duration": 81.95,
+  "out_frames": 1965,
+  "fps_effective": 75.7,
+  "mode": "chunked",
+  "workdir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/أجزاء-تصدير-مقسم",
+  "manifest": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/أجزاء-تصدير-مقسم/manifest.json"
+ },
+ "word_caption": {
+  "count": 18,
+  "timing": "proportional_from_caption_clips",
+  "sources": {
+   "proportional": 18
+  },
+  "meta": null,
+  "words_path": null,
+  "layered_caption": {
+   "master_no_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/ماستر-بلا-كابشن.mp4",
+   "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-بكابشن-طبقي.mp4",
+   "sidecars": {
+    "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.ass",
+    "srt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.srt",
+    "vtt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.vtt"
+   },
+   "max_overlap_px": 0,
+   "pixel_proof": {
+    "probe_time": 61.763,
+    "event_text": "اسمي بصوت أمي",
+    "mean_abs_diff_inside_caption_box": 39.73,
+    "mean_abs_diff_outside_caption_box": 0.043
+   },
+   "master_is_byte_identical_to_source": true,
+   "auto_obstacles": {
+    "coverage": 0.015,
+    "kinds": {
+     "subject": 6
+    },
+    "mean_conf_accepted": 0.715,
+    "obstacles": 6,
+    "detector": {
+     "opencv": false,
+     "mediapipe": false,
+     "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+     "paid_or_download": false,
+     "identity_recognition": false,
+     "backend_v2": "old(face+motion) + head-shoulders fg-profile + partial-skin-expand + profile-eye (numpy/scipy/PIL)",
+     "face_model_on_disk": false,
+     "excluded_unclear_license": "dpdfnet onnx داخل مشروع ملغي — لم يُستخدم",
+     "audio_backend": "scipy STFT spectral-gate + hum-bin notch + ffmpeg loudnorm 2-pass"
+    }
+   }
+  }
+ },
+ "layered_caption": {
+  "master_no_caption": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/ماستر-بلا-كابشن.mp4",
+  "captioned": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-بكابشن-طبقي.mp4",
+  "sidecars": {
+   "ass": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.ass",
+   "srt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.srt",
+   "vtt": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/كابشن-طبقي.vtt"
+  },
+  "max_overlap_px": 0,
+  "pixel_proof": {
+   "probe_time": 61.763,
+   "event_text": "اسمي بصوت أمي",
+   "mean_abs_diff_inside_caption_box": 39.73,
+   "mean_abs_diff_outside_caption_box": 0.043
+  },
+  "master_is_byte_identical_to_source": true,
+  "auto_obstacles": {
+   "coverage": 0.015,
+   "kinds": {
+    "subject": 6
+   },
+   "mean_conf_accepted": 0.715,
+   "obstacles": 6,
+   "detector": {
+    "opencv": false,
+    "mediapipe": false,
+    "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+    "paid_or_download": false,
+    "identity_recognition": false,
+    "backend_v2": "old(face+motion) + head-shoulders fg-profile + partial-skin-expand + profile-eye (numpy/scipy/PIL)",
+    "face_model_on_disk": false,
+    "excluded_unclear_license": "dpdfnet onnx داخل مشروع ملغي — لم يُستخدم",
+    "audio_backend": "scipy STFT spectral-gate + hum-bin notch + ffmpeg loudnorm 2-pass"
+   }
+  }
+ },
+ "proof": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "درجة_من_10": 8.8,
+  "مدة_ثانية": 81.95,
+  "علو": {
+   "LUFS": -20.6,
+   "ذروة_dBTP": -10.18,
+   "LRA": 3.5
+  },
+  "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-بكابشن-كونتاكت.jpg",
+  "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/ناتج/نهائي-بكابشن-proof.json",
+  "أسباب_الفشل": [],
+  "تحذيرات": [
+   "LUFS -20.6 خارج نطاق التحذير (-19.0, -13.0) (الهدف -16.0)"
+  ]
+ },
+ "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-غراف-وتمديد-وجلد/نهائي-قبل-تنظيف-الصوت.mp4",
+ "house_violations": [
+  "R12"
+ ]
+}

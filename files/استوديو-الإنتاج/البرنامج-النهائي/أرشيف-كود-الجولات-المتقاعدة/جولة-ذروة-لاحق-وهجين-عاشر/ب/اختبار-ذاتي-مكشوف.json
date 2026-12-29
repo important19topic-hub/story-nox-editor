@@ -1,0 +1,279 @@
+{
+ "passed": 22,
+ "total": 22,
+ "all_pass": true,
+ "checks": [
+  {
+   "name": "correction_rescue:وصلنا الرصيف الس",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.4124, 'score_after': 0.4124, 'score_later': 0.4124, 'score_hybrid': 0.4124, 'dice_sixth': 0.9091, 'containment_sixth': 1.0, 'concepts_a': ['وصلن', 'رصيف', 'ساع', 'تسع', 'ليل'], 'concepts_b': ['وصلن', 'رصيف', 'ساع', 'تسع', 'فجر', 'ليل'], 'shared_concepts': ['تسع', 'رصيف', 'ساع', 'ليل', 'وصلن'], 'diff_a': [], 'diff_b': ['فجر'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو بالليل» يشير للمحاولة الأولى وإطار مشترك 0.500 — المصححة تُبقى والأولى تُ"
+  },
+  {
+   "name": "correction_rescue:كان الصوت يجي من",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.3931, 'score_after': 0.3931, 'score_later': 0.3931, 'score_hybrid': 0.3931, 'dice_sixth': 0.8571, 'containment_sixth': 1.0, 'concepts_a': ['صوت', 'يجي', 'سطح'], 'concepts_b': ['صوت', 'يجي', 'قبو', 'سطح'], 'shared_concepts': ['سطح', 'صوت', 'يجي'], 'diff_a': [], 'diff_b': ['قبو'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو السطح» يشير للمحاولة الأولى وإطار مشترك 0.375 — المصححة تُبقى والأولى تُقترح للقص'], 'guards': [], 'guards_fifth': [], 's"
+  },
+  {
+   "name": "correction_rescue:ناديته باسم سالم",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.3914, 'score_after': 0.3914, 'score_later': 0.3914, 'score_hybrid': 0.3914, 'dice_sixth': 0.8889, 'containment_sixth': 1.0, 'concepts_a': ['نداء', 'اسم', 'سالم', 'ثلاث'], 'concepts_b': ['نداء', 'اسم', 'سليم', 'ثلاث', 'سالم'], 'shared_concepts': ['اسم', 'ثلاث', 'سالم', 'نداء'], 'diff_a': [], 'diff_b': ['سليم'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو سالم» يشير للمحاولة الأولى وإطار مشترك 0.887 — المصححة تُبقى والأولى تُقترح للقص'], 'guar"
+  },
+  {
+   "name": "correction_rescue:كان رقم الخزانة ",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.4203, 'score_after': 0.4203, 'score_later': 0.4203, 'score_hybrid': 0.4203, 'dice_sixth': 1.0, 'containment_sixth': 1.0, 'concepts_a': ['رقم', 'خزان', 'اربع', 'عشر'], 'concepts_b': ['رقم', 'خزان', 'اربع', 'عشر', 'اربع', 'عشر'], 'shared_concepts': ['اربع', 'خزان', 'رقم', 'عشر'], 'diff_a': [], 'diff_b': [], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو اربعه عشر» يشير للمحاولة الأولى وإطار مشترك 1.000 — المصححة تُبقى والأولى تُقترح للقص'], 'guar"
+  },
+  {
+   "name": "progression_trap_not_retake",
+   "pass": true,
+   "detail": "{'score': 0.5, 'score_fifth': 0.8164, 'score_after': 0.8164, 'score_later': 0.8164, 'score_hybrid': 0.8164, 'dice_sixth': 0.6667, 'containment_sixth': 0.8, 'concepts_a': ['مطر', 'نزول', 'خفيف', 'سطح', 'معد'], 'concepts_b': ['مطر', 'نزول', 'غزير', 'سطح', 'معد', 'بعد', 'ساع'], 'shared_concepts': ['سطح', 'مطر', 'معد', 'نزول'], 'diff_a': ['خفيف'], 'diff_b': ['بعد', 'ساع', 'غزير'], 'incomplete_first': False, 'notes': [], 'guards': ['تقدم زمني معلن مع استبدال (عاشر): حدث يتغير عبر الزمن لا محاولة معاد"
+  },
+  {
+   "name": "correction_general:وصلت المكتبة الس",
+   "pass": true,
+   "detail": "{'score': 0.872, 'score_fifth': 0.1792, 'score_after': 0.1792, 'score_later': 0.1792, 'score_hybrid': 0.1792, 'dice_sixth': 0.8, 'containment_sixth': 0.8, 'concepts_a': ['وصول', 'مكتبه', 'ساع', 'ثما', 'فجر'], 'concepts_b': ['وصول', 'مكتبه', 'ساع', 'تسع', 'ثما'], 'shared_concepts': ['ثما', 'ساع', 'مكتبه', 'وصول'], 'diff_a': ['فجر'], 'diff_b': ['تسع'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو ثمانيه» يشير للمحاولة الأولى وإطار مشترك 0.343 — المصححة تُبقى والأولى تُقترح للق"
+  },
+  {
+   "name": "correction_general:كان الباب مفتوحا",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.181, 'score_after': 0.181, 'score_later': 0.181, 'score_hybrid': 0.181, 'dice_sixth': 0.8, 'containment_sixth': 1.0, 'concepts_a': ['باب', 'فتح', 'فتح'], 'concepts_b': ['باب', 'اقفل', 'فتح'], 'shared_concepts': ['باب', 'فتح'], 'diff_a': [], 'diff_b': ['اقفل'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو مفتوحا» يشير للمحاولة الأولى وإطار مشترك 0.237 — المصححة تُبقى والأولى تُقترح للقص'], 'guards': [], 'guards_fifth': [], 'severe_penalty': Fa"
+  },
+  {
+   "name": "correction_general:شفت الرجل عند ال",
+   "pass": true,
+   "detail": "{'score': 0.5, 'score_fifth': 0.5, 'score_after': 0.5, 'score_later': 0.5, 'score_hybrid': 0.5, 'dice_sixth': 0.6667, 'containment_sixth': 0.8, 'concepts_a': ['رؤي', 'رجل', 'قريب', 'باب', 'شرق'], 'concepts_b': ['رؤي', 'رجل', 'قريب', 'باب', 'غرب', 'بعد', 'ساع'], 'shared_concepts': ['باب', 'رؤي', 'رجل', 'قريب'], 'diff_a': ['شرق'], 'diff_b': ['بعد', 'ساع', 'غرب'], 'incomplete_first': False, 'notes': [], 'guards': ['استبدال خانة اتجاه موضعي بعد تطبيع تنوين النصب (مفاهيم سادسة): شرق مقابل غرب — حدث م"
+  },
+  {
+   "name": "correction_general:كان الجو باردا ع",
+   "pass": true,
+   "detail": "{'score': 0.2074, 'score_fifth': 0.2074, 'score_after': 0.2074, 'score_later': 0.2074, 'score_hybrid': 0.2074, 'dice_sixth': 0.4444, 'containment_sixth': 0.5, 'concepts_a': ['طقس_جو', 'ارد', 'قريب', 'فجر'], 'concepts_b': ['طقس_جو', 'حرار', 'قريب', 'ظهر', 'بعد'], 'shared_concepts': ['طقس_جو', 'قريب'], 'diff_a': ['ارد', 'فجر'], 'diff_b': ['بعد', 'حرار', 'ظهر'], 'incomplete_first': False, 'notes': [], 'guards': ['استبدال خانة زمن موضعي بعد تطبيع تنوين النصب (مفاهيم سادسة): فجر مقابل ظهر — حدث مختلف"
+  },
+  {
+   "name": "correction_general:دخلت المخزن ووقف",
+   "pass": true,
+   "detail": "{'score': 0.92, 'score_fifth': 0.4035, 'score_after': 0.4035, 'score_later': 0.4035, 'score_hybrid': 0.4035, 'dice_sixth': 0.9091, 'containment_sixth': 1.0, 'concepts_a': ['دخول', 'مخزن', 'وقف', 'قريب', 'رف'], 'concepts_b': ['دخول', 'مخزن', 'وقف', 'قريب', 'باب', 'قريب', 'رف'], 'shared_concepts': ['دخول', 'رف', 'قريب', 'مخزن', 'وقف'], 'diff_a': [], 'diff_b': ['باب'], 'incomplete_first': False, 'notes': ['تصحيح ذاتي صريح (عاشر): «مو الرف» يشير للمحاولة الأولى وإطار مشترك 0.928 — المصححة تُبقى والأ"
+  },
+  {
+   "name": "correction_general:عدينا الصناديق س",
+   "pass": true,
+   "detail": "{'score': 0.4307, 'score_fifth': 0.4307, 'score_after': 0.4307, 'score_later': 0.4307, 'score_hybrid': 0.4307, 'dice_sixth': 0.8571, 'containment_sixth': 0.8571, 'concepts_a': ['عدين', 'صناديق', 'سبع', 'ثلاث', 'صندوق', 'قبل', 'فجر'], 'concepts_b': ['عدين', 'صناديق', 'ثما', 'ثلاث', 'صندوق', 'قبل', 'فجر'], 'shared_concepts': ['ثلاث', 'صناديق', 'صندوق', 'عدين', 'فجر', 'قبل'], 'diff_a': ['سبع'], 'diff_b': ['ثما'], 'incomplete_first': False, 'notes': [], 'guards': [], 'guards_fifth': [], 'severe_pena"
+  },
+  {
+   "name": "correction_interjection_skip",
+   "pass": true,
+   "detail": "[{'first_index': 0, 'second_index': 2, 'type': 'محاولة مصححة صراحة', 'action': 'propose_cut', 'cut': {'start': 0.0, 'end': 2.5}, 'first': {'start': 0.0, 'end': 2.5, 'text': 'كان معي راكان عند باب المخزن الخلفي'}, 'second': {'start': 4.5, 'end': 7.0, 'text': 'كان معي فيصل عند باب المخزن الخلفي'}, 'gap_seconds': 2.0, 'similarity': {'score': 0.9462, 'score_fifth': 0.9462, 'score_after': 0.9462, 'score_later': 0.9462, 'score_hybrid': 0.9462, 'dice_sixth': 0.8333, 'containment_sixth': 0.8333, 'concep"
+  },
+  {
+   "name": "exposed_pairs_no_regression:hybrid",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 12, 'fp': 0, 'fn': 0, 'tn': 12, 'severe_fp': 0}, 'after_tenth': {'tp': 12, 'fp': 0, 'fn': 0, 'tn': 12, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:next",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:later",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:after",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:fifth",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:sixth",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:seventh",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:v3",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 12, 'fp': 0, 'fn': 0, 'tn': 12, 'severe_fp': 0}, 'after_tenth': {'tp': 12, 'fp': 0, 'fn': 0, 'tn': 12, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:eighth",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  },
+  {
+   "name": "exposed_pairs_no_regression:ninth",
+   "pass": true,
+   "detail": "{'before_ninth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}, 'after_tenth': {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0}}"
+  }
+ ],
+ "exposed_pairs": {
+  "hybrid": {
+   "before_ninth": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "severe_fp": 0
+   }
+  },
+  "next": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "later": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "after": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "fifth": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "sixth": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "seventh": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "v3": {
+   "before_ninth": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "severe_fp": 0
+   }
+  },
+  "eighth": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  },
+  "ninth": {
+   "before_ninth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   },
+   "after_tenth": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 18,
+    "severe_fp": 0
+   }
+  }
+ }
+}

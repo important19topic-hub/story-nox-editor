@@ -1,0 +1,501 @@
+{
+ "checks": [
+  {
+   "check": "بلا-فجوات-تطوير: بوابة اختارت أنوية مقاطع",
+   "pass": true,
+   "detail": "syllable_nuclei_dp"
+  },
+  {
+   "check": "بلا-فجوات-تطوير: MAE بعد أفضل من الجزر وv2 معًا",
+   "pass": true,
+   "detail": "أفضل قبل 1.4864 ← 0.0915"
+  },
+  {
+   "check": "بلا-فجوات-تطوير: MAE بعد <0.25ث وp90 <0.55ث",
+   "pass": true,
+   "detail": "MAE=0.0915 p90=0.355"
+  },
+  {
+   "check": "بلا-فجوات-تطوير: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.02, 'min_dur_s': 0.12}"
+  },
+  {
+   "check": "بفجوات-تطوير: بوابة اختارت جزر مُصلحة",
+   "pass": true,
+   "detail": "word_islands_dp_fixed"
+  },
+  {
+   "check": "بفجوات-تطوير: MAE بعد <0.05ث (لا تراجع بفجوات)",
+   "pass": true,
+   "detail": "MAE=0.0152"
+  },
+  {
+   "check": "بفجوات-تطوير: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.05, 'min_dur_s': 0.15}"
+  },
+  {
+   "check": "بلا-فجوات-محتجزة: بوابة اختارت أنوية مقاطع",
+   "pass": true,
+   "detail": "syllable_nuclei_dp"
+  },
+  {
+   "check": "بلا-فجوات-محتجزة: MAE بعد أفضل من الجزر وv2 معًا",
+   "pass": true,
+   "detail": "أفضل قبل 0.2127 ← 0.1571"
+  },
+  {
+   "check": "بلا-فجوات-محتجزة: MAE بعد <0.25ث وp90 <0.55ث",
+   "pass": true,
+   "detail": "MAE=0.1571 p90=0.465"
+  },
+  {
+   "check": "بلا-فجوات-محتجزة: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.02, 'min_dur_s': 0.11}"
+  },
+  {
+   "check": "بفجوات-محتجزة: بوابة اختارت جزر مُصلحة",
+   "pass": true,
+   "detail": "word_islands_dp_fixed"
+  },
+  {
+   "check": "بفجوات-محتجزة: MAE بعد <0.05ث (لا تراجع بفجوات)",
+   "pass": true,
+   "detail": "MAE=0.0154"
+  },
+  {
+   "check": "بفجوات-محتجزة: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.04, 'min_dur_s': 0.16}"
+  },
+  {
+   "check": "بلا-فجوات-ثالثة: بوابة اختارت أنوية مقاطع",
+   "pass": true,
+   "detail": "syllable_nuclei_dp"
+  },
+  {
+   "check": "بلا-فجوات-ثالثة: MAE بعد أفضل من الجزر وv2 معًا",
+   "pass": true,
+   "detail": "أفضل قبل 0.9826 ← 0.0891"
+  },
+  {
+   "check": "بلا-فجوات-ثالثة: MAE بعد <0.25ث وp90 <0.55ث",
+   "pass": true,
+   "detail": "MAE=0.0891 p90=0.286"
+  },
+  {
+   "check": "بلا-فجوات-ثالثة: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.02, 'min_dur_s': 0.1}"
+  },
+  {
+   "check": "بفجوات-ثالثة: بوابة اختارت جزر مُصلحة",
+   "pass": true,
+   "detail": "word_islands_dp_fixed"
+  },
+  {
+   "check": "بفجوات-ثالثة: MAE بعد <0.05ث (لا تراجع بفجوات)",
+   "pass": true,
+   "detail": "MAE=0.0153"
+  },
+  {
+   "check": "بفجوات-ثالثة: صفر تداخل/التصاق بعد الإصلاح",
+   "pass": true,
+   "detail": "{'count': 121, 'overlaps': 0, 'glued_lt_20ms': 0, 'nonmonotonic_starts': 0, 'min_gap_s': 0.05, 'min_dur_s': 0.15}"
+  },
+  {
+   "check": "سابقة: بوابة اختارت جزر (عمق فجوة كبير)",
+   "pass": true,
+   "detail": "word_islands_dp_fixed"
+  },
+  {
+   "check": "سابقة: MAE <=0.025ث (كان 0.0196 بالجزر، لا تراجع)",
+   "pass": true,
+   "detail": "MAE=0.0196"
+  },
+  {
+   "check": "مراسٍ جمل على متصل: MAE <0.15ث",
+   "pass": true,
+   "detail": "MAE=0.0472"
+  },
+  {
+   "check": "صمت: أنوية مرفوضة صراحة (None + سبب)",
+   "pass": true,
+   "detail": "أنوية أقل من الكلمات أو لا كلام قوي"
+  }
+ ],
+ "summary": {
+  "بلا-فجوات-تطوير": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 3.7371,
+    "start_median": 4.03,
+    "start_p90": 5.368,
+    "start_max": 6.211,
+    "start_within_50ms": 0.008,
+    "start_within_100ms": 0.008,
+    "end_mae": 3.5727
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 1.4864,
+    "start_median": 1.681,
+    "start_p90": 2.278,
+    "start_max": 2.597,
+    "start_within_50ms": 0.041,
+    "start_within_100ms": 0.083,
+    "end_mae": 1.4866
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.0915,
+    "start_median": 0.011,
+    "start_p90": 0.355,
+    "start_max": 0.769,
+    "start_within_50ms": 0.76,
+    "start_within_100ms": 0.777,
+    "end_mae": 0.1016
+   },
+   "method": "syllable_nuclei_dp",
+   "gate": {
+    "islands": 122,
+    "island_ratio": 1.008,
+    "gap_depth_db": 3.92,
+    "dynamic_range_db": 6.26,
+    "nuclei": 225,
+    "nuclei_per_word": 1.86,
+    "decision": "nuclei",
+    "vad": {
+     "noise_floor_db": -16.3,
+     "peak_db": -10.04,
+     "vad_threshold_db": -13.48
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.12
+   }
+  },
+  "بفجوات-تطوير": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 0.6878,
+    "start_median": 0.657,
+    "start_p90": 1.213,
+    "start_max": 1.526,
+    "start_within_50ms": 0.066,
+    "start_within_100ms": 0.066,
+    "end_mae": 0.7005
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 0.0199,
+    "start_median": 0.012,
+    "start_p90": 0.015,
+    "start_max": 0.323,
+    "start_within_50ms": 0.967,
+    "start_within_100ms": 0.967,
+    "end_mae": 0.0404
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.0152,
+    "start_median": 0.016,
+    "start_p90": 0.019,
+    "start_max": 0.02,
+    "start_within_50ms": 1.0,
+    "start_within_100ms": 1.0,
+    "end_mae": 0.0046
+   },
+   "method": "word_islands_dp_fixed",
+   "gate": {
+    "islands": 121,
+    "island_ratio": 1.0,
+    "gap_depth_db": 23.12,
+    "dynamic_range_db": 22.95,
+    "nuclei": 225,
+    "nuclei_per_word": 1.86,
+    "decision": "islands",
+    "vad": {
+     "noise_floor_db": -33.34,
+     "peak_db": -10.39,
+     "vad_threshold_db": -24.34
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.05,
+    "min_dur_s": 0.15
+   }
+  },
+  "بلا-فجوات-محتجزة": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 1.1685,
+    "start_median": 1.037,
+    "start_p90": 2.337,
+    "start_max": 3.662,
+    "start_within_50ms": 0.058,
+    "start_within_100ms": 0.058,
+    "end_mae": 1.1733
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 0.2127,
+    "start_median": 0.192,
+    "start_p90": 0.444,
+    "start_max": 0.853,
+    "start_within_50ms": 0.248,
+    "start_within_100ms": 0.339,
+    "end_mae": 0.2127
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.1571,
+    "start_median": 0.029,
+    "start_p90": 0.465,
+    "start_max": 0.632,
+    "start_within_50ms": 0.537,
+    "start_within_100ms": 0.57,
+    "end_mae": 0.1662
+   },
+   "method": "syllable_nuclei_dp",
+   "gate": {
+    "islands": 125,
+    "island_ratio": 1.033,
+    "gap_depth_db": 3.94,
+    "dynamic_range_db": 6.12,
+    "nuclei": 219,
+    "nuclei_per_word": 1.81,
+    "decision": "nuclei",
+    "vad": {
+     "noise_floor_db": -16.26,
+     "peak_db": -10.14,
+     "vad_threshold_db": -13.5
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.11
+   }
+  },
+  "بفجوات-محتجزة": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 0.4051,
+    "start_median": 0.417,
+    "start_p90": 0.698,
+    "start_max": 1.126,
+    "start_within_50ms": 0.157,
+    "start_within_100ms": 0.157,
+    "end_mae": 0.4221
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 0.1261,
+    "start_median": 0.013,
+    "start_p90": 0.528,
+    "start_max": 0.699,
+    "start_within_50ms": 0.76,
+    "start_within_100ms": 0.76,
+    "end_mae": 0.134
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.0154,
+    "start_median": 0.015,
+    "start_p90": 0.019,
+    "start_max": 0.02,
+    "start_within_50ms": 1.0,
+    "start_within_100ms": 1.0,
+    "end_mae": 0.0044
+   },
+   "method": "word_islands_dp_fixed",
+   "gate": {
+    "islands": 121,
+    "island_ratio": 1.0,
+    "gap_depth_db": 23.31,
+    "dynamic_range_db": 22.91,
+    "nuclei": 220,
+    "nuclei_per_word": 1.818,
+    "decision": "islands",
+    "vad": {
+     "noise_floor_db": -33.04,
+     "peak_db": -10.13,
+     "vad_threshold_db": -24.04
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.04,
+    "min_dur_s": 0.16
+   }
+  },
+  "بلا-فجوات-ثالثة": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 1.2524,
+    "start_median": 1.27,
+    "start_p90": 2.004,
+    "start_max": 2.509,
+    "start_within_50ms": 0.017,
+    "start_within_100ms": 0.017,
+    "end_mae": 1.3136
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 0.9826,
+    "start_median": 1.098,
+    "start_p90": 1.799,
+    "start_max": 2.324,
+    "start_within_50ms": 0.091,
+    "start_within_100ms": 0.099,
+    "end_mae": 0.9827
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.0891,
+    "start_median": 0.014,
+    "start_p90": 0.286,
+    "start_max": 0.439,
+    "start_within_50ms": 0.669,
+    "start_within_100ms": 0.686,
+    "end_mae": 0.1046
+   },
+   "method": "syllable_nuclei_dp",
+   "gate": {
+    "islands": 118,
+    "island_ratio": 0.975,
+    "gap_depth_db": 2.57,
+    "dynamic_range_db": 6.02,
+    "nuclei": 232,
+    "nuclei_per_word": 1.917,
+    "decision": "nuclei",
+    "vad": {
+     "noise_floor_db": -16.2,
+     "peak_db": -10.18,
+     "vad_threshold_db": -13.49
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02,
+    "min_dur_s": 0.1
+   }
+  },
+  "بفجوات-ثالثة": {
+   "before_islands": {
+    "n": 121,
+    "start_mae": 0.3542,
+    "start_median": 0.403,
+    "start_p90": 0.717,
+    "start_max": 1.1,
+    "start_within_50ms": 0.347,
+    "start_within_100ms": 0.347,
+    "end_mae": 0.3455
+   },
+   "before_v2": {
+    "n": 121,
+    "start_mae": 0.0539,
+    "start_median": 0.012,
+    "start_p90": 0.02,
+    "start_max": 0.595,
+    "start_within_50ms": 0.901,
+    "start_within_100ms": 0.901,
+    "end_mae": 0.0625
+   },
+   "after": {
+    "n": 121,
+    "start_mae": 0.0153,
+    "start_median": 0.015,
+    "start_p90": 0.02,
+    "start_max": 0.02,
+    "start_within_50ms": 1.0,
+    "start_within_100ms": 1.0,
+    "end_mae": 0.005
+   },
+   "method": "word_islands_dp_fixed",
+   "gate": {
+    "islands": 121,
+    "island_ratio": 1.0,
+    "gap_depth_db": 23.8,
+    "dynamic_range_db": 23.03,
+    "nuclei": 231,
+    "nuclei_per_word": 1.909,
+    "decision": "islands",
+    "vad": {
+     "noise_floor_db": -33.33,
+     "peak_db": -10.3,
+     "vad_threshold_db": -24.33
+    }
+   },
+   "stats": {
+    "count": 121,
+    "overlaps": 0,
+    "glued_lt_20ms": 0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.05,
+    "min_dur_s": 0.15
+   }
+  },
+  "previous_spliced": {
+   "after": {
+    "n": 129,
+    "start_mae": 0.0196,
+    "start_median": 0.01,
+    "start_p90": 0.0832,
+    "start_max": 0.123,
+    "start_within_50ms": 0.868,
+    "start_within_100ms": 0.984,
+    "end_mae": 0.0179
+   },
+   "method": "word_islands_dp_fixed",
+   "gate": {
+    "islands": 129,
+    "island_ratio": 1.0,
+    "gap_depth_db": 48.24,
+    "dynamic_range_db": 53.36,
+    "nuclei": 257,
+    "nuclei_per_word": 1.992,
+    "decision": "islands",
+    "vad": {
+     "noise_floor_db": -61.71,
+     "peak_db": -8.35,
+     "vad_threshold_db": -52.71
+    }
+   }
+  },
+  "anchored_continuous": {
+   "errors": {
+    "n": 121,
+    "start_mae": 0.0472,
+    "start_median": 0.011,
+    "start_p90": 0.198,
+    "start_max": 0.346,
+    "start_within_50ms": 0.818,
+    "start_within_100ms": 0.826,
+    "end_mae": 0.0668
+   },
+   "method": "sentence_anchored_continuous"
+  }
+ }
+}

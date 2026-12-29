@@ -1,0 +1,175 @@
+{
+ "diagnosis": "Q2 fail real static graphics; mean/full-frame masked by sparse captions",
+ "results": {
+  "قبل (نفس 20ث)": {
+   "file": "قبل-Q2-20ث.mp4",
+   "exit": 1,
+   "q2": {
+    "pass": false,
+    "score": 7.5,
+    "failed_checks": [
+     [
+      "edge_map_change_scene_adaptive",
+      6e-05
+     ]
+    ],
+    "scene_edge_change": 6e-05,
+    "full_edge_change": 4e-05,
+    "scene_dist": {
+     "mean": 8e-05,
+     "p75": 8e-05,
+     "active_share": 0.0,
+     "pairs": 23
+    },
+    "full_dist": {
+     "mean": 0.00084,
+     "p75": 0.00012,
+     "active_share": 0.087,
+     "pairs": 23
+    },
+    "verdict": "dark_alive_moderate",
+    "all_passed": [
+     "Q1",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7"
+    ],
+    "all_failed": [
+     "Q2"
+    ]
+   }
+  },
+  "بعد الدفع": {
+   "file": "عينة-Q2-بعد-الإصلاح.mp4",
+   "exit": 0,
+   "q2": {
+    "pass": true,
+    "score": 10.0,
+    "failed_checks": [],
+    "scene_edge_change": 0.00193,
+    "full_edge_change": 0.00132,
+    "scene_dist": {
+     "mean": 0.00196,
+     "p75": 0.00258,
+     "active_share": 0.913,
+     "pairs": 23
+    },
+    "full_dist": {
+     "mean": 0.00212,
+     "p75": 0.00179,
+     "active_share": 0.87,
+     "pairs": 23
+    },
+    "verdict": "dark_alive_strong",
+    "all_passed": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7"
+    ],
+    "all_failed": []
+   }
+  },
+  "ميت مقصود": {
+   "file": "فاشل-مقصود-جرافيك-ميت.mp4",
+   "exit": 1,
+   "q2": {
+    "pass": false,
+    "score": 7.5,
+    "failed_checks": [
+     [
+      "edge_map_change_scene_adaptive",
+      0.0
+     ]
+    ],
+    "scene_edge_change": 0.0,
+    "full_edge_change": 0.0,
+    "scene_dist": {
+     "mean": 1e-05,
+     "p75": 0.0,
+     "active_share": 0.0,
+     "pairs": 23
+    },
+    "full_dist": {
+     "mean": 0.00112,
+     "p75": 0.00297,
+     "active_share": 0.304,
+     "pairs": 23
+    },
+    "verdict": "dark_alive_moderate",
+    "all_passed": [
+     "Q5",
+     "Q6",
+     "Q7"
+    ],
+    "all_failed": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ]
+   }
+  },
+  "سواد مقصود": {
+   "file": "فاشل-مقصود-سواد-حقيقي.mp4",
+   "exit": 1,
+   "q2": {
+    "pass": false,
+    "score": 0.0,
+    "failed_checks": [
+     [
+      "saturation_median",
+      0.0
+     ],
+     [
+      "edge_density",
+      0.0
+     ],
+     [
+      "edge_map_change",
+      0.0
+     ],
+     [
+      "contrast_std_median",
+      0.47
+     ]
+    ],
+    "scene_edge_change": 0.0,
+    "full_edge_change": 0.0,
+    "scene_dist": {
+     "mean": 0.0,
+     "p75": 0.0,
+     "active_share": 0.0,
+     "pairs": 23
+    },
+    "full_dist": {
+     "mean": 0.0,
+     "p75": 0.0,
+     "active_share": 0.0,
+     "pairs": 23
+    },
+    "verdict": "true_black",
+    "all_passed": [
+     "Q5",
+     "Q6"
+    ],
+    "all_failed": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q7"
+    ]
+   }
+  }
+ },
+ "tests": {
+  "pass": 12,
+  "fail": 0
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "base": "جولة-لا-تتوقف/ج/أساس-بلا-طبقة.mp4",
+ "layer": {
+  "ok": true,
+  "layer": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/ج/طبقة-غراف-معزولة.mov",
+  "duration": 4.0,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "frames": 96,
+  "show_motion": true,
+  "show_plot": true,
+  "properties": [
+   "opacity",
+   "scale",
+   "speed",
+   "x",
+   "y"
+  ],
+  "probe": {
+   "width": 540,
+   "height": 960,
+   "codec": "qtrle",
+   "pix_fmt": "argb",
+   "duration": 4.0,
+   "has_audio": false
+  },
+  "alpha": "qtrle/argb",
+  "toggle": "composite_layer(enabled=False) = الأصل كما هو"
+ },
+ "layer_alone": "جولة-لا-تتوقف/ج/طبقة-وحدها-على-شفافية.mp4",
+ "composite": {
+  "ok": true,
+  "enabled": true,
+  "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/ج/مركبة-فوق-الأساس.mp4",
+  "base": {
+   "width": 540,
+   "height": 960,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "duration": 4.0,
+   "has_audio": true
+  },
+  "layer": {
+   "width": 540,
+   "height": 960,
+   "codec": "qtrle",
+   "pix_fmt": "argb",
+   "duration": 4.0,
+   "has_audio": false
+  },
+  "probe": {
+   "width": 540,
+   "height": 960,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "duration": 4.017007,
+   "has_audio": true
+  }
+ },
+ "off": {
+  "ok": true,
+  "enabled": false,
+  "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/ج/مطفأة-الأصل.mp4",
+  "identical_to_base": true,
+  "note": "الطبقة مطفأة: الناتج هو الأصل بايتًا ببايت"
+ },
+ "isolation": {
+  "t": 2.0,
+  "frame": [
+   540,
+   960
+  ],
+  "alpha_coverage_ratio": 0.2786,
+  "diff_inside_alpha_mean": 30.883,
+  "diff_outside_alpha_mean": 0.045,
+  "diff_outside_alpha_p99": 1.0,
+  "outside_pixels_changed_gt12_ratio": 0.0,
+  "isolated": true
+ },
+ "curves": "جولة-لا-تتوقف/ج/منحنيات-العينة.json"
+}

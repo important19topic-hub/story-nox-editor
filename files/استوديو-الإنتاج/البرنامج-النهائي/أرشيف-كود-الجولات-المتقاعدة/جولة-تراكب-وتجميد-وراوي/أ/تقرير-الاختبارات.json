@@ -1,0 +1,303 @@
+{
+ "version": "overlay-graph/1",
+ "passed": 15,
+ "total": 15,
+ "checks": [
+  {
+   "name": "رندر رئيسي: أمر ffmpeg واحد وترميز فيديو واحد",
+   "ok": true,
+   "detail": {
+    "ffmpeg_commands": 1,
+    "video_encodes": 1,
+    "intermediate_media": [],
+    "sendcmd_files": [
+     "opacity-01.cmd",
+     "opacity-02.cmd"
+    ]
+   }
+  },
+  {
+   "name": "رندر رئيسي: مدة/أبعاد/صوت",
+   "ok": true,
+   "detail": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/عينة-تراكب-ثلاث-طبقات.mp4",
+    "duration": 4.0,
+    "width": 320,
+    "height": 240,
+    "fps": 10.0,
+    "video_duration": 4.0,
+    "has_audio": true,
+    "audio_duration": 4.0,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   }
+  },
+  {
+   "name": "موضع/شفافية الوسطى أولًا: ليموني 0.5 فوق أزرق يسارًا فقط",
+   "ok": true,
+   "detail": {
+    "left": [
+     0,
+     126,
+     127
+    ],
+    "right": [
+     0,
+     0,
+     254
+    ],
+    "expected_left": [
+     0,
+     127,
+     127
+    ],
+    "measured_opacity_from_G": 0.494
+   }
+  },
+  {
+   "name": "موضع/شفافية الوسطى آخرًا: انتقلت يمينًا (منحنى x)",
+   "ok": true,
+   "detail": {
+    "left": [
+     0,
+     0,
+     254
+    ],
+    "right": [
+     0,
+     126,
+     127
+    ]
+   }
+  },
+  {
+   "name": "إزاحة مركز كتلة الوسطى بالبكسل تتبع منحنى x",
+   "ok": true,
+   "detail": {
+    "centroid_x_early": 79.5,
+    "centroid_x_late": 235.5,
+    "shift_px": 156.0,
+    "curve_x_shift_at_frames": 156
+   }
+  },
+  {
+   "name": "شفافية العليا فوق كليب تحتها فعليًا (لا خلفية)",
+   "ok": true,
+   "detail": {
+    "top_over_middle_over_bottom": [
+     126,
+     62,
+     61
+    ],
+    "expected": [
+     127,
+     63,
+     63
+    ],
+    "top_over_bottom": [
+     127,
+     0,
+     126
+    ],
+    "middle_only": [
+     0,
+     126,
+     127
+    ],
+    "measured_top_opacity_from_R": 0.494
+   }
+  },
+  {
+   "name": "العليا غائبة قبل نافذتها (tpad شفاف لا أسود)",
+   "ok": true,
+   "detail": {
+    "pixel": [
+     0,
+     0,
+     254
+    ],
+    "expected_blue": [
+     0,
+     0,
+     254
+    ]
+   }
+  },
+  {
+   "name": "كابشن ثابت فوق الكل: إزاحة 0 وبكسل أبيض كامل رغم حركة تحتها",
+   "ok": true,
+   "detail": {
+    "stats": [
+     {
+      "count": 4080,
+      "centroid": [
+       174.5,
+       219.5
+      ],
+      "bbox": [
+       90,
+       208,
+       259,
+       231
+      ]
+     },
+     {
+      "count": 4080,
+      "centroid": [
+       174.5,
+       219.5
+      ],
+      "bbox": [
+       90,
+       208,
+       259,
+       231
+      ]
+     },
+     {
+      "count": 4080,
+      "centroid": [
+       174.5,
+       219.5
+      ],
+      "bbox": [
+       90,
+       208,
+       259,
+       231
+      ]
+     }
+    ],
+    "dx": 0.0,
+    "dy": 0.0,
+    "pixel_under_moved_layer": [
+     255,
+     255,
+     255
+    ]
+   }
+  },
+  {
+   "name": "صوت الطبقات مميكس في نفس الأمر",
+   "ok": true,
+   "detail": {
+    "rms": 0.13514
+   }
+  },
+  {
+   "name": "كليب بلا منحنى مطابق بكسلًا (mean=0/max=0) وترميز واحد",
+   "ok": true,
+   "detail": {
+    "compare": {
+     "mean_abs_diff": 0.0,
+     "max_abs_diff": 0,
+     "pct_pixels_diff_gt12": 0.0,
+     "identical": true
+    },
+    "identity_paths": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "name": "بلا منحنى نافذة جزئية: أزرق/أحمر/أزرق بلا تحويل",
+   "ok": true,
+   "detail": {
+    "pixels": [
+     [
+      0,
+      0,
+      254
+     ],
+     [
+      252,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      254
+     ]
+    ]
+   }
+  },
+  {
+   "name": "opacity=0: الكليب تحتها ظاهر بلا تغيير",
+   "ok": true,
+   "detail": {
+    "pixel": [
+     0,
+     0,
+     254
+    ]
+   }
+  },
+  {
+   "name": "speed=2: ناتج 2ث من مصدر 4ث، صورة وصوت ينتهيان معًا",
+   "ok": true,
+   "detail": {
+    "output_duration": 2.0,
+    "source_consumed": 4.0,
+    "pixels": [
+     [
+      252,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      254
+     ]
+    ],
+    "rms_inside": 0.19126,
+    "rms_after": 0.0
+   }
+  },
+  {
+   "name": "خطة speed متغير 1←3: تكامل 4ث مصدر على 2ث تايملاين",
+   "ok": true,
+   "detail": {
+    "source_consumed": 4.0,
+    "speed_integral": 4.0
+   }
+  },
+  {
+   "name": "أخطاء صريحة: معرّف مكرر/مدة أقصر/مصدر غائب",
+   "ok": true,
+   "detail": {
+    "duplicate_ids": "معرّفات كليبات مكررة: ['a', 'a']",
+    "duration_too_short": "duration الكلية 2.000 أقصر من نهاية كليب 4.000؛ زدها أو قصّر الكليب (لا قصّ صامت)",
+    "missing_source": "كليب 0: مصدر غير موجود: '/nonexistent.mp4'"
+   }
+  }
+ ],
+ "source_generation_commands": 5,
+ "main_render": {
+  "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/عينة-تراكب-ثلاث-طبقات.mp4",
+  "ffmpeg_commands": 1,
+  "video_encodes": 1,
+  "filtergraphs": 1,
+  "sendcmd_files": [
+   "opacity-01.cmd",
+   "opacity-02.cmd"
+  ],
+  "intermediate_media": []
+ },
+ "main_probe": {
+  "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/عينة-تراكب-ثلاث-طبقات.mp4",
+  "duration": 4.0,
+  "width": 320,
+  "height": 240,
+  "fps": 10.0,
+  "video_duration": 4.0,
+  "has_audio": true,
+  "audio_duration": 4.0,
+  "video_codec": "h264",
+  "audio_codec": "aac"
+ },
+ "contact_sheet": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/كونتاكت-تراكب.jpg",
+ "sample_spec": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/مواصفة-العينة.json"
+}

@@ -1,0 +1,1212 @@
+{
+  "sample": {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ج/عينة-طويلة-15-دقيقة.mp4",
+    "duration_s": 900,
+    "size": "320x180",
+    "fps": 10,
+    "bytes": 2536545,
+    "truth": [
+      [
+        124.0,
+        124.3,
+        "سواد-قصير-0.3-طور-عدائي",
+        false
+      ],
+      [
+        237.1,
+        237.4,
+        "سواد-قصير-0.3",
+        false
+      ],
+      [
+        352.0,
+        352.3,
+        "سواد-قصير-0.3-طور-عدائي",
+        false
+      ],
+      [
+        466.3,
+        466.6,
+        "سواد-قصير-0.3",
+        false
+      ],
+      [
+        540.2,
+        540.7,
+        "سواد-قصير-0.5",
+        false
+      ],
+      [
+        612.6,
+        613.1,
+        "سواد-قصير-0.5",
+        false
+      ],
+      [
+        688.4,
+        689.2,
+        "سواد-قصير-0.8",
+        false
+      ],
+      [
+        720.5,
+        721.1,
+        "قاع-فيد-درامي-0.6",
+        false
+      ],
+      [
+        760.0,
+        768.0,
+        "داكن-حي-شمعة-8",
+        false
+      ],
+      [
+        800.0,
+        804.0,
+        "شبه-سواد-مجمّد-4",
+        true
+      ],
+      [
+        840.0,
+        846.0,
+        "سواد-طويل-6",
+        true
+      ],
+      [
+        885.0,
+        889.0,
+        "سواد-طويل-4",
+        true
+      ]
+    ]
+  },
+  "before_old_coarse": {
+    "detect_sample_fps": 2.667,
+    "seconds": 13.983,
+    "found": "10/12",
+    "missed": [
+      "سواد-قصير-0.3-طور-عدائي@124.0",
+      "سواد-قصير-0.3-طور-عدائي@352.0"
+    ],
+    "short_0_3_found": "2/4",
+    "boundary_mae_start_s": 0.01,
+    "boundary_mae_end_s": 0.02,
+    "boundary_max_err_s": 0.2,
+    "actionable_ok": "10/10",
+    "periods": 10,
+    "proposals": 12,
+    "rows": [
+      {
+        "label": "سواد-قصير-0.3-طور-عدائي",
+        "truth": [
+          124.0,
+          124.3
+        ],
+        "found": false
+      },
+      {
+        "label": "سواد-قصير-0.3",
+        "truth": [
+          237.1,
+          237.4
+        ],
+        "found": true,
+        "detected": [
+          237.1,
+          237.4
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.3-طور-عدائي",
+        "truth": [
+          352.0,
+          352.3
+        ],
+        "found": false
+      },
+      {
+        "label": "سواد-قصير-0.3",
+        "truth": [
+          466.3,
+          466.6
+        ],
+        "found": true,
+        "detected": [
+          466.3,
+          466.6
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.5",
+        "truth": [
+          540.2,
+          540.7
+        ],
+        "found": true,
+        "detected": [
+          540.2,
+          540.7
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.5",
+        "truth": [
+          612.6,
+          613.1
+        ],
+        "found": true,
+        "detected": [
+          612.6,
+          613.1
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.8",
+        "truth": [
+          688.4,
+          689.2
+        ],
+        "found": true,
+        "detected": [
+          688.4,
+          689.2
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "قاع-فيد-درامي-0.6",
+        "truth": [
+          720.5,
+          721.1
+        ],
+        "found": true,
+        "detected": [
+          720.4,
+          721.3
+        ],
+        "start_err_s": 0.1,
+        "end_err_s": 0.2,
+        "kind": "سواد-به-عنصر-حي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "داكن-حي-شمعة-8",
+        "truth": [
+          760.0,
+          768.0
+        ],
+        "found": true,
+        "detected": [
+          760.0,
+          768.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "شبه-سواد-داكن-حي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "شبه-سواد-مجمّد-4",
+        "truth": [
+          800.0,
+          804.0
+        ],
+        "found": true,
+        "detected": [
+          800.0,
+          804.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "شبه-سواد-مجمّد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-طويل-6",
+        "truth": [
+          840.0,
+          846.0
+        ],
+        "found": true,
+        "detected": [
+          840.0,
+          846.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-طويل-4",
+        "truth": [
+          885.0,
+          889.0
+        ],
+        "found": true,
+        "detected": [
+          885.0,
+          889.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      }
+    ]
+  },
+  "after_hierarchical": {
+    "sample_fps": 6.6667,
+    "sample_gap_s": 0.15,
+    "guarantee_min_short_s": 0.3,
+    "stages": {
+      "sample_pass": {
+        "fps": 6.6667,
+        "width": 48,
+        "samples": 6000,
+        "dark_samples": 174,
+        "seconds": 7.019
+      },
+      "coarse_long": {
+        "bucket_s": 1.0,
+        "candidates": 6
+      },
+      "short": {
+        "candidates": 12
+      },
+      "refine": {
+        "fps": 10.0,
+        "width": 160,
+        "candidates": 12,
+        "seconds": 3.394
+      },
+      "total_seconds": 10.6,
+      "scan_speed_x_realtime": 84.91
+    },
+    "warm_second_run_seconds": 7.861,
+    "warm_stages": {
+      "sample_pass": {
+        "fps": 6.6667,
+        "width": 48,
+        "samples": 6000,
+        "dark_samples": 174,
+        "seconds": 4.71
+      },
+      "coarse_long": {
+        "bucket_s": 1.0,
+        "candidates": 6
+      },
+      "short": {
+        "candidates": 12
+      },
+      "refine": {
+        "fps": 10.0,
+        "width": 160,
+        "candidates": 12,
+        "seconds": 2.889
+      },
+      "total_seconds": 7.799,
+      "scan_speed_x_realtime": 115.41
+    },
+    "seconds": 10.604,
+    "found": "12/12",
+    "missed": [],
+    "short_0_3_found": "4/4",
+    "boundary_mae_start_s": 0.0083,
+    "boundary_mae_end_s": 0.0167,
+    "boundary_max_err_s": 0.2,
+    "actionable_ok": "12/12",
+    "periods": 12,
+    "proposals": 12,
+    "rows": [
+      {
+        "label": "سواد-قصير-0.3-طور-عدائي",
+        "truth": [
+          124.0,
+          124.3
+        ],
+        "found": true,
+        "detected": [
+          124.0,
+          124.3
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.3",
+        "truth": [
+          237.1,
+          237.4
+        ],
+        "found": true,
+        "detected": [
+          237.1,
+          237.4
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.3-طور-عدائي",
+        "truth": [
+          352.0,
+          352.3
+        ],
+        "found": true,
+        "detected": [
+          352.0,
+          352.3
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.3",
+        "truth": [
+          466.3,
+          466.6
+        ],
+        "found": true,
+        "detected": [
+          466.3,
+          466.6
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.5",
+        "truth": [
+          540.2,
+          540.7
+        ],
+        "found": true,
+        "detected": [
+          540.2,
+          540.7
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.5",
+        "truth": [
+          612.6,
+          613.1
+        ],
+        "found": true,
+        "detected": [
+          612.6,
+          613.1
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-قصير-0.8",
+        "truth": [
+          688.4,
+          689.2
+        ],
+        "found": true,
+        "detected": [
+          688.4,
+          689.2
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "سواد-قصير-محتمل-درامي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "قاع-فيد-درامي-0.6",
+        "truth": [
+          720.5,
+          721.1
+        ],
+        "found": true,
+        "detected": [
+          720.4,
+          721.3
+        ],
+        "start_err_s": 0.1,
+        "end_err_s": 0.2,
+        "kind": "سواد-به-عنصر-حي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "داكن-حي-شمعة-8",
+        "truth": [
+          760.0,
+          768.0
+        ],
+        "found": true,
+        "detected": [
+          760.0,
+          768.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "شبه-سواد-داكن-حي",
+        "actionable": false,
+        "expect_actionable": false,
+        "actionable_ok": true
+      },
+      {
+        "label": "شبه-سواد-مجمّد-4",
+        "truth": [
+          800.0,
+          804.0
+        ],
+        "found": true,
+        "detected": [
+          800.0,
+          804.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "شبه-سواد-مجمّد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-طويل-6",
+        "truth": [
+          840.0,
+          846.0
+        ],
+        "found": true,
+        "detected": [
+          840.0,
+          846.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      },
+      {
+        "label": "سواد-طويل-4",
+        "truth": [
+          885.0,
+          889.0
+        ],
+        "found": true,
+        "detected": [
+          885.0,
+          889.0
+        ],
+        "start_err_s": 0.0,
+        "end_err_s": 0.0,
+        "kind": "تجميد-سواد-يُفشل-Q4",
+        "actionable": true,
+        "expect_actionable": true,
+        "actionable_ok": true
+      }
+    ]
+  },
+  "blackdetect_reference": {
+    "seconds": 10.243,
+    "spans": 10,
+    "found": "10/12",
+    "missed": [
+      "داكن-حي-شمعة-8",
+      "شبه-سواد-مجمّد-4"
+    ],
+    "note": "صرف فقط: لا شبه/جزئي/داكن حي ولا تصنيف/اقتراح"
+  },
+  "new_periods": [
+    {
+      "id": 1,
+      "start_s": 124.0,
+      "end_s": 124.3,
+      "duration_s": 0.3,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.30ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 2,
+      "start_s": 237.1,
+      "end_s": 237.4,
+      "duration_s": 0.3,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.30ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 3,
+      "start_s": 352.0,
+      "end_s": 352.3,
+      "duration_s": 0.3,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.30ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 4,
+      "start_s": 466.3,
+      "end_s": 466.6,
+      "duration_s": 0.3,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.30ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 5,
+      "start_s": 540.2,
+      "end_s": 540.7,
+      "duration_s": 0.5,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.50ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 6,
+      "start_s": 612.6,
+      "end_s": 613.1,
+      "duration_s": 0.5,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.50ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 7,
+      "start_s": 688.4,
+      "end_s": 689.2,
+      "duration_s": 0.8,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.80ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "id": 8,
+      "start_s": 720.4,
+      "end_s": 721.3,
+      "duration_s": 0.9,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 0.7902,
+      "mean_luma": 6.0,
+      "frozen_fraction": 0.75,
+      "live_evidence": 0.375,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "سواد-به-عنصر-حي",
+      "confidence": 0.85,
+      "actionable": false,
+      "reason": "داكن حي: حركة موضعية/متأخرة في 38% من الفريمات — مشهد رعب داكن حي لا تجميد سواد، لا يُقترح قصّه"
+    },
+    {
+      "id": 9,
+      "start_s": 760.0,
+      "end_s": 768.0,
+      "duration_s": 8.0,
+      "position": "وسط",
+      "category": "near",
+      "black_ratio_mean": 0.0,
+      "mean_luma": 18.2,
+      "frozen_fraction": 0.0,
+      "live_evidence": 1.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "شبه-سواد-داكن-حي",
+      "confidence": 0.85,
+      "actionable": false,
+      "reason": "داكن حي: حركة موضعية/متأخرة في 100% من الفريمات — مشهد رعب داكن حي لا تجميد سواد، لا يُقترح قصّه"
+    },
+    {
+      "id": 10,
+      "start_s": 800.0,
+      "end_s": 804.0,
+      "duration_s": 4.0,
+      "position": "وسط",
+      "category": "near",
+      "black_ratio_mean": 0.0,
+      "mean_luma": 27.38,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "شبه-سواد-مجمّد-يُفشل-Q4",
+      "confidence": 0.72,
+      "actionable": true,
+      "reason": "شبه سواد مجمّد تمامًا 4.00ث يتجاوز حد Q4 (3.0ث) بلا أي حركة موضعية: يُقترح بثقة أخفض من السواد الصرف لأنه قد يكون بطاقة داكنة مقصودة"
+    },
+    {
+      "id": 11,
+      "start_s": 840.0,
+      "end_s": 846.0,
+      "duration_s": 6.0,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "تجميد-سواد-يُفشل-Q4",
+      "confidence": 0.9,
+      "actionable": true,
+      "reason": "تجميد سواد 6.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده"
+    },
+    {
+      "id": 12,
+      "start_s": 885.0,
+      "end_s": 889.0,
+      "duration_s": 4.0,
+      "position": "وسط",
+      "category": "pure",
+      "black_ratio_mean": 1.0,
+      "mean_luma": 0.0,
+      "frozen_fraction": 1.0,
+      "live_evidence": 0.0,
+      "fade_context": false,
+      "boundary_precision_s": 0.1,
+      "audio_rms_db": -180.0,
+      "audio_active_fraction": 0.0,
+      "narration_likely": false,
+      "narration_possible": false,
+      "narration_score": 0.0,
+      "audio_preserve_likely": false,
+      "audio_state": "صامت",
+      "narration_features": {
+        "voice_band_ratio": 0.0,
+        "spectral_flatness": 0.0,
+        "spectral_flux": 0.0,
+        "modulation_share": 0.3,
+        "zero_crossing_rate": 0.0,
+        "pause_fraction": 0.0,
+        "harmonicity": 0.0
+      },
+      "kind": "تجميد-سواد-يُفشل-Q4",
+      "confidence": 0.9,
+      "actionable": true,
+      "reason": "تجميد سواد 4.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده"
+    }
+  ],
+  "new_proposals": [
+    {
+      "id": 1,
+      "period_id": 10,
+      "type": "cut",
+      "label": "قص الفترة",
+      "start_s": 800.0,
+      "end_s": 804.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.72,
+      "recommended": true,
+      "preserves_duration": false,
+      "preserves_audio": false,
+      "title": "",
+      "warnings": [
+        "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+      ]
+    },
+    {
+      "id": 2,
+      "period_id": 10,
+      "type": "title_card",
+      "label": "تغطية ببطاقة عنوان متحركة",
+      "start_s": 800.0,
+      "end_s": 804.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.72,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "لم يُمرَّر عنوان: بطاقة بعنوان افتراضي يجب استبداله قبل أي اعتماد نشر"
+      ]
+    },
+    {
+      "id": 3,
+      "period_id": 10,
+      "type": "freeze_last",
+      "label": "تغطية بتجميد آخر فريم حي",
+      "start_s": 800.0,
+      "end_s": 804.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.42,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "تغطية مجمّدة 4.00ث تتجاوز حد Q4: تُخفي السواد لكن أطول تجميد يبقى — الدفع أو البطاقة يصلحانه"
+      ]
+    },
+    {
+      "id": 4,
+      "period_id": 10,
+      "type": "push_last",
+      "label": "دفع بطيء على آخر فريم حي",
+      "start_s": 800.0,
+      "end_s": 804.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.72,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "period_id": 11,
+      "type": "cut",
+      "label": "قص الفترة",
+      "start_s": 840.0,
+      "end_s": 846.0,
+      "duration_s": 6.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": true,
+      "preserves_duration": false,
+      "preserves_audio": false,
+      "title": "",
+      "warnings": [
+        "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+      ]
+    },
+    {
+      "id": 6,
+      "period_id": 11,
+      "type": "title_card",
+      "label": "تغطية ببطاقة عنوان متحركة",
+      "start_s": 840.0,
+      "end_s": 846.0,
+      "duration_s": 6.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "لم يُمرَّر عنوان: بطاقة بعنوان افتراضي يجب استبداله قبل أي اعتماد نشر"
+      ]
+    },
+    {
+      "id": 7,
+      "period_id": 11,
+      "type": "freeze_last",
+      "label": "تغطية بتجميد آخر فريم حي",
+      "start_s": 840.0,
+      "end_s": 846.0,
+      "duration_s": 6.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.6,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "تغطية مجمّدة 6.00ث تتجاوز حد Q4: تُخفي السواد لكن أطول تجميد يبقى — الدفع أو البطاقة يصلحانه"
+      ]
+    },
+    {
+      "id": 8,
+      "period_id": 11,
+      "type": "push_last",
+      "label": "دفع بطيء على آخر فريم حي",
+      "start_s": 840.0,
+      "end_s": 846.0,
+      "duration_s": 6.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": []
+    },
+    {
+      "id": 9,
+      "period_id": 12,
+      "type": "cut",
+      "label": "قص الفترة",
+      "start_s": 885.0,
+      "end_s": 889.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": true,
+      "preserves_duration": false,
+      "preserves_audio": false,
+      "title": "",
+      "warnings": [
+        "قص وسطي: تحقق من استمرارية الجملة حول القطع"
+      ]
+    },
+    {
+      "id": 10,
+      "period_id": 12,
+      "type": "title_card",
+      "label": "تغطية ببطاقة عنوان متحركة",
+      "start_s": 885.0,
+      "end_s": 889.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "لم يُمرَّر عنوان: بطاقة بعنوان افتراضي يجب استبداله قبل أي اعتماد نشر"
+      ]
+    },
+    {
+      "id": 11,
+      "period_id": 12,
+      "type": "freeze_last",
+      "label": "تغطية بتجميد آخر فريم حي",
+      "start_s": 885.0,
+      "end_s": 889.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.6,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": [
+        "تغطية مجمّدة 4.00ث تتجاوز حد Q4: تُخفي السواد لكن أطول تجميد يبقى — الدفع أو البطاقة يصلحانه"
+      ]
+    },
+    {
+      "id": 12,
+      "period_id": 12,
+      "type": "push_last",
+      "label": "دفع بطيء على آخر فريم حي",
+      "start_s": 885.0,
+      "end_s": 889.0,
+      "duration_s": 4.0,
+      "status": "بانتظار-اعتماد",
+      "confidence": 0.9,
+      "recommended": false,
+      "preserves_duration": true,
+      "preserves_audio": true,
+      "title": "",
+      "warnings": []
+    }
+  ],
+  "auto_delete": false
+}

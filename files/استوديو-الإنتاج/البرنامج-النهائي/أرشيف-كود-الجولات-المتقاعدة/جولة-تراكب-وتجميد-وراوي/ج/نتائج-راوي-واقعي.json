@@ -1,0 +1,303 @@
+{
+ "comparisons": [
+  {
+   "seed": 20261220,
+   "words": 121,
+   "duration": 56.212,
+   "layer": {
+    "snr_target_db": 13.0,
+    "hum_db_rel_speech": -34.0,
+    "rt60_s": 0.5,
+    "sentence_gains": [
+     0.874,
+     0.977,
+     0.762,
+     0.801,
+     0.617,
+     0.961,
+     0.662,
+     0.809,
+     1.008,
+     0.576,
+     1.023,
+     0.661,
+     0.883,
+     0.971
+    ],
+    "level_var": true,
+    "peak_scale": 0.6665
+   },
+   "clean": {
+    "mae_start_s": 0.0173,
+    "median_start_s": 0.01,
+    "max_start_s": 0.238,
+    "within_100ms": 0.975,
+    "mae_global_s": 0.075,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 108.11,
+    "snr_vs_clean_db": 196.75
+   },
+   "realistic_raw": {
+    "mae_start_s": 0.0616,
+    "median_start_s": 0.01,
+    "max_start_s": 0.498,
+    "within_100ms": 0.835,
+    "mae_global_s": 0.109,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 3.69,
+    "snr_vs_clean_db": 5.33
+   },
+   "realistic_enhanced": {
+    "mae_start_s": 0.0479,
+    "median_start_s": 0.01,
+    "max_start_s": 0.5,
+    "within_100ms": 0.86,
+    "mae_global_s": 0.2798,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 4.59,
+    "snr_vs_clean_db": 4.67
+   },
+   "enhancement": {
+    "method": "notch+minstat_gate+dereverb_tail+level+expander",
+    "gate_alpha": 0.4,
+    "gate_floor": 0.12,
+    "dereverb": 0.0,
+    "rt60_est": 0.5,
+    "floor_db": -23.51,
+    "peak": 0.95
+   }
+  },
+  {
+   "seed": 20261227,
+   "words": 121,
+   "duration": 54.622,
+   "layer": {
+    "snr_target_db": 13.0,
+    "hum_db_rel_speech": -34.0,
+    "rt60_s": 0.5,
+    "sentence_gains": [
+     0.992,
+     0.562,
+     1.085,
+     0.81,
+     0.644,
+     1.119,
+     0.758,
+     0.726,
+     0.89,
+     0.627,
+     0.652,
+     0.657,
+     0.598,
+     0.799
+    ],
+    "level_var": true,
+    "peak_scale": 0.7535
+   },
+   "clean": {
+    "mae_start_s": 0.103,
+    "median_start_s": 0.014,
+    "max_start_s": 0.499,
+    "within_100ms": 0.678,
+    "mae_global_s": 0.2698,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 108.05,
+    "snr_vs_clean_db": 196.59
+   },
+   "realistic_raw": {
+    "mae_start_s": 0.1072,
+    "median_start_s": 0.014,
+    "max_start_s": 0.559,
+    "within_100ms": 0.678,
+    "mae_global_s": 0.6242,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 3.43,
+    "snr_vs_clean_db": 5.26
+   },
+   "realistic_enhanced": {
+    "mae_start_s": 0.0903,
+    "median_start_s": 0.012,
+    "max_start_s": 0.5,
+    "within_100ms": 0.719,
+    "mae_global_s": 0.8182,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 4.32,
+    "snr_vs_clean_db": 4.6
+   },
+   "enhancement": {
+    "method": "notch+minstat_gate+dereverb_tail+level+expander",
+    "gate_alpha": 0.4,
+    "gate_floor": 0.12,
+    "dereverb": 0.0,
+    "rt60_est": 0.5,
+    "floor_db": -23.64,
+    "peak": 0.95
+   }
+  },
+  {
+   "seed": 20270103,
+   "words": 121,
+   "duration": 55.638,
+   "layer": {
+    "snr_target_db": 13.0,
+    "hum_db_rel_speech": -34.0,
+    "rt60_s": 0.5,
+    "sentence_gains": [
+     0.824,
+     0.705,
+     0.701,
+     0.642,
+     1.146,
+     0.842,
+     0.585,
+     1.026,
+     0.656,
+     1.133,
+     1.002,
+     1.069,
+     1.073,
+     0.922
+    ],
+    "level_var": true,
+    "peak_scale": 0.6331
+   },
+   "clean": {
+    "mae_start_s": 0.0529,
+    "median_start_s": 0.012,
+    "max_start_s": 0.435,
+    "within_100ms": 0.826,
+    "mae_global_s": 0.2927,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 108.05,
+    "snr_vs_clean_db": 196.71
+   },
+   "realistic_raw": {
+    "mae_start_s": 0.0644,
+    "median_start_s": 0.011,
+    "max_start_s": 0.425,
+    "within_100ms": 0.785,
+    "mae_global_s": 0.3753,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 3.61,
+    "snr_vs_clean_db": 4.2
+   },
+   "realistic_enhanced": {
+    "mae_start_s": 0.0558,
+    "median_start_s": 0.009,
+    "max_start_s": 0.5,
+    "within_100ms": 0.81,
+    "mae_global_s": 1.0947,
+    "segments_found": 14,
+    "method": "vad_sentence_anchored",
+    "gate_decision": "nuclei",
+    "gap_depth_db": 3.55,
+    "snr_vs_clean_db": 3.75
+   },
+   "enhancement": {
+    "method": "notch+minstat_gate+dereverb_tail+level+expander",
+    "gate_alpha": 0.4,
+    "gate_floor": 0.12,
+    "dereverb": 0.0,
+    "rt60_est": 0.5,
+    "floor_db": -23.44,
+    "peak": 0.95
+   }
+  }
+ ],
+ "hard_raw_evaluation": {
+  "alignment": {
+   "clean": {
+    "mae_start_s": 0.0601,
+    "median_start_s": 0.011,
+    "max_start_s": 0.478,
+    "within_100ms": 0.8,
+    "method": "vad_sentence_anchored"
+   },
+   "realistic_raw": {
+    "mae_start_s": 0.0702,
+    "median_start_s": 0.013,
+    "max_start_s": 0.478,
+    "within_100ms": 0.76,
+    "method": "vad_sentence_anchored"
+   },
+   "realistic_enhanced": {
+    "mae_start_s": 0.0639,
+    "median_start_s": 0.011,
+    "max_start_s": 0.478,
+    "within_100ms": 0.787,
+    "method": "vad_sentence_anchored"
+   }
+  },
+  "retakes": {
+   "expected_cut_indices": [
+    0,
+    3
+   ],
+   "proposed_first_indices": [
+    0,
+    3
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "flags": 0,
+   "stumble_proposed_cut": true
+  },
+  "silence": {
+   "long_pauses_expected": 3,
+   "detected_on_enhanced": 3,
+   "detected_on_raw": 3,
+   "long_pauses_hit": 3,
+   "meta": {
+    "floor_db": -55.23,
+    "threshold_db": -49.54
+   }
+  },
+  "black": {
+   "expected": {
+    "start": 23.101,
+    "end": 25.101
+   },
+   "detected": [
+    {
+     "type": "black_span",
+     "start": 23.133,
+     "end": 25.133,
+     "duration": 2.0,
+     "action": "propose_cover_or_cut",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "لا grain لإخفاء السواد؛ قص أو تغطية معتمدة"
+    }
+   ],
+   "hit": true
+  },
+  "duration": {
+   "raw": 41.653,
+   "if_all_proposals_approved": 30.683,
+   "ideal_keep_speech_only": 24.112,
+   "note": "المعتمد يشمل وقفات قصيرة متبقية؛ لا تنفيذ بلا اعتماد بشري"
+  },
+  "auto_delete_anywhere": false
+ },
+ "tests": {
+  "passed": 11,
+  "total": 11
+ }
+}

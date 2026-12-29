@@ -1,0 +1,111 @@
+{
+  "stages": [
+    {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.09,
+      "fingerprint": "7ea20a32fc40160f",
+      "skipped_resume": false,
+      "result": {
+        "valid": true,
+        "house_violations": [
+          "R12"
+        ]
+      }
+    },
+    {
+      "name": "كابشن-ass",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "01519428781e02d8",
+      "skipped_resume": false,
+      "result": {
+        "events": 0,
+        "note": "لا مسار كابشن في المشروع"
+      }
+    },
+    {
+      "name": "رندر-هرمي",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 31.78,
+      "fingerprint": "8df0c1f3ae63427d",
+      "skipped_resume": false,
+      "result": {
+        "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/رندر-هرمي-بلا-كابشن.mp4",
+        "expected_duration_s": 14.55,
+        "actual_duration_s": 14.55,
+        "tracks": 2,
+        "clips": 6,
+        "z_order": [
+          [
+            "رئيسي",
+            0
+          ],
+          [
+            "صوت-مضمّن",
+            0
+          ]
+        ],
+        "embedded_audio_mirrored": 3
+      }
+    },
+    {
+      "name": "حرق-كابشن",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.09,
+      "fingerprint": "2b662e8a31c59c2f",
+      "skipped_resume": false,
+      "result": {
+        "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-لا-تتوقف/أ/ناتج-عينة/نهائي-بكابشن.mp4",
+        "burned": false
+      }
+    },
+    {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 9.95,
+      "fingerprint": "da59a490d5cb0480",
+      "skipped_resume": false,
+      "result": {
+        "quality_gate_b": {
+          "حكم": "warn",
+          "أسباب_الفشل": [],
+          "تحذيرات": [
+            "LUFS -21.83 خارج (-19.0, -13.0) (الهدف -16.0)"
+          ],
+          "علو": {
+            "LUFS": -21.83,
+            "ذروة_dBTP": -10.68
+          },
+          "تجميد_ثانية": 0
+        },
+        "mean_luma": 0.1748,
+        "feedback_dark_p15": {
+          "dark": true,
+          "mean_luma": 0.1748,
+          "action": "ارفع الإضاءة بتلوين ستايل واحد"
+        },
+        "feedback_sfx_p14": {
+          "too_low": false,
+          "gap_db": 12.0,
+          "action": "مستوى مقبول"
+        },
+        "proof": {
+          "decode_ok": true,
+          "duration": 14.55,
+          "lufs": -21.83,
+          "true_peak": -10.68,
+          "pass": true,
+          "أسباب": []
+        }
+      }
+    }
+  ],
+  "ok": true,
+  "تحذيرات": []
+}

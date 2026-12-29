@@ -1,0 +1,37 @@
+{
+ "src": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/البرنامج-النهائي/عينة/نهائي-صغير.mp4",
+ "src_info": {
+  "width": 720,
+  "height": 1280,
+  "duration": 4.0,
+  "has_audio": true
+ },
+ "fingerprint": "70ce2a021674339c",
+ "params": {
+  "mode": "crop",
+  "crf": 20,
+  "preset": "veryfast",
+  "fps_cap": 30,
+  "loudnorm": false,
+  "size_override": {
+   "شورتس": [
+    360,
+    640
+   ]
+  }
+ },
+ "results": [
+  {
+   "platform": "شورتس",
+   "label": "Shorts 9:16",
+   "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/ج/عينات/منصات-قص/شورتس-360x640.mp4",
+   "width": 360,
+   "height": 640,
+   "duration": 4.01,
+   "bytes": 127424,
+   "ok": true,
+   "skipped": false
+  }
+ ],
+ "ok": true
+}

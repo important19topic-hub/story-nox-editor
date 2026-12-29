@@ -1,0 +1,1255 @@
+{
+ "manifest": {
+  "seed": 20261221,
+  "duration": 41.653,
+  "utterances": [
+   {
+    "index": 0,
+    "text": "في تلك الليلة سمعت صوتا غريبا خلف",
+    "kind": "propose_cut_retake",
+    "start": 1.2,
+    "end": 3.674,
+    "pause_after": 0.9
+   },
+   {
+    "index": 1,
+    "text": "في تلك الليلة سمعت صوتا غريبا خلف الباب القديم",
+    "kind": "keep",
+    "start": 4.574,
+    "end": 8.137,
+    "pause_after": 0.6
+   },
+   {
+    "index": 2,
+    "text": "اقتربت ببطء وقلبي يدق بسرعة لم أعهدها من قبل",
+    "kind": "keep",
+    "start": 8.737,
+    "end": 12.326,
+    "pause_after": 3.6
+   },
+   {
+    "index": 3,
+    "text": "ناديت باسم أخي مرتين فلم يجبني أحد",
+    "kind": "propose_cut_retake",
+    "start": 15.926,
+    "end": 18.693,
+    "pause_after": 0.8
+   },
+   {
+    "index": 4,
+    "text": "ناديت على أخي مرتين وما رد علي أحد أبدا",
+    "kind": "keep",
+    "start": 19.493,
+    "end": 22.901,
+    "pause_after": 0.5
+   },
+   {
+    "index": 5,
+    "text": "ثم تحرك الظل الطويل الظل الطويل قرب النافذة المكسورة",
+    "kind": "keep_stumble_review",
+    "start": 23.401,
+    "end": 27.289,
+    "pause_after": 0.6
+   },
+   {
+    "index": 6,
+    "text": "سمعت همسا خفيفا يردد اسمي من داخل الغرفة المغلقة",
+    "kind": "keep",
+    "start": 27.889,
+    "end": 31.415,
+    "pause_after": 2.8
+   },
+   {
+    "index": 7,
+    "text": "وفجأة انطفأ الضوء كله وساد صمت ثقيل مخيف",
+    "kind": "keep",
+    "start": 34.215,
+    "end": 36.937,
+    "pause_after": 0.5
+   },
+   {
+    "index": 8,
+    "text": "ركضت نحو الدرج وأنا أتعثر في الظلام الدامس",
+    "kind": "keep",
+    "start": 37.437,
+    "end": 40.853,
+    "pause_after": 0.0
+   }
+  ],
+  "black_span": {
+   "start": 23.101,
+   "end": 25.101
+  },
+  "layer": {
+   "snr_target_db": 12.0,
+   "hum_db_rel_speech": -32.0,
+   "rt60_s": 0.55,
+   "sentence_gains": [
+    0.621,
+    0.564,
+    1.096,
+    0.63,
+    0.829,
+    1.08,
+    0.793,
+    1.067,
+    0.837
+   ],
+   "level_var": true,
+   "peak_scale": 0.7062
+  },
+  "enhancement": {
+   "method": "notch+minstat_gate+dereverb_tail+level+expander",
+   "gate_alpha": 0.4,
+   "gate_floor": 0.12,
+   "dereverb": 0.0,
+   "rt60_est": 0.5,
+   "floor_db": -28.34,
+   "peak": 0.95
+  },
+  "words_ref": [
+   {
+    "word": "في",
+    "start": 1.2,
+    "end": 1.485,
+    "utt": 0
+   },
+   {
+    "word": "تلك",
+    "start": 1.518,
+    "end": 1.679,
+    "utt": 0
+   },
+   {
+    "word": "الليلة",
+    "start": 1.723,
+    "end": 2.23,
+    "utt": 0
+   },
+   {
+    "word": "سمعت",
+    "start": 2.233,
+    "end": 2.54,
+    "utt": 0
+   },
+   {
+    "word": "صوتا",
+    "start": 2.58,
+    "end": 2.959,
+    "utt": 0
+   },
+   {
+    "word": "غريبا",
+    "start": 3.004,
+    "end": 3.481,
+    "utt": 0
+   },
+   {
+    "word": "خلف",
+    "start": 3.524,
+    "end": 3.674,
+    "utt": 0
+   },
+   {
+    "word": "في",
+    "start": 4.574,
+    "end": 4.783,
+    "utt": 1
+   },
+   {
+    "word": "تلك",
+    "start": 4.8,
+    "end": 4.996,
+    "utt": 1
+   },
+   {
+    "word": "الليلة",
+    "start": 5.021,
+    "end": 5.743,
+    "utt": 1
+   },
+   {
+    "word": "سمعت",
+    "start": 5.754,
+    "end": 5.993,
+    "utt": 1
+   },
+   {
+    "word": "صوتا",
+    "start": 6.014,
+    "end": 6.467,
+    "utt": 1
+   },
+   {
+    "word": "غريبا",
+    "start": 6.471,
+    "end": 6.891,
+    "utt": 1
+   },
+   {
+    "word": "خلف",
+    "start": 6.914,
+    "end": 7.097,
+    "utt": 1
+   },
+   {
+    "word": "الباب",
+    "start": 7.128,
+    "end": 7.518,
+    "utt": 1
+   },
+   {
+    "word": "القديم",
+    "start": 7.541,
+    "end": 8.137,
+    "utt": 1
+   },
+   {
+    "word": "اقتربت",
+    "start": 8.737,
+    "end": 9.273,
+    "utt": 2
+   },
+   {
+    "word": "ببطء",
+    "start": 9.284,
+    "end": 9.71,
+    "utt": 2
+   },
+   {
+    "word": "وقلبي",
+    "start": 9.718,
+    "end": 10.192,
+    "utt": 2
+   },
+   {
+    "word": "يدق",
+    "start": 10.235,
+    "end": 10.459,
+    "utt": 2
+   },
+   {
+    "word": "بسرعة",
+    "start": 10.478,
+    "end": 11.007,
+    "utt": 2
+   },
+   {
+    "word": "لم",
+    "start": 11.011,
+    "end": 11.197,
+    "utt": 2
+   },
+   {
+    "word": "أعهدها",
+    "start": 11.229,
+    "end": 11.898,
+    "utt": 2
+   },
+   {
+    "word": "من",
+    "start": 11.931,
+    "end": 12.186,
+    "utt": 2
+   },
+   {
+    "word": "قبل",
+    "start": 12.188,
+    "end": 12.326,
+    "utt": 2
+   },
+   {
+    "word": "ناديت",
+    "start": 15.926,
+    "end": 16.313,
+    "utt": 3
+   },
+   {
+    "word": "باسم",
+    "start": 16.351,
+    "end": 16.817,
+    "utt": 3
+   },
+   {
+    "word": "أخي",
+    "start": 16.858,
+    "end": 17.061,
+    "utt": 3
+   },
+   {
+    "word": "مرتين",
+    "start": 17.092,
+    "end": 17.548,
+    "utt": 3
+   },
+   {
+    "word": "فلم",
+    "start": 17.585,
+    "end": 17.778,
+    "utt": 3
+   },
+   {
+    "word": "يجبني",
+    "start": 17.818,
+    "end": 18.181,
+    "utt": 3
+   },
+   {
+    "word": "أحد",
+    "start": 18.185,
+    "end": 18.693,
+    "utt": 3
+   },
+   {
+    "word": "ناديت",
+    "start": 19.493,
+    "end": 20.111,
+    "utt": 4
+   },
+   {
+    "word": "على",
+    "start": 20.138,
+    "end": 20.507,
+    "utt": 4
+   },
+   {
+    "word": "أخي",
+    "start": 20.509,
+    "end": 20.96,
+    "utt": 4
+   },
+   {
+    "word": "مرتين",
+    "start": 20.978,
+    "end": 21.267,
+    "utt": 4
+   },
+   {
+    "word": "وما",
+    "start": 21.278,
+    "end": 21.547,
+    "utt": 4
+   },
+   {
+    "word": "رد",
+    "start": 21.587,
+    "end": 21.792,
+    "utt": 4
+   },
+   {
+    "word": "علي",
+    "start": 21.828,
+    "end": 22.049,
+    "utt": 4
+   },
+   {
+    "word": "أحد",
+    "start": 22.078,
+    "end": 22.312,
+    "utt": 4
+   },
+   {
+    "word": "أبدا",
+    "start": 22.313,
+    "end": 22.901,
+    "utt": 4
+   },
+   {
+    "word": "ثم",
+    "start": 23.401,
+    "end": 23.557,
+    "utt": 5
+   },
+   {
+    "word": "تحرك",
+    "start": 23.581,
+    "end": 23.995,
+    "utt": 5
+   },
+   {
+    "word": "الظل",
+    "start": 24.005,
+    "end": 24.435,
+    "utt": 5
+   },
+   {
+    "word": "الطويل",
+    "start": 24.445,
+    "end": 25.039,
+    "utt": 5
+   },
+   {
+    "word": "الظل",
+    "start": 25.042,
+    "end": 25.24,
+    "utt": 5
+   },
+   {
+    "word": "الطويل",
+    "start": 25.259,
+    "end": 25.859,
+    "utt": 5
+   },
+   {
+    "word": "قرب",
+    "start": 25.88,
+    "end": 26.075,
+    "utt": 5
+   },
+   {
+    "word": "النافذة",
+    "start": 26.078,
+    "end": 26.747,
+    "utt": 5
+   },
+   {
+    "word": "المكسورة",
+    "start": 26.763,
+    "end": 27.289,
+    "utt": 5
+   },
+   {
+    "word": "سمعت",
+    "start": 27.889,
+    "end": 28.085,
+    "utt": 6
+   },
+   {
+    "word": "همسا",
+    "start": 28.093,
+    "end": 28.42,
+    "utt": 6
+   },
+   {
+    "word": "خفيفا",
+    "start": 28.438,
+    "end": 28.79,
+    "utt": 6
+   },
+   {
+    "word": "يردد",
+    "start": 28.83,
+    "end": 29.297,
+    "utt": 6
+   },
+   {
+    "word": "اسمي",
+    "start": 29.318,
+    "end": 29.642,
+    "utt": 6
+   },
+   {
+    "word": "من",
+    "start": 29.687,
+    "end": 29.869,
+    "utt": 6
+   },
+   {
+    "word": "داخل",
+    "start": 29.905,
+    "end": 30.258,
+    "utt": 6
+   },
+   {
+    "word": "الغرفة",
+    "start": 30.281,
+    "end": 30.829,
+    "utt": 6
+   },
+   {
+    "word": "المغلقة",
+    "start": 30.836,
+    "end": 31.415,
+    "utt": 6
+   },
+   {
+    "word": "وفجأة",
+    "start": 34.215,
+    "end": 34.587,
+    "utt": 7
+   },
+   {
+    "word": "انطفأ",
+    "start": 34.615,
+    "end": 35.2,
+    "utt": 7
+   },
+   {
+    "word": "الضوء",
+    "start": 35.236,
+    "end": 35.519,
+    "utt": 7
+   },
+   {
+    "word": "كله",
+    "start": 35.535,
+    "end": 35.679,
+    "utt": 7
+   },
+   {
+    "word": "وساد",
+    "start": 35.705,
+    "end": 36.001,
+    "utt": 7
+   },
+   {
+    "word": "صمت",
+    "start": 36.007,
+    "end": 36.205,
+    "utt": 7
+   },
+   {
+    "word": "ثقيل",
+    "start": 36.226,
+    "end": 36.556,
+    "utt": 7
+   },
+   {
+    "word": "مخيف",
+    "start": 36.598,
+    "end": 36.937,
+    "utt": 7
+   },
+   {
+    "word": "ركضت",
+    "start": 37.437,
+    "end": 37.823,
+    "utt": 8
+   },
+   {
+    "word": "نحو",
+    "start": 37.858,
+    "end": 38.062,
+    "utt": 8
+   },
+   {
+    "word": "الدرج",
+    "start": 38.095,
+    "end": 38.498,
+    "utt": 8
+   },
+   {
+    "word": "وأنا",
+    "start": 38.541,
+    "end": 39.02,
+    "utt": 8
+   },
+   {
+    "word": "أتعثر",
+    "start": 39.052,
+    "end": 39.508,
+    "utt": 8
+   },
+   {
+    "word": "في",
+    "start": 39.515,
+    "end": 39.752,
+    "utt": 8
+   },
+   {
+    "word": "الظلام",
+    "start": 39.766,
+    "end": 40.372,
+    "utt": 8
+   },
+   {
+    "word": "الدامس",
+    "start": 40.414,
+    "end": 40.853,
+    "utt": 8
+   }
+  ],
+  "note": "خام مركّب أصعب ببيان مرجعي؛ لا راوٍ حقيقي، والاقتراحات لا تُنفَّذ آليًا"
+ },
+ "sentences_aligned": [
+  {
+   "start": 1.19,
+   "end": 3.78,
+   "text": "في تلك الليلة سمعت صوتا غريبا خلف",
+   "words": [
+    {
+     "word": "في",
+     "start": 1.19,
+     "end": 1.47
+    },
+    {
+     "word": "تلك",
+     "start": 1.49,
+     "end": 1.68
+    },
+    {
+     "word": "الليلة",
+     "start": 1.71,
+     "end": 2.04
+    },
+    {
+     "word": "سمعت",
+     "start": 2.06,
+     "end": 2.64
+    },
+    {
+     "word": "صوتا",
+     "start": 2.66,
+     "end": 2.96
+    },
+    {
+     "word": "غريبا",
+     "start": 2.98,
+     "end": 3.12
+    },
+    {
+     "word": "خلف",
+     "start": 3.14,
+     "end": 3.78
+    }
+   ]
+  },
+  {
+   "start": 4.56,
+   "end": 8.15,
+   "text": "في تلك الليلة سمعت صوتا غريبا خلف الباب القديم",
+   "words": [
+    {
+     "word": "في",
+     "start": 4.56,
+     "end": 4.77
+    },
+    {
+     "word": "تلك",
+     "start": 4.79,
+     "end": 4.99
+    },
+    {
+     "word": "الليلة",
+     "start": 5.01,
+     "end": 5.52
+    },
+    {
+     "word": "سمعت",
+     "start": 5.54,
+     "end": 5.99
+    },
+    {
+     "word": "صوتا",
+     "start": 6.01,
+     "end": 6.44
+    },
+    {
+     "word": "غريبا",
+     "start": 6.46,
+     "end": 6.89
+    },
+    {
+     "word": "خلف",
+     "start": 6.91,
+     "end": 7.1
+    },
+    {
+     "word": "الباب",
+     "start": 7.12,
+     "end": 7.52
+    },
+    {
+     "word": "القديم",
+     "start": 7.54,
+     "end": 8.15
+    }
+   ]
+  },
+  {
+   "start": 8.72,
+   "end": 12.35,
+   "text": "اقتربت ببطء وقلبي يدق بسرعة لم أعهدها من قبل",
+   "words": [
+    {
+     "word": "اقتربت",
+     "start": 8.72,
+     "end": 9.09
+    },
+    {
+     "word": "ببطء",
+     "start": 9.11,
+     "end": 9.69
+    },
+    {
+     "word": "وقلبي",
+     "start": 9.71,
+     "end": 10.21
+    },
+    {
+     "word": "يدق",
+     "start": 10.23,
+     "end": 10.45
+    },
+    {
+     "word": "بسرعة",
+     "start": 10.47,
+     "end": 10.98
+    },
+    {
+     "word": "لم",
+     "start": 11.0,
+     "end": 11.2
+    },
+    {
+     "word": "أعهدها",
+     "start": 11.22,
+     "end": 11.91
+    },
+    {
+     "word": "من",
+     "start": 11.93,
+     "end": 12.16
+    },
+    {
+     "word": "قبل",
+     "start": 12.18,
+     "end": 12.35
+    }
+   ]
+  },
+  {
+   "start": 15.9,
+   "end": 18.7,
+   "text": "ناديت باسم أخي مرتين فلم يجبني أحد",
+   "words": [
+    {
+     "word": "ناديت",
+     "start": 15.9,
+     "end": 16.33
+    },
+    {
+     "word": "باسم",
+     "start": 16.35,
+     "end": 16.84
+    },
+    {
+     "word": "أخي",
+     "start": 16.86,
+     "end": 17.07
+    },
+    {
+     "word": "مرتين",
+     "start": 17.09,
+     "end": 17.6
+    },
+    {
+     "word": "فلم",
+     "start": 17.62,
+     "end": 17.79
+    },
+    {
+     "word": "يجبني",
+     "start": 17.81,
+     "end": 18.16
+    },
+    {
+     "word": "أحد",
+     "start": 18.18,
+     "end": 18.7
+    }
+   ]
+  },
+  {
+   "start": 19.48,
+   "end": 22.91,
+   "text": "ناديت على أخي مرتين وما رد علي أحد أبدا",
+   "words": [
+    {
+     "word": "ناديت",
+     "start": 19.48,
+     "end": 19.9
+    },
+    {
+     "word": "على",
+     "start": 19.92,
+     "end": 20.11
+    },
+    {
+     "word": "أخي",
+     "start": 20.13,
+     "end": 20.48
+    },
+    {
+     "word": "مرتين",
+     "start": 20.5,
+     "end": 21.25
+    },
+    {
+     "word": "وما",
+     "start": 21.27,
+     "end": 21.8
+    },
+    {
+     "word": "رد",
+     "start": 21.82,
+     "end": 22.05
+    },
+    {
+     "word": "علي",
+     "start": 22.07,
+     "end": 22.28
+    },
+    {
+     "word": "أحد",
+     "start": 22.3,
+     "end": 22.57
+    },
+    {
+     "word": "أبدا",
+     "start": 22.59,
+     "end": 22.91
+    }
+   ]
+  },
+  {
+   "start": 23.38,
+   "end": 27.31,
+   "text": "ثم تحرك الظل الطويل الظل الطويل قرب النافذة المكسورة",
+   "words": [
+    {
+     "word": "ثم",
+     "start": 23.38,
+     "end": 23.55
+    },
+    {
+     "word": "تحرك",
+     "start": 23.57,
+     "end": 23.98
+    },
+    {
+     "word": "الظل",
+     "start": 24.0,
+     "end": 24.43
+    },
+    {
+     "word": "الطويل",
+     "start": 24.45,
+     "end": 24.98
+    },
+    {
+     "word": "الظل",
+     "start": 25.0,
+     "end": 25.37
+    },
+    {
+     "word": "الطويل",
+     "start": 25.39,
+     "end": 25.74
+    },
+    {
+     "word": "قرب",
+     "start": 25.76,
+     "end": 25.86
+    },
+    {
+     "word": "النافذة",
+     "start": 25.88,
+     "end": 26.51
+    },
+    {
+     "word": "المكسورة",
+     "start": 26.53,
+     "end": 27.31
+    }
+   ]
+  },
+  {
+   "start": 27.89,
+   "end": 31.43,
+   "text": "سمعت همسا خفيفا يردد اسمي من داخل الغرفة المغلقة",
+   "words": [
+    {
+     "word": "سمعت",
+     "start": 27.89,
+     "end": 28.07
+    },
+    {
+     "word": "همسا",
+     "start": 28.09,
+     "end": 28.41
+    },
+    {
+     "word": "خفيفا",
+     "start": 28.43,
+     "end": 28.73
+    },
+    {
+     "word": "يردد",
+     "start": 28.75,
+     "end": 29.29
+    },
+    {
+     "word": "اسمي",
+     "start": 29.31,
+     "end": 29.66
+    },
+    {
+     "word": "من",
+     "start": 29.68,
+     "end": 29.88
+    },
+    {
+     "word": "داخل",
+     "start": 29.9,
+     "end": 30.29
+    },
+    {
+     "word": "الغرفة",
+     "start": 30.31,
+     "end": 30.81
+    },
+    {
+     "word": "المغلقة",
+     "start": 30.83,
+     "end": 31.43
+    }
+   ]
+  },
+  {
+   "start": 34.2,
+   "end": 36.94,
+   "text": "وفجأة انطفأ الضوء كله وساد صمت ثقيل مخيف",
+   "words": [
+    {
+     "word": "وفجأة",
+     "start": 34.2,
+     "end": 34.59
+    },
+    {
+     "word": "انطفأ",
+     "start": 34.61,
+     "end": 35.0
+    },
+    {
+     "word": "الضوء",
+     "start": 35.02,
+     "end": 35.51
+    },
+    {
+     "word": "كله",
+     "start": 35.53,
+     "end": 35.72
+    },
+    {
+     "word": "وساد",
+     "start": 35.74,
+     "end": 35.98
+    },
+    {
+     "word": "صمت",
+     "start": 36.0,
+     "end": 36.2
+    },
+    {
+     "word": "ثقيل",
+     "start": 36.22,
+     "end": 36.57
+    },
+    {
+     "word": "مخيف",
+     "start": 36.59,
+     "end": 36.94
+    }
+   ]
+  },
+  {
+   "start": 37.41,
+   "end": 40.88,
+   "text": "ركضت نحو الدرج وأنا أتعثر في الظلام الدامس",
+   "words": [
+    {
+     "word": "ركضت",
+     "start": 37.41,
+     "end": 37.83
+    },
+    {
+     "word": "نحو",
+     "start": 37.85,
+     "end": 38.06
+    },
+    {
+     "word": "الدرج",
+     "start": 38.08,
+     "end": 38.52
+    },
+    {
+     "word": "وأنا",
+     "start": 38.54,
+     "end": 38.94
+    },
+    {
+     "word": "أتعثر",
+     "start": 38.96,
+     "end": 39.48
+    },
+    {
+     "word": "في",
+     "start": 39.5,
+     "end": 39.79
+    },
+    {
+     "word": "الظلام",
+     "start": 39.81,
+     "end": 40.39
+    },
+    {
+     "word": "الدامس",
+     "start": 40.41,
+     "end": 40.88
+    }
+   ]
+  }
+ ],
+ "retake_proposals": [
+  {
+   "first_index": 0,
+   "second_index": 1,
+   "first": {
+    "start": 1.19,
+    "end": 3.78,
+    "text": "في تلك الليلة سمعت صوتا غريبا خلف"
+   },
+   "second": {
+    "start": 4.56,
+    "end": 8.15,
+    "text": "في تلك الليلة سمعت صوتا غريبا خلف الباب القديم"
+   },
+   "gap_seconds": 0.78,
+   "similarity": {
+    "score": 0.6451,
+    "dice_concepts": 0.8333,
+    "containment": 1.0,
+    "dice_tokens": 0.8333,
+    "sequence": 0.8354,
+    "lcs": 0.7143,
+    "prefix": true,
+    "prefix_incomplete": false,
+    "new_content_ratio": 0.2857,
+    "shared_concepts": [
+     "خلف",
+     "سمع",
+     "صوت",
+     "غريب",
+     "ليل"
+    ],
+    "penalties": [
+     "الأولى تامة والثانية تكملها بمحتوى جديد"
+    ]
+   },
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "keep": "الأخيرة",
+   "type": "محاولة معادة",
+   "action": "propose_cut",
+   "cut": {
+    "start": 1.19,
+    "end": 3.78
+   },
+   "confidence": 0.84,
+   "reason": "نفس المعنى/الكلمات في محاولة تالية قريبة؛ تُبقى الأخيرة"
+  },
+  {
+   "first_index": 3,
+   "second_index": 4,
+   "first": {
+    "start": 15.9,
+    "end": 18.7,
+    "text": "ناديت باسم أخي مرتين فلم يجبني أحد"
+   },
+   "second": {
+    "start": 19.48,
+    "end": 22.91,
+    "text": "ناديت على أخي مرتين وما رد علي أحد أبدا"
+   },
+   "gap_seconds": 0.78,
+   "similarity": {
+    "score": 0.56,
+    "dice_concepts": 0.5455,
+    "containment": 0.6,
+    "dice_tokens": 0.5455,
+    "sequence": 0.6301,
+    "lcs": 0.5,
+    "prefix": false,
+    "prefix_incomplete": false,
+    "new_content_ratio": 0.4,
+    "shared_concepts": [
+     "احد",
+     "اخ",
+     "نداء"
+    ],
+    "penalties": []
+   },
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "keep": "الأخيرة",
+   "type": "محاولة معادة",
+   "action": "propose_cut",
+   "cut": {
+    "start": 15.9,
+    "end": 18.7
+   },
+   "confidence": 0.802,
+   "reason": "نفس المعنى/الكلمات في محاولة تالية قريبة؛ تُبقى الأخيرة"
+  },
+  {
+   "type": "إعادة داخل الجملة",
+   "action": "propose_cut",
+   "first_index": 5,
+   "second_index": 5,
+   "cut": {
+    "start": 24.0,
+    "end": 25.0
+   },
+   "first": {
+    "start": 24.0,
+    "end": 24.98,
+    "text": "الظل الطويل"
+   },
+   "second": {
+    "start": 25.0,
+    "end": 27.31,
+    "text": "ثم تحرك الظل الطويل الظل الطويل قرب النافذة المكسورة"
+   },
+   "gap_seconds": 0.0,
+   "confidence": 0.86,
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "keep": "الأخيرة",
+   "reason": "عبارة أُعيدت داخل الجملة نفسها؛ تُبقى الثانية"
+  }
+ ],
+ "retake_flags": [],
+ "silence_proposals": [
+  {
+   "type": "silence_trim",
+   "start": 0.02,
+   "end": 0.94,
+   "duration": 0.92,
+   "proposed_cut": {
+    "start": 0.27,
+    "end": 0.69
+   },
+   "keep_each_side_s": 0.25,
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut"
+  },
+  {
+   "type": "silence_trim",
+   "start": 12.62,
+   "end": 15.66,
+   "duration": 3.04,
+   "proposed_cut": {
+    "start": 12.87,
+    "end": 15.41
+   },
+   "keep_each_side_s": 0.25,
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut"
+  },
+  {
+   "type": "silence_trim",
+   "start": 31.74,
+   "end": 33.86,
+   "duration": 2.12,
+   "proposed_cut": {
+    "start": 31.99,
+    "end": 33.61
+   },
+   "keep_each_side_s": 0.25,
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "action": "propose_cut"
+  }
+ ],
+ "black_proposals": [
+  {
+   "type": "black_span",
+   "start": 23.133,
+   "end": 25.133,
+   "duration": 2.0,
+   "action": "propose_cover_or_cut",
+   "auto_delete": false,
+   "needs_human_approval": true,
+   "note": "لا grain لإخفاء السواد؛ قص أو تغطية معتمدة"
+  }
+ ],
+ "evaluation": {
+  "alignment": {
+   "clean": {
+    "mae_start_s": 0.0601,
+    "median_start_s": 0.011,
+    "max_start_s": 0.478,
+    "within_100ms": 0.8,
+    "method": "vad_sentence_anchored"
+   },
+   "realistic_raw": {
+    "mae_start_s": 0.0702,
+    "median_start_s": 0.013,
+    "max_start_s": 0.478,
+    "within_100ms": 0.76,
+    "method": "vad_sentence_anchored"
+   },
+   "realistic_enhanced": {
+    "mae_start_s": 0.0639,
+    "median_start_s": 0.011,
+    "max_start_s": 0.478,
+    "within_100ms": 0.787,
+    "method": "vad_sentence_anchored"
+   }
+  },
+  "retakes": {
+   "expected_cut_indices": [
+    0,
+    3
+   ],
+   "proposed_first_indices": [
+    0,
+    3
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "flags": 0,
+   "stumble_proposed_cut": true
+  },
+  "silence": {
+   "long_pauses_expected": 3,
+   "detected_on_enhanced": 3,
+   "detected_on_raw": 3,
+   "long_pauses_hit": 3,
+   "meta": {
+    "floor_db": -55.23,
+    "threshold_db": -49.54
+   }
+  },
+  "black": {
+   "expected": {
+    "start": 23.101,
+    "end": 25.101
+   },
+   "detected": [
+    {
+     "type": "black_span",
+     "start": 23.133,
+     "end": 25.133,
+     "duration": 2.0,
+     "action": "propose_cover_or_cut",
+     "auto_delete": false,
+     "needs_human_approval": true,
+     "note": "لا grain لإخفاء السواد؛ قص أو تغطية معتمدة"
+    }
+   ],
+   "hit": true
+  },
+  "duration": {
+   "raw": 41.653,
+   "if_all_proposals_approved": 30.683,
+   "ideal_keep_speech_only": 24.112,
+   "note": "المعتمد يشمل وقفات قصيرة متبقية؛ لا تنفيذ بلا اعتماد بشري"
+  },
+  "auto_delete_anywhere": false
+ }
+}

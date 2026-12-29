@@ -1,0 +1,141 @@
+{
+ "clips": [
+  {
+   "id": "bottom",
+   "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/مصادر/أزرق-4ث.mp4",
+   "source_start": 0,
+   "source_end": 4
+  },
+  {
+   "id": "middle",
+   "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/مصادر/ليموني-4ث.mp4",
+   "source_start": 0,
+   "source_end": 4,
+   "curves": {
+    "scale": {
+     "property": "scale",
+     "points": [
+      {
+       "t": 0,
+       "value": 0.5,
+       "interp": "linear"
+      },
+      {
+       "t": 4,
+       "value": 0.5,
+       "interp": "linear"
+      }
+     ]
+    },
+    "x": {
+     "property": "x",
+     "points": [
+      {
+       "t": 0,
+       "value": -80,
+       "interp": "linear"
+      },
+      {
+       "t": 4,
+       "value": 80,
+       "interp": "linear"
+      }
+     ]
+    },
+    "y": {
+     "property": "y",
+     "points": [
+      {
+       "t": 0,
+       "value": 0,
+       "interp": "linear"
+      },
+      {
+       "t": 4,
+       "value": 0,
+       "interp": "linear"
+      }
+     ]
+    },
+    "opacity": {
+     "property": "opacity",
+     "points": [
+      {
+       "t": 0,
+       "value": 0.5,
+       "interp": "linear"
+      },
+      {
+       "t": 4,
+       "value": 0.5,
+       "interp": "linear"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "top",
+   "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/مصادر/أحمر-2ث.mp4",
+   "source_start": 0,
+   "source_end": 2,
+   "timeline_start": 1,
+   "curves": {
+    "scale": {
+     "property": "scale",
+     "points": [
+      {
+       "t": 0,
+       "value": 0.4,
+       "interp": "linear"
+      },
+      {
+       "t": 2,
+       "value": 0.4,
+       "interp": "linear"
+      }
+     ]
+    },
+    "y": {
+     "property": "y",
+     "points": [
+      {
+       "t": 0,
+       "value": -60,
+       "interp": "linear"
+      },
+      {
+       "t": 2,
+       "value": -60,
+       "interp": "linear"
+      }
+     ]
+    },
+    "opacity": {
+     "property": "opacity",
+     "points": [
+      {
+       "t": 0,
+       "value": 0.0,
+       "interp": "linear"
+      },
+      {
+       "t": 2,
+       "value": 1.0,
+       "interp": "linear"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "width": 320,
+ "height": 240,
+ "fps": 10,
+ "duration": 4,
+ "caption": {
+  "png": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تراكب-وتجميد-وراوي/أ/مصادر/كابشن-ثابت.png"
+ },
+ "crf": 0,
+ "audio": "mix"
+}

@@ -1,0 +1,711 @@
+{
+ "unit_and_video": [
+  {
+   "test": "داكن حيّ يُصنف dark_alive_strong",
+   "pass": true,
+   "detail": "dark_alive_strong"
+  },
+  {
+   "test": "Q1 داكن حيّ: فشل→نجاح",
+   "pass": true,
+   "detail": "[{'metric': 'width', 'value': 720, 'threshold': '>=720', 'pass': True}, {'metric': 'height', 'value': 1280, 'threshold': '>=1280', 'pass': True}, {'metric': 'fps', 'value': 30, 'threshold': '23..61', 'pass': True}, {'metric': 'bitrate_kbps', 'value': 900, 'threshold': '>=166', 'pass': True}, {'metric': 'sharpness_dark_adjusted', 'value': 604.85, 'threshold': '>=80 أو بنية داكنة: حواف تكيفية>=0.004 وتدرج p99>=25، أو حواف>=0.002 ولابلاسيان>=5 (حواف=0.0079، p99=0.0)', 'pass': True}, {'metric': 'true_black_frame_ratio', 'value': 0.0, 'threshold': '<=0.35 (سواد حقيقي؛ أسود ظاهري 1.0 رعب داكن حيّ لا يُعاقب)', 'pass': True}]"
+  },
+  {
+   "test": "Q2 داكن حيّ: فشل→نجاح",
+   "pass": true,
+   "detail": "[{'metric': 'saturation_dark_adjusted', 'value': 2.52, 'threshold': 'حيوية داكنة مثبتة بالبنية/الحركة (أحادي رعب مشروع؛ الرمادي الميت/السواد لا يُنقذ أصلًا)', 'pass': True}, {'metric': 'edge_density_adaptive', 'value': 0.0079, 'threshold': '0.004..0.35 بتدرج>10 (الأصل >25: 0.0068)', 'pass': True}, {'metric': 'edge_map_change_scene_adaptive', 'value': 0.0118, 'threshold': \">=0.0005 وسيط تغيّر حواف المشهد فوق الكابشن بتدرج تكيفي (إطار كامل=0.0079، توزيع مشهد={'mean': 0.00836, 'p75': 0.0118, 'active_share': 1.0, 'pairs': 23}، الأصل متوسط=0.0078)\", 'pass': True}, {'metric': 'contrast_std_dark_adjusted', 'value': 27.92, 'threshold': '>=3.5 مع نطاق p5..p95>=15 أو p99>=45 (نطاق=6.0، p99=195.0)', 'pass': True}]"
+  },
+  {
+   "test": "القيم الأصلية محفوظة في proof",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "سواد حقيقي يُصنف true_black",
+   "pass": true,
+   "detail": "{'frames': 24, 'median_mean_luma': 3.5, 'median_contrast_std': 0.6, 'median_range_p5_p95': 1.67, 'median_p99_luma': 5.0, 'median_black_pixel_ratio': 1.0, 'black_frame_ratio': 1.0, 'true_black_frame_ratio': 1.0, 'median_highlight60_ratio': 0.0, 'edge_density_grad25': 0.0, 'edge_density_adaptive': 0.0, 'edge_map_change_grad25': 0.0, 'edge_map_change_adaptive': 0.0, 'saturation_median': 1.69, 'sharpness_lap_var_median': 7.23, 'grad_p99_median': 2.33, 'scene_motion_median': 0.00262, 'scene_edge_change_adaptive': 0.0, 'scene_edge_change_dist': {'mean': 0.0, 'p75': 0.0, 'active_share': 0.0, 'pairs': 23}, 'full_edge_change_dist': {'mean': 0.0, 'p75': 0.0, 'active_share': 0.0, 'pairs': 23}, 'scene_luma_temporal_std': 0.002, 'full_motion_median': 0.00262, 'full_luma_temporal_std': 0.002, 'is_dark': True, 'is_true_black': True, 'is_dead': False, 'scene_alive': True, 'alive_strong': False, 'alive_moderate': False, 'verdict': 'true_black'}"
+  },
+  {
+   "test": "Q1/Q2 سواد حقيقي يبقيان فاشلين رغم الإعلان",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "جرافيك ميت يُصنف dead_graphic",
+   "pass": true,
+   "detail": "dead_graphic"
+  },
+  {
+   "test": "Q2 جرافيك ميت يبقى فاشلًا رغم الإعلان",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "داكن متوسط بلا إعلان: لا إنقاذ Q2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "داكن متوسط مع إعلان: Q1/Q2 ينجحان",
+   "pass": true,
+   "detail": "[[{'metric': 'width', 'value': 720, 'threshold': '>=720', 'pass': True}, {'metric': 'height', 'value': 1280, 'threshold': '>=1280', 'pass': True}, {'metric': 'fps', 'value': 30, 'threshold': '23..61', 'pass': True}, {'metric': 'bitrate_kbps', 'value': 900, 'threshold': '>=166', 'pass': True}, {'metric': 'sharpness_dark_adjusted', 'value': 22.47, 'threshold': '>=80 أو بنية داكنة: حواف تكيفية>=0.004 وتدرج p99>=25، أو حواف>=0.002 ولابلاسيان>=5 (حواف=0.0074، p99=0.0)', 'pass': True}, {'metric': 'true_black_frame_ratio', 'value': 0.0, 'threshold': '<=0.35 (سواد حقيقي؛ أسود ظاهري 0.0 رعب داكن حيّ لا يُعاقب)', 'pass': True}], [{'metric': 'saturation_dark_adjusted', 'value': 1.36, 'threshold': 'حيوية داكنة مثبتة بالبنية/الحركة (أحادي رعب مشروع؛ الرمادي الميت/السواد لا يُنقذ أصلًا)', 'pass': True}, {'metric': 'edge_density_adaptive', 'value': 0.0074, 'threshold': '0.004..0.35 بتدرج>10 (الأصل >25: 0.0011)', 'pass': True}, {'metric': 'edge_map_change_scene_adaptive', 'value': 0.01141, 'threshold': \">=0.0005 وسيط تغيّر حواف المشهد فوق الكابشن بتدرج تكيفي (إطار كامل=0.00717، توزيع مشهد={'mean': 0.01145, 'p75': 0.01141, 'active_share': 1.0, 'pairs': 23}، الأصل متوسط=0.0023)\", 'pass': True}, {'metric': 'contrast_std_dark_adjusted', 'value': 8.0, 'threshold': '>=3.5 مع نطاق p5..p95>=15 أو p99>=45 (نطاق=20.33، p99=60.0)', 'pass': True}]]"
+  },
+  {
+   "test": "تسرّب دائم يُكشف",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Q7 تسرّب دائم: نجاح→فشل",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "محتوى هامش مشهدي لا يُعدّ تسرّبًا",
+   "pass": true,
+   "detail": "{'margin_text_present_ratio': 0.0, 'margin_text_ratio_median': 0.0, 'margin_text_dice_median': 0.0, 'margin_text_stable_ratio': 0.0, 'margin_bright_median': 0.0, 'scene_diff_outside_margin': 1.859, 'caption_zone_diff': 0.0, 'permanent_margin_leak': False, 'suspect_static_margin_text': False, 'zone_text_present_ratio': 1.0, 'zone_text_dice_median': 0.916, 'zone_text_stable_ratio': 0.625, 'scene_diff_above_zone': 2.844, 'stuck_caption_in_zone': False, 'leak': False, 'frames': 24, 'duration_s': 6.0}"
+  },
+  {
+   "test": "Q7 محتوى هامش يبقى ناجحًا",
+   "pass": true,
+   "detail": "[{'metric': 'caption_score', 'value': 9.0, 'threshold': '>=6', 'pass': True}, {'metric': 'caption_present_ratio', 'value': 1.0, 'threshold': '>=0.5', 'pass': True}, {'metric': 'caption_spill_bottom_margin', 'value': 0.001, 'threshold': 'لا تسرّب', 'pass': True}, {'metric': 'permanent_caption_leak', 'value': False, 'threshold': 'false (نص هامش ثابت القناع والمشهد يتغير، أو كابشن عالق بالمنطقة؛ هامش: حضور=0.0 Dice=0.0 ثبات=0.0 تغيّر مشهد=1.859)', 'pass': True}]"
+  },
+  {
+   "test": "ثابت كليًا: suspect لا leak",
+   "pass": true,
+   "detail": "{'margin_text_present_ratio': 1.0, 'margin_text_ratio_median': 0.1273, 'margin_text_dice_median': 1.0, 'margin_text_stable_ratio': 1.0, 'margin_bright_median': 0.1273, 'scene_diff_outside_margin': 0.0, 'caption_zone_diff': 0.0, 'permanent_margin_leak': False, 'suspect_static_margin_text': True, 'zone_text_present_ratio': 1.0, 'zone_text_dice_median': 1.0, 'zone_text_stable_ratio': 1.0, 'scene_diff_above_zone': 0.0, 'stuck_caption_in_zone': False, 'leak': False, 'frames': 24, 'duration_s': 6.0}"
+  },
+  {
+   "test": "كابشن عالق بالمنطقة يُكشف",
+   "pass": true,
+   "detail": "{'margin_text_present_ratio': 0.0, 'margin_text_ratio_median': 0.0, 'margin_text_dice_median': 0.0, 'margin_text_stable_ratio': 0.0, 'margin_bright_median': 0.0, 'scene_diff_outside_margin': 1.859, 'caption_zone_diff': 0.0, 'permanent_margin_leak': False, 'suspect_static_margin_text': False, 'zone_text_present_ratio': 1.0, 'zone_text_dice_median': 1.0, 'zone_text_stable_ratio': 1.0, 'scene_diff_above_zone': 2.844, 'stuck_caption_in_zone': True, 'leak': True, 'frames': 24, 'duration_s': 12.0}"
+  },
+  {
+   "test": "Q7 كابشن عالق يفشل، وبإعلان static ينجح",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Q7 متفرق معلن 0.25: فشل→نجاح",
+   "pass": true,
+   "detail": "[{'metric': 'caption_score_present_only', 'value': 10.0, 'threshold': '>=6.0 على فريمات الحضور فقط (حافة وسيط حاضرة=0.0179)', 'pass': True}, {'metric': 'caption_present_ratio_declared_sparse', 'value': 0.25, 'threshold': 'متفرق معلن: حضور >=0.113 و>=3 فريمات (متوقع معلن 0.25)', 'pass': True}, {'metric': 'caption_spill_bottom_margin', 'value': 0.001, 'threshold': 'لا تسرّب', 'pass': True}, {'metric': 'permanent_caption_leak', 'value': False, 'threshold': 'false (نص هامش ثابت القناع والمشهد يتغير، أو كابشن عالق بالمنطقة؛ هامش: حضور=0.0 Dice=0.0 ثبات=0.0 تغيّر مشهد=1.859)', 'pass': True}]"
+  },
+  {
+   "test": "Q7 متفرق بلا إعلان يبقى فاشلًا",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "متفرق معلن بلا أي كابشن يفشل",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "حضور 0.25 مقابل متوقع معلن 0.8 يفشل",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "فترات معلنة مطابقة تنجح وخاطئة تفشل",
+   "pass": true,
+   "detail": "([{'metric': 'caption_score_present_only', 'value': 10.0, 'threshold': '>=6.0 على فريمات الحضور فقط (حافة وسيط حاضرة=0.0179)', 'pass': True}, {'metric': 'caption_present_ratio_declared_sparse', 'value': 0.25, 'threshold': 'متفرق معلن: حضور >=0.040 و>=3 فريمات وتغطية فترات معلنة >=0.55 (مقاسة 1.0)', 'pass': True}, {'metric': 'caption_spill_bottom_margin', 'value': 0.001, 'threshold': 'لا تسرّب', 'pass': True}, {'metric': 'permanent_caption_leak', 'value': False, 'threshold': 'false (نص هامش ثابت القناع والمشهد يتغير، أو كابشن عالق بالمنطقة؛ هامش: حضور=0.0 Dice=0.0 ثبات=0.0 تغيّر مشهد=1.859)', 'pass': True}], [{'metric': 'caption_score_present_only', 'value': 10.0, 'threshold': '>=6.0 على فريمات الحضور فقط (حافة وسيط حاضرة=0.0179)', 'pass': True}, {'metric': 'caption_present_ratio_declared_sparse', 'value': 0.25, 'threshold': 'متفرق معلن: حضور >=0.040 و>=3 فريمات وتغطية فترات معلنة >=0.55 (مقاسة 0.0)', 'pass': False}, {'metric': 'caption_spill_bottom_margin', 'value': 0.001, 'threshold': 'لا تسرّب', 'pass': True}, {'metric': 'permanent_caption_leak', 'value': False, 'threshold': 'false (نص هامش ثابت القناع والمشهد يتغير، أو كابشن عالق بالمنطقة؛ هامش: حضور=0.0 Dice=0.0 ثبات=0.0 تغيّر مشهد=1.859)', 'pass': True}])"
+  },
+  {
+   "test": "متفرق معلن + تسرّب دائم يفشل",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "correct_report لا يعدّل المدخل",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "correct_report يعيد حساب passed/failed",
+   "pass": true,
+   "detail": "['Q1', 'Q2', 'Q7']"
+  },
+  {
+   "test": "عينة رعب-داكن-حي.mp4 Q1 قبل=False بعد=True",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 8.33}, {'pass': True, 'score': 10.0})"
+  },
+  {
+   "test": "عينة رعب-داكن-حي.mp4 Q2 قبل=False بعد=True",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 5.0}, {'pass': True, 'score': 10.0})"
+  },
+  {
+   "test": "عينة سواد-حقيقي.mp4 Q1 قبل=False بعد=False",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 6.67}, {'pass': False, 'score': 6.67})"
+  },
+  {
+   "test": "عينة سواد-حقيقي.mp4 Q2 قبل=False بعد=False",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 0.0}, {'pass': False, 'score': 0.0})"
+  },
+  {
+   "test": "عينة جرافيك-ميت.mp4 Q2 قبل=False بعد=False",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 5.0}, {'pass': False, 'score': 5.0})"
+  },
+  {
+   "test": "عينة تسرّب-كابشن-دائم.mp4 Q7 قبل=True بعد=False",
+   "pass": true,
+   "detail": "({'pass': True, 'score': 10.0}, {'pass': False, 'score': 7.5})"
+  },
+  {
+   "test": "عينة كابشن-متفرق.mp4 Q7 قبل=False بعد=True",
+   "pass": true,
+   "detail": "({'pass': False, 'score': 3.33}, {'pass': True, 'score': 10.0})"
+  },
+  {
+   "test": "عينة محتوى-هامش-مشهدي.mp4 Q7 قبل=True بعد=True",
+   "pass": true,
+   "detail": "({'pass': True, 'score': 10.0}, {'pass': True, 'score': 10.0})"
+  },
+  {
+   "test": "عينة متفرق بلا إعلان Q7 يبقى فاشلًا",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "samples_before_after": {
+  "رعب-داكن-حي.mp4": {
+   "options": {},
+   "before": {
+    "Q1": {
+     "pass": false,
+     "score": 8.33
+    },
+    "Q2": {
+     "pass": false,
+     "score": 5.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "dark_verdict": "dark_alive_strong",
+   "leak": {
+    "margin_text_present_ratio": 0.0,
+    "margin_text_ratio_median": 0.0,
+    "margin_text_dice_median": 0.0,
+    "margin_text_stable_ratio": 0.0,
+    "margin_bright_median": 0.0,
+    "scene_diff_outside_margin": 1.693,
+    "caption_zone_diff": 0.478,
+    "permanent_margin_leak": false,
+    "suspect_static_margin_text": false,
+    "zone_text_present_ratio": 1.0,
+    "zone_text_dice_median": 0.895,
+    "zone_text_stable_ratio": 0.68,
+    "scene_diff_above_zone": 2.301,
+    "stuck_caption_in_zone": false,
+    "leak": false,
+    "frames": 20,
+    "duration_s": 5.0
+   },
+   "presence": {
+    "frames": 20,
+    "present_ratio": 1.0,
+    "present_frames": 20,
+    "median_edge_all": 0.0114,
+    "median_edge_present_only": 0.0114,
+    "median_bright_present_only": 0.014,
+    "caption_score_present_only": 10.0
+   }
+  },
+  "سواد-حقيقي.mp4": {
+   "options": {
+    "expect_caption": "False"
+   },
+   "before": {
+    "Q1": {
+     "pass": false,
+     "score": 6.67
+    },
+    "Q2": {
+     "pass": false,
+     "score": 0.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": false,
+     "score": 2.5
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": false,
+     "score": 6.67
+    },
+    "Q2": {
+     "pass": false,
+     "score": 0.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": false,
+     "score": 2.5
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "dark_verdict": "true_black",
+   "leak": null,
+   "presence": null
+  },
+  "جرافيك-ميت.mp4": {
+   "options": {
+    "dark_horror": "True"
+   },
+   "before": {
+    "Q1": {
+     "pass": false,
+     "score": 8.33
+    },
+    "Q2": {
+     "pass": false,
+     "score": 5.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": false,
+     "score": 2.5
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": false,
+     "score": 8.33
+    },
+    "Q2": {
+     "pass": false,
+     "score": 5.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": false,
+     "score": 2.5
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "dark_verdict": "dead_graphic",
+   "leak": {
+    "margin_text_present_ratio": 0.0,
+    "margin_text_ratio_median": 0.0,
+    "margin_text_dice_median": 0.0,
+    "margin_text_stable_ratio": 0.0,
+    "margin_bright_median": 0.0,
+    "scene_diff_outside_margin": 0.0,
+    "caption_zone_diff": 0.0,
+    "permanent_margin_leak": false,
+    "suspect_static_margin_text": false,
+    "zone_text_present_ratio": 1.0,
+    "zone_text_dice_median": 1.0,
+    "zone_text_stable_ratio": 1.0,
+    "scene_diff_above_zone": 0.0,
+    "stuck_caption_in_zone": false,
+    "leak": false,
+    "frames": 20,
+    "duration_s": 5.0
+   },
+   "presence": {
+    "frames": 20,
+    "present_ratio": 1.0,
+    "present_frames": 20,
+    "median_edge_all": 0.0236,
+    "median_edge_present_only": 0.0236,
+    "median_bright_present_only": 0.0399,
+    "caption_score_present_only": 10.0
+   }
+  },
+  "تسرّب-كابشن-دائم.mp4": {
+   "options": {},
+   "before": {
+    "Q1": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": false,
+     "score": 7.5
+    }
+   },
+   "dark_verdict": "not_dark",
+   "leak": {
+    "margin_text_present_ratio": 1.0,
+    "margin_text_ratio_median": 0.1065,
+    "margin_text_dice_median": 1.0,
+    "margin_text_stable_ratio": 1.0,
+    "margin_bright_median": 0.1065,
+    "scene_diff_outside_margin": 1.57,
+    "caption_zone_diff": 0.447,
+    "permanent_margin_leak": true,
+    "suspect_static_margin_text": false,
+    "zone_text_present_ratio": 1.0,
+    "zone_text_dice_median": 0.921,
+    "zone_text_stable_ratio": 0.664,
+    "scene_diff_above_zone": 2.266,
+    "stuck_caption_in_zone": false,
+    "leak": true,
+    "frames": 20,
+    "duration_s": 5.0
+   },
+   "presence": {
+    "frames": 20,
+    "present_ratio": 1.0,
+    "present_frames": 20,
+    "median_edge_all": 0.0302,
+    "median_edge_present_only": 0.0302,
+    "median_bright_present_only": 0.031,
+    "caption_score_present_only": 10.0
+   }
+  },
+  "كابشن-متفرق.mp4": {
+   "options": {
+    "caption_mode": "sparse",
+    "expected_caption_present_ratio": "0.25"
+   },
+   "before": {
+    "Q1": {
+     "pass": false,
+     "score": 8.33
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": false,
+     "score": 3.33
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": false,
+     "score": 8.33
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "dark_verdict": "not_dark",
+   "leak": {
+    "margin_text_present_ratio": 0.0,
+    "margin_text_ratio_median": 0.0,
+    "margin_text_dice_median": 0.0,
+    "margin_text_stable_ratio": 0.0,
+    "margin_bright_median": 0.0,
+    "scene_diff_outside_margin": 1.482,
+    "caption_zone_diff": 0.0,
+    "permanent_margin_leak": false,
+    "suspect_static_margin_text": false,
+    "zone_text_present_ratio": 0.25,
+    "zone_text_dice_median": 0.993,
+    "zone_text_stable_ratio": 0.0,
+    "scene_diff_above_zone": 2.266,
+    "stuck_caption_in_zone": false,
+    "leak": false,
+    "frames": 20,
+    "duration_s": 5.0
+   },
+   "presence": {
+    "frames": 20,
+    "present_ratio": 0.25,
+    "present_frames": 5,
+    "median_edge_all": 0.0,
+    "median_edge_present_only": 0.0383,
+    "median_bright_present_only": 0.0399,
+    "caption_score_present_only": 10.0
+   }
+  },
+  "محتوى-هامش-مشهدي.mp4": {
+   "options": {},
+   "before": {
+    "Q1": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "after": {
+    "Q1": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q2": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q3": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q4": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q5": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q6": {
+     "pass": true,
+     "score": 10.0
+    },
+    "Q7": {
+     "pass": true,
+     "score": 10.0
+    }
+   },
+   "dark_verdict": "not_dark",
+   "leak": {
+    "margin_text_present_ratio": 0.0,
+    "margin_text_ratio_median": 0.0,
+    "margin_text_dice_median": 0.0,
+    "margin_text_stable_ratio": 0.0,
+    "margin_bright_median": 0.0,
+    "scene_diff_outside_margin": 1.57,
+    "caption_zone_diff": 0.459,
+    "permanent_margin_leak": false,
+    "suspect_static_margin_text": false,
+    "zone_text_present_ratio": 1.0,
+    "zone_text_dice_median": 0.921,
+    "zone_text_stable_ratio": 0.664,
+    "scene_diff_above_zone": 2.266,
+    "stuck_caption_in_zone": false,
+    "leak": false,
+    "frames": 20,
+    "duration_s": 5.0
+   },
+   "presence": {
+    "frames": 20,
+    "present_ratio": 1.0,
+    "present_frames": 20,
+    "median_edge_all": 0.0302,
+    "median_edge_present_only": 0.0302,
+    "median_bright_present_only": 0.031,
+    "caption_score_present_only": 10.0
+   }
+  }
+ },
+ "passed": 34,
+ "failed": 0
+}

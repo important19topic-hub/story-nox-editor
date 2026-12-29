@@ -1,0 +1,921 @@
+{
+ "checks": [
+  {
+   "name": "تصدير متراكب ينجح + proof",
+   "ok": true,
+   "detail": {
+    "code": 0,
+    "ok": true,
+    "proof": {
+     "verdict": "pass",
+     "حكم": "ناجح",
+     "درجة_من_10": 10.0,
+     "مدة_ثانية": 4.0,
+     "علو": {
+      "LUFS": -16.04,
+      "ذروة_dBTP": -10.67,
+      "LRA": 0.1
+     },
+     "كونتاكت": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/نهائي-بكابشن-كونتاكت.jpg",
+     "تقرير": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/نهائي-بكابشن-proof.json",
+     "أسباب_الفشل": [],
+     "تحذيرات": []
+    }
+   }
+  },
+  {
+   "name": "وضع مباشر معلن وتخطي التسلسلي",
+   "ok": true,
+   "detail": "overlay_per_clip_direct"
+  },
+  {
+   "name": "لا مرحلة رندر-هرمي في المراحل",
+   "ok": true,
+   "detail": [
+    "تحقق-وقواعد",
+    "كابشن-ass",
+    "تراكب-مباشر-بلا-تسلسلي",
+    "حرق-كابشن-ثابت",
+    "بوابات-وproof"
+   ]
+  },
+  {
+   "name": "نهائي 360x640 بصوت ومدة ~4ث",
+   "ok": true,
+   "detail": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_type": "video",
+      "width": 360,
+      "height": 640
+     },
+     {
+      "codec_type": "audio"
+     }
+    ],
+    "format": {
+     "duration": "4.000000"
+    }
+   }
+  },
+  {
+   "name": "كابشن ثابت أخيرًا (حرق معلن)",
+   "ok": true,
+   "detail": {
+    "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/نهائي-بكابشن.mp4",
+    "preset": "veryfast",
+    "crf": 23,
+    "burned": true,
+    "zone_diff": {
+     "at_s": 1.2,
+     "zone": [
+      0,
+      396,
+      360,
+      640
+     ],
+     "changed_px": 1688,
+     "changed_ratio": 0.01922,
+     "visible": true
+    }
+   }
+  },
+  {
+   "name": "صوت الخط من مسار السرد (pipeline لا mix)",
+   "ok": true,
+   "detail": "pipeline"
+  },
+  {
+   "name": "وسيط CPU بعد أقل من قبل على نفس المشروع (جولتان متداخلتان)",
+   "ok": true,
+   "detail": {
+    "before_single_pre_edit_wall_seconds": 8.41,
+    "before_reconstructed_wall_runs": [
+     6.488,
+     6.613
+    ],
+    "after_wall_runs": [
+     6.107,
+     6.221
+    ],
+    "before_cpu_runs": [
+     8.601,
+     8.682
+    ],
+    "after_cpu_runs": [
+     7.78,
+     7.987
+    ],
+    "before_cpu_median": 8.6415,
+    "after_cpu_median": 7.8835,
+    "after_first_wall_seconds": 6.625,
+    "before_stages": [
+     {
+      "name": "تحقق-وقواعد",
+      "ok": true,
+      "skipped_resume": false
+     },
+     {
+      "name": "كابشن-ass",
+      "ok": true,
+      "skipped_resume": false
+     },
+     {
+      "name": "رندر-هرمي",
+      "ok": true,
+      "skipped_resume": false
+     },
+     {
+      "name": "حرق-كابشن",
+      "ok": true,
+      "skipped_resume": false
+     },
+     {
+      "name": "بوابات-وproof",
+      "ok": true,
+      "skipped_resume": false
+     }
+    ],
+    "after_stages": [
+     "تحقق-وقواعد",
+     "كابشن-ass",
+     "تراكب-مباشر-بلا-تسلسلي",
+     "حرق-كابشن-ثابت",
+     "بوابات-وproof"
+    ],
+    "note": "الحائط متذبذب تحت حمل متوازٍ؛ الحكم على وسيط CPU",
+    "repeat_seconds": 5.244,
+    "sequential_seconds": 5.888
+   }
+  },
+  {
+   "name": "إعادة تصدير تصيب كاش التركيب",
+   "ok": true,
+   "detail": {
+    "version": "overlay-export/1",
+    "width": 360,
+    "height": 640,
+    "fps": 24.0,
+    "duration": 4.0,
+    "layers": 3,
+    "curved_layers": 2,
+    "unique_curved": 1,
+    "hash_seconds": 0.001,
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/كاش-تراكب",
+    "composition_key": "586ef925f90f92088715271bb141fdcc",
+    "composition_cache_hit": true,
+    "segment_hits": 0,
+    "segment_misses": 0,
+    "segment_seconds": 0.0,
+    "compose_seconds": 0.0,
+    "cache_cleanup": {
+     "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/كاش-تراكب",
+     "dry_run": false,
+     "max_bytes": 2147483648,
+     "max_age_days": 30.0,
+     "grace_seconds": 120.0,
+     "before_bytes": 5972896,
+     "before_files": 2,
+     "deleted": [],
+     "deleted_count": 0,
+     "freed_bytes": 0,
+     "remaining_bytes": 5972896,
+     "remaining_files": 2,
+     "over_cap_bytes": 0,
+     "skipped": []
+    },
+    "total_seconds": 0.248,
+    "output": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/بعد-ناتج/عمل-تراكب/تراكب-بلا-كابشن.mp4",
+    "bytes": 281699
+   }
+  },
+  {
+   "name": "متسلسل: رندر-هرمي موجود والتراكب غير مطبق",
+   "ok": true,
+   "detail": {
+    "code": 0,
+    "stages": [
+     "تحقق-وقواعد",
+     "كابشن-ass",
+     "رندر-هرمي",
+     "حرق-كابشن",
+     "بوابات-وproof"
+    ]
+   }
+  },
+  {
+   "name": "سقف 350KB: الحجم المتبقي ≤ السقف",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+    "dry_run": false,
+    "max_bytes": 350000,
+    "max_age_days": 30.0,
+    "grace_seconds": 0.0,
+    "before_bytes": 500000,
+    "before_files": 5,
+    "deleted": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000002.mov",
+      "bytes": 100000,
+      "reason": "over_cap_lru",
+      "last_used": 1797036074.5778859
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000003.mov",
+      "bytes": 100000,
+      "reason": "over_cap_lru",
+      "last_used": 1797122474.5778859
+     }
+    ],
+    "deleted_count": 2,
+    "freed_bytes": 200000,
+    "remaining_bytes": 300000,
+    "remaining_files": 3,
+    "over_cap_bytes": 0,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+      "reason": "symlink"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+      "reason": "not_cache_file"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+      "reason": "open_in_use"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+      "reason": "protected"
+     }
+    ]
+   }
+  },
+  {
+   "name": "LRU: حُذفت الأقدم غير المحمية أولًا",
+   "ok": true,
+   "detail": [
+    "طبقة-00000000000000000000000000000000.mov",
+    "طبقة-00000000000000000000000000000001.mov",
+    "طبقة-00000000000000000000000000000004.mov",
+    "طبقة-رابط.mov",
+    "ملف-غريب.txt"
+   ]
+  },
+  {
+   "name": "المحمي صراحة والمفتوح لم يُحذفا رغم قدمهما",
+   "ok": true,
+   "detail": [
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+     "reason": "symlink"
+    },
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+     "reason": "not_cache_file"
+    },
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+     "reason": "open_in_use"
+    },
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+     "reason": "protected"
+    }
+   ]
+  },
+  {
+   "name": "خارج الكاش والغريب والرابط لم يُلمسوا",
+   "ok": true,
+   "detail": [
+    "طبقة-00000000000000000000000000000000.mov",
+    "طبقة-00000000000000000000000000000001.mov",
+    "طبقة-00000000000000000000000000000004.mov",
+    "طبقة-رابط.mov",
+    "ملف-غريب.txt"
+   ]
+  },
+  {
+   "name": "سقف عمر يومين يحذف المنتهي",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+    "dry_run": false,
+    "max_bytes": 2147483648,
+    "max_age_days": 2.0,
+    "grace_seconds": 0.0,
+    "before_bytes": 300000,
+    "before_files": 3,
+    "deleted": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000004.mov",
+      "bytes": 100000,
+      "reason": "age_expired",
+      "last_used": 1797208874.5778859
+     }
+    ],
+    "deleted_count": 1,
+    "freed_bytes": 100000,
+    "remaining_bytes": 200000,
+    "remaining_files": 2,
+    "over_cap_bytes": 0,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+      "reason": "symlink"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+      "reason": "not_cache_file"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+      "reason": "protected"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+      "reason": "protected"
+     }
+    ]
+   }
+  },
+  {
+   "name": "فحص كاش يعدّ ملفات الكاش فقط",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+    "exists": true,
+    "files": 2,
+    "bytes": 200000,
+    "max_bytes": 2147483648,
+    "max_age_days": 30.0,
+    "over_cap_bytes": 0,
+    "expired_files": 0,
+    "oldest_last_used": 1796863274.5778859,
+    "newest_last_used": 1796949674.5778859,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+      "reason": "symlink"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+      "reason": "not_cache_file"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CLI كاش-تراكب فحص افتراضي بلا حذف",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+    "dry_run": true,
+    "max_bytes": 2147483648,
+    "max_age_days": 30.0,
+    "grace_seconds": 120.0,
+    "before_bytes": 200000,
+    "before_files": 2,
+    "deleted": [],
+    "deleted_count": 0,
+    "freed_bytes": 0,
+    "remaining_bytes": 200000,
+    "remaining_files": 2,
+    "over_cap_bytes": 0,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+      "reason": "symlink"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+      "reason": "not_cache_file"
+     }
+    ],
+    "inspect": {
+     "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+     "exists": true,
+     "files": 2,
+     "bytes": 200000,
+     "max_bytes": 2147483648,
+     "max_age_days": 30.0,
+     "over_cap_bytes": 0,
+     "expired_files": 0,
+     "oldest_last_used": 1796863274.5778859,
+     "newest_last_used": 1796949674.5778859,
+     "skipped": [
+      {
+       "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+       "reason": "symlink"
+      },
+      {
+       "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+       "reason": "not_cache_file"
+      }
+     ]
+    },
+    "caption_cache": {
+     "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+     "dry_run": true,
+     "max_bytes": 1073741824,
+     "max_age_days": 30.0,
+     "grace_seconds": 120.0,
+     "before_bytes": 0,
+     "before_files": 0,
+     "deleted": [],
+     "deleted_count": 0,
+     "freed_bytes": 0,
+     "remaining_bytes": 0,
+     "remaining_files": 0,
+     "over_cap_bytes": 0,
+     "skipped": [],
+     "inspect": {
+      "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+      "exists": false,
+      "files": 0,
+      "bytes": 0,
+      "max_bytes": 1073741824,
+      "max_age_days": 30.0,
+      "over_cap_bytes": 0,
+      "expired_files": 0,
+      "oldest_last_used": null,
+      "newest_last_used": null,
+      "skipped": []
+     }
+    },
+    "caches_summary": {
+     "dry_run": true,
+     "freed_bytes": 0,
+     "remaining_bytes": 200000,
+     "deleted_count": 0,
+     "note": "سقفان مستقلان: تراكب 2048MB/30يومًا وكابشن كلمة 1024MB/30يومًا افتراضيًا، لا يُحتسب أحدهما في الآخر"
+    }
+   }
+  },
+  {
+   "name": "CLI تنظيف بسقف 0.05MB يفرّغ طبقات الكاش",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+    "dry_run": false,
+    "max_bytes": 52428,
+    "max_age_days": 30.0,
+    "grace_seconds": 0.0,
+    "before_bytes": 200000,
+    "before_files": 2,
+    "deleted": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+      "bytes": 100000,
+      "reason": "over_cap_lru",
+      "last_used": 1796863274.5778859
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+      "bytes": 100000,
+      "reason": "over_cap_lru",
+      "last_used": 1796949674.5778859
+     }
+    ],
+    "deleted_count": 2,
+    "freed_bytes": 200000,
+    "remaining_bytes": 0,
+    "remaining_files": 0,
+    "over_cap_bytes": 0,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+      "reason": "symlink"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+      "reason": "not_cache_file"
+     }
+    ],
+    "inspect": {
+     "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+     "exists": true,
+     "files": 0,
+     "bytes": 0,
+     "max_bytes": 52428,
+     "max_age_days": 30.0,
+     "over_cap_bytes": 0,
+     "expired_files": 0,
+     "oldest_last_used": null,
+     "newest_last_used": null,
+     "skipped": [
+      {
+       "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+       "reason": "symlink"
+      },
+      {
+       "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+       "reason": "not_cache_file"
+      }
+     ]
+    },
+    "caption_cache": {
+     "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+     "dry_run": false,
+     "max_bytes": 1073741824,
+     "max_age_days": 30.0,
+     "grace_seconds": 0.0,
+     "before_bytes": 0,
+     "before_files": 0,
+     "deleted": [],
+     "deleted_count": 0,
+     "freed_bytes": 0,
+     "remaining_bytes": 0,
+     "remaining_files": 0,
+     "over_cap_bytes": 0,
+     "skipped": [],
+     "inspect": {
+      "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+      "exists": false,
+      "files": 0,
+      "bytes": 0,
+      "max_bytes": 1073741824,
+      "max_age_days": 30.0,
+      "over_cap_bytes": 0,
+      "expired_files": 0,
+      "oldest_last_used": null,
+      "newest_last_used": null,
+      "skipped": []
+     }
+    },
+    "caches_summary": {
+     "dry_run": false,
+     "freed_bytes": 200000,
+     "remaining_bytes": 0,
+     "deleted_count": 2,
+     "note": "سقفان مستقلان: تراكب 2048MB/30يومًا وكابشن كلمة 1024MB/30يومًا افتراضيًا، لا يُحتسب أحدهما في الآخر"
+    }
+   }
+  },
+  {
+   "name": "تنظيف داخل الرندر يزيل المزروع القديم ويبقي قيد الاستخدام",
+   "ok": true,
+   "detail": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر",
+    "dry_run": false,
+    "max_bytes": 400000,
+    "max_age_days": 30.0,
+    "grace_seconds": 0.0,
+    "before_bytes": 2923455,
+    "before_files": 5,
+    "deleted": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff0.mov",
+      "bytes": 300000,
+      "reason": "over_cap_lru",
+      "last_used": 1797640874.5778859
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff1.mov",
+      "bytes": 300000,
+      "reason": "over_cap_lru",
+      "last_used": 1797640874.5778859
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff2.mov",
+      "bytes": 300000,
+      "reason": "over_cap_lru",
+      "last_used": 1797640874.5778859
+     }
+    ],
+    "deleted_count": 3,
+    "freed_bytes": 900000,
+    "remaining_bytes": 2023455,
+    "remaining_files": 2,
+    "over_cap_bytes": 1623455,
+    "skipped": [
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-2d8e4bcd5f16fb00b094072f24b3304e.mov",
+      "reason": "protected"
+     },
+     {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/تركيب-b5034447a98ee5e1f161e19e5556ab2d.mp4",
+      "reason": "protected"
+     }
+    ]
+   }
+  },
+  {
+   "name": "كابشن كلمة+معاينة: مباشر بلا حرق ثابت مزدوج",
+   "ok": true,
+   "detail": {
+    "code": 0,
+    "burn": {
+     "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كلمة-ومعاينة-ناتج/نهائي-بكابشن.mp4",
+     "burned": false,
+     "reason": "word_captions_next"
+    }
+   }
+  },
+  {
+   "name": "أمر تشغيل على متراكب مباشر أيضًا بلا تسلسلي",
+   "ok": true,
+   "detail": {
+    "code": 0,
+    "stages": [
+     "تحقق-وقواعد",
+     "كابشن-ass",
+     "تراكب-مباشر-بلا-تسلسلي",
+     "حرق-كابشن-ثابت",
+     "بوابات-وproof"
+    ]
+   }
+  }
+ ],
+ "timing": {
+  "before_single_pre_edit_wall_seconds": 8.41,
+  "before_reconstructed_wall_runs": [
+   6.488,
+   6.613
+  ],
+  "after_wall_runs": [
+   6.107,
+   6.221
+  ],
+  "before_cpu_runs": [
+   8.601,
+   8.682
+  ],
+  "after_cpu_runs": [
+   7.78,
+   7.987
+  ],
+  "before_cpu_median": 8.6415,
+  "after_cpu_median": 7.8835,
+  "after_first_wall_seconds": 6.625,
+  "before_stages": [
+   {
+    "name": "تحقق-وقواعد",
+    "ok": true,
+    "skipped_resume": false
+   },
+   {
+    "name": "كابشن-ass",
+    "ok": true,
+    "skipped_resume": false
+   },
+   {
+    "name": "رندر-هرمي",
+    "ok": true,
+    "skipped_resume": false
+   },
+   {
+    "name": "حرق-كابشن",
+    "ok": true,
+    "skipped_resume": false
+   },
+   {
+    "name": "بوابات-وproof",
+    "ok": true,
+    "skipped_resume": false
+   }
+  ],
+  "after_stages": [
+   "تحقق-وقواعد",
+   "كابشن-ass",
+   "تراكب-مباشر-بلا-تسلسلي",
+   "حرق-كابشن-ثابت",
+   "بوابات-وproof"
+  ],
+  "note": "الحائط متذبذب تحت حمل متوازٍ؛ الحكم على وسيط CPU",
+  "repeat_seconds": 5.244,
+  "sequential_seconds": 5.888
+ },
+ "cache_cap": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+  "dry_run": false,
+  "max_bytes": 350000,
+  "max_age_days": 30.0,
+  "grace_seconds": 0.0,
+  "before_bytes": 500000,
+  "before_files": 5,
+  "deleted": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000002.mov",
+    "bytes": 100000,
+    "reason": "over_cap_lru",
+    "last_used": 1797036074.5778859
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000003.mov",
+    "bytes": 100000,
+    "reason": "over_cap_lru",
+    "last_used": 1797122474.5778859
+   }
+  ],
+  "deleted_count": 2,
+  "freed_bytes": 200000,
+  "remaining_bytes": 300000,
+  "remaining_files": 3,
+  "over_cap_bytes": 0,
+  "skipped": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+    "reason": "symlink"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+    "reason": "not_cache_file"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+    "reason": "open_in_use"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+    "reason": "protected"
+   }
+  ]
+ },
+ "cache_age": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+  "dry_run": false,
+  "max_bytes": 2147483648,
+  "max_age_days": 2.0,
+  "grace_seconds": 0.0,
+  "before_bytes": 300000,
+  "before_files": 3,
+  "deleted": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000004.mov",
+    "bytes": 100000,
+    "reason": "age_expired",
+    "last_used": 1797208874.5778859
+   }
+  ],
+  "deleted_count": 1,
+  "freed_bytes": 100000,
+  "remaining_bytes": 200000,
+  "remaining_files": 2,
+  "over_cap_bytes": 0,
+  "skipped": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+    "reason": "symlink"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+    "reason": "not_cache_file"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+    "reason": "protected"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+    "reason": "protected"
+   }
+  ]
+ },
+ "cache_cli": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+  "dry_run": false,
+  "max_bytes": 52428,
+  "max_age_days": 30.0,
+  "grace_seconds": 0.0,
+  "before_bytes": 200000,
+  "before_files": 2,
+  "deleted": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000000.mov",
+    "bytes": 100000,
+    "reason": "over_cap_lru",
+    "last_used": 1796863274.5778859
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-00000000000000000000000000000001.mov",
+    "bytes": 100000,
+    "reason": "over_cap_lru",
+    "last_used": 1796949674.5778859
+   }
+  ],
+  "deleted_count": 2,
+  "freed_bytes": 200000,
+  "remaining_bytes": 0,
+  "remaining_files": 0,
+  "over_cap_bytes": 0,
+  "skipped": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+    "reason": "symlink"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+    "reason": "not_cache_file"
+   }
+  ],
+  "inspect": {
+   "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار",
+   "exists": true,
+   "files": 0,
+   "bytes": 0,
+   "max_bytes": 52428,
+   "max_age_days": 30.0,
+   "over_cap_bytes": 0,
+   "expired_files": 0,
+   "oldest_last_used": null,
+   "newest_last_used": null,
+   "skipped": [
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/طبقة-رابط.mov",
+     "reason": "symlink"
+    },
+    {
+     "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-اختبار/ملف-غريب.txt",
+     "reason": "not_cache_file"
+    }
+   ]
+  },
+  "caption_cache": {
+   "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+   "dry_run": false,
+   "max_bytes": 1073741824,
+   "max_age_days": 30.0,
+   "grace_seconds": 0.0,
+   "before_bytes": 0,
+   "before_files": 0,
+   "deleted": [],
+   "deleted_count": 0,
+   "freed_bytes": 0,
+   "remaining_bytes": 0,
+   "remaining_files": 0,
+   "over_cap_bytes": 0,
+   "skipped": [],
+   "inspect": {
+    "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-كابشن-كلمة",
+    "exists": false,
+    "files": 0,
+    "bytes": 0,
+    "max_bytes": 1073741824,
+    "max_age_days": 30.0,
+    "over_cap_bytes": 0,
+    "expired_files": 0,
+    "oldest_last_used": null,
+    "newest_last_used": null,
+    "skipped": []
+   }
+  },
+  "caches_summary": {
+   "dry_run": false,
+   "freed_bytes": 200000,
+   "remaining_bytes": 0,
+   "deleted_count": 2,
+   "note": "سقفان مستقلان: تراكب 2048MB/30يومًا وكابشن كلمة 1024MB/30يومًا افتراضيًا، لا يُحتسب أحدهما في الآخر"
+  }
+ },
+ "render_cache_cleanup": {
+  "cache_dir": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر",
+  "dry_run": false,
+  "max_bytes": 400000,
+  "max_age_days": 30.0,
+  "grace_seconds": 0.0,
+  "before_bytes": 2923455,
+  "before_files": 5,
+  "deleted": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff0.mov",
+    "bytes": 300000,
+    "reason": "over_cap_lru",
+    "last_used": 1797640874.5778859
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff1.mov",
+    "bytes": 300000,
+    "reason": "over_cap_lru",
+    "last_used": 1797640874.5778859
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-fffffffffffffffffffffffffffffff2.mov",
+    "bytes": 300000,
+    "reason": "over_cap_lru",
+    "last_used": 1797640874.5778859
+   }
+  ],
+  "deleted_count": 3,
+  "freed_bytes": 900000,
+  "remaining_bytes": 2023455,
+  "remaining_files": 2,
+  "over_cap_bytes": 1623455,
+  "skipped": [
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/طبقة-2d8e4bcd5f16fb00b094072f24b3304e.mov",
+    "reason": "protected"
+   },
+   {
+    "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-واقعي-وكاش-وسواد/ب/كاش-رندر/تركيب-b5034447a98ee5e1f161e19e5556ab2d.mp4",
+    "reason": "protected"
+   }
+  ]
+ },
+ "passed": 20,
+ "failed": 0
+}

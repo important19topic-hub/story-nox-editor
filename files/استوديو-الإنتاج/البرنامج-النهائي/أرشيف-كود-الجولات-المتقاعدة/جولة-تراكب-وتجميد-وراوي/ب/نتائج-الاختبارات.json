@@ -1,0 +1,172 @@
+{
+  "passed": 23,
+  "total": 23,
+  "results": [
+    {
+      "name": "تصنيف: سواد 0.7ث درامي غير قابل للمعالجة بثقة منخفضة",
+      "pass": true,
+      "kind": "سواد-قصير-محتمل-درامي",
+      "confidence": 0.25,
+      "actionable": false,
+      "reason": "سواد 0.70ث أقصر من 1.00ث: يُحتمل وقفة درامية مقصودة، لا يُقترح قصّه"
+    },
+    {
+      "name": "تصنيف: تجميد سواد 5ث يُفشل Q4 بثقة عالية",
+      "pass": true,
+      "kind": "تجميد-سواد-يُفشل-Q4",
+      "confidence": 0.9,
+      "actionable": true,
+      "reason": "تجميد سواد 5.00ث يتجاوز حد Q4 (3.0ث) فيُفشل البوابة وحده؛ سرد حاضر فوقه فالتغطية تحفظ الصوت والقص يحذفه"
+    },
+    {
+      "name": "تصنيف: 2ث ضمن سماح Q4 ثقة منخفضة",
+      "pass": true,
+      "kind": "تجميد-سواد-ضمن-سماح-Q4",
+      "confidence": 0.45,
+      "actionable": true,
+      "reason": "تجميد سواد 2.00ث ضمن حد Q4 (3.0ث): لا يُفشل البوابة وحده، الإبقاء موصى به ما لم يكن عيبًا معروفًا"
+    },
+    {
+      "name": "تصنيف: سواد متحرك (fade) لا اقتراح",
+      "pass": true,
+      "kind": "سواد-متحرك",
+      "confidence": 0.2,
+      "actionable": false,
+      "reason": "سواد غير مجمّد (fade أو مشهد مظلم حي) — ليس تجميد Q4"
+    },
+    {
+      "name": "كشف: فترتان بحدود صحيحة ±0.5ث",
+      "pass": true,
+      "periods": [
+        [
+          6.0,
+          6.75
+        ],
+        [
+          10.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "name": "درامي: لا اقتراح قص ولا أي اقتراح له، ثقة منخفضة",
+      "pass": true
+    },
+    {
+      "name": "اقتراحات المزروع: أربعة أنواع كلها بانتظار اعتماد",
+      "pass": true,
+      "types": [
+        "cut",
+        "freeze_last",
+        "push_last",
+        "title_card"
+      ]
+    },
+    {
+      "name": "سرد فوق السواد: الدفع موصى به والقص محذَّر منه وأقل ثقة",
+      "pass": true,
+      "audio_rms_db": -33.12
+    },
+    {
+      "name": "تجميد آخر فريم: تحذير صريح أنه لا يصلح Q4 فوق 3ث",
+      "pass": true
+    },
+    {
+      "name": "بلا اعتماد: رفض، لا مخرج، المصدر لم يتغير",
+      "pass": true
+    },
+    {
+      "name": "رقم اعتماد غير موجود: رفض بلا مخرج",
+      "pass": true
+    },
+    {
+      "name": "بصمة مصدر لا تطابق الاقتراحات: رفض بلا مخرج",
+      "pass": true
+    },
+    {
+      "name": "مخرج = مصدر: رفض والمصدر سليم",
+      "pass": true
+    },
+    {
+      "name": "اعتمادان للفترة نفسها: رفض",
+      "pass": true
+    },
+    {
+      "name": "CLI بلا --approve: خروج 2 وبصمة مصدر ثابتة",
+      "pass": true,
+      "exit_code": 2
+    },
+    {
+      "name": "Q4 قبل: فاشل بأطول تجميد > 3ث",
+      "pass": true,
+      "measured": {
+        "median_motion": 0.01745,
+        "freeze_ratio": 0.2571,
+        "longest_freeze_s": 4.5,
+        "motion_jerk_median": 0.00189
+      },
+      "method": "جودة-Q1-Q7.py القائمة (measure_quality) — عتبة واحدة"
+    },
+    {
+      "name": "دفع معتمد: مدة محفوظة وQ4 ناجح بعده",
+      "pass": true,
+      "duration": [
+        18.0,
+        18.0
+      ],
+      "q4_after": {
+        "median_motion": 0.01732,
+        "freeze_ratio": 0.0,
+        "longest_freeze_s": 0.0,
+        "motion_jerk_median": 0.0019
+      }
+    },
+    {
+      "name": "دفع معتمد: فريم حي حقيقي لا أسود",
+      "pass": true,
+      "proposal_id": 4,
+      "kind": "push_last",
+      "frame_time_s": 9.85,
+      "origin": "آخر فريم حي قبل الفترة",
+      "frame_black_ratio": 0.0,
+      "frame_mean_luma": 126.85
+    },
+    {
+      "name": "قص معتمد: مدة تنقص ~5ث وQ4 ناجح",
+      "pass": true,
+      "duration": [
+        18.0,
+        13.0
+      ]
+    },
+    {
+      "name": "بطاقة عنوان معتمدة: مدة محفوظة وQ4 ناجح (بطاقة متحركة)",
+      "pass": true,
+      "q4_after": {
+        "median_motion": 0.01779,
+        "freeze_ratio": 0.0,
+        "longest_freeze_s": 0.0,
+        "motion_jerk_median": 0.00233
+      }
+    },
+    {
+      "name": "تجميد آخر فريم معتمد: يخفي السواد لكن Q4 يبقى فاشلًا كما حُذّر",
+      "pass": true,
+      "q4_after": {
+        "median_motion": 0.01697,
+        "freeze_ratio": 0.2571,
+        "longest_freeze_s": 4.5,
+        "motion_jerk_median": 0.00133
+      }
+    },
+    {
+      "name": "CLI اقتراح يعمل ويعرض بانتظار اعتماد",
+      "pass": true
+    },
+    {
+      "name": "CLI قياس Q4 على الناتج المعتمد: خروج 0",
+      "pass": true,
+      "exit_code": 0
+    }
+  ]
+}

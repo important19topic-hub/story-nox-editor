@@ -1,0 +1,51 @@
+{
+ "src": "نهائي-قبل-تنظيف-الصوت.mp4",
+ "dst": "نهائي-التدريب.mp4",
+ "chain_info": {
+  "method": "spectral-gate STFT (scipy) + hum-bin notch + sub55 attenuation, zero latency",
+  "floor_db": -8.0,
+  "over_subtraction": 0.5,
+  "pause_frac": 0.332,
+  "hum_notches_hz": [],
+  "rejected": "afftdn: تأخير 25ms مقاس وSNR مقابل مرجع بلا كسب؛ anlmdn: ارتباط سالب بلا محاذاة"
+ },
+ "target_lufs": -16.0,
+ "true_peak_target": -1.5,
+ "before": {
+  "path": "نهائي-قبل-تنظيف-الصوت.mp4",
+  "duration_s": 81.963,
+  "noise_floor_dbfs": -63.13,
+  "speech_level_dbfs": -17.25,
+  "snr_est_db": 45.88,
+  "hum": {
+   "fundamental": null,
+   "score_db": 6.82,
+   "harmonics_hz": []
+  },
+  "lufs": -20.6,
+  "true_peak_dbtp": -10.18
+ },
+ "after": {
+  "path": "نهائي-التدريب.mp4",
+  "duration_s": 81.963,
+  "noise_floor_dbfs": -59.48,
+  "speech_level_dbfs": -9.7,
+  "snr_est_db": 49.78,
+  "hum": {
+   "fundamental": null,
+   "score_db": 7.16,
+   "harmonics_hz": []
+  },
+  "lufs": -16.0,
+  "true_peak_dbtp": -2.46
+ },
+ "snr_est_gain_db": 3.9,
+ "gate": {
+  "lufs_within_1_of_target": true,
+  "true_peak_ok": true,
+  "snr_est_improved": true,
+  "duration_preserved": true,
+  "pass": true
+ },
+ "limits": "قياس آلي فقط؛ لا سماع بشري — البوابة الطيفية قد تترك أثرًا على سرد حقيقي يحتاج مراجعة أذن، وقوة auto تعتمد SNR تقديريًا خشنًا."
+}

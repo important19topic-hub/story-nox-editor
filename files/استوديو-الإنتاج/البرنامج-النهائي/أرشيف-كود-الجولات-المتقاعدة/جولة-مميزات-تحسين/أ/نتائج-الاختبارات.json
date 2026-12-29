@@ -1,0 +1,114 @@
+{
+ "checks": [
+  {
+   "name": "دقة مرسوم: استدعاء وجوه >=0.85",
+   "ok": true,
+   "detail": "{'positives': 24, 'detected_iou>=0.5': 24, 'recall': 1.0, 'mean_iou_detected': 0.914, 'mean_conf': 0.872, 'negatives': 24, 'face_false_positives': 0, 'fp_rate': 0.0}"
+  },
+  {
+   "name": "دقة مرسوم: إنذار كاذب وجه <=0.1",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "رفض إطار فارغ",
+   "ok": true,
+   "detail": "لا بشرة/حركة كافية في الإطار"
+  },
+  {
+   "name": "رفض كتلة بشرة بلا عينين",
+   "ok": true,
+   "detail": "[{'kind': 'face_like', 'box_rel': [0.3229, 0.3208, 0.6771, 0.6792], 'cx': 0.5, 'cy': 0.5, 'conf': 0.44, 'accepted': False, 'signals': {'skin_area_frac': 0.0989, 'fill': 0.779, 'aspect': 0.791, 'symmetry': 0.986, 'eye_band': 0.0}}]"
+  },
+  {
+   "name": "رفض حركة كاميرا شاملة كموضوع",
+   "ok": true,
+   "detail": "حركة شاملة (كاميرا غالبًا) — رُفضت كموضوع"
+  },
+  {
+   "name": "حالة الكاشف بلا مدفوع/هوية",
+   "ok": true,
+   "detail": "{'opencv': False, 'mediapipe': False, 'backend': 'skin+symmetry+eye-band+motion (numpy/PIL)', 'paid_or_download': False, 'identity_recognition': False}"
+  },
+  {
+   "name": "توليد خام الموضوع المتحرك",
+   "ok": true,
+   "detail": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-مميزات-تحسين/أ/خام-موضوع-متحرك.mp4"
+  },
+  {
+   "name": "تتبع موضوع متحرك: تغطية >=0.85",
+   "ok": true,
+   "detail": "{'coverage': 1.0, 'kinds': {'face_like': 30, 'subject': 0}, 'mean_conf': 0.793, 'cx_mae_rel': 0.0017, 'cx_max_err_rel': 0.0083}"
+  },
+  {
+   "name": "تتبع: خطأ مركز MAE <=0.05 من العرض",
+   "ok": true,
+   "detail": "{'coverage': 1.0, 'kinds': {'face_like': 30, 'subject': 0}, 'mean_conf': 0.793, 'cx_mae_rel': 0.0017, 'cx_max_err_rel': 0.0083}"
+  },
+  {
+   "name": "عوائق بصيغة الكابشن القائمة",
+   "ok": true,
+   "detail": "[{'name': 'موضوع-تلقائي-1(face_like)', 'start': 0.0, 'end': 2.0, 'box': [93, 327, 236, 662], 'conf': 0.786, 'kind': 'face_like'}, {'name': 'موضوع-تلقائي-2(face_like)', 'start': 2.0, 'end': 4.0, 'box': [228, 639, 251, 393], 'conf': 0.79, 'kind': 'face_like'}]"
+  },
+  {
+   "name": "توافق Auto Frame القائم plan_autoframe_path",
+   "ok": true,
+   "detail": "{'inside': 1.0, 'max_step': 0.035}"
+  },
+  {
+   "name": "كابشن يتجنب الموضوع: تصادم 0px وتحرك فعلًا عند النزول",
+   "ok": true,
+   "detail": "{'max_overlap_px': 0, 'moved_events': 6, 'events': 6}"
+  },
+  {
+   "name": "عينة فيديو التتبع والكابشن",
+   "ok": true,
+   "detail": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"width\": 720,\n            \"height\": 1280\n        },\n        {\n\n        }\n    ],\n    \"format\": {\n      "
+  },
+  {
+   "name": "0022: تتبع بلا انهيار وأرقام معلنة",
+   "ok": true,
+   "detail": "{'duration': 33.4, 'coverage': 0.97, 'held_ratio': 0.024, 'kinds': {'face_like': 11, 'subject': 151}, 'mean_conf_accepted': 0.705, 'obstacles': 17, 'note': 'راوٍ ملثم في نسخة معدّلة؛ أرقام موضع فقط، لا هوية'}"
+  }
+ ],
+ "metrics": {
+  "drawn_faces": {
+   "positives": 24,
+   "detected_iou>=0.5": 24,
+   "recall": 1.0,
+   "mean_iou_detected": 0.914,
+   "mean_conf": 0.872,
+   "negatives": 24,
+   "face_false_positives": 0,
+   "fp_rate": 0.0
+  },
+  "moving_subject": {
+   "coverage": 1.0,
+   "kinds": {
+    "face_like": 30,
+    "subject": 0
+   },
+   "mean_conf": 0.793,
+   "cx_mae_rel": 0.0017,
+   "cx_max_err_rel": 0.0083
+  },
+  "caption_avoidance": {
+   "max_overlap_px": 0,
+   "moved_events": 6,
+   "events": 6
+  },
+  "real_0022": {
+   "duration": 33.4,
+   "coverage": 0.97,
+   "held_ratio": 0.024,
+   "kinds": {
+    "face_like": 11,
+    "subject": 151
+   },
+   "mean_conf_accepted": 0.705,
+   "obstacles": 17,
+   "note": "راوٍ ملثم في نسخة معدّلة؛ أرقام موضع فقط، لا هوية"
+  }
+ },
+ "summary": "14/14"
+}

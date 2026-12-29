@@ -1,0 +1,119 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "عينة-متسلسل",
+  "timeline": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "قاعدة",
+            "kind": "video",
+            "source": "قاعدة.mp4",
+            "timeline_start": 0,
+            "source_in": 0.0,
+            "source_out": 4,
+            "duration": 4,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "ثانٍ",
+            "kind": "video",
+            "source": "طبقة.mp4",
+            "timeline_start": 4,
+            "source_in": 0.0,
+            "source_out": 2,
+            "duration": 2,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "سرد",
+        "kind": "audio",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "سرد-1",
+            "kind": "audio",
+            "source": "سرد.wav",
+            "timeline_start": 0,
+            "source_in": 0.0,
+            "source_out": 4,
+            "duration": 4,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": -6.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك1",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 0.3,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.8,
+            "text": "لا تفتح **الباب**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "ك2",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 2.3,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.5,
+            "text": "**الطرقة** لا ترد",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "horror_cold",
+  "captions": {
+    "font_scale": 1.0
+  },
+  "audio": {},
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  },
+  "notes": [],
+  "broll": [],
+  "house_spec": {},
+  "edit_requests": [],
+  "approvals": {},
+  "provenance": {}
+}

@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV
+Style: Word,Almarai ExtraBold,46,&H003CC9FF,&H00FFFFFF,&H00000000,&H96000000,1,2,36,36,150
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.40,Word,,0,0,0,,{\k63}في {\k62}آخر {\k63}الليل {\k47}سمعت
+Dialogue: 0,0:00:02.55,0:00:04.83,Word,,0,0,0,,{\k63}صوت {\k62}الباب {\k63}يتحرك {\k40}وحده
+Dialogue: 0,0:00:04.90,0:00:06.75,Word,,0,0,0,,{\k50}كنت {\k50}أظن {\k50}أن {\k35}الصوت
+Dialogue: 0,0:00:06.90,0:00:08.75,Word,,0,0,0,,{\k50}من {\k50}الشارع {\k50}لكن {\k35}الشارع
+Dialogue: 0,0:00:08.90,0:00:09.68,Word,,0,0,0,,{\k50}كان {\k28}فارغا
+Dialogue: 0,0:00:09.77,0:00:12.43,Word,,0,0,0,,{\k72}اقتربت {\k71}من {\k71}الباب {\k52}وقلبي
+Dialogue: 0,0:00:12.63,0:00:14.53,Word,,0,0,0,,{\k71}يدق {\k71}بسرعة {\k48}كبيرة

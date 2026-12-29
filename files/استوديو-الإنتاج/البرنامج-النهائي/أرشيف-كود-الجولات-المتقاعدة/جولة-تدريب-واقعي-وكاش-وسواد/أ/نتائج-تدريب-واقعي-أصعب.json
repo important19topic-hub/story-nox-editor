@@ -1,0 +1,818 @@
+{
+ "plans": {
+  "dev": {
+   "label": "dev",
+   "seed": 20261223,
+   "duration_s": 40.49,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 0.939,
+     "end": 1.288,
+     "rel_db": -12.6,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "mouth_click",
+     "start": 0.309,
+     "end": 0.344,
+     "rel_db": -11.4
+    },
+    {
+     "type": "mouth_click",
+     "start": 3.688,
+     "end": 3.723,
+     "rel_db": -15.5
+    },
+    {
+     "type": "breath",
+     "start": 8.253,
+     "end": 8.565,
+     "rel_db": -9.7,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 14.132,
+     "end": 14.36,
+     "rel_db": -14.2,
+     "overlaps_speech_s": 0.047
+    },
+    {
+     "type": "mouth_click",
+     "start": 12.672,
+     "end": 12.707,
+     "rel_db": -15.2
+    },
+    {
+     "type": "breath",
+     "start": 17.313,
+     "end": 17.611,
+     "rel_db": -12.5,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 21.262,
+     "end": 21.652,
+     "rel_db": -12.4,
+     "overlaps_speech_s": 0.057
+    },
+    {
+     "type": "breath",
+     "start": 27.55,
+     "end": 27.875,
+     "rel_db": -10.3,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 30.385,
+     "end": 30.793,
+     "rel_db": -10.6,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 37.288,
+     "end": 37.748,
+     "rel_db": -13.1,
+     "overlaps_speech_s": 0.046
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [],
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.044,
+    "mae_end_s": 0.0588,
+    "median_start_s": 0.008,
+    "p90_start_s": 0.1718,
+    "max_start_s": 0.398,
+    "within_100ms": 0.84,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0668,
+    "mae_end_s": 0.0707,
+    "median_start_s": 0.009,
+    "p90_start_s": 0.1952,
+    "max_start_s": 0.247,
+    "within_100ms": 0.667,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false
+  },
+  "heldout": {
+   "label": "heldout",
+   "seed": 20270111,
+   "duration_s": 37.84,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 0.96,
+     "end": 1.233,
+     "rel_db": -13.7,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 3.497,
+     "end": 3.829,
+     "rel_db": -9.6,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 12.752,
+     "end": 13.14,
+     "rel_db": -10.1,
+     "overlaps_speech_s": 0.051
+    },
+    {
+     "type": "breath",
+     "start": 14.931,
+     "end": 15.404,
+     "rel_db": -12.0,
+     "overlaps_speech_s": 0.013
+    },
+    {
+     "type": "swallow",
+     "start": 19.437,
+     "end": 19.657,
+     "rel_db": -12.0
+    },
+    {
+     "type": "breath",
+     "start": 22.605,
+     "end": 22.945,
+     "rel_db": -13.3,
+     "overlaps_speech_s": 0.049
+    },
+    {
+     "type": "breath",
+     "start": 25.798,
+     "end": 26.218,
+     "rel_db": -14.8,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "mouth_click",
+     "start": 25.755,
+     "end": 25.79,
+     "rel_db": -11.9
+    },
+    {
+     "type": "breath",
+     "start": 31.776,
+     "end": 32.058,
+     "rel_db": -14.0,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 34.692,
+     "end": 34.964,
+     "rel_db": -14.4,
+     "overlaps_speech_s": 0.0
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     6
+    ],
+    "proposed": [
+     0,
+     3,
+     6
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     6
+    ],
+    "proposed": [
+     0,
+     3,
+     6
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.0441,
+    "mae_end_s": 0.0513,
+    "median_start_s": 0.012,
+    "p90_start_s": 0.0935,
+    "max_start_s": 0.493,
+    "within_100ms": 0.894,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0685,
+    "mae_end_s": 0.0766,
+    "median_start_s": 0.017,
+    "p90_start_s": 0.223,
+    "max_start_s": 0.306,
+    "within_100ms": 0.727,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false
+  },
+  "original": {
+   "label": "original",
+   "seed": 20261222,
+   "duration_s": 47.23,
+   "layer_events": [
+    {
+     "type": "breath",
+     "start": 0.686,
+     "end": 1.121,
+     "rel_db": -14.8,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 0.788,
+     "end": 1.008,
+     "rel_db": -12.2
+    },
+    {
+     "type": "mouth_click",
+     "start": 3.769,
+     "end": 3.804,
+     "rel_db": -13.4
+    },
+    {
+     "type": "breath",
+     "start": 8.223,
+     "end": 8.549,
+     "rel_db": -10.8,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "swallow",
+     "start": 8.211,
+     "end": 8.431,
+     "rel_db": -11.7
+    },
+    {
+     "type": "breath",
+     "start": 15.659,
+     "end": 16.135,
+     "rel_db": -11.4,
+     "overlaps_speech_s": 0.028
+    },
+    {
+     "type": "swallow",
+     "start": 14.404,
+     "end": 14.624,
+     "rel_db": -13.6
+    },
+    {
+     "type": "breath",
+     "start": 18.676,
+     "end": 18.94,
+     "rel_db": -10.8,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 22.104,
+     "end": 22.338,
+     "rel_db": -11.4,
+     "overlaps_speech_s": 0.0
+    },
+    {
+     "type": "breath",
+     "start": 33.705,
+     "end": 34.133,
+     "rel_db": -11.5,
+     "overlaps_speech_s": 0.056
+    },
+    {
+     "type": "breath",
+     "start": 36.145,
+     "end": 36.58,
+     "rel_db": -9.3,
+     "overlaps_speech_s": 0.044
+    },
+    {
+     "type": "breath",
+     "start": 39.82,
+     "end": 40.09,
+     "rel_db": -14.2,
+     "overlaps_speech_s": 0.002
+    },
+    {
+     "type": "breath",
+     "start": 42.65,
+     "end": 42.944,
+     "rel_db": -13.7,
+     "overlaps_speech_s": 0.011
+    }
+   ],
+   "retakes_before": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3
+    ],
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   },
+   "retakes_after": {
+    "expected": [
+     0,
+     3,
+     7
+    ],
+    "proposed": [
+     0,
+     3,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "silence_before": {
+    "long_pauses": 3,
+    "hit": 2,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "silence_after": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "alignment_before": {
+    "mae_start_s": 0.1714,
+    "mae_end_s": 0.1653,
+    "median_start_s": 0.146,
+    "p90_start_s": 0.4223,
+    "max_start_s": 0.538,
+    "within_100ms": 0.477,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_after": {
+    "mae_start_s": 0.0607,
+    "mae_end_s": 0.0649,
+    "median_start_s": 0.012,
+    "p90_start_s": 0.2013,
+    "max_start_s": 0.417,
+    "within_100ms": 0.761,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "alignment_method_after": "island_flux_robust",
+   "auto_delete_any": false
+  }
+ },
+ "pairs": {
+  "heldout_pairs_before": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 2,
+   "tn": 6,
+   "n": 16
+  },
+  "heldout_pairs_after": {
+   "tp": 8,
+   "fp": 1,
+   "fn": 0,
+   "tn": 7,
+   "n": 16
+  }
+ },
+ "labeled_existing": {
+  "pairs": 32,
+  "tp": 14,
+  "fp": 0,
+  "fn": 0,
+  "tn": 18,
+  "precision": 1.0,
+  "recall": 1.0,
+  "false_alarm_rate": 0.0,
+  "rows": [
+   {
+    "a": "فتحت باب الغرفة ببطء وسمعت صوت خطوات",
+    "b": "فتحت باب الغرفة ببطء وسمعت صوت خطوات",
+    "gap": 0.8,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 1.0,
+    "penalties": []
+   },
+   {
+    "a": "كان البيت ظلام وكل شيء ساكت",
+    "b": "كان البيت ظلام وكل شي ساكت",
+    "gap": 0.5,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9985,
+    "penalties": []
+   },
+   {
+    "a": "رجعت للبيت الساعة ثنتين بالليل",
+    "b": "رجعت للبيت الساعه ثنتين بالليل",
+    "gap": 1.0,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 1.0,
+    "penalties": []
+   },
+   {
+    "a": "سمعت صوت أمي يناديني من المطبخ",
+    "b": "سمعت صوت امي يناديني من المطبخ",
+    "gap": 0.7,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 1.0,
+    "penalties": []
+   },
+   {
+    "a": "فتحت الباب وشفت",
+    "b": "فتحت الباب وشفت ظل واقف عند السلم",
+    "gap": 0.6,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.682,
+    "penalties": []
+   },
+   {
+    "a": "لما دخلت الغرفة",
+    "b": "لما دخلت الغرفة لقيت النور مطفي والمراية مكسورة",
+    "gap": 0.9,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.5698,
+    "penalties": []
+   },
+   {
+    "a": "سمعت صوت يناديني من داخل الغرفة",
+    "b": "وصلني صوت ينادي اسمي من الغرفة",
+    "gap": 1.2,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.6554,
+    "penalties": [
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "شفت ظل واقف عند باب المطبخ",
+    "b": "لمحت خيال واقف عند باب المطبخ",
+    "gap": 0.8,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9536,
+    "penalties": []
+   },
+   {
+    "a": "رجعت للمنزل وكان الظلام في كل مكان",
+    "b": "عادت إلى البيت والعتمة في كل مكان",
+    "gap": 1.5,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.8129,
+    "penalties": []
+   },
+   {
+    "a": "فتحت باب الحجرة بهدوء",
+    "b": "فتحت باب الغرفة ببطء",
+    "gap": 0.9,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.6183,
+    "penalties": [
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "خفت لما سمعت صوت الطرق على الجدار",
+    "b": "ارتعبت يوم سمعت صوت الدق على الحيط",
+    "gap": 1.1,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9149,
+    "penalties": []
+   },
+   {
+    "a": "هربت من القبو بسرعة وقلبي يدق",
+    "b": "ركضت من البدروم بسرعة وقلبي يدق",
+    "gap": 0.8,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9493,
+    "penalties": []
+   },
+   {
+    "a": "طاح الكرسي وانطفى النور فجأة",
+    "b": "وقع الكرسي وانطفى الضوء فجأة",
+    "gap": 0.7,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9457,
+    "penalties": []
+   },
+   {
+    "a": "قال لي أخوي لا تفتح الباب أبدا",
+    "b": "حكى لي أخي لا تفتح الباب أبدا",
+    "gap": 1.0,
+    "label_retake": true,
+    "predicted_cut": true,
+    "score": 0.9572,
+    "penalties": []
+   },
+   {
+    "a": "فتحت باب الغرفة ببطء",
+    "b": "ما فتحت باب الغرفة ببطء",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.4475,
+    "penalties": [
+     "اختلاف نفي: المعنى معكوس رغم تشابه الكلمات"
+    ]
+   },
+   {
+    "a": "سمعت صوت أمي يناديني",
+    "b": "ما سمعت صوت أمي يناديني",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.4475,
+    "penalties": [
+     "اختلاف نفي: المعنى معكوس رغم تشابه الكلمات"
+    ]
+   },
+   {
+    "a": "كانوا تسعة طلاب في الغرفة",
+    "b": "كانوا ثلاثة طلاب في الغرفة",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.29,
+    "penalties": [
+     "اختلاف أرقام [9] مقابل [3]",
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "رجعت البيت الساعة ثنتين",
+    "b": "رجعت البيت الساعة خمسة",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.3205,
+    "penalties": [
+     "اختلاف أرقام [2] مقابل [5]",
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "شفت الظل أمس عند السلم",
+    "b": "شفت الظل اليوم عند السلم",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.4126,
+    "penalties": [
+     "اختلاف زمن مذكور: حدثان مختلفان غالبًا",
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "فتحت باب الغرفة",
+    "b": "هل فتحت باب الغرفة؟",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.3972,
+    "penalties": [
+     "سؤال مقابل خبر"
+    ]
+   },
+   {
+    "a": "فتحت باب الغرفة ببطء",
+    "b": "فتحت باب المطبخ ببطء وسمعت صوت ماء",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.2579,
+    "penalties": [
+     "اختلاف مكان: ['غرفه'] مقابل ['مطبخ']",
+     "الثانية تضيف محتوى جديدًا كثيرًا (تكملة محتملة)"
+    ]
+   },
+   {
+    "a": "سمعت صوت خطوات عند السلم",
+    "b": "سمعت صوت خطوات تقرب مني وقلبي صار يدق بسرعة وخفت أتحرك",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.4519,
+    "penalties": [
+     "الثانية تضيف محتوى جديدًا كثيرًا (تكملة محتملة)"
+    ]
+   },
+   {
+    "a": "دخلت الغرفة وكان النور مطفي",
+    "b": "دخلت الغرفة وشغلت النور وشفت المراية مكسورة والدم على الأرض",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.3732,
+    "penalties": [
+     "الثانية تضيف محتوى جديدًا كثيرًا (تكملة محتملة)"
+    ]
+   },
+   {
+    "a": "وقف الرجل عند الباب",
+    "b": "وقف الرجل عند الباب ثم مشى نحو السلم ونزل للقبو",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.542,
+    "penalties": [
+     "الأولى تامة والثانية تكملها بمحتوى جديد"
+    ]
+   },
+   {
+    "a": "كان البيت قديم ومهجور من سنين",
+    "b": "كان البيت كبير وفيه غرف كثيرة وممر طويل",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.1991,
+    "penalties": [
+     "الثانية تضيف محتوى جديدًا كثيرًا (تكملة محتملة)"
+    ]
+   },
+   {
+    "a": "أمي نادتني من المطبخ",
+    "b": "أبوي ناداني من المجلس",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.0904,
+    "penalties": [
+     "اختلاف شخص: ['ام'] مقابل ['اب']",
+     "اختلاف مكان: ['مطبخ'] مقابل ['مجلس']"
+    ]
+   },
+   {
+    "a": "شفت طفل واقف عند النافذة",
+    "b": "شفت رجل واقف عند الباب",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.1521,
+    "penalties": [
+     "اختلاف شخص: ['طفل'] مقابل ['رجل']",
+     "اختلاف شيء: ['نافذه'] مقابل ['باب']"
+    ]
+   },
+   {
+    "a": "الريح حركت باب السطح",
+    "b": "المطر نزل على سطح البيت",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.1143,
+    "penalties": [
+     "اختلاف طقس: ['ريح'] مقابل ['مطر']",
+     "الثانية تضيف محتوى جديدًا كثيرًا (تكملة محتملة)"
+    ]
+   },
+   {
+    "a": "قلبي يدق من الخوف",
+    "b": "يدي ترتجف من البرد",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.0366,
+    "penalties": []
+   },
+   {
+    "a": "ضحك الطفل بصوت عالي",
+    "b": "بكى الطفل بصوت عالي",
+    "gap": 0.8,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 0.3427,
+    "penalties": [
+     "تضاد معنى: ضحك مقابل بكاء",
+     "اختلاف كلمة محتوى واحدة في جملة شبه متطابقة"
+    ]
+   },
+   {
+    "a": "ولا واحد منهم رجع",
+    "b": "ولا واحد منهم رجع",
+    "gap": 45.0,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 1.0,
+    "penalties": []
+   },
+   {
+    "a": "سمعت صوت يناديني من الغرفة",
+    "b": "سمعت صوت يناديني من الغرفة",
+    "gap": 60.0,
+    "label_retake": false,
+    "predicted_cut": false,
+    "score": 1.0,
+    "penalties": []
+   }
+  ]
+ },
+ "note": "قبل=القائم، بعد=v3؛ اقتراحات فقط بلا حذف آلي"
+}

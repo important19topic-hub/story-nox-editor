@@ -1,0 +1,75 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-تدريب-أقسى-بذرة-73019486-حشو-مرجع-عارٍ/ج/مقاطع-داكن/dark_alive_candle.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 4.917,
+      "frames": 59,
+      "mean_luma": 37.19,
+      "black_ratio": 0.0632,
+      "p95_luma": 53.71,
+      "structure_std": 14.472,
+      "structure_grad_p95": 16.035,
+      "chroma_mag": 72.811,
+      "noise_sigma": 3.1157,
+      "chroma_noise_sigma": 17.2209,
+      "chroma_noise_ratio": 5.527,
+      "dup_fraction": 0.0,
+      "baseline_return_fraction": 0.0,
+      "coherent_std_b4": 23.1728,
+      "coherent_std_b4_raw": 23.1728,
+      "coherent_std_b8": 14.2758,
+      "coherent_chroma_std": 27.7438,
+      "event_max_b4_excess": 47.6531,
+      "event_max_b4_raw": 47.6531,
+      "lag_block_max_excess": 50.653,
+      "lag_chroma_max_excess": 141.7031,
+      "first_last_block_excess": 2.7143,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0022,
+      "global_luma_std": 1.0434,
+      "global_diff_autocorr": 0.621
+    },
+    "alive_score": 1.0,
+    "score_parts": {
+      "coherent_b4": 1.0,
+      "coherent_b8": 1.0,
+      "event_b4": 1.0,
+      "lag_block": 1.0,
+      "first_last": 1.0,
+      "global_breath": 1.0,
+      "chroma_motion": 1.0
+    },
+    "is_dark": true,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "reason": "حركة متماسكة فوق أرضية الضجيج (تنفس/شمعة/انجراف/لون)",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 4.933333,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 4.917,
+    "duration_s": 4.917,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": null,
+    "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

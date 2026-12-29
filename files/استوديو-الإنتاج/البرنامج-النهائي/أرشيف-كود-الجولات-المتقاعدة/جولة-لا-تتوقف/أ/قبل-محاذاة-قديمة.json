@@ -1,0 +1,919 @@
+{
+ "words": [
+  {
+   "word": "في",
+   "start": 0.05,
+   "end": 0.56,
+   "confidence": 0.939,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "آخر",
+   "start": 0.685,
+   "end": 1.17,
+   "confidence": 0.962,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الليل",
+   "start": 1.305,
+   "end": 1.78,
+   "confidence": 0.996,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سمعت",
+   "start": 1.925,
+   "end": 2.42,
+   "confidence": 0.957,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "صوت",
+   "start": 2.545,
+   "end": 3.04,
+   "confidence": 0.958,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الباب",
+   "start": 3.175,
+   "end": 3.67,
+   "confidence": 0.963,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يتحرك",
+   "start": 3.805,
+   "end": 4.28,
+   "confidence": 0.995,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "وحده",
+   "start": 4.431,
+   "end": 4.905,
+   "confidence": 0.919,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كنت",
+   "start": 4.905,
+   "end": 5.29,
+   "confidence": 0.89,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أظن",
+   "start": 5.405,
+   "end": 5.77,
+   "confidence": 0.969,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أن",
+   "start": 5.905,
+   "end": 6.27,
+   "confidence": 0.96,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الصوت",
+   "start": 6.405,
+   "end": 7.26,
+   "confidence": 0.833,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "من",
+   "start": 7.405,
+   "end": 7.76,
+   "confidence": 0.965,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الشارع",
+   "start": 7.905,
+   "end": 8.78,
+   "confidence": 0.809,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لكن",
+   "start": 8.895,
+   "end": 9.27,
+   "confidence": 0.945,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الشارع",
+   "start": 9.405,
+   "end": 10.481,
+   "confidence": 0.991,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 10.481,
+   "end": 11.192,
+   "confidence": 0.99,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "فارغا",
+   "start": 11.192,
+   "end": 11.917,
+   "confidence": 0.989,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "اقتربت",
+   "start": 11.917,
+   "end": 12.625,
+   "confidence": 0.99,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "من",
+   "start": 12.625,
+   "end": 13.189,
+   "confidence": 0.997,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الباب",
+   "start": 13.189,
+   "end": 13.963,
+   "confidence": 0.987,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "وقلبي",
+   "start": 13.963,
+   "end": 14.58,
+   "confidence": 0.955,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يدق",
+   "start": 14.605,
+   "end": 15.1,
+   "confidence": 0.96,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "بسرعة",
+   "start": 15.225,
+   "end": 15.72,
+   "confidence": 0.961,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كبيرة",
+   "start": 15.855,
+   "end": 16.36,
+   "confidence": 0.941,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "وفجأة",
+   "start": 16.475,
+   "end": 16.98,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "انطفأ",
+   "start": 17.105,
+   "end": 17.59,
+   "confidence": 0.978,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "النور",
+   "start": 17.725,
+   "end": 18.22,
+   "confidence": 0.964,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 18.355,
+   "end": 18.83,
+   "confidence": 0.998,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كل",
+   "start": 18.975,
+   "end": 19.42,
+   "confidence": 0.965,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "البيت",
+   "start": 19.455,
+   "end": 20.03,
+   "confidence": 0.971,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "دفعة",
+   "start": 20.165,
+   "end": 20.75,
+   "confidence": 0.95,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "واحدة",
+   "start": 20.885,
+   "end": 21.54,
+   "confidence": 0.966,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سمعت",
+   "start": 21.595,
+   "end": 22.16,
+   "confidence": 0.983,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ثلاث",
+   "start": 22.278,
+   "end": 22.89,
+   "confidence": 0.956,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "طرقات",
+   "start": 23.025,
+   "end": 23.6,
+   "confidence": 0.969,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خفيفة",
+   "start": 23.745,
+   "end": 24.27,
+   "confidence": 0.967,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "من",
+   "start": 24.305,
+   "end": 24.79,
+   "confidence": 0.978,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خلف",
+   "start": 24.925,
+   "end": 25.41,
+   "confidence": 0.976,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الجدار",
+   "start": 25.555,
+   "end": 26.05,
+   "confidence": 0.958,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 26.175,
+   "end": 26.67,
+   "confidence": 0.956,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الظلمة",
+   "start": 26.805,
+   "end": 27.31,
+   "confidence": 0.905,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "رأيت",
+   "start": 27.425,
+   "end": 27.93,
+   "confidence": 0.937,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ظلا",
+   "start": 28.055,
+   "end": 28.53,
+   "confidence": 0.997,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يقف",
+   "start": 28.675,
+   "end": 29.12,
+   "confidence": 0.96,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "عند",
+   "start": 29.155,
+   "end": 29.63,
+   "confidence": 0.994,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "نهاية",
+   "start": 29.785,
+   "end": 30.29,
+   "confidence": 0.928,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الممر",
+   "start": 30.395,
+   "end": 30.89,
+   "confidence": 0.956,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لم",
+   "start": 31.034,
+   "end": 31.52,
+   "confidence": 0.963,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أتحرك",
+   "start": 31.655,
+   "end": 32.14,
+   "confidence": 0.957,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ولم",
+   "start": 32.275,
+   "end": 32.78,
+   "confidence": 0.944,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أستطع",
+   "start": 32.905,
+   "end": 33.39,
+   "confidence": 0.972,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أن",
+   "start": 33.525,
+   "end": 33.995,
+   "confidence": 0.921,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أنادي",
+   "start": 33.995,
+   "end": 34.5,
+   "confidence": 0.941,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أحدا",
+   "start": 34.625,
+   "end": 35.12,
+   "confidence": 0.961,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أبدا",
+   "start": 35.255,
+   "end": 35.75,
+   "confidence": 0.959,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أنا",
+   "start": 35.883,
+   "end": 36.37,
+   "confidence": 0.937,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "متأكد",
+   "start": 36.505,
+   "end": 37.0,
+   "confidence": 0.959,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أن",
+   "start": 37.125,
+   "end": 37.62,
+   "confidence": 0.963,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الظل",
+   "start": 37.755,
+   "end": 38.25,
+   "confidence": 0.958,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 38.375,
+   "end": 38.871,
+   "confidence": 0.944,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ينظر",
+   "start": 38.871,
+   "end": 39.425,
+   "confidence": 0.94,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "إلي",
+   "start": 39.425,
+   "end": 39.799,
+   "confidence": 0.706,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "مباشرة",
+   "start": 39.799,
+   "end": 40.429,
+   "confidence": 0.812,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "بدأ",
+   "start": 40.429,
+   "end": 41.001,
+   "confidence": 0.812,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الصوت",
+   "start": 41.001,
+   "end": 41.715,
+   "confidence": 0.84,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يقترب",
+   "start": 41.715,
+   "end": 42.432,
+   "confidence": 0.869,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خطوة",
+   "start": 42.432,
+   "end": 43.145,
+   "confidence": 0.837,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "بعد",
+   "start": 43.145,
+   "end": 43.639,
+   "confidence": 0.999,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خطوة",
+   "start": 43.639,
+   "end": 44.375,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ببطء",
+   "start": 44.375,
+   "end": 45.039,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "حاولت",
+   "start": 45.039,
+   "end": 45.678,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "فتح",
+   "start": 45.678,
+   "end": 46.231,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "هاتفي",
+   "start": 46.231,
+   "end": 46.85,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لكن",
+   "start": 46.85,
+   "end": 47.301,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الشاشة",
+   "start": 47.301,
+   "end": 48.01,
+   "confidence": 1.0,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "بقيت",
+   "start": 48.01,
+   "end": 48.555,
+   "confidence": 0.912,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سوداء",
+   "start": 48.555,
+   "end": 49.03,
+   "confidence": 0.997,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ركضت",
+   "start": 49.175,
+   "end": 49.67,
+   "confidence": 0.955,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "نحو",
+   "start": 49.805,
+   "end": 50.28,
+   "confidence": 0.998,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الباب",
+   "start": 50.435,
+   "end": 50.91,
+   "confidence": 0.924,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ثم",
+   "start": 51.055,
+   "end": 51.53,
+   "confidence": 0.997,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "توقفت",
+   "start": 51.675,
+   "end": 52.16,
+   "confidence": 0.977,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "فجأة",
+   "start": 52.305,
+   "end": 52.79,
+   "confidence": 0.978,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "عند",
+   "start": 52.925,
+   "end": 53.38,
+   "confidence": 0.937,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "المقبض",
+   "start": 53.405,
+   "end": 53.93,
+   "confidence": 0.94,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كان",
+   "start": 54.045,
+   "end": 54.54,
+   "confidence": 0.989,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "المقبض",
+   "start": 54.685,
+   "end": 55.21,
+   "confidence": 0.936,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "باردا",
+   "start": 55.335,
+   "end": 55.85,
+   "confidence": 0.958,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كأنه",
+   "start": 55.975,
+   "end": 56.51,
+   "confidence": 0.921,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "قطعة",
+   "start": 56.615,
+   "end": 57.13,
+   "confidence": 0.951,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "من",
+   "start": 57.265,
+   "end": 57.745,
+   "confidence": 0.922,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الثلج",
+   "start": 57.745,
+   "end": 58.34,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ومن",
+   "start": 58.465,
+   "end": 59.03,
+   "confidence": 0.981,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "خلف",
+   "start": 59.185,
+   "end": 59.76,
+   "confidence": 0.968,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الباب",
+   "start": 59.895,
+   "end": 60.49,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "سمعت",
+   "start": 60.615,
+   "end": 61.18,
+   "confidence": 0.983,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "اسمي",
+   "start": 61.325,
+   "end": 61.89,
+   "confidence": 0.985,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "بصوت",
+   "start": 62.044,
+   "end": 62.58,
+   "confidence": 0.929,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أمي",
+   "start": 62.605,
+   "end": 63.19,
+   "confidence": 0.949,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لكن",
+   "start": 63.315,
+   "end": 63.88,
+   "confidence": 0.986,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أمي",
+   "start": 64.035,
+   "end": 64.61,
+   "confidence": 0.965,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "كانت",
+   "start": 64.753,
+   "end": 65.32,
+   "confidence": 0.968,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "نائمة",
+   "start": 65.465,
+   "end": 66.04,
+   "confidence": 0.964,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "في",
+   "start": 66.175,
+   "end": 66.74,
+   "confidence": 0.979,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الغرفة",
+   "start": 66.885,
+   "end": 67.43,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "المجاورة",
+   "start": 67.455,
+   "end": 68.0,
+   "confidence": 0.871,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "عندها",
+   "start": 68.085,
+   "end": 68.58,
+   "confidence": 0.928,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "عرفت",
+   "start": 68.705,
+   "end": 69.19,
+   "confidence": 0.976,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أن",
+   "start": 69.325,
+   "end": 69.82,
+   "confidence": 0.964,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الصوت",
+   "start": 69.955,
+   "end": 70.46,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "لم",
+   "start": 70.575,
+   "end": 71.06,
+   "confidence": 0.981,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "يكن",
+   "start": 71.205,
+   "end": 71.69,
+   "confidence": 0.971,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "صوتها",
+   "start": 71.833,
+   "end": 72.314,
+   "confidence": 0.983,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أبدا",
+   "start": 72.314,
+   "end": 73.031,
+   "confidence": 0.98,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "فتحت",
+   "start": 73.031,
+   "end": 73.62,
+   "confidence": 0.992,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "الباب",
+   "start": 73.62,
+   "end": 74.4,
+   "confidence": 0.974,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ببطء",
+   "start": 74.4,
+   "end": 75.031,
+   "confidence": 0.992,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "ولم",
+   "start": 75.031,
+   "end": 75.439,
+   "confidence": 0.969,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أجد",
+   "start": 75.439,
+   "end": 75.885,
+   "confidence": 0.967,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أحدا",
+   "start": 75.885,
+   "end": 76.49,
+   "confidence": 0.99,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "هناك",
+   "start": 76.49,
+   "end": 77.12,
+   "confidence": 0.962,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "إلا",
+   "start": 77.155,
+   "end": 77.73,
+   "confidence": 0.971,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "آثار",
+   "start": 77.865,
+   "end": 78.45,
+   "confidence": 0.949,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "أقدام",
+   "start": 78.585,
+   "end": 79.15,
+   "confidence": 0.985,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "مبللة",
+   "start": 79.295,
+   "end": 79.89,
+   "confidence": 0.938,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "تتجه",
+   "start": 80.015,
+   "end": 80.6,
+   "confidence": 0.949,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "نحو",
+   "start": 80.725,
+   "end": 81.29,
+   "confidence": 0.983,
+   "source": "spectral_flux_dp_v2"
+  },
+  {
+   "word": "غرفتي",
+   "start": 81.435,
+   "end": 81.94,
+   "confidence": 0.984,
+   "source": "spectral_flux_dp_v2"
+  }
+ ],
+ "errors": {
+  "n": 129,
+  "start_mae": 1.0504,
+  "start_median": 0.714,
+  "start_p90": 1.878,
+  "start_max": 2.157,
+  "start_within_50ms": 0.155,
+  "start_within_100ms": 0.155,
+  "end_mae": 1.0883
+ },
+ "overlaps": 0,
+ "glued": 34
+}

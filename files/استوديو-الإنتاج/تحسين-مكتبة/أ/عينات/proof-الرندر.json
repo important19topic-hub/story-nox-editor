@@ -1,0 +1,33 @@
+{
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تحسين-مكتبة/أ/عينات/رندر-متعدد-المسارات.mp4",
+  "expected_duration_s": 5.5,
+  "actual_duration_s": 5.5,
+  "tracks": 3,
+  "clips": 5,
+  "z_order": [
+    [
+      "رئيسي",
+      0
+    ],
+    [
+      "صوت",
+      0
+    ],
+    [
+      "تراكب",
+      10
+    ]
+  ],
+  "overlaps_main_track": [
+    [
+      "أساس-1",
+      "أساس-2",
+      0.5
+    ]
+  ],
+  "clips_at_1.5s": [
+    "أساس-1",
+    "نغمة",
+    "أحمر"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "تدريب-الإيجنت",
+ "width": 1080,
+ "height": 1920,
+ "fps": 24,
+ "clips": [
+  {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/03-الصور-وB-roll/فيديو-B-roll/باب-رعب-يفتح-دخان_pexels-27239437.mp4",
+   "start": 0,
+   "end": 2.5,
+   "color": "رعب-بارد"
+  },
+  {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/03-الصور-وB-roll/فيديو-B-roll/ممر-مظلم-ضوء-على-الأرض_pexels-19205536.mp4",
+   "start": 0,
+   "end": 2.5,
+   "color": "رعب-بارد"
+  },
+  {
+   "src": "/home/hatch/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/03-الصور-وB-roll/فيديو-B-roll/غابة-ضباب-عمودي_pexels-30762716.mp4",
+   "start": 0,
+   "end": 2.5,
+   "color": "رعب-بارد"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "قديم",
+  "clips": [
+    {
+      "path": "أ.mp4",
+      "start": 0.0,
+      "end": 4.0,
+      "role": "main"
+    },
+    {
+      "path": "ب.mp4",
+      "start": 1.0,
+      "end": 3.0,
+      "role": "main"
+    },
+    {
+      "path": "ج.wav",
+      "start": 0.0,
+      "end": 2.0,
+      "role": "voice"
+    }
+  ],
+  "style": "horror_cold",
+  "captions": {
+    "max_words": 3
+  },
+  "broll": [],
+  "audio": {
+    "target_lufs": -16.0
+  },
+  "notes": [
+    {
+      "time": 1.5,
+      "text": "ملاحظة"
+    }
+  ],
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  }
+}

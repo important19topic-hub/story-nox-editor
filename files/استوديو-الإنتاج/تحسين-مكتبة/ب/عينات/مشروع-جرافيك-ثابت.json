@@ -1,0 +1,1 @@
+{"scenes": [{"type": "title", "duration": 4.0, "text": "عنوان ثابت", "keyframes": []}, {"type": "callout", "duration": 2.0, "keyframes": [{"t": 0}]}, {"type": "graphic", "duration": 4.0, "keyframes": [{"t": 0, "scale": 1}, {"t": 4, "scale": 1.1}]}, {"start": 0, "end": 5, "caption": "كابشن ثابت مقصود لا يُحسب جرافيك"}]}

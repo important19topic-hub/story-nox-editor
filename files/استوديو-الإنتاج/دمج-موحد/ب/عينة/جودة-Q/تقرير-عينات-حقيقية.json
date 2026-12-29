@@ -1,0 +1,823 @@
+{
+ "عينة-الاستوديو": {
+  "file": "عينة-الاستوديو.mp4",
+  "duration": 18.8,
+  "width": 1080,
+  "height": 1920,
+  "gates": [
+   {
+    "id": "Q1",
+    "name": "جودة تصدير",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "width",
+      "value": 1080,
+      "threshold": ">=720",
+      "pass": true
+     },
+     {
+      "metric": "height",
+      "value": 1920,
+      "threshold": ">=1280",
+      "pass": true
+     },
+     {
+      "metric": "fps",
+      "value": 24.0,
+      "threshold": "23..61",
+      "pass": true
+     },
+     {
+      "metric": "bitrate_kbps",
+      "value": 368,
+      "threshold": ">=299",
+      "pass": true
+     },
+     {
+      "metric": "sharpness_lap_var_median",
+      "value": 1361.69,
+      "threshold": ">=80",
+      "pass": true
+     },
+     {
+      "metric": "black_frame_ratio",
+      "value": 0.2368,
+      "threshold": "<=0.35",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "duration": 18.8,
+     "size": 864165,
+     "width": 1080,
+     "height": 1920,
+     "fps": 24.0,
+     "bitrate_kbps": 368,
+     "has_audio": true,
+     "audio_rate": 96000
+    },
+    "proof": {
+     "frames_sampled": 38,
+     "black_intervals": [
+      [
+       9.0,
+       13.0
+      ],
+      [
+       18.5,
+       19.0
+      ]
+     ]
+    }
+   },
+   {
+    "id": "Q2",
+    "name": "جرافيك",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "saturation_median",
+      "value": 3.1,
+      "threshold": ">=2.5 (رعب داكن أحادي مقبول، رمادي صرف مرفوض)",
+      "pass": true
+     },
+     {
+      "metric": "edge_density",
+      "value": 0.036,
+      "threshold": "0.008..0.30",
+      "pass": true
+     },
+     {
+      "metric": "edge_map_change",
+      "value": 0.0257,
+      "threshold": ">=0.002",
+      "pass": true
+     },
+     {
+      "metric": "contrast_std_median",
+      "value": 52.055,
+      "threshold": ">=18",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "saturation_median": 3.1,
+     "edge_density": 0.036,
+     "edge_map_change": 0.0257
+    },
+    "proof": {
+     "frames_compared": 24
+    }
+   },
+   {
+    "id": "Q3",
+    "name": "صوت",
+    "pass": false,
+    "score": 8.0,
+    "acceptance": [
+     {
+      "metric": "peak_dBFS",
+      "value": -1.43,
+      "threshold": "-12..-0.3",
+      "pass": true
+     },
+     {
+      "metric": "rms_dBFS",
+      "value": -20.66,
+      "threshold": "-32..-10",
+      "pass": true
+     },
+     {
+      "metric": "clipping_ratio",
+      "value": 0.0,
+      "threshold": "<=0.001",
+      "pass": true
+     },
+     {
+      "metric": "silence_ratio",
+      "value": 0.793,
+      "threshold": "<=0.45",
+      "pass": false
+     },
+     {
+      "metric": "dynamic_range_dB",
+      "value": 168.04,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "peak_dBFS": -1.43,
+     "rms_dBFS": -20.66,
+     "clipping_ratio": 0.0,
+     "silence_ratio": 0.793,
+     "dynamic_range_dB": 168.04,
+     "samples": 300886
+    },
+    "proof": {}
+   },
+   {
+    "id": "Q4",
+    "name": "موشن",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "median_motion",
+      "value": 0.00385,
+      "threshold": "0.0015..0.08",
+      "pass": true
+     },
+     {
+      "metric": "freeze_ratio",
+      "value": 0.4054,
+      "threshold": "<=0.45",
+      "pass": true
+     },
+     {
+      "metric": "longest_freeze_s",
+      "value": 2.0,
+      "threshold": "<=3.0",
+      "pass": true
+     },
+     {
+      "metric": "motion_jerk_median",
+      "value": 0.0054,
+      "threshold": "<=0.02",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "median_motion": 0.00385,
+     "freeze_ratio": 0.4054,
+     "longest_freeze_s": 2.0,
+     "motion_jerk_median": 0.0054
+    },
+    "proof": {
+     "freeze_intervals": [
+      [
+       4.0,
+       6.0
+      ],
+      [
+       7.0,
+       9.0
+      ],
+      [
+       12.0,
+       12.5
+      ],
+      [
+       14.5,
+       16.0
+      ],
+      [
+       17.0,
+       18.5
+      ]
+     ]
+    }
+   },
+   {
+    "id": "Q5",
+    "name": "انتقالات",
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     {
+      "metric": "cuts_detected",
+      "value": 1,
+      "threshold": "معلومة",
+      "pass": true
+     },
+     {
+      "metric": "black_at_cut",
+      "value": 1,
+      "threshold": "==0",
+      "pass": false
+     },
+     {
+      "metric": "flash_frames",
+      "value": 0,
+      "threshold": "==0",
+      "pass": true
+     },
+     {
+      "metric": "cuts_per_min",
+      "value": 3.19,
+      "threshold": "<=30",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "cuts_detected": 1,
+     "black_at_cut": 1,
+     "flash_frames": 0,
+     "cuts_per_min": 3.19
+    },
+    "proof": {
+     "cut_times_s": [
+      9.0
+     ]
+    }
+   },
+   {
+    "id": "Q6",
+    "name": "زوم",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "median_zoom_pct_s",
+      "value": 0.0,
+      "threshold": "|rate|<=0.4 أو 0.4..10",
+      "pass": true
+     },
+     {
+      "metric": "sign_consistency",
+      "value": 1.0,
+      "threshold": ">=0.7",
+      "pass": true
+     },
+     {
+      "metric": "zoom_jerk_pct_s",
+      "value": 4.989,
+      "threshold": "<=8",
+      "pass": true
+     },
+     {
+      "metric": "pairs_measured",
+      "value": 37,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      24.0,
+      16.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_rate": 0.0,
+     "sign_consistency": 1.0,
+     "jerk": 4.989
+    },
+    "proof": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      24.0,
+      16.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "Q7",
+    "name": "كابشن آمن",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "caption_score",
+      "value": 10.0,
+      "threshold": ">=6",
+      "pass": true
+     },
+     {
+      "metric": "caption_present_ratio",
+      "value": 0.842,
+      "threshold": ">=0.5",
+      "pass": true
+     },
+     {
+      "metric": "bottom_margin_edge",
+      "value": 0.0,
+      "threshold": "<=0.05",
+      "pass": true
+     },
+     {
+      "metric": "top_margin_edge",
+      "value": 0.0,
+      "threshold": "<=0.08",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "caption_score": 10.0,
+     "caption_present_ratio": 0.842,
+     "bottom_margin_edge": 0.0,
+     "top_margin_edge": 0.0,
+     "median_caption_edge": 0.0324
+    },
+    "proof": {}
+   }
+  ],
+  "passed": [
+   "Q1",
+   "Q2",
+   "Q4",
+   "Q6",
+   "Q7"
+  ],
+  "failed": [
+   "Q3",
+   "Q5"
+  ],
+  "overall_pass": false,
+  "rubric_overall": 8.38,
+  "method": "قياس فريمات RGB/رمادية + عينات صوتية، عتبات معلنة، لا مراجع"
+ },
+ "نتيجة-تفريغ-وقص": {
+  "file": "نتيجة-تفريغ-وقص.mp4",
+  "duration": 10.52,
+  "width": 1080,
+  "height": 1920,
+  "gates": [
+   {
+    "id": "Q1",
+    "name": "جودة تصدير",
+    "pass": false,
+    "score": 8.33,
+    "acceptance": [
+     {
+      "metric": "width",
+      "value": 1080,
+      "threshold": ">=720",
+      "pass": true
+     },
+     {
+      "metric": "height",
+      "value": 1920,
+      "threshold": ">=1280",
+      "pass": true
+     },
+     {
+      "metric": "fps",
+      "value": 24.0,
+      "threshold": "23..61",
+      "pass": true
+     },
+     {
+      "metric": "bitrate_kbps",
+      "value": 131,
+      "threshold": ">=299",
+      "pass": false
+     },
+     {
+      "metric": "sharpness_lap_var_median",
+      "value": 248.52,
+      "threshold": ">=80",
+      "pass": true
+     },
+     {
+      "metric": "black_frame_ratio",
+      "value": 0.0,
+      "threshold": "<=0.35",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "duration": 10.52,
+     "size": 172706,
+     "width": 1080,
+     "height": 1920,
+     "fps": 24.0,
+     "bitrate_kbps": 131,
+     "has_audio": true,
+     "audio_rate": 96000
+    },
+    "proof": {
+     "frames_sampled": 21,
+     "black_intervals": []
+    }
+   },
+   {
+    "id": "Q2",
+    "name": "جرافيك",
+    "pass": false,
+    "score": 2.5,
+    "acceptance": [
+     {
+      "metric": "saturation_median",
+      "value": 13.08,
+      "threshold": ">=2.5 (رعب داكن أحادي مقبول، رمادي صرف مرفوض)",
+      "pass": true
+     },
+     {
+      "metric": "edge_density",
+      "value": 0.0026,
+      "threshold": "0.008..0.30",
+      "pass": false
+     },
+     {
+      "metric": "edge_map_change",
+      "value": 0.0008,
+      "threshold": ">=0.002",
+      "pass": false
+     },
+     {
+      "metric": "contrast_std_median",
+      "value": 8.07,
+      "threshold": ">=18",
+      "pass": false
+     }
+    ],
+    "measured": {
+     "saturation_median": 13.08,
+     "edge_density": 0.0026,
+     "edge_map_change": 0.0008
+    },
+    "proof": {
+     "frames_compared": 24
+    }
+   },
+   {
+    "id": "Q3",
+    "name": "صوت",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "peak_dBFS",
+      "value": -1.37,
+      "threshold": "-12..-0.3",
+      "pass": true
+     },
+     {
+      "metric": "rms_dBFS",
+      "value": -17.88,
+      "threshold": "-32..-10",
+      "pass": true
+     },
+     {
+      "metric": "clipping_ratio",
+      "value": 0.0,
+      "threshold": "<=0.001",
+      "pass": true
+     },
+     {
+      "metric": "silence_ratio",
+      "value": 0.192,
+      "threshold": "<=0.45",
+      "pass": true
+     },
+     {
+      "metric": "dynamic_range_dB",
+      "value": 50.13,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "peak_dBFS": -1.37,
+     "rms_dBFS": -17.88,
+     "clipping_ratio": 0.0,
+     "silence_ratio": 0.192,
+     "dynamic_range_dB": 50.13,
+     "samples": 166912
+    },
+    "proof": {}
+   },
+   {
+    "id": "Q4",
+    "name": "موشن",
+    "pass": false,
+    "score": 2.5,
+    "acceptance": [
+     {
+      "metric": "median_motion",
+      "value": 0.0005,
+      "threshold": "0.0015..0.08",
+      "pass": false
+     },
+     {
+      "metric": "freeze_ratio",
+      "value": 0.75,
+      "threshold": "<=0.45",
+      "pass": false
+     },
+     {
+      "metric": "longest_freeze_s",
+      "value": 4.0,
+      "threshold": "<=3.0",
+      "pass": false
+     },
+     {
+      "metric": "motion_jerk_median",
+      "value": 0.00162,
+      "threshold": "<=0.02",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "median_motion": 0.0005,
+     "freeze_ratio": 0.75,
+     "longest_freeze_s": 4.0,
+     "motion_jerk_median": 0.00162
+    },
+    "proof": {
+     "freeze_intervals": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       2.5,
+       6.5
+      ],
+      [
+       7.0,
+       7.5
+      ],
+      [
+       8.5,
+       10.0
+      ]
+     ]
+    }
+   },
+   {
+    "id": "Q5",
+    "name": "انتقالات",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "cuts_detected",
+      "value": 0,
+      "threshold": "معلومة",
+      "pass": true
+     },
+     {
+      "metric": "black_at_cut",
+      "value": 0,
+      "threshold": "==0",
+      "pass": true
+     },
+     {
+      "metric": "flash_frames",
+      "value": 0,
+      "threshold": "==0",
+      "pass": true
+     },
+     {
+      "metric": "cuts_per_min",
+      "value": 0.0,
+      "threshold": "<=30",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "cuts_detected": 0,
+     "black_at_cut": 0,
+     "flash_frames": 0,
+     "cuts_per_min": 0.0
+    },
+    "proof": {
+     "cut_times_s": []
+    }
+   },
+   {
+    "id": "Q6",
+    "name": "زوم",
+    "pass": false,
+    "score": 7.5,
+    "acceptance": [
+     {
+      "metric": "median_zoom_pct_s",
+      "value": 0.0,
+      "threshold": "|rate|<=0.4 أو 0.4..10",
+      "pass": true
+     },
+     {
+      "metric": "sign_consistency",
+      "value": 0.5,
+      "threshold": ">=0.7",
+      "pass": false
+     },
+     {
+      "metric": "zoom_jerk_pct_s",
+      "value": 0.995,
+      "threshold": "<=8",
+      "pass": true
+     },
+     {
+      "metric": "pairs_measured",
+      "value": 17,
+      "threshold": ">=3",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_rate": 0.0,
+     "sign_consistency": 0.5,
+     "jerk": 0.995
+    },
+    "proof": {
+     "rates_pct_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.98,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "Q7",
+    "name": "كابشن آمن",
+    "pass": true,
+    "score": 10.0,
+    "acceptance": [
+     {
+      "metric": "caption_score",
+      "value": 10.0,
+      "threshold": ">=6",
+      "pass": true
+     },
+     {
+      "metric": "caption_present_ratio",
+      "value": 0.81,
+      "threshold": ">=0.5",
+      "pass": true
+     },
+     {
+      "metric": "bottom_margin_edge",
+      "value": 0.0,
+      "threshold": "<=0.05",
+      "pass": true
+     },
+     {
+      "metric": "top_margin_edge",
+      "value": 0.0,
+      "threshold": "<=0.08",
+      "pass": true
+     }
+    ],
+    "measured": {
+     "caption_score": 10.0,
+     "caption_present_ratio": 0.81,
+     "bottom_margin_edge": 0.0,
+     "top_margin_edge": 0.0,
+     "median_caption_edge": 0.0114
+    },
+    "proof": {}
+   }
+  ],
+  "passed": [
+   "Q3",
+   "Q5",
+   "Q7"
+  ],
+  "failed": [
+   "Q1",
+   "Q2",
+   "Q4",
+   "Q6"
+  ],
+  "overall_pass": false,
+  "rubric_overall": 6.08,
+  "method": "قياس فريمات RGB/رمادية + عينات صوتية، عتبات معلنة، لا مراجع"
+ }
+}

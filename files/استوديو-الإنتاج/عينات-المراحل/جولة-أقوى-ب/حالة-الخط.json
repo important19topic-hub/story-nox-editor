@@ -1,0 +1,137 @@
+{
+  "stages": [
+    {
+      "name": "motion",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 109.01,
+      "fingerprint": "2fa8829324fa2464",
+      "skipped_resume": true,
+      "result": {
+        "median_subject_box_rel": [
+          0.1739,
+          0.0845,
+          0.7972,
+          0.3105
+        ],
+        "mean_conf": 0.023
+      }
+    },
+    {
+      "name": "broll",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.1,
+      "fingerprint": "9f1140129e33bfe4",
+      "skipped_resume": false,
+      "result": {
+        "subject_box_px": [
+          125,
+          108,
+          573,
+          397
+        ],
+        "placement": {
+          "mode": "window",
+          "x": 115,
+          "y": 550,
+          "width": 489,
+          "height": 275,
+          "border": 4,
+          "bottom": 829,
+          "caption_zone_top": 870,
+          "gap_to_caption_px": 41,
+          "overlap_px": 0,
+          "strategy": "نافذة 68% تتجنب 2 عائقًا والكابشن"
+        },
+        "window_s": [
+          1.2,
+          4.4
+        ],
+        "caption_zone_top": 870,
+        "face_detector": {
+          "cv2_installed": false,
+          "haar_cascades_found": [],
+          "usable": false,
+          "fallback": "صندوق موضوع بالحركة (motion_subject_boxes)"
+        }
+      }
+    },
+    {
+      "name": "color_frame",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 49.58,
+      "fingerprint": "580206d526f161a4",
+      "skipped_resume": false,
+      "result": {
+        "stats_median": {
+          "mean_luma": 0.1308,
+          "mean_saturation": 0.037,
+          "black_clip_pct": 0.15,
+          "white_clip_pct": 0.0,
+          "frames_sampled": 3,
+          "sample_times": [
+            0.5,
+            1.5,
+            2.5
+          ]
+        },
+        "grade": "eq=brightness=0.050:gamma=1.00,eq=contrast=1.12:saturation=0.62,colorbalance=bs=0.10:bm=0.04:rs=-0.05:rh=0.03,curves=all='0/0.03 0.25/0.22 0.75/0.78 1/0.98',vignette=angle=0.42",
+        "grade_info": {
+          "brightness": 0.05,
+          "gamma": 1.0,
+          "extra_saturation": 1.0,
+          "reason": "luma=0.1308 white_clip=0.0% black_clip=0.15% sat=0.037"
+        },
+        "before_after": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-أقوى-ب/تلوين-قبل-بعد-v2.jpg"
+      }
+    },
+    {
+      "name": "autoframe",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 55.9,
+      "fingerprint": "8b82537b884a29a6",
+      "skipped_resume": false,
+      "result": {
+        "frames": 72,
+        "fps": 24,
+        "size": [
+          720,
+          1280
+        ],
+        "crop_frac_of_source": 0.316,
+        "center_start": 0.3537,
+        "center_end": 0.1621,
+        "center_min": 0.1621,
+        "center_max": 0.3537,
+        "max_step_per_frame": 0.01,
+        "subject_inside_crop_ratio": 0.653,
+        "mean_motion_confidence": 0.172,
+        "median_subject_box": [
+          0.0741,
+          0.0,
+          0.3669,
+          1.0
+        ],
+        "audio_preserved": false
+      }
+    },
+    {
+      "name": "proof",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 20.02,
+      "fingerprint": "05776f0043252072",
+      "skipped_resume": false,
+      "result": {
+        "verdict": "pass",
+        "fails": [],
+        "warns": []
+      }
+    }
+  ],
+  "ok": true,
+  "تحذيرات": []
+}

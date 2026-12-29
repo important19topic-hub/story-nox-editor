@@ -1,0 +1,119 @@
+{
+ "schema": "story-nox/timeline@1",
+ "name": "تفريغ وقص",
+ "width": 1080,
+ "height": 1920,
+ "fps": 24,
+ "duration": 13.56,
+ "source_shape": "transcript+cards",
+ "tracks": [
+  {
+   "id": "caption",
+   "kind": "caption",
+   "label": "كابشن",
+   "clips": [
+    {
+     "id": "cap-1",
+     "start": 0.0,
+     "end": 3.04,
+     "label": "سمعت طرق على الباب في نص الليل",
+     "meta": {
+      "words": 7
+     }
+    },
+    {
+     "id": "cap-2",
+     "start": 3.328,
+     "end": 6.228,
+     "label": "سمعت طرقه على الباب في نص الليل",
+     "meta": {
+      "words": 7
+     }
+    },
+    {
+     "id": "cap-3",
+     "start": 6.539,
+     "end": 9.059,
+     "label": "كنت خايف افتح الباب",
+     "meta": {
+      "words": 4
+     }
+    },
+    {
+     "id": "cap-4",
+     "start": 9.42,
+     "end": 13.26,
+     "label": "وبعدها سمعت صوت يناديني من ورلباب",
+     "meta": {
+      "words": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "broll",
+   "kind": "broll",
+   "label": "B-roll",
+   "clips": [
+    {
+     "id": "br-2",
+     "start": 2.0,
+     "end": 4.0,
+     "label": "B-roll: broll-باب.jpg",
+     "src": "عينة-المحرر/broll-باب.jpg"
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "kind": "video",
+   "label": "فيديو",
+   "clips": [
+    {
+     "id": "vid-1",
+     "start": 0.0,
+     "end": 13.56,
+     "label": "الخام"
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "kind": "audio",
+   "label": "صوت",
+   "clips": [
+    {
+     "id": "aud-1",
+     "start": 0.0,
+     "end": 13.56,
+     "label": "حوار الخام"
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "kind": "cut",
+   "label": "قص مقترح",
+   "clips": [
+    {
+     "id": "cut-1",
+     "start": 0.0,
+     "end": 3.04,
+     "label": "قص مقترح: جملة مكررة",
+     "meta": {
+      "reason": "تطابق 98% مع جملة لاحقة؛ تُبقى الأخيرة",
+      "confidence": 0.98,
+      "text": "سمعت طرق على الباب في نص الليل"
+     }
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "source": "sample",
+ "video_url": "/media/sample.mp4"
+}

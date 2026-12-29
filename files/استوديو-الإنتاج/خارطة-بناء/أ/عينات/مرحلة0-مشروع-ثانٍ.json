@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "name": "مشروع مرحلة صفر — لا تفتح الباب",
+  "timeline": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك1",
+            "kind": "video",
+            "source": "خام/راوي.mp4",
+            "timeline_start": 0.0,
+            "source_in": 1.25,
+            "source_out": 9.5,
+            "duration": null,
+            "text": "",
+            "opacity": 0.85,
+            "gain_db": -3.5,
+            "scale": 0.5
+          },
+          {
+            "id": "ك2",
+            "kind": "image",
+            "source": "أصول/باب.png",
+            "timeline_start": 9.5,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 2.123456,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "بي-رول",
+        "kind": "video",
+        "z_order": 10,
+        "muted": false,
+        "hidden": true,
+        "clips": [
+          {
+            "id": "ك3",
+            "kind": "video",
+            "source": "أصول/ممر.mp4",
+            "timeline_start": 2.0,
+            "source_in": 0.5,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "صوت",
+        "kind": "audio",
+        "z_order": 0,
+        "muted": true,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك4",
+            "kind": "audio",
+            "source": "أصول/ضربة.wav",
+            "timeline_start": 4.75,
+            "source_in": 0.0,
+            "source_out": 1.5,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 6.25,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك5",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 1.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 2.0,
+            "text": "من الذي خرج تلك الليلة؟",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

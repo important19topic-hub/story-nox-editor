@@ -1,0 +1,227 @@
+reuse raw+asr 175.58
+ASR sentences=40 WER=0.05 glossary={'version': 1, 'corrections_count': 0, 'corrections': [], 'low_confidence_threshold': 0.6, 'low_confidence_words': [{'sentence_index': 0, 'word': 'طرقة', 'start': 0.5, 'end': 1.28, 'prob': 0.537}, {'sentence_index': 3, 'word': 'ورا', 'start': 13.405, 'end': 13.865, 'prob': 0.48}, {'sentence_index': 4, 'word': 'طرقة', 'start': 17.486, 'end': 18.306, 'prob': 0.556}, {'sentence_index': 6, 'word': 'ورا', 'start': 27.015, 'end': 27.455, 'prob': 0.485}, {'sentence_index': 7, 'word': 'ورا', 'start': 35.35, 'end': 35.81, 'prob': 0.477}, {'sentence_index': 8, 'word': 'طرقة', 'start': 37.371, 'end': 38.131, 'prob': 0.536}, {'sentence_index': 10, 'word': 'ورا', 'start': 47.425, 'end': 47.905, 'prob': 0.471}, {'sentence_index': 11, 'word': 'طرقة', 'start': 49.857, 'end': 50.637, 'prob': 0.587}, {'sentence_index': 14, 'word': 'ورا', 'start': 64.548, 'end': 65.008, 'prob': 0.482}, {'sentence_index': 17, 'word': 'ورا', 'start': 79.435, 'end': 79.915, 'prob': 0.483}, {'sentence_index': 18, 'word': 'طرقة', 'start': 81.547, 'end': 82.347, 'prob': 0.582}, {'sentence_index': 21, 'word': 'ورا', 'start': 95.455, 'end': 95.915, 'prob': 0.483}, {'sentence_index': 24, 'word': 'ورا', 'start': 107.485, 'end': 107.925, 'prob': 0.481}, {'sentence_index': 27, 'word': 'ورا', 'start': 123.356, 'end': 123.816, 'prob': 0.477}, {'sentence_index': 28, 'word': 'طرقة', 'start': 125.554, 'end': 126.354, 'prob': 0.549}, {'sentence_index': 30, 'word': 'ورا', 'start': 136.275, 'end': 136.735, 'prob': 0.485}, {'sentence_index': 31, 'word': 'طرقة', 'start': 138.746, 'end': 139.546, 'prob': 0.507}, {'sentence_index': 33, 'word': 'ورا', 'start': 149.255, 'end': 149.735, 'prob': 0.479}, {'sentence_index': 34, 'word': 'طرقة', 'start': 151.277, 'end': 152.057, 'prob': 0.563}, {'sentence_index': 36, 'word': 'ورا', 'start': 160.965, 'end': 161.425, 'prob': 0.482}, {'sentence_index': 39, 'word': 'ورا', 'start': 174.355, 'end': 174.815, 'prob': 0.475}]}
+proposals=46 dups=4 planted=4 tp=4 fp=0 keeps=14
+{
+ "خام": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ج/خام-صعب-طويل.mp4",
+ "مدة_الخام": 175.58,
+ "جمل_مزروعة": 40,
+ "proof_الخام": {
+  "verdict": "fail",
+  "درجة": 4.7,
+  "سواد": [
+   [
+    70.23,
+    73.23
+   ]
+  ],
+  "تجميد": [
+   [
+    70.23,
+    73.23
+   ]
+  ],
+  "أطول_صمت": 5.08
+ },
+ "تفريغ": {
+  "جمل": 40,
+  "WER": 0.05,
+  "قاموس": {
+   "version": 1,
+   "corrections_count": 0,
+   "corrections": [],
+   "low_confidence_threshold": 0.6,
+   "low_confidence_words": [
+    {
+     "sentence_index": 0,
+     "word": "طرقة",
+     "start": 0.5,
+     "end": 1.28,
+     "prob": 0.537
+    },
+    {
+     "sentence_index": 3,
+     "word": "ورا",
+     "start": 13.405,
+     "end": 13.865,
+     "prob": 0.48
+    },
+    {
+     "sentence_index": 4,
+     "word": "طرقة",
+     "start": 17.486,
+     "end": 18.306,
+     "prob": 0.556
+    },
+    {
+     "sentence_index": 6,
+     "word": "ورا",
+     "start": 27.015,
+     "end": 27.455,
+     "prob": 0.485
+    },
+    {
+     "sentence_index": 7,
+     "word": "ورا",
+     "start": 35.35,
+     "end": 35.81,
+     "prob": 0.477
+    },
+    {
+     "sentence_index": 8,
+     "word": "طرقة",
+     "start": 37.371,
+     "end": 38.131,
+     "prob": 0.536
+    },
+    {
+     "sentence_index": 10,
+     "word": "ورا",
+     "start": 47.425,
+     "end": 47.905,
+     "prob": 0.471
+    },
+    {
+     "sentence_index": 11,
+     "word": "طرقة",
+     "start": 49.857,
+     "end": 50.637,
+     "prob": 0.587
+    },
+    {
+     "sentence_index": 14,
+     "word": "ورا",
+     "start": 64.548,
+     "end": 65.008,
+     "prob": 0.482
+    },
+    {
+     "sentence_index": 17,
+     "word": "ورا",
+     "start": 79.435,
+     "end": 79.915,
+     "prob": 0.483
+    },
+    {
+     "sentence_index": 18,
+     "word": "طرقة",
+     "start": 81.547,
+     "end": 82.347,
+     "prob": 0.582
+    },
+    {
+     "sentence_index": 21,
+     "word": "ورا",
+     "start": 95.455,
+     "end": 95.915,
+     "prob": 0.483
+    },
+    {
+     "sentence_index": 24,
+     "word": "ورا",
+     "start": 107.485,
+     "end": 107.925,
+     "prob": 0.481
+    },
+    {
+     "sentence_index": 27,
+     "word": "ورا",
+     "start": 123.356,
+     "end": 123.816,
+     "prob": 0.477
+    },
+    {
+     "sentence_index": 28,
+     "word": "طرقة",
+     "start": 125.554,
+     "end": 126.354,
+     "prob": 0.549
+    },
+    {
+     "sentence_index": 30,
+     "word": "ورا",
+     "start": 136.275,
+     "end": 136.735,
+     "prob": 0.485
+    },
+    {
+     "sentence_index": 31,
+     "word": "طرقة",
+     "start": 138.746,
+     "end": 139.546,
+     "prob": 0.507
+    },
+    {
+     "sentence_index": 33,
+     "word": "ورا",
+     "start": 149.255,
+     "end": 149.735,
+     "prob": 0.479
+    },
+    {
+     "sentence_index": 34,
+     "word": "طرقة",
+     "start": 151.277,
+     "end": 152.057,
+     "prob": 0.563
+    },
+    {
+     "sentence_index": 36,
+     "word": "ورا",
+     "start": 160.965,
+     "end": 161.425,
+     "prob": 0.482
+    },
+    {
+     "sentence_index": 39,
+     "word": "ورا",
+     "start": 174.355,
+     "end": 174.815,
+     "prob": 0.475
+    }
+   ]
+  }
+ },
+ "كشف_المكرر": {
+  "مزروع": 4,
+  "مكتشف_صحيح": 4,
+  "إنذار_كاذب": 0,
+  "اقتراحات_كلية": 46
+ },
+ "قص": {
+  "مديات_إبقاء": 14,
+  "مدة_متوقعة": 145.28,
+  "مدة_فعلية": 145.37
+ },
+ "كابشن": {
+  "جمل_مفتاحية": 10,
+  "أحداث": 27
+ },
+ "تغطية_سواد": [
+  53.34,
+  56.0
+ ],
+ "علو_نهائي": {
+  "LUFS": -17.4,
+  "ذروة_dBTP": -1.36,
+  "كسب_dB": 6.36,
+  "محاولات_قياس": 3,
+  "محدود_بالذروة": true,
+  "قبل": {
+   "LUFS": -24.0,
+   "ذروة_dBTP": -6.13
+  }
+ },
+ "proof_نهائي": {
+  "verdict": "pass",
+  "درجة": 8.8,
+  "تحذيرات": [
+   "ذروة قريبة من الحد: -1.36 dBTP"
+  ],
+  "أسباب_فشل": [],
+  "سواد_متبقٍ": [],
+  "تجميد_متبقٍ": [],
+  "أطول_صمت": 1.9
+ },
+ "نهائي": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ج/نهائي-تدريب-صعب.mp4",
+ "زمن_التشغيل_ثانية": 142.1
+}

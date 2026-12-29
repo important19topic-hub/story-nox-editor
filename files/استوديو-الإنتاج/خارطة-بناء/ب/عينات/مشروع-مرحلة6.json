@@ -1,0 +1,1 @@
+{"scenes": [{"type": "title", "duration": 4.0, "keyframes": [{"t": 0, "y": 40}, {"t": 0.6, "y": 0}], "motion": "ease_out_cubic"}, {"type": "caption", "duration": 4.0}]}

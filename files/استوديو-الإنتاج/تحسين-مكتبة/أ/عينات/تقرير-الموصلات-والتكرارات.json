@@ -1,0 +1,137 @@
+{
+  "describe": {
+    "probe": {
+      "name": "local_ffprobe",
+      "auth": "local",
+      "input_schema": {
+        "path": "str"
+      },
+      "output_schema": {
+        "duration_s": "number",
+        "streams": "list"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "missing_input",
+        "timeout",
+        "connector_error"
+      ],
+      "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+      "timeout_s": 60.0
+    },
+    "video_generation": {
+      "name": "legacy:runway",
+      "auth": "explicit_permission_per_call",
+      "input_schema": {
+        "role": "str",
+        "explicit_permission": "bool?"
+      },
+      "output_schema": {
+        "allowed": "bool",
+        "connector": "str"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "blocked_no_permission",
+        "connector_error"
+      ],
+      "fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+      "timeout_s": 60.0
+    },
+    "transcription": {
+      "name": "legacy:descript",
+      "auth": "explicit_permission_per_call",
+      "input_schema": {
+        "role": "str",
+        "explicit_permission": "bool?"
+      },
+      "output_schema": {
+        "allowed": "bool",
+        "connector": "str"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "blocked_no_permission",
+        "connector_error"
+      ],
+      "fallback": "تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS",
+      "timeout_s": 60.0
+    }
+  },
+  "probe_ok": {
+    "ok": true,
+    "connector": "local_ffprobe",
+    "output": {
+      "duration_s": 5.5,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 360,
+          "height": 640
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ]
+    },
+    "error": "",
+    "failure_mode": "",
+    "fallback": "",
+    "elapsed_s": 0.065
+  },
+  "probe_missing": {
+    "ok": false,
+    "connector": "local_ffprobe",
+    "output": {},
+    "error": "ملف غير موجود: /home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تحسين-مكتبة/أ/عينات/لا-يوجد.mp4",
+    "failure_mode": "missing_input",
+    "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+    "elapsed_s": 0.0
+  },
+  "paid_blocked": {
+    "ok": false,
+    "connector": "legacy:runway",
+    "output": {},
+    "error": "Runway مدفوع والبوابة تمنع الاستدعاء افتراضيًا؛ يلزم إذن صريح لهذا الاستدعاء، وإلا البديل المحلي: ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+    "failure_mode": "blocked_no_permission",
+    "fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+    "elapsed_s": 0.001
+  },
+  "iteration_summary": {
+    "iterations": 2,
+    "passed": 1,
+    "failed": 1,
+    "labels": [
+      "معيار-مدة-خاطئ",
+      "معيار-صحيح"
+    ]
+  },
+  "comparison": {
+    "from_iteration": 1,
+    "to_iteration": 2,
+    "ok_from": false,
+    "ok_to": true,
+    "flipped": {
+      "duration_s": {
+        "from": false,
+        "to": true
+      }
+    },
+    "measured_from": {
+      "duration_s": 5.5,
+      "size_bytes": 51287,
+      "width": 360,
+      "height": 640,
+      "has_audio": true
+    },
+    "measured_to": {
+      "duration_s": 5.5,
+      "size_bytes": 51287,
+      "width": 360,
+      "height": 640,
+      "has_audio": true
+    }
+  }
+}

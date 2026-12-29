@@ -1,0 +1,129 @@
+{
+  "schema": "story-nox-unified/2",
+  "name": "عينة-دمج-موحد-أ",
+  "timeline": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "خام-1",
+            "kind": "video",
+            "source": "خام-عينة.mp4",
+            "timeline_start": 0.0,
+            "source_in": 0.0,
+            "source_out": 6.0,
+            "duration": 6.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "تراكب",
+        "kind": "video",
+        "z_order": 10,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "باب",
+            "kind": "image",
+            "source": "بطاقة-باب.png",
+            "timeline_start": 0.4,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 5.2,
+            "text": "",
+            "opacity": 0.96,
+            "gain_db": 0.0,
+            "scale": 0.62
+          }
+        ]
+      },
+      {
+        "id": "كابشن",
+        "kind": "caption",
+        "z_order": 20,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "ك1",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 0.3,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.8,
+            "text": "لا تفتح **الباب**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "ك2",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 2.3,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.8,
+            "text": "**الطرقة** لا ترد",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "ك3",
+            "kind": "text",
+            "source": "",
+            "timeline_start": 4.3,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.6,
+            "text": "الصوت يعرف **اسمك**",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "horror_cold",
+  "captions": {
+    "font_scale": 1.0
+  },
+  "audio": {},
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  },
+  "notes": [],
+  "broll": [],
+  "house_spec": {},
+  "edit_requests": [
+    {
+      "text": "راجع توقيت كلمة الباب",
+      "at_seconds": 0.3,
+      "target": "caption",
+      "status": "open"
+    }
+  ],
+  "approvals": {},
+  "provenance": {
+    "converted_from": "sample",
+    "warnings": []
+  }
+}

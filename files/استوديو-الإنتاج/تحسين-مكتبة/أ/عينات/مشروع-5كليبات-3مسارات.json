@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "name": "عينة-5كليبات-3مسارات",
+  "timeline": {
+    "width": 360,
+    "height": 640,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "أساس-1",
+            "kind": "video",
+            "source": "أساس.mp4",
+            "timeline_start": 0.0,
+            "source_in": 0.0,
+            "source_out": 3.0,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "أساس-2",
+            "kind": "video",
+            "source": "أساس.mp4",
+            "timeline_start": 2.5,
+            "source_in": 3.0,
+            "source_out": 6.0,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "تراكب",
+        "kind": "video",
+        "z_order": 10,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "أحمر",
+            "kind": "video",
+            "source": "تراكب.mp4",
+            "timeline_start": 1.0,
+            "source_in": 0.0,
+            "source_out": 2.0,
+            "duration": null,
+            "text": "",
+            "opacity": 0.85,
+            "gain_db": 0.0,
+            "scale": 0.6
+          },
+          {
+            "id": "بطاقة",
+            "kind": "image",
+            "source": "بطاقة.png",
+            "timeline_start": 3.5,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.5,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 0.8
+          }
+        ]
+      },
+      {
+        "id": "صوت",
+        "kind": "audio",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "نغمة",
+            "kind": "audio",
+            "source": "صوت.wav",
+            "timeline_start": 0.5,
+            "source_in": 0.0,
+            "source_out": 4.5,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": -12.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

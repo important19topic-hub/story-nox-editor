@@ -1,0 +1,266 @@
+{
+ "الجولة": "تالية ب — تايملاين وواجهة، B-roll وتلوين وAuto Frame، موشن بسيط",
+ "فحوص": [
+  {
+   "فحص": "HTTP الصفحة",
+   "ناجح": true,
+   "تفصيل": "code=200"
+  },
+  {
+   "فحص": "HTTP مسارات التايملاين",
+   "ناجح": true,
+   "تفصيل": "['caption', 'broll', 'video', 'audio', 'cut']"
+  },
+  {
+   "فحص": "HTTP المشروع الأولي",
+   "ناجح": true,
+   "تفصيل": "0"
+  },
+  {
+   "فحص": "ترتيب + حفظ تلقائي على القرص",
+   "ناجح": true,
+   "تفصيل": "rev=1 bak=0"
+  },
+  {
+   "فحص": "حذف لقطة",
+   "ناجح": true,
+   "تفصيل": ""
+  },
+  {
+   "فحص": "استبدال لقطة بموضعها",
+   "ناجح": true,
+   "تفصيل": "../مكتبة-ملحقات-Story-Nox/03-الصور-وB-roll/فيديو-B-roll/شموع-في-الظلام_pexels-855640.mp4"
+  },
+  {
+   "فحص": "إضافة لقطة",
+   "ناجح": true,
+   "تفصيل": "8.4"
+  },
+  {
+   "فحص": "تحديث انتقالات",
+   "ناجح": true,
+   "تفصيل": "7"
+  },
+  {
+   "فحص": "رفض عملية غير صالحة /api/project/move",
+   "ناجح": true,
+   "تفصيل": "400"
+  },
+  {
+   "فحص": "رفض عملية غير صالحة /api/project/delete",
+   "ناجح": true,
+   "تفصيل": "400"
+  },
+  {
+   "فحص": "رفض عملية غير صالحة /api/project/replace",
+   "ناجح": true,
+   "تفصيل": "400"
+  },
+  {
+   "فحص": "رفض عملية غير صالحة /api/notes",
+   "ناجح": true,
+   "تفصيل": "400"
+  },
+  {
+   "فحص": "لا حفظ عند الفشل",
+   "ناجح": true,
+   "تفصيل": "7"
+  },
+  {
+   "فحص": "ملاحظة M بمعرّف لقطة",
+   "ناجح": true,
+   "تفصيل": "{'id': '4999ff41', 'time': 3.0, 'text': 'هنا الطرقة — راجع الصوت', 'clip_id': 'c1', 'created_at': '2026-12-19T20:38:36+03:00'}"
+  },
+  {
+   "فحص": "بروكسي Range",
+   "ناجح": true,
+   "تفصيل": "206"
+  },
+  {
+   "فحص": "بناء تايملاين بانتقالات",
+   "ناجح": true,
+   "تفصيل": "{'out': '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ب/تايملاين-محرر.mp4', 'order': ['غابة ضباب', 'ممر وميض', 'هاتف يرن', 'قمر'], 'colors': ['سينمائي', 'رعب-بارد-محسّن', 'رعب-بارد', 'أبيض-وأسود'], 'transitions': ['whip', 'zoom', 'slide'], 'transition_s': 0.4, 'expected_duration_s': 8.4, 'actual_duration_s': 8.442}"
+  },
+  {
+   "فحص": "B-roll بلا تقاطع وجه/كابشن",
+   "ناجح": true,
+   "تفصيل": "{'x': 115, 'y': 542, 'width': 489, 'height': 275, 'border': 4, 'bottom': 821, 'caption_zone_top': 870, 'gap_to_caption_px': 49, 'face_box': [230, 180, 490, 520], 'face_overlap_px': 0, 'strategy': 'أسفل الوجه فوق الكابشن بعرض 68%'}"
+  },
+  {
+   "فحص": "عنوان حركي مركّب",
+   "ناجح": true,
+   "تفصيل": "1270932"
+  },
+  {
+   "فحص": "انتقال fade",
+   "ناجح": true,
+   "تفصيل": "fade"
+  },
+  {
+   "فحص": "انتقال whip",
+   "ناجح": true,
+   "تفصيل": "whip"
+  },
+  {
+   "فحص": "انتقال zoom",
+   "ناجح": true,
+   "تفصيل": "zoom"
+  },
+  {
+   "فحص": "انتقال slide",
+   "ناجح": true,
+   "تفصيل": "slide"
+  },
+  {
+   "فحص": "Auto Frame منعم (خطوة قصوى محدودة)",
+   "ناجح": true,
+   "تفصيل": "{'frames': 96, 'fps': 24, 'size': [720, 1280], 'source_start': 1.0, 'center_start': 0.554, 'center_end': 0.5893, 'center_min': 0.554, 'center_max': 0.6221, 'max_step_per_frame': 0.012, 'mean_motion_confidence': 0.971, 'audio_preserved': True}"
+  },
+  {
+   "فحص": "تلوين قبل/بعد ولوحة presets",
+   "ناجح": true,
+   "تفصيل": "{'قبل': {'mean_luma': 0.2228, 'mean_saturation': 0.0945, 'black_clip_pct': 0.67, 'white_clip_pct': 0.26}, 'بعد': {'mean_luma': 0.1893, 'mean_saturation': 0.0482, 'black_clip_pct': 0.0, 'white_clip_pct': 0.0}}"
+  },
+  {
+   "فحص": "بوابة دفع Runway محظورة افتراضيًا",
+   "ناجح": true,
+   "تفصيل": ""
+  },
+  {
+   "فحص": "proof العينة النهائية",
+   "ناجح": true,
+   "تفصيل": "{'verdict': 'pass', 'fails': [], 'warns': []}"
+  },
+  {
+   "فحص": "proof Auto Frame",
+   "ناجح": true,
+   "تفصيل": "{'verdict': 'pass', 'fails': [], 'warns': []}"
+  }
+ ],
+ "كلها_ناجحة": true,
+ "المشروع": {
+  "ملف": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ب/مشروع-العينة.json",
+  "revision": 7,
+  "ترتيب": [
+   "غابة ضباب",
+   "ممر وميض",
+   "هاتف يرن",
+   "قمر"
+  ],
+  "تلوين": [
+   "سينمائي",
+   "رعب-بارد-محسّن",
+   "رعب-بارد",
+   "أبيض-وأسود"
+  ],
+  "انتقالات": [
+   "whip",
+   "zoom",
+   "slide"
+  ]
+ },
+ "بناء_التايملاين": {
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ب/تايملاين-محرر.mp4",
+  "order": [
+   "غابة ضباب",
+   "ممر وميض",
+   "هاتف يرن",
+   "قمر"
+  ],
+  "colors": [
+   "سينمائي",
+   "رعب-بارد-محسّن",
+   "رعب-بارد",
+   "أبيض-وأسود"
+  ],
+  "transitions": [
+   "whip",
+   "zoom",
+   "slide"
+  ],
+  "transition_s": 0.4,
+  "expected_duration_s": 8.4,
+  "actual_duration_s": 8.442
+ },
+ "broll": {
+  "placement": {
+   "x": 115,
+   "y": 542,
+   "width": 489,
+   "height": 275,
+   "border": 4,
+   "bottom": 821,
+   "caption_zone_top": 870,
+   "gap_to_caption_px": 49,
+   "face_box": [
+    230,
+    180,
+    490,
+    520
+   ],
+   "face_overlap_px": 0,
+   "strategy": "أسفل الوجه فوق الكابشن بعرض 68%"
+  },
+  "broll_window_seconds": [
+   1.0,
+   4.2
+  ],
+  "broll_source_start": 2.0,
+  "color_preset": "أصل",
+  "brightness_adjust": 0.0,
+  "base_frame_stats": {
+   "mean_luma": 0.4556,
+   "mean_saturation": 0.0316,
+   "black_clip_pct": 0.0,
+   "white_clip_pct": 0.0
+  }
+ },
+ "autoframe": {
+  "frames": 96,
+  "fps": 24,
+  "size": [
+   720,
+   1280
+  ],
+  "source_start": 1.0,
+  "center_start": 0.554,
+  "center_end": 0.5893,
+  "center_min": 0.554,
+  "center_max": 0.6221,
+  "max_step_per_frame": 0.012,
+  "mean_motion_confidence": 0.971,
+  "audio_preserved": true
+ },
+ "تلوين_قبل_بعد": {
+  "صورة": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/جولة-تالية-ب/تلوين-قبل-بعد.jpg",
+  "preset": "رعب-بارد-محسّن",
+  "ثانية_الإطار": 1.2,
+  "تصحيح_سطوع_تكيفي": 0.034,
+  "فلتر": "eq=brightness=0.034,eq=contrast=1.12:saturation=0.62,colorbalance=bs=0.10:bm=0.04:rs=-0.05:rh=0.03,curves=all='0/0.03 0.25/0.22 0.75/0.78 1/0.98',vignette=angle=0.42",
+  "قبل": {
+   "mean_luma": 0.2228,
+   "mean_saturation": 0.0945,
+   "black_clip_pct": 0.67,
+   "white_clip_pct": 0.26
+  },
+  "بعد": {
+   "mean_luma": 0.1893,
+   "mean_saturation": 0.0482,
+   "black_clip_pct": 0.0,
+   "white_clip_pct": 0.0
+  }
+ },
+ "proof_نهائي": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "proof_autoframe": {
+  "verdict": "pass",
+  "حكم": "ناجح",
+  "أسباب_الفشل": [],
+  "تحذيرات": []
+ },
+ "استهلاك_مدفوع": "لا شيء — كل التنفيذ محلي ffmpeg/PIL"
+}

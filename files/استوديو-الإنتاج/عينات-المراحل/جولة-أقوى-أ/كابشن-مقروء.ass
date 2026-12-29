@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV, BorderStyle, Outline, Shadow
+Style: Cap,Cairo,61,&H00FFFFFF,&H0000D7FF,&H00000000,&H50000000,-1,2,43,94,269,1,5,2
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:00.93,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}سمعت{\r} طرقة على
+Dialogue: 0,0:00:00.93,0:00:01.65,Cap,,0,0,0,,سمعت {\c&H0000D7FF&\fscx112\fscy112}طرقة{\r} على
+Dialogue: 0,0:00:01.65,0:00:01.83,Cap,,0,0,0,,سمعت طرقة {\c&H0000D7FF&\fscx112\fscy112}على{\r}
+Dialogue: 0,0:00:01.83,0:00:02.19,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}الباب{\r} في
+Dialogue: 0,0:00:02.19,0:00:02.43,Cap,,0,0,0,,الباب {\c&H0000D7FF&\fscx112\fscy112}في{\r}
+Dialogue: 0,0:00:02.43,0:00:02.77,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}نص{\r} الليل
+Dialogue: 0,0:00:02.77,0:00:03.46,Cap,,0,0,0,,نص {\c&H0000D7FF&\fscx112\fscy112}الليل{\r}
+Dialogue: 0,0:00:03.46,0:00:04.02,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}كنت{\r} خايف
+Dialogue: 0,0:00:04.02,0:00:05.30,Cap,,0,0,0,,كنت {\c&H0000D7FF&\fscx112\fscy112}خايف{\r}
+Dialogue: 0,0:00:05.30,0:00:05.64,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}أفتح{\r} الباب
+Dialogue: 0,0:00:05.64,0:00:06.34,Cap,,0,0,0,,أفتح {\c&H0000D7FF&\fscx112\fscy112}الباب{\r}
+Dialogue: 0,0:00:06.34,0:00:07.12,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}وبعدها{\r} سمعت صوت
+Dialogue: 0,0:00:07.12,0:00:07.80,Cap,,0,0,0,,وبعدها {\c&H0000D7FF&\fscx112\fscy112}سمعت{\r} صوت
+Dialogue: 0,0:00:07.80,0:00:08.28,Cap,,0,0,0,,وبعدها سمعت {\c&H0000D7FF&\fscx112\fscy112}صوت{\r}
+Dialogue: 0,0:00:08.28,0:00:09.08,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}يناديني{\r} من
+Dialogue: 0,0:00:09.08,0:00:09.38,Cap,,0,0,0,,يناديني {\c&H0000D7FF&\fscx112\fscy112}من{\r}
+Dialogue: 0,0:00:09.38,0:00:09.72,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}ورا{\r} الباب
+Dialogue: 0,0:00:09.72,0:00:10.52,Cap,,0,0,0,,ورا {\c&H0000D7FF&\fscx112\fscy112}الباب{\r}

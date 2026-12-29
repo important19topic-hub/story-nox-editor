@@ -1,0 +1,83 @@
+{
+  "مرحلة": 3,
+  "عنوان": "طبقة موصلات",
+  "definition_of_done": "تسجيل/استدعاء/تبديل، فشل منظم بلا انهيار، موصلان حقيقيان محليان، مدفوع محظور بلا إذن",
+  "فحوص": [
+    {
+      "فحص": "سجل الموصلات يصف كل موصل (name/auth/schemas/failure)",
+      "ناجح": true,
+      "تفصيل": "['loudness', 'probe', 'render', 'transcription', 'video_generation']"
+    },
+    {
+      "فحص": "تسجيل واستدعاء وتبديل تنفيذ دون تغيير المستدعي",
+      "ناجح": true,
+      "تفصيل": "({'echo': 'باب', 'version': 1}, {'echo': 'باب', 'version': 2})"
+    },
+    {
+      "فحص": "موصل حقيقي محلي (ffprobe) يستدعى وينجح",
+      "ناجح": true,
+      "تفصيل": "{'duration_s': 3.0, 'streams': [{'codec_name': 'h264', 'codec_type': 'video', 'width': 640, 'height': 360}, {'codec_name': 'aac', 'codec_type': 'audio'}]}"
+    },
+    {
+      "فحص": "موصل حقيقي محلي ثانٍ (قياس علو ب) ينجح",
+      "ناجح": true,
+      "تفصيل": "{'LUFS': -15.78, 'ذروة_dBTP': -9.96}"
+    },
+    {
+      "فحص": "فشل منظم بلا انهيار: ملف مفقود",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'local_ffprobe', 'output': {}, 'error': 'ملف غير موجود: /غير/موجود.mp4', 'failure_mode': 'missing_input', 'fallback': 'قراءة المدة من بيانات المشروع المحفوظة', 'elapsed_s': 0.0}"
+    },
+    {
+      "فحص": "فشل منظم بلا انهيار: مدخل غير صالح",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'local_ffprobe', 'output': {}, 'error': 'مدخل path نوعه يجب أن يكون str', 'failure_mode': 'invalid_input', 'fallback': 'قراءة المدة من بيانات المشروع المحفوظة', 'elapsed_s': 0.0}"
+    },
+    {
+      "فحص": "فشل منظم بلا انهيار: مدخل ناقص",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'local_ffprobe', 'output': {}, 'error': 'مدخل إلزامي ناقص: path', 'failure_mode': 'invalid_input', 'fallback': 'قراءة المدة من بيانات المشروع المحفوظة', 'elapsed_s': 0.0}"
+    },
+    {
+      "فحص": "فشل منظم بلا انهيار: موصل ينفجر",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'local_exploding', 'output': {}, 'error': 'RuntimeError: انفجار مقصود للاختبار', 'failure_mode': 'connector_error', 'fallback': 'بديل محلي آمن', 'elapsed_s': 0.0}"
+    },
+    {
+      "فحص": "فشل منظم بلا انهيار: دور غير مسجل",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'role:دور_وهمي', 'output': {}, 'error': 'لا موصل مسجل للدور دور_وهمي', 'failure_mode': 'no_connector', 'fallback': 'تنفيذ محلي داخل الاستوديو', 'elapsed_s': 0.0}"
+    },
+    {
+      "فحص": "العمل يستمر بعد كل الفشل أعلاه",
+      "ناجح": true,
+      "تفصيل": "{'echo': 'ما زلنا نعمل', 'version': 2}"
+    },
+    {
+      "فحص": "مدفوع بلا إذن محظور + بديل محلي مقترح",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'legacy:runway', 'output': {}, 'error': 'Runway مدفوع والبوابة تمنع الاستدعاء افتراضيًا؛ يلزم إذن صريح لهذا الاستدعاء، وإلا البديل المحلي: ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا', 'failure_mode': 'blocked_no_permission', 'fallback': 'ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا', 'elapsed_s': 0.001}"
+    },
+    {
+      "فحص": "مدفوع آخر بلا إذن محظور أيضًا",
+      "ناجح": true,
+      "تفصيل": "{'ok': False, 'connector': 'legacy:descript', 'output': {}, 'error': 'Descript مدفوع والبوابة تمنع الاستدعاء افتراضيًا؛ يلزم إذن صريح لهذا الاستدعاء، وإلا البديل المحلي: تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS', 'failure_mode': 'blocked_no_permission', 'fallback': 'تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS', 'elapsed_s': 0.001}"
+    },
+    {
+      "فحص": "الإذن لكل استدعاء: بوابة فقط بلا تنفيذ خارجي، ولا يُحفظ للاستدعاء التالي",
+      "ناجح": true,
+      "تفصيل": "({'allowed': True, 'connector': 'runway', 'paid': True, 'note': 'اجتاز البوابة فقط؛ التنفيذ الخارجي خارج هذه الطبقة'}, 'blocked_no_permission')"
+    },
+    {
+      "فحص": "لا موصل مدفوع قابل للاستخدام دون إذن في الحالة القائمة",
+      "ناجح": true,
+      "تفصيل": "[('runway', False), ('vidiq', False), ('canva', False), ('descript', False), ('krea', False), ('woopsocial', False)]"
+    }
+  ],
+  "ناجحة": true,
+  "عينات": [
+    "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة3-تقرير-موصلات.json"
+  ],
+  "زمن_ثانية": 0.64,
+  "وقت_الرياض": "2026-12-19T21:23:20+03:00"
+}

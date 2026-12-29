@@ -1,0 +1,295 @@
+{
+  "موصلات": {
+    "probe": {
+      "name": "local_ffprobe",
+      "auth": "local",
+      "input_schema": {
+        "path": "str"
+      },
+      "output_schema": {
+        "duration_s": "number",
+        "streams": "list"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "missing_input",
+        "timeout",
+        "connector_error"
+      ],
+      "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+      "timeout_s": 60.0
+    },
+    "video_generation": {
+      "name": "legacy:runway",
+      "auth": "explicit_permission_per_call",
+      "input_schema": {
+        "role": "str",
+        "explicit_permission": "bool?"
+      },
+      "output_schema": {
+        "allowed": "bool",
+        "connector": "str"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "blocked_no_permission",
+        "connector_error"
+      ],
+      "fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+      "timeout_s": 60.0
+    },
+    "transcription": {
+      "name": "legacy:descript",
+      "auth": "explicit_permission_per_call",
+      "input_schema": {
+        "role": "str",
+        "explicit_permission": "bool?"
+      },
+      "output_schema": {
+        "allowed": "bool",
+        "connector": "str"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "blocked_no_permission",
+        "connector_error"
+      ],
+      "fallback": "تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS",
+      "timeout_s": 60.0
+    },
+    "render": {
+      "name": "local_render",
+      "auth": "local",
+      "input_schema": {
+        "project": "dict",
+        "out": "str",
+        "base_dir": "str?"
+      },
+      "output_schema": {
+        "out": "str",
+        "actual_duration_s": "number"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "missing_input",
+        "connector_error",
+        "timeout"
+      ],
+      "fallback": "رندر مباشر بنموذج-متعدد-المسارات.render",
+      "timeout_s": 60.0
+    },
+    "loudness": {
+      "name": "local_loudness",
+      "auth": "local",
+      "input_schema": {
+        "path": "str"
+      },
+      "output_schema": {
+        "LUFS": "number"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "missing_input",
+        "connector_error"
+      ],
+      "fallback": "قياس loudnorm يدوي بـffmpeg",
+      "timeout_s": 60.0
+    },
+    "echo": {
+      "name": "local_echo_v2",
+      "auth": "local",
+      "input_schema": {
+        "text": "str"
+      },
+      "output_schema": {
+        "echo": "str"
+      },
+      "failure_modes": [
+        "invalid_input",
+        "connector_error"
+      ],
+      "fallback": "تنفيذ محلي داخل الاستوديو",
+      "timeout_s": 60.0
+    },
+    "exploding": {
+      "name": "local_exploding",
+      "auth": "local",
+      "input_schema": {
+        "text": "str"
+      },
+      "output_schema": {},
+      "failure_modes": [
+        "connector_error"
+      ],
+      "fallback": "بديل محلي آمن",
+      "timeout_s": 60.0
+    }
+  },
+  "حالة_قائمة": [
+    {
+      "id": "runway",
+      "name": "Runway",
+      "status": "connected_reserve",
+      "status_ar": "متصل — احتياطي فقط، بلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "video_generation",
+        "video_editing",
+        "image_generation",
+        "audio_sfx",
+        "speech",
+        "upscale",
+        "background_removal"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا"
+    },
+    {
+      "id": "vidiq",
+      "name": "vidIQ",
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "youtube_analytics",
+        "title_ideas"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "تحليل محلي من بيانات القناة المتاحة يدويًا + قواعد العناوين المتعلمة في قواعد-متعلمة.json"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "thumbnail_design",
+        "cover_design"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "توليد الصور المصغرة والأغلفة محليًا بـPillow/ffmpeg داخل الاستوديو"
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "transcription",
+        "text_cutting"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "تفريغ-وقص.py محليًا: faster-whisper بكلمات موقوتة + اقتراحات قص + كابشن ASS"
+    },
+    {
+      "id": "krea",
+      "name": "Krea",
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "image_generation",
+        "broll_generation"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "B-roll من مكتبة الملحقات المحلية ولقطات الفيديو نفسه + تركيب ffmpeg"
+    },
+    {
+      "id": "woopsocial",
+      "name": "WoopSocial",
+      "status": "connected",
+      "status_ar": "متصل — يُستخدم داخل دور المكتب فقط وبلا استهلاك مدفوع دون إذن",
+      "paid": true,
+      "roles": [
+        "social_publishing",
+        "social_scheduling"
+      ],
+      "usable_now_without_permission": false,
+      "reserve_needs_explicit_permission": true,
+      "awaiting_user_connection": false,
+      "local_fallback": "تجهيز المقاطع والأوصاف والهاشتاقات محليًا كملفات جاهزة للنشر اليدوي"
+    },
+    {
+      "id": "agentman_skills",
+      "name": "Agentman Skills",
+      "status": "connected",
+      "status_ar": "متصل — مكتبة مهارات كود",
+      "paid": false,
+      "roles": [
+        "code_skills"
+      ],
+      "usable_now_without_permission": true,
+      "reserve_needs_explicit_permission": false,
+      "awaiting_user_connection": false,
+      "local_fallback": "مهاراتنا المحلية واختبارات النواة"
+    }
+  ],
+  "فشل_مختبر": {
+    "ملف مفقود": {
+      "ok": false,
+      "connector": "local_ffprobe",
+      "output": {},
+      "error": "ملف غير موجود: /غير/موجود.mp4",
+      "failure_mode": "missing_input",
+      "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+      "elapsed_s": 0.0
+    },
+    "مدخل غير صالح": {
+      "ok": false,
+      "connector": "local_ffprobe",
+      "output": {},
+      "error": "مدخل path نوعه يجب أن يكون str",
+      "failure_mode": "invalid_input",
+      "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+      "elapsed_s": 0.0
+    },
+    "مدخل ناقص": {
+      "ok": false,
+      "connector": "local_ffprobe",
+      "output": {},
+      "error": "مدخل إلزامي ناقص: path",
+      "failure_mode": "invalid_input",
+      "fallback": "قراءة المدة من بيانات المشروع المحفوظة",
+      "elapsed_s": 0.0
+    },
+    "موصل ينفجر": {
+      "ok": false,
+      "connector": "local_exploding",
+      "output": {},
+      "error": "RuntimeError: انفجار مقصود للاختبار",
+      "failure_mode": "connector_error",
+      "fallback": "بديل محلي آمن",
+      "elapsed_s": 0.0
+    },
+    "دور غير مسجل": {
+      "ok": false,
+      "connector": "role:دور_وهمي",
+      "output": {},
+      "error": "لا موصل مسجل للدور دور_وهمي",
+      "failure_mode": "no_connector",
+      "fallback": "تنفيذ محلي داخل الاستوديو",
+      "elapsed_s": 0.0
+    }
+  },
+  "مدفوع_بلا_إذن": {
+    "ok": false,
+    "connector": "legacy:runway",
+    "output": {},
+    "error": "Runway مدفوع والبوابة تمنع الاستدعاء افتراضيًا؛ يلزم إذن صريح لهذا الاستدعاء، وإلا البديل المحلي: ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+    "failure_mode": "blocked_no_permission",
+    "fallback": "ffmpeg + محرك الاستوديو المحلي (studio.py / محرر.py / حلول-العوائق.py) للقص والموشن والتركيب والتصدير مجانًا",
+    "elapsed_s": 0.001
+  }
+}

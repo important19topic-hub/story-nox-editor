@@ -1,0 +1,130 @@
+{
+  "stages": [
+    {
+      "name": "مشروع",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "a959575e693cbf2a",
+      "skipped_resume": true,
+      "result": {
+        "next_stage_after_ingest": "transcribe",
+        "pipeline_errors": []
+      }
+    },
+    {
+      "name": "كشف-قص",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "c04ea5f7060731a0",
+      "skipped_resume": true,
+      "result": {
+        "proposals": [
+          {
+            "type": "جملة مكررة",
+            "start": 0.0,
+            "end": 3.04,
+            "reason": "تطابق 100% مع محاولة لاحقة قريبة؛ تُبقى الأخيرة",
+            "confidence": 1.0,
+            "text": "سمعت طرقة على الباب في نص الليل"
+          }
+        ],
+        "keeps": [
+          [
+            3.04,
+            13.56
+          ]
+        ]
+      }
+    },
+    {
+      "name": "كابشن",
+      "ok": true,
+      "attempts": 1,
+      "seconds": 0.0,
+      "fingerprint": "766f2cdf2888fa6f",
+      "skipped_resume": true,
+      "result": {
+        "caption_events": 8,
+        "size": "720x1280",
+        "margin_v_px": 282
+      }
+    },
+    {
+      "name": "صوت",
+      "ok": true,
+      "attempts": 2,
+      "seconds": 17.59,
+      "fingerprint": "80bfe297f44f2917",
+      "skipped_resume": false,
+      "result": {
+        "clean_voice": {
+          "LUFS": -25.83,
+          "ذروة_dBTP": -7.41
+        },
+        "sfx_source": "/home/hatch/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/01-الصوت/doors/door-knock-03.wav",
+        "mix": {
+          "راوي_قبل": {
+            "LUFS": -25.83,
+            "ذروة_dBTP": -7.41
+          },
+          "مؤثر_قبل": {
+            "LUFS": -41.24,
+            "ذروة_dBTP": -13.08
+          },
+          "سقف_المؤثر_LUFS": -37.83,
+          "كسب_المؤثر_dB": 3.41,
+          "موضع_المؤثر_ثانية": 0.93,
+          "ducking": true,
+          "ناتج": {
+            "LUFS": -18.5,
+            "ذروة_dBTP": -1.48,
+            "كسب_dB": 7.19,
+            "محاولات_قياس": 3,
+            "محدود_بالذروة": true,
+            "قبل": {
+              "LUFS": -25.83,
+              "ذروة_dBTP": -7.42
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "رندر",
+      "ok": true,
+      "attempts": 2,
+      "seconds": 22.79,
+      "fingerprint": "99b338fb50b715ad",
+      "skipped_resume": false,
+      "result": {
+        "duration": 10.54
+      }
+    },
+    {
+      "name": "proof",
+      "ok": true,
+      "attempts": 2,
+      "seconds": 20.99,
+      "fingerprint": "7d22f719acac5efa",
+      "skipped_resume": false,
+      "result": {
+        "verdict": "pass",
+        "حكم": "ناجح",
+        "مدة": 10.54,
+        "علو": {
+          "LUFS": -18.56,
+          "ذروة_dBTP": -1.27,
+          "LRA": 1.4
+        },
+        "أسباب_الفشل": [],
+        "تحذيرات": [
+          "ذروة قريبة من الحد: -1.27 dBTP"
+        ]
+      }
+    }
+  ],
+  "ok": true,
+  "تحذيرات": []
+}

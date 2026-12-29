@@ -1,0 +1,27 @@
+{
+  "name": "عينة جولة تالية أ",
+  "clips": [
+    {
+      "path": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/عينات-المراحل/تفريغ-وقص/خام-كلام.mp3",
+      "start": 0.0,
+      "end": 13.56,
+      "role": "main"
+    }
+  ],
+  "style": "horror_cold",
+  "captions": {
+    "font_size": 59
+  },
+  "broll": [],
+  "audio": {
+    "target_lufs": -16,
+    "true_peak": -1.5,
+    "sfx_ceiling_lufs": -28
+  },
+  "notes": [],
+  "export": {
+    "targets": [
+      "draft"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "subject_box_px": [
+  125,
+  108,
+  573,
+  397
+ ],
+ "placement": {
+  "mode": "window",
+  "x": 115,
+  "y": 550,
+  "width": 489,
+  "height": 275,
+  "border": 4,
+  "bottom": 829,
+  "caption_zone_top": 870,
+  "gap_to_caption_px": 41,
+  "overlap_px": 0,
+  "strategy": "نافذة 68% تتجنب 2 عائقًا والكابشن"
+ },
+ "window_s": [
+  1.2,
+  4.4
+ ],
+ "caption_zone_top": 870,
+ "face_detector": {
+  "cv2_installed": false,
+  "haar_cascades_found": [],
+  "usable": false,
+  "fallback": "صندوق موضوع بالحركة (motion_subject_boxes)"
+ }
+}

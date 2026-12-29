@@ -1,0 +1,28 @@
+{
+  "input": "عينة-المحرر/خام-تجريبي.mp4",
+  "output": "عينة-المحرر/عينة-أداة-المونتاج.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "silence": {
+    "enabled": true,
+    "threshold_db": -38,
+    "min_silence": 0.45
+  },
+  "cards": [
+    {
+      "start": 0,
+      "end": 2,
+      "caption": "لا تفتح الباب",
+      "keyword": "الباب",
+      "note": "خطاف"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "caption": "اسمع الطرقة ولا ترد",
+      "keyword": "الطرقة",
+      "broll": "عينة-المحرر/broll-باب.jpg"
+    }
+  ]
+}

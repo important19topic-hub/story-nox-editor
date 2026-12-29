@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "name": "مرحلة2-متعدد",
+  "timeline": {
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "صوت",
+        "kind": "audio",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "نغمة1",
+            "kind": "audio",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-نغمة330.wav",
+            "timeline_start": 0.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 4.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": -3.0,
+            "scale": 1.0
+          },
+          {
+            "id": "نغمة2",
+            "kind": "audio",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-نغمة660.wav",
+            "timeline_start": 2.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 4.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": -3.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "تراكب",
+        "kind": "video",
+        "z_order": -10,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "أحمر",
+            "kind": "image",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-أحمر.png",
+            "timeline_start": 1.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 0.5
+          },
+          {
+            "id": "أصفر",
+            "kind": "image",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-أصفر.png",
+            "timeline_start": 0.5,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 1.5,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 0.5
+          }
+        ]
+      },
+      {
+        "id": "أساس",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "أخضر",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-أخضر.mp4",
+            "timeline_start": 3.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          },
+          {
+            "id": "أزرق",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة2-أزرق.mp4",
+            "timeline_start": 0.0,
+            "source_in": 0.0,
+            "source_out": null,
+            "duration": 3.0,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

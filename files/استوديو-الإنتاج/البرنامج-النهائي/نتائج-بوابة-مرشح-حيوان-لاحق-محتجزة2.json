@@ -1,0 +1,175 @@
+{
+ "fingerprint": "a4c97ad6e3cf7c536e70e05946683e7da9f9bffe622601879ed62fc50e5b5d4a",
+ "summary": {
+  "plans_retakes_fifteenth": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "f1": 1.0
+  },
+  "plans_retakes_animal": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "f1": 1.0
+  },
+  "pairs_fifteenth": {
+   "tp": 18,
+   "fp": 2,
+   "fn": 0,
+   "tn": 16,
+   "severe_fp": 2,
+   "n": 36
+  },
+  "pairs_animal": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "severe_fp": 0,
+   "n": 36
+  },
+  "sequences": [
+   {
+    "name": "حيوان-مختلف-يبقى2",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "تصحيح-اسم-علم-حيوان",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   },
+   {
+    "name": "كشف-حيوان-قصصي2",
+    "expect_first_proposed": false,
+    "first_proposed": false,
+    "ok": true,
+    "proposals": 0,
+    "review_flags": 1,
+    "auto_delete": false
+   },
+   {
+    "name": "محاولة-ناقصة-حقيقية2",
+    "expect_first_proposed": true,
+    "first_proposed": true,
+    "ok": true,
+    "proposals": 1,
+    "review_flags": 0,
+    "auto_delete": false
+   }
+  ],
+  "silence_plans_hit": 16,
+  "silence_plans_long": 16,
+  "silence_plans_eaten_max_s": 0.0,
+  "align_mae_fifteenth": [
+   0.0599,
+   0.0452,
+   0.0698,
+   0.0483
+  ],
+  "align_mae_animal": [
+   0.0599,
+   0.0452,
+   0.0698,
+   0.0483
+  ],
+  "align_mae_animal_worst_s": 0.0698,
+  "auto_delete_any": false,
+  "review_nonzero_cut_total": 0
+ },
+ "checks": [
+  {
+   "name": "خطط محاولات حيوان بلا FN",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط محاولات حيوان بلا FP",
+   "ok": true,
+   "detail": "{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}"
+  },
+  {
+   "name": "خطط F1 حيوان >= الخامس عشر",
+   "ok": true,
+   "detail": "[{'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}, {'tp': 12, 'fp': 0, 'fn': 0, 'f1': 1.0}]"
+  },
+  {
+   "name": "أزواج TP حيوان >= 16/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج FP حيوان <= 1/18",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج سلبية شديدة FP=0",
+   "ok": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}"
+  },
+  {
+   "name": "أزواج TP حيوان >= الخامس عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FP حيوان <= الخامس عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "أزواج FN حيوان <= الخامس عشر",
+   "ok": true,
+   "detail": "[{'tp': 18, 'fp': 2, 'fn': 0, 'tn': 16, 'severe_fp': 2, 'n': 36}, {'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36}]"
+  },
+  {
+   "name": "تسلسلات كلها صحيحة",
+   "ok": true,
+   "detail": "[{'name': 'حيوان-مختلف-يبقى2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'تصحيح-اسم-علم-حيوان', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}, {'name': 'كشف-حيوان-قصصي2', 'expect_first_proposed': False, 'first_proposed': False, 'ok': True, 'proposals': 0, 'review_flags': 1, 'auto_delete': False}, {'name': 'محاولة-ناقصة-حقيقية2', 'expect_first_proposed': True, 'first_proposed': True, 'ok': True, 'proposals': 1, 'review_flags': 0, 'auto_delete': False}]"
+  },
+  {
+   "name": "صمت خطط يصيب كل الطويل",
+   "ok": true,
+   "detail": "[16, 16]"
+  },
+  {
+   "name": "صمت خطط أكل <= 0.05ث/خطة",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "محاذاة خطط MAE أسوأ <= 0.10ث",
+   "ok": true,
+   "detail": "0.0698"
+  },
+  {
+   "name": "محاذاة حيوان = الخامس عشر حرفيًا (تفويض)",
+   "ok": true,
+   "detail": "[[0.0599, 0.0452, 0.0698, 0.0483], [0.0599, 0.0452, 0.0698, 0.0483]]"
+  },
+  {
+   "name": "لا حذف آلي",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "name": "مراجعة بقص صفري دائمًا",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "passed": 16,
+ "total": 16,
+ "verdict_pass": true,
+ "pair_errors": []
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "مرحلة1-كليب-واحد",
+  "timeline": {
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "tracks": [
+      {
+        "id": "رئيسي",
+        "kind": "video",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "وحيد",
+            "kind": "video",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة1-مصدر.mp4",
+            "timeline_start": 0.0,
+            "source_in": 0.5,
+            "source_out": 3.5,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      },
+      {
+        "id": "صوت-المصدر",
+        "kind": "audio",
+        "z_order": 0,
+        "muted": false,
+        "hidden": false,
+        "clips": [
+          {
+            "id": "وحيد-صوت",
+            "kind": "audio",
+            "source": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/خارطة-بناء/أ/عينات/مرحلة1-مصدر.mp4",
+            "timeline_start": 0.0,
+            "source_in": 0.5,
+            "source_out": 3.5,
+            "duration": null,
+            "text": "",
+            "opacity": 1.0,
+            "gain_db": 0.0,
+            "scale": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

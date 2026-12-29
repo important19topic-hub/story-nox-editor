@@ -1,0 +1,156 @@
+{
+ "baseline": {
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/قياسات/مسار-واحد.mp4",
+  "elapsed_s": 76.6,
+  "out_size": 11287644,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 13.1
+ },
+ "interrupted": {
+  "fingerprint": "2af53fb7ea9a47a2",
+  "chunks_total": 6,
+  "encoded_this_run": [
+   0,
+   2
+  ],
+  "skipped_valid": [],
+  "interrupted": true,
+  "elapsed_s": 114.97
+ },
+ "corrupted_chunk": 0,
+ "resumed": {
+  "fingerprint": "2af53fb7ea9a47a2",
+  "chunks_total": 6,
+  "encoded_this_run": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "skipped_valid": [
+   2
+  ],
+  "interrupted": false,
+  "elapsed_s": 88.82,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11289239,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 11.3
+ },
+ "resume_all_valid": {
+  "fingerprint": "2af53fb7ea9a47a2",
+  "chunks_total": 6,
+  "encoded_this_run": [],
+  "skipped_valid": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "interrupted": false,
+  "elapsed_s": 2.78,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11289239,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 360.1
+ },
+ "chunked_full": {
+  "fingerprint": "2af53fb7ea9a47a2",
+  "chunks_total": 6,
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "skipped_valid": [],
+  "interrupted": false,
+  "elapsed_s": 109.0,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11289239,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 9.2
+ },
+ "ssim_chunked_vs_baseline": 0.938526,
+ "speedup": 1.25,
+ "size_ratio": 1.028,
+ "chunked_8": {
+  "fingerprint": "7707dd8a3c931e04",
+  "chunks_total": 8,
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "skipped_valid": [],
+  "interrupted": false,
+  "elapsed_s": 91.28,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11604656,
+  "out_duration": 33.4,
+  "out_frames": 1001,
+  "fps_effective": 11.0
+ },
+ "chunked_full_speedup": 0.9,
+ "chunked_8_speedup": 1.07,
+ "chunked_6_t2": {
+  "fingerprint": "e507aed4580ced49",
+  "chunks_total": 6,
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "skipped_valid": [],
+  "interrupted": false,
+  "elapsed_s": 67.91,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11287605,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 14.8
+ },
+ "chunked_6_t2_ssim": 0.994416,
+ "chunked_6_t2_speedup": 1.13,
+ "chunked_8_t2": {
+  "fingerprint": "61f59d8a1b36f8c3",
+  "chunks_total": 8,
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "skipped_valid": [],
+  "interrupted": false,
+  "elapsed_s": 80.78,
+  "out": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/عينة-0022-كابشن-كلمة.mp4",
+  "out_size": 11291977,
+  "out_duration": 33.4,
+  "out_frames": 1002,
+  "fps_effective": 12.4
+ },
+ "chunked_8_t2_ssim": 0.993987,
+ "chunked_8_t2_speedup": 0.95
+}

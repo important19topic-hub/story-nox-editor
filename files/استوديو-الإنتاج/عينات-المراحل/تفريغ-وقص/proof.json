@@ -1,0 +1,25 @@
+{
+ "decode_ok": true,
+ "duration": 10.52,
+ "lufs": -17.61,
+ "true_peak": -1.26,
+ "sentences": 4,
+ "proposals": [
+  {
+   "type": "جملة مكررة",
+   "start": 0.0,
+   "end": 3.04,
+   "reason": "تطابق 98% مع جملة لاحقة؛ تُبقى الأخيرة",
+   "confidence": 0.98,
+   "text": "سمعت طرق على الباب في نص الليل"
+  }
+ ],
+ "keeps": [
+  [
+   3.04,
+   13.56
+  ]
+ ],
+ "caption_events": 7,
+ "raw_duration": 13.56
+}

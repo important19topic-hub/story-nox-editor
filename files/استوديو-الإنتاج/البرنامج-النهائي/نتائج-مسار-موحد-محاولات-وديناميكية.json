@@ -1,0 +1,610 @@
+{
+ "v4_heldout2_unified_pair": {
+  "tp": 18,
+  "fp": 0,
+  "fn": 0,
+  "tn": 18,
+  "severe_fp": 0,
+  "n": 36,
+  "f1": 1.0
+ },
+ "v4_heldout2_documented": {
+  "tp": 18,
+  "fp": 0,
+  "fn": 0,
+  "severe_fp": 0,
+  "f1": 1.0,
+  "n": 36,
+  "reviews_documented": 13
+ },
+ "v4_sequences_unified": "5/5",
+ "new_pairs": {
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "tn": 4,
+  "severe_fp": 0,
+  "n": 6,
+  "f1": 1.0
+ },
+ "new_pairs_detail": [
+  {
+   "a": "دخلت المخزن وشفت الصندوق مفتوح",
+   "b": "ولجت المخزن فوجدت الصندوق مفتوحا",
+   "retake": true,
+   "severe_negative": false,
+   "pred": true,
+   "score": 0.7391,
+   "decision": "اقتراح-قص"
+  },
+  {
+   "a": "مسكت المصباح وطلعت السطح",
+   "b": "مسكت الفانوس وصعدت السطح",
+   "retake": true,
+   "severe_negative": false,
+   "pred": true,
+   "score": 1.0,
+   "decision": "اقتراح-قص"
+  },
+  {
+   "a": "حطيت المفتاح فوق الطاولة ورجعت",
+   "b": "حطيت المحفظة فوق الطاولة ورجعت",
+   "retake": false,
+   "severe_negative": true,
+   "pred": false,
+   "score": 0.5,
+   "decision": "مراجعة-امتناع"
+  },
+  {
+   "a": "كان الهوا بارد والدنيا ساكنة",
+   "b": "كان الهوا حار والدنيا صاخبة",
+   "retake": false,
+   "severe_negative": true,
+   "pred": false,
+   "score": 0.5,
+   "decision": "مراجعة-امتناع"
+  },
+  {
+   "a": "فتحت باب القبو ونزلت",
+   "b": "فتحت باب القبو ونزلت أركض وأنا أنادي أخوي بصوت عال",
+   "retake": false,
+   "severe_negative": false,
+   "pred": false,
+   "score": 0.431,
+   "decision": "مراجعة"
+  },
+  {
+   "a": "رجعت للبيت قبل الفجر",
+   "b": "طلعت من البيت بعد الفجر",
+   "retake": false,
+   "severe_negative": false,
+   "pred": false,
+   "score": 0.0755,
+   "decision": "لا-اقتراح"
+  }
+ ],
+ "new_sequences": {
+  "إعادة-صياغة": {
+   "expected_propose": true,
+   "got_propose": true,
+   "proposals": [
+    [
+     0,
+     "محاولة معادة"
+    ]
+   ],
+   "flags": [],
+   "events": [
+    "duplicate_retake_merged"
+   ],
+   "guards_bad": []
+  },
+  "تصحيح-اسم-سريع": {
+   "expected_propose": true,
+   "got_propose": true,
+   "proposals": [
+    [
+     0,
+     "محاولة معادة"
+    ]
+   ],
+   "flags": [],
+   "events": [
+    "correction_over_abstain_pending",
+    "correction_flag_attached"
+   ],
+   "guards_bad": []
+  },
+  "تصحيح-تاريخ-باعتراض": {
+   "expected_propose": true,
+   "got_propose": true,
+   "proposals": [
+    [
+     0,
+     "محاولة معادة باعتراض"
+    ]
+   ],
+   "flags": [
+    [
+     1,
+     "interjection_decision"
+    ]
+   ],
+   "events": [
+    "duplicate_retake_merged",
+    "correction_flag_attached"
+   ],
+   "guards_bad": []
+  },
+  "رقم-متأخر-سردي": {
+   "expected_propose": false,
+   "got_propose": false,
+   "proposals": [],
+   "flags": [
+    [
+     0,
+     "correction_review"
+    ],
+    [
+     0,
+     "تصحيح اسم/رقم"
+    ]
+   ],
+   "events": [
+    "slow_correction_downgraded"
+   ],
+   "guards_bad": []
+  },
+  "استبدال-شيء": {
+   "expected_propose": false,
+   "got_propose": false,
+   "proposals": [],
+   "flags": [
+    [
+     0,
+     "امتناع: استبدال خانة/قطبية"
+    ],
+    [
+     0,
+     "correction_review"
+    ],
+    [
+     0,
+     "محاولة معادة"
+    ]
+   ],
+   "events": [
+    "known_slot_correction_downgraded"
+   ],
+   "guards_bad": []
+  },
+  "قطبية-طقس": {
+   "expected_propose": false,
+   "got_propose": false,
+   "proposals": [],
+   "flags": [
+    [
+     0,
+     "امتناع: استبدال خانة/قطبية"
+    ],
+    [
+     0,
+     "محاولة معادة"
+    ]
+   ],
+   "events": [
+    "v5_proposal_vs_v4_abstain"
+   ],
+   "guards_bad": []
+  },
+  "تكملة-أحداث": {
+   "expected_propose": false,
+   "got_propose": false,
+   "proposals": [],
+   "flags": [
+    [
+     0,
+     "تشابه يستحق مراجعة"
+    ]
+   ],
+   "events": [],
+   "guards_bad": []
+  },
+  "تقدم-تاريخي": {
+   "expected_propose": false,
+   "got_propose": false,
+   "proposals": [],
+   "flags": [],
+   "events": [],
+   "guards_bad": []
+  }
+ },
+ "v5_heldout_documented_vs_unified": {
+  "documented": {
+   "whisper": 1.0,
+   "false_island_s": 0.277,
+   "silence": 7,
+   "eaten": 0.0,
+   "mae": 0.0814,
+   "within_100ms": 0.685,
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  "unified": {
+   "plan": "heldout",
+   "seed": 20270214,
+   "duration_s": 59.32,
+   "whisper_coverage": 1.0,
+   "false_island_s": 0.277,
+   "silence_proposals": 7,
+   "silence_speech_eaten_s": 0.0,
+   "alignment": {
+    "mae_start_s": 0.0814,
+    "mae_end_s": 0.0873,
+    "median_start_s": 0.013,
+    "p90_start_s": 0.2275,
+    "max_start_s": 0.456,
+    "within_100ms": 0.685,
+    "glued": 0,
+    "overlap": 0,
+    "overlap_total_s": -0.0,
+    "nonmonotonic_starts": 0,
+    "min_gap_s": 0.02
+   },
+   "retakes": {
+    "expected": [
+     3,
+     5,
+     7
+    ],
+    "proposed": [
+     3,
+     5,
+     7
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "duplicate_retake_firsts": 0,
+   "nonverbal_flagged": {
+    "laugh": true,
+    "cry": true,
+    "overlap_voice": true
+   },
+   "summary": {
+    "retake_proposals": 3,
+    "correction_proposals": 3,
+    "silence_proposals": 7,
+    "dynamics_proposals": 4,
+    "review_flags": 4,
+    "nonverbal_or_overlap_flags": 3,
+    "islands": 15,
+    "aligned_words": 108,
+    "coordination_events": 4
+   },
+   "coordination_log": [
+    {
+     "event": "duplicate_retake_merged",
+     "first_index": 3,
+     "sources": [
+      "v4-fp-fn",
+      "v5-dynamics"
+     ]
+    },
+    {
+     "event": "correction_flag_attached",
+     "first_index": 3
+    },
+    {
+     "event": "correction_flag_attached",
+     "first_index": 5
+    },
+    {
+     "event": "correction_flag_attached",
+     "first_index": 7
+    }
+   ],
+   "auto_delete_any": false,
+   "auto_apply_any": false,
+   "all_pending": true
+  }
+ },
+ "new_seed_heldout_20270401": {
+  "plan": "heldout",
+  "seed": 20270401,
+  "duration_s": 62.08,
+  "whisper_coverage": 1.0,
+  "false_island_s": 0.304,
+  "silence_proposals": 7,
+  "silence_speech_eaten_s": 0.0,
+  "alignment": {
+   "mae_start_s": 0.118,
+   "mae_end_s": 0.1233,
+   "median_start_s": 0.0875,
+   "p90_start_s": 0.2782,
+   "max_start_s": 0.47,
+   "within_100ms": 0.519,
+   "glued": 0,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.02
+  },
+  "retakes": {
+   "expected": [
+    3,
+    5,
+    7
+   ],
+   "proposed": [
+    3,
+    5,
+    7
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  "duplicate_retake_firsts": 0,
+  "nonverbal_flagged": {
+   "laugh": true,
+   "cry": true,
+   "overlap_voice": true
+  },
+  "summary": {
+   "retake_proposals": 3,
+   "correction_proposals": 3,
+   "silence_proposals": 7,
+   "dynamics_proposals": 4,
+   "review_flags": 5,
+   "nonverbal_or_overlap_flags": 4,
+   "islands": 15,
+   "aligned_words": 108,
+   "coordination_events": 4
+  },
+  "coordination_log": [
+   {
+    "event": "duplicate_retake_merged",
+    "first_index": 3,
+    "sources": [
+     "v4-fp-fn",
+     "v5-dynamics"
+    ]
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 3
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 5
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 7
+   }
+  ],
+  "auto_delete_any": false,
+  "auto_apply_any": false,
+  "all_pending": true
+ },
+ "new_seed_dev_20270402": {
+  "plan": "dev",
+  "seed": 20270402,
+  "duration_s": 63.33,
+  "whisper_coverage": 1.0,
+  "false_island_s": 0.348,
+  "silence_proposals": 9,
+  "silence_speech_eaten_s": 0.0,
+  "alignment": {
+   "mae_start_s": 0.1121,
+   "mae_end_s": 0.1154,
+   "median_start_s": 0.024,
+   "p90_start_s": 0.2788,
+   "max_start_s": 0.684,
+   "within_100ms": 0.571,
+   "glued": 2,
+   "overlap": 0,
+   "overlap_total_s": -0.0,
+   "nonmonotonic_starts": 0,
+   "min_gap_s": 0.0
+  },
+  "retakes": {
+   "expected": [
+    3,
+    5,
+    7
+   ],
+   "proposed": [
+    3,
+    5,
+    7
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  "duplicate_retake_firsts": 0,
+  "nonverbal_flagged": {
+   "laugh": true,
+   "cry": true,
+   "overlap_voice": true
+  },
+  "summary": {
+   "retake_proposals": 3,
+   "correction_proposals": 3,
+   "silence_proposals": 9,
+   "dynamics_proposals": 4,
+   "review_flags": 4,
+   "nonverbal_or_overlap_flags": 3,
+   "islands": 15,
+   "aligned_words": 119,
+   "coordination_events": 5
+  },
+  "coordination_log": [
+   {
+    "event": "correction_over_abstain_pending",
+    "first_index": 3,
+    "gap_seconds": 0.7,
+    "interjection": false
+   },
+   {
+    "event": "correction_over_abstain_pending",
+    "first_index": 5,
+    "gap_seconds": 0.7,
+    "interjection": false
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 3
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 5
+   },
+   {
+    "event": "correction_flag_attached",
+    "first_index": 7
+   }
+  ],
+  "auto_delete_any": false,
+  "auto_apply_any": false,
+  "all_pending": true
+ },
+ "sha256_برنامج.py": "200c78413e1e6361114bdcd9665678ad32370e84e7ba777a4e6ffbeeccec61c4",
+ "sha256_إصلاح-fp-fn.py": "40121d250396388ae3e67e3c28f10df35e27b5c937ed0a1914f573ffaa576d06",
+ "sha256_تدريب-ديناميكية-أوسع.py": "52351133f83eef9b4feabbebd11e054b2afb7f91b4668a233f2f0e8a0b3e1fec",
+ "checks": [
+  {
+   "name": "عدم تراجع v4 زوجيًا على محتجزة 36: TP18 FP0 FN0 شديدة0",
+   "pass": true,
+   "detail": "{'tp': 18, 'fp': 0, 'fn': 0, 'tn': 18, 'severe_fp': 0, 'n': 36, 'f1': 1.0}"
+  },
+  {
+   "name": "عدم تراجع تسلسلات v4 الخمسة في الموحد",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "name": "أزواج جديدة 6: TP2 FP0 FN0 شديدة0",
+   "pass": true,
+   "detail": "{'tp': 2, 'fp': 0, 'fn': 0, 'tn': 4, 'severe_fp': 0, 'n': 6, 'f1': 1.0}"
+  },
+  {
+   "name": "تسلسل جديد إعادة-صياغة: اقتراح=True",
+   "pass": true,
+   "detail": "{'expected_propose': True, 'got_propose': True, 'proposals': [(0, 'محاولة معادة')], 'flags': [], 'events': ['duplicate_retake_merged'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد تصحيح-اسم-سريع: اقتراح=True",
+   "pass": true,
+   "detail": "{'expected_propose': True, 'got_propose': True, 'proposals': [(0, 'محاولة معادة')], 'flags': [], 'events': ['correction_over_abstain_pending', 'correction_flag_attached'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد تصحيح-تاريخ-باعتراض: اقتراح=True",
+   "pass": true,
+   "detail": "{'expected_propose': True, 'got_propose': True, 'proposals': [(0, 'محاولة معادة باعتراض')], 'flags': [(1, 'interjection_decision')], 'events': ['duplicate_retake_merged', 'correction_flag_attached'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد رقم-متأخر-سردي: اقتراح=False",
+   "pass": true,
+   "detail": "{'expected_propose': False, 'got_propose': False, 'proposals': [], 'flags': [(0, 'correction_review'), (0, 'تصحيح اسم/رقم')], 'events': ['slow_correction_downgraded'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد استبدال-شيء: اقتراح=False",
+   "pass": true,
+   "detail": "{'expected_propose': False, 'got_propose': False, 'proposals': [], 'flags': [(0, 'امتناع: استبدال خانة/قطبية'), (0, 'correction_review'), (0, 'محاولة معادة')], 'events': ['known_slot_correction_downgraded'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد قطبية-طقس: اقتراح=False",
+   "pass": true,
+   "detail": "{'expected_propose': False, 'got_propose': False, 'proposals': [], 'flags': [(0, 'امتناع: استبدال خانة/قطبية'), (0, 'محاولة معادة')], 'events': ['v5_proposal_vs_v4_abstain'], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد تكملة-أحداث: اقتراح=False",
+   "pass": true,
+   "detail": "{'expected_propose': False, 'got_propose': False, 'proposals': [], 'flags': [(0, 'تشابه يستحق مراجعة')], 'events': [], 'guards_bad': []}"
+  },
+  {
+   "name": "تسلسل جديد تقدم-تاريخي: اقتراح=False",
+   "pass": true,
+   "detail": "{'expected_propose': False, 'got_propose': False, 'proposals': [], 'flags': [], 'events': [], 'guards_bad': []}"
+  },
+  {
+   "name": "تصحيح اسم سريع: اقتراح واحد + تحذير امتناع v4 + ثقة<=0.78",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "تاريخ باعتراض: اقتراح مدمج واحد + علم قرار اعتراض",
+   "pass": true,
+   "detail": "{'retake_proposals': 1, 'correction_proposals': 1, 'silence_proposals': 0, 'dynamics_proposals': 0, 'review_flags': 1, 'nonverbal_or_overlap_flags': 0, 'islands': 0, 'aligned_words': 0, 'coordination_events': 2}"
+  },
+  {
+   "name": "رقم متأخر: لا قص، علم مراجعة + حدث تخفيض موثق",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "صمت يتداخل ضحكًا: يُقلَّم ولا يأكل المحمي",
+   "pass": true,
+   "detail": "{'type': 'silence_trim', 'start': 10.0, 'end': 14.0, 'proposed_cut': {'start': 10.25, 'end': 12.0}, 'auto_delete': False, 'category': 'silence', 'status': 'بانتظار اعتماد', 'auto_apply': False, 'needs_human_approval': True, 'sources': ['v5-dynamics'], 'proposed_cut_original': {'start': 10.25, 'end':"
+  },
+  {
+   "name": "صمت داخل تداخل كليًا: يُخفَّض لمراجعة بلا proposed_cut",
+   "pass": true,
+   "detail": "{'type': 'silence_trim', 'start': 0.0, 'end': 2.0, 'proposed_cut': None, 'category': 'review', 'status': 'بانتظار اعتماد', 'auto_delete': False, 'auto_apply': False, 'needs_human_approval': True, 'sources': ['v5-dynamics'], 'proposed_cut_original': {'start': 0.25, 'end': 1.75}, 'action': 'propose_re"
+  },
+  {
+   "name": "API بلا align_script: alignment=None ولا فرض افتراضي",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "CLI تحليل بلا --align-script: لا محاذاة",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "عدم تراجع v5 heldout موثق: همس1 صمت7 أكل0 MAE0.0814 TP3",
+   "pass": true,
+   "detail": "{'plan': 'heldout', 'seed': 20270214, 'duration_s': 59.32, 'whisper_coverage': 1.0, 'false_island_s': 0.277, 'silence_proposals': 7, 'silence_speech_eaten_s': 0.0, 'alignment': {'mae_start_s': 0.0814, 'mae_end_s': 0.0873, 'median_start_s': 0.013, 'p90_start_s': 0.2275, 'max_start_s': 0.456, 'within_"
+  },
+  {
+   "name": "heldout موحد: لا تكرار اقتراح وكلها بانتظار اعتماد",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "كلمات محاولة مقصوصة معلّمة لا محذوفة + ثقة تداخل مقصوصة",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "بذرة جديدة heldout/20270401: همس>=0.85 أكل0 TP3 FP0 FN0",
+   "pass": true,
+   "detail": "{'expected': [3, 5, 7], 'proposed': [3, 5, 7], 'tp': 3, 'fp': 0, 'fn': 0}"
+  },
+  {
+   "name": "بذرة جديدة heldout/20270401: MAE<=0.13 وغير كلامي معلّم",
+   "pass": true,
+   "detail": "0.118"
+  },
+  {
+   "name": "بذرة جديدة dev/20270402: همس>=0.85 أكل0 TP3 FP0 FN0",
+   "pass": true,
+   "detail": "{'expected': [3, 5, 7], 'proposed': [3, 5, 7], 'tp': 3, 'fp': 0, 'fn': 0}"
+  },
+  {
+   "name": "بذرة جديدة dev/20270402: MAE<=0.13 وغير كلامي معلّم",
+   "pass": true,
+   "detail": "0.1121"
+  }
+ ],
+ "passed": 25,
+ "total": 25,
+ "auto_delete_any": false,
+ "limits": "مركّب/مؤلف لا راوٍ بشري موسوم؛ v4 معجمي وعبء مراجعة؛ عتبة تصحيح سريع 1.0ث سياسة تنسيق غير متحقق بشريًا؛ محاذاة داخل 100ms نحو 0.52-0.69 وبلا فونيم؛ هامش تداخل v5 رقيق؛ لا سماع/مشاهدة بشرية ولا فحص هاتف؛ غير جاهز لاعتماد نشر ولا يُفرض افتراضيًا"
+}

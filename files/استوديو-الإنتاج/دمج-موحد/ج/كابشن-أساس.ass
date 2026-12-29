@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, MarginV, BorderStyle, Outline, Shadow
+Style: Cap,Cairo,61,&H00FFFFFF,&H0000D7FF,&H00000000,&H50000000,-1,2,43,94,269,1,5,2
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.84,0:00:01.66,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}سمعت{\r} طرقة على
+Dialogue: 0,0:00:01.66,0:00:02.32,Cap,,0,0,0,,سمعت {\c&H0000D7FF&\fscx112\fscy112}طرقة{\r} على
+Dialogue: 0,0:00:02.32,0:00:02.52,Cap,,0,0,0,,سمعت طرقة {\c&H0000D7FF&\fscx112\fscy112}على{\r}
+Dialogue: 0,0:00:02.52,0:00:02.92,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}الباب{\r} في
+Dialogue: 0,0:00:02.92,0:00:03.14,Cap,,0,0,0,,الباب {\c&H0000D7FF&\fscx112\fscy112}في{\r}
+Dialogue: 0,0:00:03.14,0:00:03.50,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}نص{\r} الليل
+Dialogue: 0,0:00:03.50,0:00:04.29,Cap,,0,0,0,,نص {\c&H0000D7FF&\fscx112\fscy112}الليل{\r}
+Dialogue: 0,0:00:04.34,0:00:06.44,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}كنت،{\r}
+Dialogue: 0,0:00:06.44,0:00:06.98,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}كنت{\r} خايف
+Dialogue: 0,0:00:06.98,0:00:08.24,Cap,,0,0,0,,كنت {\c&H0000D7FF&\fscx112\fscy112}خايف{\r}
+Dialogue: 0,0:00:08.24,0:00:08.60,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}أفتح{\r} الباب
+Dialogue: 0,0:00:08.60,0:00:09.31,Cap,,0,0,0,,أفتح {\c&H0000D7FF&\fscx112\fscy112}الباب{\r}
+Dialogue: 0,0:00:09.36,0:00:10.04,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}وبعدها{\r} سمعت صوت
+Dialogue: 0,0:00:10.04,0:00:10.70,Cap,,0,0,0,,وبعدها {\c&H0000D7FF&\fscx112\fscy112}سمعت{\r} صوت
+Dialogue: 0,0:00:10.70,0:00:11.20,Cap,,0,0,0,,وبعدها سمعت {\c&H0000D7FF&\fscx112\fscy112}صوت{\r}
+Dialogue: 0,0:00:11.20,0:00:12.08,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}يناديني{\r} من
+Dialogue: 0,0:00:12.08,0:00:12.32,Cap,,0,0,0,,يناديني {\c&H0000D7FF&\fscx112\fscy112}من{\r}
+Dialogue: 0,0:00:12.32,0:00:12.78,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}ورا{\r} الباب
+Dialogue: 0,0:00:12.78,0:00:13.49,Cap,,0,0,0,,ورا {\c&H0000D7FF&\fscx112\fscy112}الباب{\r}
+Dialogue: 0,0:00:13.62,0:00:14.44,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}كنت{\r} خايف
+Dialogue: 0,0:00:14.44,0:00:15.70,Cap,,0,0,0,,كنت {\c&H0000D7FF&\fscx112\fscy112}خايف{\r}
+Dialogue: 0,0:00:15.70,0:00:16.06,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}أفتح{\r} الباب
+Dialogue: 0,0:00:16.06,0:00:16.61,Cap,,0,0,0,,أفتح {\c&H0000D7FF&\fscx112\fscy112}الباب{\r}
+Dialogue: 0,0:00:16.61,0:00:17.55,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}صوت{\r} يناديني
+Dialogue: 0,0:00:17.55,0:00:18.41,Cap,,0,0,0,,صوت {\c&H0000D7FF&\fscx112\fscy112}يناديني{\r}
+Dialogue: 0,0:00:18.41,0:00:18.61,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}من{\r} ورا
+Dialogue: 0,0:00:18.61,0:00:19.09,Cap,,0,0,0,,من {\c&H0000D7FF&\fscx112\fscy112}ورا{\r}
+Dialogue: 0,0:00:19.09,0:00:19.80,Cap,,0,0,0,,{\c&H0000D7FF&\fscx112\fscy112}الباب{\r}

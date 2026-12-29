@@ -1,0 +1,817 @@
+{
+ "summary": {
+  "exposed_plans": {
+   "plans": 44,
+   "hit11": 168,
+   "hit12": 168,
+   "long": 168,
+   "eaten11": 0.042,
+   "eaten12": 0.0,
+   "eaten11_max": 0.042,
+   "eaten12_max": 0.0,
+   "prop11": 178,
+   "prop12": 176,
+   "trimmed": 24
+  },
+  "eleventh_gate_heldout_exposed_now": {
+   "silence_plans_hit": "16/16",
+   "silence_plans_eaten_max_s": 0.579,
+   "note": "بوابة الحادي عشر صارت مكشوفة؛ أكل 0.579ث في خطة بيت الطين هو الفشل المستهدف"
+  },
+  "auto_delete_any": false
+ },
+ "rows": [
+  {
+   "gate": "بوابة-تعميم-hybrid.py",
+   "plan": "منارة-الساحل",
+   "seed": 20270511,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-hybrid.py",
+   "plan": "نفق-الطريق",
+   "seed": 20270529,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-hybrid.py",
+   "plan": "بيت-الطين",
+   "seed": 20270613,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-hybrid.py",
+   "plan": "سوق-قديم",
+   "seed": 20270627,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-تالٍ.py",
+   "plan": "محطة-قطار-مهجورة",
+   "seed": 20280117,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-تالٍ.py",
+   "plan": "بئر-المزرعة",
+   "seed": 20280203,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-تالٍ.py",
+   "plan": "مكتبة-الجامعة",
+   "seed": 20280219,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-تالٍ.py",
+   "plan": "شقة-الدور-الثالث",
+   "seed": 20280307,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-لاحق.py",
+   "plan": "ميناء-الصيد",
+   "seed": 20290411,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-لاحق.py",
+   "plan": "مدرسة-قديمة",
+   "seed": 20290427,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-لاحق.py",
+   "plan": "استراحة-الطريق",
+   "seed": 20290509,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-لاحق.py",
+   "plan": "سطح-العمارة",
+   "seed": 20290523,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-بعد-اللاحق.py",
+   "plan": "مقهى-الحي",
+   "seed": 20290611,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-بعد-اللاحق.py",
+   "plan": "مخزن-الأدوات",
+   "seed": 20290629,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-بعد-اللاحق.py",
+   "plan": "بستان-الوادي",
+   "seed": 20290713,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 2
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-بعد-اللاحق.py",
+   "plan": "قبو-البيت",
+   "seed": 20290727,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 2
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الخامس.py",
+   "plan": "ورشة-النجار",
+   "seed": 20290803,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الخامس.py",
+   "plan": "مزرعة-الجد",
+   "seed": 20290817,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الخامس.py",
+   "plan": "محطة-الليل",
+   "seed": 20290831,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الخامس.py",
+   "plan": "بيت-الطين",
+   "seed": 20290914,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 2
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السادس.py",
+   "plan": "منارة-الشاطئ",
+   "seed": 20291003,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السادس.py",
+   "plan": "مخيم-الوادي",
+   "seed": 20291017,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السادس.py",
+   "plan": "دكان-العطار",
+   "seed": 20291031,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السادس.py",
+   "plan": "كوخ-البستان",
+   "seed": 20291114,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.042
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السابع.py",
+   "plan": "مرصد-التل",
+   "seed": 20300113,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السابع.py",
+   "plan": "صيدلية-الحي",
+   "seed": 20300127,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السابع.py",
+   "plan": "حديقة-المدرسة",
+   "seed": 20300210,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-السابع.py",
+   "plan": "برج-الساعة",
+   "seed": 20300224,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-v3.py",
+   "plan": "بير-القرية",
+   "seed": 20270301,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-v3.py",
+   "plan": "محطة-مهجورة",
+   "seed": 20270317,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-v3.py",
+   "plan": "مزرعة-الجد",
+   "seed": 20270402,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-تعميم-v3.py",
+   "plan": "شقة-الجيران",
+   "seed": 20270419,
+   "eleventh": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 3,
+    "hit": 3,
+    "proposals": 3,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الثامن.py",
+   "plan": "مرآب-السيارات",
+   "seed": 20400101,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الثامن.py",
+   "plan": "سوق-السمك",
+   "seed": 20400117,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الثامن.py",
+   "plan": "برج-المراقبة",
+   "seed": 20400203,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-الثامن.py",
+   "plan": "حديقة-الحيوان",
+   "seed": 20400219,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-التاسع.py",
+   "plan": "مكتبة-الجامعة",
+   "seed": 20500101,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-التاسع.py",
+   "plan": "ورشة-النجارة",
+   "seed": 20500117,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-التاسع.py",
+   "plan": "محطة-القطار",
+   "seed": 20500203,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-التاسع.py",
+   "plan": "مزرعة-التمر",
+   "seed": 20500219,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 2
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-العاشر.py",
+   "plan": "مخزن-الميناء",
+   "seed": 20700101,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 5,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 3
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-العاشر.py",
+   "plan": "بيت-الجدة",
+   "seed": 20700117,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-العاشر.py",
+   "plan": "سوق-الليل",
+   "seed": 20700203,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 1
+  },
+  {
+   "gate": "بوابة-مرشح-hybrid-العاشر.py",
+   "plan": "مزرعة-الزيتون",
+   "seed": 20700219,
+   "eleventh": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "twelfth": {
+    "long_pauses": 4,
+    "hit": 4,
+    "proposals": 4,
+    "speech_eaten_s": 0.0
+   },
+   "quiet_guard_trimmed_spans": 0
+  }
+ ]
+}

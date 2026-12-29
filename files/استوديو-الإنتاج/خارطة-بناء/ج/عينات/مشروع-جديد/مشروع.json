@@ -1,0 +1,46 @@
+{
+ "مشروع": "خطاف-قصة-جديدة-عينة",
+ "أُنشئ_الرياض": "2026-12-19T21:21:52+03:00",
+ "مواصفة": {
+  "transition_s": 0.2,
+  "graphics_over_face": false,
+  "hit_over_speech": false,
+  "static_graphics": 0,
+  "proof_planned": true,
+  "shock_words": 1,
+  "styles": 1,
+  "min_shot_score": 7.5,
+  "linear_unjustified": 0,
+  "camera_unjustified": 0,
+  "roles_planned": 3,
+  "continuous_music_bed": false,
+  "hook_words": 5,
+  "continuity_checked": true
+ },
+ "استشارة_قواعد_المنزل": {
+  "نسخة_القواعد": "1.0",
+  "قواعد_مطبقة": [
+   "H01",
+   "H02",
+   "H03",
+   "H04",
+   "H05",
+   "H06",
+   "H07",
+   "H08",
+   "H09",
+   "H10",
+   "H11",
+   "H13",
+   "H14",
+   "H15"
+  ],
+  "تحذيرات_عند_الإنشاء": [
+   {
+    "id": "H12",
+    "قاعدة": "لا نشر دون إذن صريح من المستخدم",
+    "سبب": "غير مصرّح: publish_permission غائب من مواصفة المشروع"
+   }
+  ]
+ }
+}

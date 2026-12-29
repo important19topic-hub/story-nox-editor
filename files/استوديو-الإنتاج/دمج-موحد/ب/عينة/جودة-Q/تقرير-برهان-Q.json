@@ -1,0 +1,403 @@
+{
+ "gates": [
+  {
+   "gate": "Q1",
+   "ناجح": {
+    "file": "Q1-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "duration": 3.0,
+     "size": 2939466,
+     "width": 720,
+     "height": 1280,
+     "fps": 24.0,
+     "bitrate_kbps": 7839,
+     "has_audio": true,
+     "audio_rate": 44100
+    },
+    "failed_checks": [],
+    "proof": {
+     "frames_sampled": 6,
+     "black_intervals": []
+    }
+   },
+   "فاشل": {
+    "file": "Q1-فاشل.mp4",
+    "pass": false,
+    "score": 6.67,
+    "measured": {
+     "duration": 3.0,
+     "size": 109819,
+     "width": 270,
+     "height": 480,
+     "fps": 24.0,
+     "bitrate_kbps": 293,
+     "has_audio": true,
+     "audio_rate": 44100
+    },
+    "failed_checks": [
+     {
+      "metric": "width",
+      "value": 270,
+      "threshold": ">=720",
+      "pass": false
+     },
+     {
+      "metric": "height",
+      "value": 480,
+      "threshold": ">=1280",
+      "pass": false
+     }
+    ],
+    "proof": {
+     "frames_sampled": 6,
+     "black_intervals": []
+    }
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q2",
+   "ناجح": {
+    "file": "Q2-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "saturation_median": 245.32,
+     "edge_density": 0.025,
+     "edge_map_change": 0.0145
+    },
+    "failed_checks": [],
+    "proof": {
+     "frames_compared": 12
+    }
+   },
+   "فاشل": {
+    "file": "Q2-فاشل.mp4",
+    "pass": false,
+    "score": 0.0,
+    "measured": {
+     "saturation_median": 0.0,
+     "edge_density": 0.0,
+     "edge_map_change": 0.0
+    },
+    "failed_checks": [
+     {
+      "metric": "saturation_median",
+      "value": 0.0,
+      "threshold": ">=2.5 (رعب داكن أحادي مقبول، رمادي صرف مرفوض)",
+      "pass": false
+     },
+     {
+      "metric": "edge_density",
+      "value": 0.0,
+      "threshold": "0.008..0.30",
+      "pass": false
+     },
+     {
+      "metric": "edge_map_change",
+      "value": 0.0,
+      "threshold": ">=0.002",
+      "pass": false
+     },
+     {
+      "metric": "contrast_std_median",
+      "value": 0.0,
+      "threshold": ">=18",
+      "pass": false
+     }
+    ],
+    "proof": {
+     "frames_compared": 12
+    }
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q3",
+   "ناجح": {
+    "file": "Q3-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "peak_dBFS": -11.91,
+     "rms_dBFS": -17.75,
+     "clipping_ratio": 0.0,
+     "silence_ratio": 0.0,
+     "dynamic_range_dB": 12.14,
+     "samples": 48298
+    },
+    "failed_checks": [],
+    "proof": {}
+   },
+   "فاشل": {
+    "file": "Q3-فاشل.mp4",
+    "pass": false,
+    "score": 2.0,
+    "measured": {
+     "peak_dBFS": 3.92,
+     "rms_dBFS": -3.59,
+     "clipping_ratio": 0.0065,
+     "silence_ratio": 0.0,
+     "dynamic_range_dB": 0.56,
+     "samples": 48298
+    },
+    "failed_checks": [
+     {
+      "metric": "peak_dBFS",
+      "value": 3.92,
+      "threshold": "-12..-0.3",
+      "pass": false
+     },
+     {
+      "metric": "rms_dBFS",
+      "value": -3.59,
+      "threshold": "-32..-10",
+      "pass": false
+     },
+     {
+      "metric": "clipping_ratio",
+      "value": 0.0065,
+      "threshold": "<=0.001",
+      "pass": false
+     },
+     {
+      "metric": "dynamic_range_dB",
+      "value": 0.56,
+      "threshold": ">=3",
+      "pass": false
+     }
+    ],
+    "proof": {}
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q4",
+   "ناجح": {
+    "file": "Q4-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "median_motion": 0.00773,
+     "freeze_ratio": 0.0,
+     "longest_freeze_s": 0.0,
+     "motion_jerk_median": 0.00057
+    },
+    "failed_checks": [],
+    "proof": {
+     "freeze_intervals": []
+    }
+   },
+   "فاشل": {
+    "file": "Q4-فاشل.mp4",
+    "pass": false,
+    "score": 5.0,
+    "measured": {
+     "median_motion": 0.0,
+     "freeze_ratio": 1.0,
+     "longest_freeze_s": 2.5,
+     "motion_jerk_median": 0.0
+    },
+    "failed_checks": [
+     {
+      "metric": "median_motion",
+      "value": 0.0,
+      "threshold": "0.0015..0.08",
+      "pass": false
+     },
+     {
+      "metric": "freeze_ratio",
+      "value": 1.0,
+      "threshold": "<=0.45",
+      "pass": false
+     }
+    ],
+    "proof": {
+     "freeze_intervals": [
+      [
+       0.5,
+       3.0
+      ]
+     ]
+    }
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q5",
+   "ناجح": {
+    "file": "Q5-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "cuts_detected": 0,
+     "black_at_cut": 0,
+     "flash_frames": 0,
+     "cuts_per_min": 0.0
+    },
+    "failed_checks": [],
+    "proof": {
+     "cut_times_s": []
+    }
+   },
+   "فاشل": {
+    "file": "Q5-فاشل.mp4",
+    "pass": false,
+    "score": 5.0,
+    "measured": {
+     "cuts_detected": 2,
+     "black_at_cut": 2,
+     "flash_frames": 0,
+     "cuts_per_min": 37.5
+    },
+    "failed_checks": [
+     {
+      "metric": "black_at_cut",
+      "value": 2,
+      "threshold": "==0",
+      "pass": false
+     },
+     {
+      "metric": "cuts_per_min",
+      "value": 37.5,
+      "threshold": "<=30",
+      "pass": false
+     }
+    ],
+    "proof": {
+     "cut_times_s": [
+      1.25,
+      2.0
+     ]
+    }
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q6",
+   "ناجح": {
+    "file": "Q6-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "rates_pct_s": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      4.0
+     ],
+     "median_rate": 6.0,
+     "sign_consistency": 1.0,
+     "jerk": 0.866
+    },
+    "failed_checks": [],
+    "proof": {
+     "rates_pct_s": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      4.0
+     ]
+    }
+   },
+   "فاشل": {
+    "file": "Q6-فاشل.mp4",
+    "pass": false,
+    "score": 2.5,
+    "measured": {
+     "rates_pct_s": [
+      24.0,
+      -21.429,
+      24.0,
+      -21.429,
+      24.0
+     ],
+     "median_rate": 24.0,
+     "sign_consistency": 0.6,
+     "jerk": 45.429
+    },
+    "failed_checks": [
+     {
+      "metric": "median_zoom_pct_s",
+      "value": 24.0,
+      "threshold": "|rate|<=0.4 أو 0.4..10",
+      "pass": false
+     },
+     {
+      "metric": "sign_consistency",
+      "value": 0.6,
+      "threshold": ">=0.7",
+      "pass": false
+     },
+     {
+      "metric": "zoom_jerk_pct_s",
+      "value": 45.429,
+      "threshold": "<=8",
+      "pass": false
+     }
+    ],
+    "proof": {
+     "rates_pct_s": [
+      24.0,
+      -21.429,
+      24.0,
+      -21.429,
+      24.0
+     ]
+    }
+   },
+   "discriminates": true
+  },
+  {
+   "gate": "Q7",
+   "ناجح": {
+    "file": "Q7-ناجح.mp4",
+    "pass": true,
+    "score": 10.0,
+    "measured": {
+     "caption_score": 10.0,
+     "caption_present_ratio": 1.0,
+     "bottom_margin_edge": 0.0,
+     "top_margin_edge": 0.0,
+     "median_caption_edge": 0.0268
+    },
+    "failed_checks": [],
+    "proof": {}
+   },
+   "فاشل": {
+    "file": "Q7-فاشل.mp4",
+    "pass": false,
+    "score": 5.0,
+    "measured": {
+     "caption_score": 0.0,
+     "caption_present_ratio": 0.0,
+     "bottom_margin_edge": 0.0,
+     "top_margin_edge": 0.0,
+     "median_caption_edge": 0.0
+    },
+    "failed_checks": [
+     {
+      "metric": "caption_score",
+      "value": 0.0,
+      "threshold": ">=6",
+      "pass": false
+     },
+     {
+      "metric": "caption_present_ratio",
+      "value": 0.0,
+      "threshold": ">=0.5",
+      "pass": false
+     }
+    ],
+    "proof": {}
+   },
+   "discriminates": true
+  }
+ ],
+ "all_discriminate": true,
+ "contact_sheet": "كونتاكت-برهان-Q.jpg"
+}

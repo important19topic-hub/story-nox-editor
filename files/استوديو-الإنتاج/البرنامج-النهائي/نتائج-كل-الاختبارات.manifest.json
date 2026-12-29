@@ -1,0 +1,22 @@
+{
+ "generated_at": "2026-12-29T02:42:58+03:00",
+ "suites_total": 19,
+ "suites_passed": 19,
+ "results_json_sha256": "2867b4c9402cd04bd84d04fce603edb6db0e8907322cd39a4f6f906b2a6778d5",
+ "results_txt_sha256": "5307d33a0afb73d3d0f2246b94480aff729ad0d8949cacf1b7c489d4313260c1",
+ "sources_before": {
+  "برنامج.py": "415eb2385ecb19458c769479d996c3b258ca24e935f727d97b070b1975945af4",
+  "بوابة-Q7-وتم-02-مفروضة.py": "ed44b51ef763ca5ddd8d82c6a2c496b3aa634a7c3917151d23dd4d9a7b362749",
+  "سجل-تغيير-وبوابة-تم-02.py": "9b6026643a1e277e244f82f138a67dbbc9e4e1b830133679bd5e51265f8c0050",
+  "بوابة-دمج-جودة-Q7.py": "67edf7c869e7055d0c58d04435d9b081b1aaf4b2486989cf6d3996d0a418e36d",
+  "تشغيل-كل-الاختبارات.py": "2909026f3cef3d6990dc8f05affda0bbf4c511992b1aa3b9d42ddd1166b0369b"
+ },
+ "sources_after": {
+  "برنامج.py": "415eb2385ecb19458c769479d996c3b258ca24e935f727d97b070b1975945af4",
+  "بوابة-Q7-وتم-02-مفروضة.py": "ed44b51ef763ca5ddd8d82c6a2c496b3aa634a7c3917151d23dd4d9a7b362749",
+  "سجل-تغيير-وبوابة-تم-02.py": "9b6026643a1e277e244f82f138a67dbbc9e4e1b830133679bd5e51265f8c0050",
+  "بوابة-دمج-جودة-Q7.py": "67edf7c869e7055d0c58d04435d9b081b1aaf4b2486989cf6d3996d0a418e36d",
+  "تشغيل-كل-الاختبارات.py": "2909026f3cef3d6990dc8f05affda0bbf4c511992b1aa3b9d42ddd1166b0369b"
+ },
+ "sources_changed_during_run": []
+}

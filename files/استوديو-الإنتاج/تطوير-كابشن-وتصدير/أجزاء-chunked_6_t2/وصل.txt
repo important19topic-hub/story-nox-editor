@@ -1,0 +1,6 @@
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-000.mp4'
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-001.mp4'
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-002.mp4'
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-003.mp4'
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-004.mp4'
+file '/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/تطوير-كابشن-وتصدير/أجزاء-chunked_6_t2/جزء-005.mp4'

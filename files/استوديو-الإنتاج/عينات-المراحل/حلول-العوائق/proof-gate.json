@@ -1,0 +1,23 @@
+{
+ "decode_ok": true,
+ "duration": 4.3,
+ "lufs": -13.99,
+ "true_peak": -1.49,
+ "loudness_ok": true,
+ "captions_safe": true,
+ "caption_details": [
+  {
+   "text": "لا تفتح الباب",
+   "est_width": 386,
+   "usable": 950,
+   "safe": true
+  },
+  {
+   "text": "الأحمر للصدمة فقط",
+   "est_width": 505,
+   "usable": 950,
+   "safe": true
+  }
+ ],
+ "pass": true
+}

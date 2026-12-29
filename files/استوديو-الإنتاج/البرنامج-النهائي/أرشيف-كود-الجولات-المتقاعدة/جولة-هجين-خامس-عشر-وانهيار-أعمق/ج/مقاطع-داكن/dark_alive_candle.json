@@ -1,0 +1,75 @@
+{
+  "file": "/home/hatch/workspace/goals/story-nox-2/files/استوديو-الإنتاج/جولة-هجين-خامس-عشر-وانهيار-أعمق/ج/مقاطع-داكن/dark_alive_candle.mp4",
+  "classification": {
+    "features": {
+      "duration_s": 5.0,
+      "frames": 60,
+      "mean_luma": 37.09,
+      "black_ratio": 0.0632,
+      "p95_luma": 53.58,
+      "structure_std": 14.438,
+      "structure_grad_p95": 15.462,
+      "chroma_mag": 72.81,
+      "noise_sigma": 3.21,
+      "chroma_noise_sigma": 17.9741,
+      "chroma_noise_ratio": 5.599,
+      "dup_fraction": 0.0,
+      "baseline_return_fraction": 0.0,
+      "coherent_std_b4": 22.7965,
+      "coherent_std_b4_raw": 22.7965,
+      "coherent_std_b8": 13.6526,
+      "coherent_chroma_std": 32.94,
+      "event_max_b4_excess": 50.9589,
+      "event_max_b4_raw": 50.9589,
+      "lag_block_max_excess": 50.6654,
+      "lag_chroma_max_excess": 143.1016,
+      "first_last_block_excess": 4.5555,
+      "block_noise_b4": 0.0,
+      "block_noise_b8": 0.0,
+      "global_luma_std": 1.1026,
+      "global_diff_autocorr": 0.543
+    },
+    "alive_score": 1.0,
+    "score_parts": {
+      "coherent_b4": 1.0,
+      "coherent_b8": 1.0,
+      "event_b4": 1.0,
+      "lag_block": 1.0,
+      "first_last": 1.0,
+      "global_breath": 1.0,
+      "chroma_motion": 1.0
+    },
+    "is_dark": true,
+    "auto_delete": false,
+    "auto_apply": false,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "reason": "حركة متماسكة فوق أرضية الضجيج (تنفس/شمعة/انجراف/لون)",
+    "video": {
+      "width": 320,
+      "height": 568,
+      "fps": 15.0,
+      "duration": 5.0,
+      "sample_fps": 12.0,
+      "sample_size": [
+        144,
+        256
+      ]
+    }
+  },
+  "period": {
+    "start_s": 0.0,
+    "end_s": 5.0,
+    "duration_s": 5.0,
+    "verdict": "داكن-حي",
+    "confidence": 1.0,
+    "status": "بانتظار-اعتماد",
+    "auto_delete": false,
+    "auto_apply": false,
+    "proposal": null,
+    "note": "داكن حي/ليس داكنًا: لا اقتراح"
+  },
+  "status": "بانتظار-اعتماد",
+  "auto_delete": false,
+  "auto_apply": false
+}

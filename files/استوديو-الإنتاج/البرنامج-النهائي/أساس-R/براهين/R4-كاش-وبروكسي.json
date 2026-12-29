@@ -1,0 +1,44 @@
+{
+ "chunked_first": {
+  "encoded_this_run": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "chunks_total": 4,
+  "skipped_valid": [],
+  "out_size": 719585,
+  "seconds": 1.21
+ },
+ "chunked_second_same_fingerprint": {
+  "encoded_this_run": [],
+  "chunks_total": 4,
+  "skipped_valid": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "seconds": 0.58
+ },
+ "cache_command_exit": 0,
+ "cache_command_tail": [
+  " \"caches_summary\": {",
+  "  \"dry_run\": true,",
+  "  \"freed_bytes\": 0,",
+  "  \"remaining_bytes\": 0,",
+  "  \"deleted_count\": 0,",
+  "  \"note\": \"سقفان مستقلان: تراكب 2048MB/30يومًا وكابشن كلمة 1024MB/30يومًا افتراضيًا، لا يُحتسب أحدهما في الآخر\"",
+  " }",
+  "}"
+ ],
+ "proxy_code_audit": {
+  "preview_proxy_half_size_code": true,
+  "image_proxy_qtrle_code": true,
+  "proxy_not_in_final_note": true,
+  "overlay_caption_cache_lru_code": true
+ },
+ "gaps": [],
+ "note": "قياس أدوات على مركب صغير في /tmp فقط — ليس خامًا ولا برهان جودة نشر"
+}

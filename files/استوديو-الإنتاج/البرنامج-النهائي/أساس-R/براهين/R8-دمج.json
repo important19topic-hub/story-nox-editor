@@ -1,0 +1,52 @@
+{
+ "optin_samples": [
+  {
+   "command": "برنامج.py هجين-خامس محاولات /nonexistent.json",
+   "exit": 0,
+   "opt_in": false,
+   "candidate_ran": false,
+   "proposals": [],
+   "auto_delete": false,
+   "ok": true
+  },
+  {
+   "command": "برنامج.py هجين-سادس محاولات /nonexistent.json",
+   "exit": 0,
+   "opt_in": false,
+   "candidate_ran": false,
+   "proposals": [],
+   "auto_delete": false,
+   "ok": true
+  },
+  {
+   "command": "برنامج.py vad-لاحق اختيار /nonexistent.wav",
+   "exit": 0,
+   "opt_in": false,
+   "candidate_ran": false,
+   "proposals": [],
+   "auto_delete": false,
+   "ok": true
+  },
+  {
+   "command": "برنامج.py vad-مراجعة-تالٍ اختيار /nonexistent.wav",
+   "exit": 0,
+   "opt_in": false,
+   "candidate_ran": false,
+   "proposals": [],
+   "auto_delete": false,
+   "ok": true
+  }
+ ],
+ "regression": {
+  "mode": "تشغيل جديد كامل",
+  "exit": 0,
+  "tail": [
+   "    دمج كابشن وتصدير: 12 ناجح، 0 فاشل",
+   "",
+   "المجموع: 19/19 مجموعة ناجحة"
+  ],
+  "ok": true
+ },
+ "merge_allowed": true,
+ "rule": "لا دمج بلا --full ناجح 19/19 وcandidate_ran=False بلا --opt-in"
+}

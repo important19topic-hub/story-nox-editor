@@ -1,0 +1,1561 @@
+{
+ "library": "/home/hatch/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox",
+ "total_files": 194,
+ "documented": 194,
+ "publish_blocked_count": 0,
+ "publish_blocked": [],
+ "entries": [
+  {
+   "file": "README-دليل-الاستخدام.md",
+   "source": "",
+   "url": "",
+   "license": "ملف توثيق/فهرس داخلي",
+   "publish_blocked": false,
+   "basis": "توثيق لا أصل نشر"
+  },
+  {
+   "file": "01-الصوت/risers/riser-filter-sweep-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/risers/riser-noise-pulse-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/risers/riser-reverse-swell-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/risers/riser-supersaw-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/risers/riser-swoosh-reverb-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/heartbeat-60bpm-01.mp3",
+   "source": "Freesound — loudernoises — heartbeat-60bpm (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)",
+   "url": "https://freesound.org/people/loudernoises/sounds/332821",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/heartbeat-slow-01.wav",
+   "source": "OpenGameArt — Heartbeat sounds",
+   "url": "https://opengameart.org/content/heartbeat-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-bell-heavy-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-glass-heavy-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-metal-02.ogg",
+   "source": "OpenGameArt — 100 CC0 SFX #2",
+   "url": "https://opengameart.org/content/100-cc0-sfx-2",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-metal-heavy-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-soft-heavy-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/hits/hit-wood-heavy-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/suckback-downlifter-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/swish-short-01.wav",
+   "source": "OpenGameArt — Swishes Sound Pack",
+   "url": "https://opengameart.org/content/swishes-sound-pack",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/whoosh-air-01.wav",
+   "source": "OpenGameArt — Air whoosh",
+   "url": "https://opengameart.org/content/air-whoosh",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/whoosh-deep-02.mp3",
+   "source": "Freesound — Kinoton — Deep Whoosh #1 (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)",
+   "url": "https://freesound.org/people/Kinoton/sounds/351256",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/whoosh-deep-heavy-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/whoosh-fast-passby-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/whooshes/whoosh-flyby-doppler-01.wav",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-close-01.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-creak-01.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-creak-02.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-knock-01.mp3",
+   "source": "Freesound — Macif — Door knocking (Angry) (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)",
+   "url": "https://freesound.org/people/Macif/sounds/194365",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-knock-02.mp3",
+   "source": "Freesound — altfuture — Door Knocking (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)",
+   "url": "https://freesound.org/people/altfuture/sounds/174640",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-knock-03.wav",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Knock_on_door.wav",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-knock-04.ogg",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+   "license": "Public domain | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-open-01.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/doors/door-open-02.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-carpet-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-concrete-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-generic-01.ogg",
+   "source": "Kenney — RPG Audio",
+   "url": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-grass-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-wet-01.ogg",
+   "source": "OpenGameArt — 100 CC0 SFX #2",
+   "url": "https://opengameart.org/content/100-cc0-sfx-2",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/footsteps/footstep-wood-01.ogg",
+   "source": "Kenney — Impact Sounds",
+   "url": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-night-crickets-01.mp3",
+   "source": "Freesound — kyles — crickets night short, Montreal (ملف معاينة MP3 عالي الجودة؛ الأصل WAV يتطلب حساب Freesound)",
+   "url": "https://freesound.org/people/kyles/sounds/455685",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-rain-01.ogg",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+   "license": "Public domain | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-rain-gutter-01.mp3",
+   "source": "OpenGameArt — Rain in the Gutter Loop",
+   "url": "https://opengameart.org/content/rain-gutter-loop",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-rain-thunder-01.ogg",
+   "source": "OpenGameArt — Rain + Long Thunder",
+   "url": "https://opengameart.org/content/rain-long-thunder",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-rain-window-01.ogg",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+   "license": "Public domain | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-wind-01.ogg",
+   "source": "OpenGameArt — windy ambient noise",
+   "url": "https://opengameart.org/content/windy-ambient-noise",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ambience/ambience-wind-howling-01.ogg",
+   "source": "Qvantor (itch.io) — Whooshes, Transitions and Wind",
+   "url": "https://qvantor.itch.io/whooshes-transitions-wind",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/phone-dial-01.ogg",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Tone_dialling_phone_germany.ogg",
+   "license": "Public domain | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/ui-bong-01.ogg",
+   "source": "Kenney — Interface Sounds",
+   "url": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/ui-click-01.ogg",
+   "source": "Kenney — Interface Sounds",
+   "url": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/ui-confirmation-01.ogg",
+   "source": "Kenney — Interface Sounds",
+   "url": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/ui-error-01.ogg",
+   "source": "Kenney — Interface Sounds",
+   "url": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "01-الصوت/ui/ui-open-01.ogg",
+   "source": "Kenney — Interface Sounds",
+   "url": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0 1.0 | تاريخ التنزيل: 2026-12-18",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-الصوت.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/أشرطة-سينمائية-أفقية-شفافة_مولّد.png",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/أشرطة-سينمائية-عمودية-شفافة_مولّد.png",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/إطار-أحمر-تنبيه-أفقي-شفاف_مولّد.png",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/إطار-أحمر-تنبيه-عمودي-شفاف_مولّد.png",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/خدوش-وغبار-فيلم-قديم-screen_مولّد.mp4",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/دخان-أبيض-على-أسود-overlay_pexels-9694807.mp4",
+   "source": "Pexels — صاحب العمل: cottonbro studio",
+   "url": "https://www.pexels.com/video/footage-of-smoke-against-black-background-9694807/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/دخان-خفيف-على-أسود-overlay_pexels-855024.mp4",
+   "source": "Pexels (Pixabay) — صاحب العمل: Pixabay",
+   "url": "https://www.pexels.com/video/white-smoke-855024/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/غبار-جسيمات-على-أسود-overlay_pexels-9665239.mp4",
+   "source": "Pexels — صاحب العمل: cottonbro studio",
+   "url": "https://www.pexels.com/video/tiny-white-dust-particles-on-black-background-9665239/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/فينييت-نبض-مظلم-multiply_مولّد.mp4",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/وميض-أبيض-انتقال_مولّد.mp4",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/وميض-أحمر-خطر_مولّد.mp4",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/overlays/وميض-إضاءة-متقطع-screen_مولّد.mp4",
+   "source": "توليد داخلي (ffmpeg/Python)",
+   "url": "لا يوجد — ملف مولّد محليًا",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/قوالب-ووصفات/قوالب-نصية-للقصص.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "02-الموشن-جرافيك/قوالب-ووصفات/وصفات-حركة-عملية.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في هذا اليوم — حقوقه للقناة، بلا أي مصدر خارجي",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/باب-رعب-يفتح-دخان_pexels-27239437.mp4",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/video/cinematic-horror-door-opening-27239437/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/بيت-مهجور-واجهة_pexels-5447706.mp4",
+   "source": "Pexels — صاحب العمل: Aleksandr Morozov",
+   "url": "https://www.pexels.com/video/facade-of-an-abandoned-house-5447706/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/درج-حلزوني-ظلال-عمودي_pexels-28699820.mp4",
+   "source": "Pexels — صاحب العمل: AP Vibes",
+   "url": "https://www.pexels.com/video/spiral-staircase-shadows-inside-historic-tower-28699820/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/ساعة-بندول-قريبة_pexels-8322053.mp4",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/video/a-close-up-view-of-a-pendulum-clock-8322053/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/شموع-في-الظلام_pexels-855640.mp4",
+   "source": "Pexels (Pixabay) — صاحب العمل: Pixabay",
+   "url": "https://www.pexels.com/video/video-of-lighted-candles-855640/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/ظل-شخص-على-جدار_pexels-12298877.mp4",
+   "source": "Pexels — صاحب العمل: Artur Szczubelek",
+   "url": "https://www.pexels.com/video/shadow-of-person-with-scythe-12298877/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/غابة-ضباب-عمودي_pexels-30762716.mp4",
+   "source": "Pexels — صاحب العمل: Matthias Groeneveld",
+   "url": "https://www.pexels.com/video/foggy-forest-scene-with-tall-trees-and-mist-30762716/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/فتح-باب-ليلًا-بحذر_pexels-5102418.mp4",
+   "source": "Pexels — صاحب العمل: TekHD Creation Photography",
+   "url": "https://www.pexels.com/video/a-person-opening-a-door-and-checking-outside-at-night-5102418/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/قمر-كامل-غيوم_pexels-8064154.mp4",
+   "source": "Pexels — صاحب العمل: Antoni Shkraba",
+   "url": "https://www.pexels.com/video/time-lapse-of-the-sky-at-night-8064154/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/مطر-على-نافذة-ليلًا_pexels-4458845.mp4",
+   "source": "Pexels — صاحب العمل: Imeel Bagdisar",
+   "url": "https://www.pexels.com/video/rainy-nights-4458845/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/مطر-نافذة-عمودي_pexels-34473102.mp4",
+   "source": "Pexels — صاحب العمل: peri",
+   "url": "https://www.pexels.com/video/calm-night-rain-on-city-windowpane-view-34473102/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/ممر-مستشفى-فارغ_pexels-5203510.mp4",
+   "source": "Pexels — صاحب العمل: Enrique Silva",
+   "url": "https://www.pexels.com/video/an-empty-hospital-hallway-5203510/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/ممر-مظلم-ضوء-على-الأرض_pexels-19205536.mp4",
+   "source": "Pexels — صاحب العمل: Nino Souza",
+   "url": "https://www.pexels.com/video/a-dark-hallway-with-a-light-on-the-floor-19205536/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/ممر-وميض-أضواء-عمودي_pexels-15365457.mp4",
+   "source": "Pexels — صاحب العمل: Matthias Groeneveld",
+   "url": "https://www.pexels.com/video/an-empty-corridor-with-flickering-lights-15365457/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/فيديو-B-roll/هاتف-قديم-يرن_pexels-1721320.mp4",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/video/a-ringing-vintage-telephone-1721320/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/باب-مبنى-مهجور_pexels-11822701.jpg",
+   "source": "Pexels — صاحب العمل: Francesco Ungaro",
+   "url": "https://www.pexels.com/photo/door-of-an-abandoned-building-11822701/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/باب-موارب-ضوء-دافئ_pexels-4132661.jpg",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/photo/slightly-opened-door-in-dark-room-4132661/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/بيت-حجري-قديم-نافذة-ليل_pexels-5190594.jpg",
+   "source": "Pexels — صاحب العمل: Francesco Ungaro",
+   "url": "https://www.pexels.com/photo/aged-abandoned-stone-house-in-countryside-at-night-5190594/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/بيت-قديم-ليل-أبيض-أسود_pexels-9569573.jpg",
+   "source": "Pexels — صاحب العمل: Erik Mclean",
+   "url": "https://www.pexels.com/photo/grayscale-photo-of-an-old-house-9569573/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/درج-مهجور-نافذة_pexels-1209930.jpg",
+   "source": "Pexels — صاحب العمل: Francesco Paggiaro",
+   "url": "https://www.pexels.com/photo/abandoned-architecture-dark-daylight-1209930/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/ساعة-حائط-عتيقة_pexels-8327719.jpg",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/photo/close-up-of-an-antique-wall-clock-8327719/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/شمعة-في-الظلام_pexels-14516794.jpg",
+   "source": "Pexels — صاحب العمل: Boris Hamer",
+   "url": "https://www.pexels.com/photo/lighted-candle-in-dark-14516794/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/ظل-خلف-زجاج-مصنفر_pexels-5385542.jpg",
+   "source": "Pexels — صاحب العمل: Longxiang Qian",
+   "url": "https://www.pexels.com/photo/silhouette-of-person-on-frosted-glass-wall-5385542/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/ظل-شخص-غرفة-مهجورة-نافذة_pexels-14198668.jpg",
+   "source": "Pexels — صاحب العمل: homoki photo",
+   "url": "https://www.pexels.com/photo/silhouette-of-a-man-standing-in-a-dark-interior-against-a-window-14198668/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/ظل-يد-على-جدار_pexels-34104869.jpg",
+   "source": "Pexels — صاحب العمل: Katie Mukhina",
+   "url": "https://www.pexels.com/photo/eerie-shadow-hand-silhouette-on-wall-34104869/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/غابة-ضباب-صنوبر_pexels-1367192.jpg",
+   "source": "Pexels — صاحب العمل: eberhard grossgasteiger",
+   "url": "https://www.pexels.com/photo/photo-of-foggy-forest-1367192/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/مستشفى-مهجور-ممر_pexels-4863123.jpg",
+   "source": "Pexels — صاحب العمل: Jack Gittoes",
+   "url": "https://www.pexels.com/photo/hallway-in-abandoned-hospital-4863123/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/مطر-نافذة-سماء-مظلمة_pexels-16295420.jpg",
+   "source": "Pexels — صاحب العمل: Darya Grey_Owl",
+   "url": "https://www.pexels.com/photo/raindrops-running-down-the-window-dark-sky-16295420/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "03-الصور-وB-roll/صور/هاتف-قديم-قرصي_pexels-19100360.jpg",
+   "source": "Pexels — صاحب العمل: غير مذكور في نتيجة البحث",
+   "url": "https://www.pexels.com/photo/a-vintage-telephone-19100360/",
+   "license": "رخصة Pexels: استخدام مجاني شخصي وتجاري وتعديل مسموح، ونسب العمل لصاحبه غير مطلوب لكنه مُقدَّر؛ يُمنع بيع الملف كما هو منفردًا أو استخدامه كشعار/علامة أو الإيحاء بتأييد من يظهر فيه",
+   "publish_blocked": false,
+   "basis": "فهرس فهرس-البيرول-والموشن.txt"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-Black.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-ExtraBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-ExtraLight.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-Light.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/Cairo-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Cairo/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo) (النص الكامل في Cairo/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Cairo في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-Black.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-ExtraBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-ExtraLight.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-Light.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/Tajawal-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Tajawal/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 Boutros International. (http://www.boutrosfonts.com) (النص الكامل في Tajawal/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Tajawal في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/Almarai-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/Almarai-ExtraBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/Almarai-Light.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/Almarai-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Almarai/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai) (النص الكامل في Almarai/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Almarai في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Amiri/Amiri-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). (النص الكامل في Amiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Amiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Amiri/Amiri-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). (النص الكامل في Amiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Amiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Amiri/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). (النص الكامل في Amiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Amiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Amiri/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). (النص الكامل في Amiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Amiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Amiri/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). (النص الكامل في Amiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Amiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/ScheherazadeNew-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/ScheherazadeNew-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/ScheherazadeNew-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/ScheherazadeNew-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Scheherazade-New/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), (النص الكامل في Scheherazade-New/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Scheherazade-New في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/ElMessiri-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/ElMessiri-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/ElMessiri-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/ElMessiri-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/El-Messiri/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri) (النص الكامل في El-Messiri/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة El-Messiri في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-Black.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-ExtraBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-ExtraLight.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-Light.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/Mada-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Mada/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\". (النص الكامل في Mada/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Mada في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-ExtraBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-ExtraLight.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-Light.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/Changa-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Changa/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf) (النص الكامل في Changa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Changa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Aref-Ruqaa/ArefRuqaa-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10. (النص الكامل في Aref-Ruqaa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Aref-Ruqaa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Aref-Ruqaa/ArefRuqaa-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10. (النص الكامل في Aref-Ruqaa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Aref-Ruqaa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Aref-Ruqaa/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10. (النص الكامل في Aref-Ruqaa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Aref-Ruqaa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Aref-Ruqaa/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10. (النص الكامل في Aref-Ruqaa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Aref-Ruqaa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Aref-Ruqaa/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10. (النص الكامل في Aref-Ruqaa/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Aref-Ruqaa في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Rakkas/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2016 Zeynep Akay (النص الكامل في Rakkas/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Rakkas في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Rakkas/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2016 Zeynep Akay (النص الكامل في Rakkas/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Rakkas في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Rakkas/Rakkas-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2016 Zeynep Akay (النص الكامل في Rakkas/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Rakkas في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Rakkas/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2016 Zeynep Akay (النص الكامل في Rakkas/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Rakkas في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Lalezar/Lalezar-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) (النص الكامل في Lalezar/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Lalezar في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Lalezar/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) (النص الكامل في Lalezar/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Lalezar في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Lalezar/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) (النص الكامل في Lalezar/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Lalezar في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Lalezar/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) (النص الكامل في Lalezar/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Lalezar في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/METADATA.pb",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/OFL.txt",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/ReemKufi-Bold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/ReemKufi-Medium.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/ReemKufi-Regular.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/ReemKufi-SemiBold.ttf",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/Reem-Kufi/معاينة-RTL.png",
+   "source": "Google Fonts",
+   "url": "",
+   "license": "SIL OFL 1.1 — Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\". (النص الكامل في Reem-Kufi/OFL.txt)",
+   "publish_blocked": false,
+   "basis": "بلوك عائلة Reem-Kufi في فهرس الفونتات"
+  },
+  {
+   "file": "04-النصوص-والفونتات/قوالب-النصوص/دليل-اختيار-الفونت.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في 2026-12-18 — حقوقه للقناة، بلا أي مصدر خارجي (وُثّق محليًا 2026-12-20)",
+   "publish_blocked": false,
+   "basis": "يلخص عائلات فونتات المكتبة OFL 1.1 واستخدامها في Story Nox بتاريخ 2026-12-18 داخل الملف نفسه؛ README المكتبة يدرج قوالب النصوص ضمن بناء 2026-12-18"
+  },
+  {
+   "file": "04-النصوص-والفونتات/قوالب-النصوص/قالب-عنوان-صورة-مصغرة.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في 2026-12-18 — حقوقه للقناة، بلا أي مصدر خارجي (وُثّق محليًا 2026-12-20)",
+   "publish_blocked": false,
+   "basis": "قواعد القناة الداخلية (كلمة حمراء واحدة، لا رقم جزء ولا «رعب سعودي/سعودية»، فحص جوال) ومثال بنيوي من قصة سلطان؛ README المكتبة يدرجه ضمن بناء 2026-12-18"
+  },
+  {
+   "file": "04-النصوص-والفونتات/قوالب-النصوص/قالب-كابشن-تيك-توك-وشورتس.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في 2026-12-18 — حقوقه للقناة، بلا أي مصدر خارجي (وُثّق محليًا 2026-12-20)",
+   "publish_blocked": false,
+   "basis": "قواعد غلاف تيك توك وShorts الخاصة بالقناة (كلمتان للغلاف، هاشتاقات Shorts، لا رقم جزء)؛ README المكتبة يدرجه ضمن بناء 2026-12-18"
+  },
+  {
+   "file": "04-النصوص-والفونتات/قوالب-النصوص/قالب-نص-خطاف-افتتاحي.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في 2026-12-18 — حقوقه للقناة، بلا أي مصدر خارجي (وُثّق محليًا 2026-12-20)",
+   "publish_blocked": false,
+   "basis": "أسلوب خطاف القناة الموثق (≤7 كلمات، وميض واهتزاز وضربة قصيرة، كلمة خطر حمراء)؛ README المكتبة يدرجه ضمن بناء 2026-12-18"
+  },
+  {
+   "file": "04-النصوص-والفونتات/قوالب-النصوص/قالب-وصف-يوتيوب.txt",
+   "source": "كتابة داخلية للمكتبة",
+   "url": "لا يوجد — ملف نصي محلي",
+   "license": "أُنشئ خصيصًا لمكتبة Story Nox في 2026-12-18 — حقوقه للقناة، بلا أي مصدر خارجي (وُثّق محليًا 2026-12-20)",
+   "publish_blocked": false,
+   "basis": "نص «اشترك في Story Nox» وهاشتاقات وقواعد وصف القناة الداخلية؛ README المكتبة يدرجه ضمن بناء 2026-12-18"
+  },
+  {
+   "file": "05-التراخيص-والمصادر/الفهرس-الرئيسي.txt",
+   "source": "",
+   "url": "",
+   "license": "ملف توثيق/فهرس داخلي",
+   "publish_blocked": false,
+   "basis": "توثيق لا أصل نشر"
+  },
+  {
+   "file": "05-التراخيص-والمصادر/فهرس-البيرول-والموشن.txt",
+   "source": "",
+   "url": "",
+   "license": "ملف توثيق/فهرس داخلي",
+   "publish_blocked": false,
+   "basis": "توثيق لا أصل نشر"
+  },
+  {
+   "file": "05-التراخيص-والمصادر/فهرس-الصوت.txt",
+   "source": "",
+   "url": "",
+   "license": "ملف توثيق/فهرس داخلي",
+   "publish_blocked": false,
+   "basis": "توثيق لا أصل نشر"
+  },
+  {
+   "file": "05-التراخيص-والمصادر/فهرس-الفونتات.txt",
+   "source": "",
+   "url": "",
+   "license": "ملف توثيق/فهرس داخلي",
+   "publish_blocked": false,
+   "basis": "توثيق لا أصل نشر"
+  },
+  {
+   "file": "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
+   "source": "fonts-noto-core (خط نظام)",
+   "url": "",
+   "license": "SIL OFL 1.1 (fonts-noto-core)",
+   "publish_blocked": false,
+   "basis": "license_ref في دمج-موحد/أ/كابشن-هرمي.py (FONT_CANDIDATES) + حالة-بناء-برنامج-المونتاج.txt: «أُضيف خط نظام NotoKufiArabic-Bold.ttf بترخيص SIL OFL 1.1 موثق من copyright الحزمة»؛ خط أساسي فعليًا في مسار الكابشن الهرمي واحتياطي في design-tokens.json arabic_font_candidates"
+  },
+  {
+   "file": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+   "source": "fonts-dejavu-core (خط نظام)",
+   "url": "https://dejavu-fonts.github.io/",
+   "license": "bitstream-vera",
+   "publish_blocked": false,
+   "basis": "ملف copyright المحلي /usr/share/doc/fonts-dejavu-core/copyright قسم Files: * — «License: bitstream-vera» و«Copyright (c) 2003 by Bitstream, Inc.» و«DejaVu changes are in public domain»؛ dpkg -S يثبت ملكية fonts-dejavu-core لهذا الملف؛ مستخدم فعليًا في design-tokens.json graph_layer font_path"
+  },
+  {
+   "file": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+   "source": "fonts-dejavu-core (خط نظام)",
+   "url": "https://dejavu-fonts.github.io/",
+   "license": "bitstream-vera",
+   "publish_blocked": false,
+   "basis": "ملف copyright المحلي /usr/share/doc/fonts-dejavu-core/copyright قسم Files: * — «License: bitstream-vera» و«Copyright (c) 2003 by Bitstream, Inc.» و«DejaVu changes are in public domain»؛ dpkg -S يثبت ملكية fonts-dejavu-core لهذا الملف؛ مستخدم فعليًا في design-tokens.json graph_layer font_bold_path"
+  },
+  {
+   "file": "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
+   "source": "fonts-noto-core (خط نظام)",
+   "url": "https://github.com/googlei18n/noto-fonts",
+   "license": "OFL-1.1",
+   "publish_blocked": false,
+   "basis": "ملف copyright المحلي /usr/share/doc/fonts-noto-core/copyright قسم Files: * — «License: OFL-1.1» و«This Font Software is licensed under the SIL Open Font License, Version 1.1.»؛ dpkg -S يثبت ملكية fonts-noto-core لهذا الملف؛ مستخدم فعليًا في design-tokens.json:101 (arabic_font_candidates) ودمج-موحد/ب/تشغيل-عينة.py:37"
+  },
+  {
+   "file": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
+   "source": "fonts-noto-core (خط نظام)",
+   "url": "https://github.com/googlei18n/noto-fonts",
+   "license": "OFL-1.1",
+   "publish_blocked": false,
+   "basis": "ملف copyright المحلي /usr/share/doc/fonts-noto-core/copyright قسم Files: * — «License: OFL-1.1» و«This Font Software is licensed under the SIL Open Font License, Version 1.1.»؛ dpkg -S يثبت ملكية fonts-noto-core لهذا الملف؛ مستخدم فعليًا في البرنامج-النهائي/معالجة-تجميد-سواد.py:788 وبرنامج-المونتاج.py:33 (FONT2) ودمج-موحد/ب/تشغيل-عينة.py:38"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "detector_status": {
+  "opencv": false,
+  "mediapipe": false,
+  "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+  "paid_or_download": false,
+  "identity_recognition": false
+ },
+ "detector_status_v2": {
+  "opencv": false,
+  "mediapipe": false,
+  "backend": "skin+symmetry+eye-band+motion (numpy/PIL)",
+  "paid_or_download": false,
+  "identity_recognition": false,
+  "backend_v2": "old(face+motion) + head-shoulders fg-profile + partial-skin-expand + profile-eye (numpy/scipy/PIL)",
+  "face_model_on_disk": false,
+  "excluded_unclear_license": "dpdfnet onnx داخل مشروع ملغي — لم يُستخدم",
+  "audio_backend": "scipy STFT spectral-gate + hum-bin notch + ffmpeg loudnorm 2-pass"
+ },
+ "min_conf": 0.45,
+ "cases": {
+  "black_frame": {
+   "best": null,
+   "refused": true,
+   "reason": "لا بشرة/حركة كافية في الإطار",
+   "detections": []
+  },
+  "skin_blob_no_eyes": {
+   "best": null,
+   "refused": true,
+   "reason": "لا كشف فوق عتبة الثقة",
+   "detections": [
+    {
+     "kind": "face_like",
+     "conf": 0.44,
+     "accepted": false
+    }
+   ]
+  },
+  "skin_blob_strict_conf_0.99": {
+   "best": null,
+   "refused": true,
+   "reason": "لا كشف فوق عتبة الثقة",
+   "detections": [
+    {
+     "kind": "face_like",
+     "conf": 0.44,
+     "accepted": false
+    }
+   ]
+  },
+  "black_frame_v2": {
+   "best": null,
+   "refused": true,
+   "reason": "لا بشرة/حركة كافية في الإطار",
+   "detections": []
+  }
+ },
+ "fallback": "رفض صريح best=None عند غياب النموذج/ضعف الثقة — لا صندوق مخترع، لا Auto Frame بلا كشف مقبول",
+ "paid_or_download": false,
+ "identity_recognition": false,
+ "all_refused_safely": true
+}

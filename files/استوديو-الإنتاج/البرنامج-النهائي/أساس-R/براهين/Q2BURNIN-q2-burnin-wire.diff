@@ -1,0 +1,508 @@
+--- "/home/hatch/workspace/exports/q2-burnin-wire-diff-2026-12-20/\330\250\330\261\331\206\330\247\331\205\330\254.py.before"	2026-12-20 17:56:59.467475366 +0000
++++ "\330\250\330\261\331\206\330\247\331\205\330\254.py"	2026-12-20 17:57:29.882094128 +0000
+@@ -4739,6 +4739,15 @@
+     # قبل أي رندر؛ فاسد = خطأ صريح لا fallback صامت
+     design_tokens_mod().load_design_tokens()
+     motion_config_mod().load_motion_config()
++    # Q2 burn-in قبل أي رندر: طلب صريح بتوقيت ناقص/فاسد أو مقاس
++    # مخالف يرفض هنا، لا بعد إنتاج نهائي بلا الجرافيك المطلوب
++    _tl_dur = max(
++        (float(c.timeline_start or 0) + float(c.duration or 0)
++         for tr in project.timeline.tracks if not tr.hidden
++         for c in tr.clips), default=None)
++    q2_burn_gate = q2_burn_in_gate(
++        project.to_dict(), int(project.timeline.width),
++        int(project.timeline.height), duration_s=_tl_dur or None)
+     q6_zoom = q6_gate_for_project(project, os.path.abspath(out_dir))
+     # Q5 قبل أي رندر: قطع من المشروع بأسباب مسجلة + خطة conform fps
+     # لكل كليب مختلط المعدل؛ الحجب صريح Q5Rejected بسجل بجانب الناتج
+@@ -4775,6 +4784,14 @@
+         result["q5_transitions"] = q5_transitions
+         result["q1_color"] = q1plan
+         result["house_rules10"] = house10
++        result["q2_burn_in_gate"] = q2_burn_gate
++        if q2_burn_gate["burn_in_requested"] \
++                and not _defer_post_export_gates:
++            # run وحده: النهائي استقر، احرق قبل بوابات ما بعده؛
++            # export يؤجل لما بعد خياراته/Q1 حتى لا يُستبدل/ينزاح
++            result["q2_burn_in"] = apply_q2_burn_in_to_final(
++                result.get("final"), q2_burn_gate,
++                os.path.abspath(out_dir), preset=preset, crf=crf)
+         if not _defer_post_export_gates:
+             _apply_post_export_gates(
+                 result, project_path, os.path.abspath(out_dir), base,
+@@ -4826,8 +4843,21 @@
+         "stages": report.get("stages"),
+         "proof_gate": (report.get("gates") or {}).get("proof"),
+         "publish": report.get("publish"),
++        "q2_burn_in_gate": q2_burn_gate,
+         "_report": report,
+     }
++    if q2_burn_gate["burn_in_requested"] \
++            and not _defer_post_export_gates:
++        if summary.get("final") and os.path.isfile(summary["final"]):
++            summary["q2_burn_in"] = apply_q2_burn_in_to_final(
++                summary["final"], q2_burn_gate,
++                os.path.abspath(out_dir), preset=preset, crf=crf)
++        else:
++            # فشل الخط الأصلي لا يُقنَّع بخطأ حرق؛ البوابات تحجب
++            summary["q2_burn_in"] = {
++                "verdict": "error", "burn_in": False, "applied": False,
++                "errors": ["Q2 burn-in مطلوب ولا نهائي فعلي للحرق "
++                           "عليه — الاعتماد محجوب"]}
+     if not _defer_post_export_gates:
+         _apply_post_export_gates(
+             summary, project_path, os.path.abspath(out_dir), base,
+@@ -6481,20 +6511,157 @@
+     return report
+ 
+ 
+-def run_q2_graphics_export(project_dict, final, out_dir):
++def _q2_graphics_spec(project_dict):
++    """(spec, source): export.graphics_q2 يتقدم على
++    house_spec.graphics_q2 كما كان العقد؛ null = غير معلن في ذلك
++    الموضع، وكائن فارغ معلن فاسد لا يختفي صامتًا خلف الموضع الآخر."""
++    proj = project_dict or {}
++    for source in ("export", "house_spec"):
++        section = proj.get(source)
++        if isinstance(section, dict) \
++                and section.get("graphics_q2") is not None:
++            return section["graphics_q2"], source
++    return None, None
++
++
++def q2_burn_in_gate(project_dict, width, height, duration_s=None):
++    """بوابة Q2 burn-in قبل أي رندر (ترفض برفع ValueError صريح).
++
++    burn_in: true صراحةً وحدها تطلب الحرق، وتلزم start_s/end_s
++    معلنين صالحين في spec نفسه (غياب/نصف/NaN/bool/معكوس/سالب =
++    رفض قبل الرندر، بلا افتراض توقيت) ومقاس spec المعلن إن حضر
++    يساوي مقاس التايملاين حرفيًا (لا scale صامت) — التحقق كله
++    بخطة رندر-جرافيك-Q2.burn_in_plan القائمة. burn_in بقيمة غير
++    bool/null ملتبسة = رفض أيضًا لا تأويل صامت. غير المعلن
++    not_declared بلا حجب، والمعلن بلا burn_in أصل بجانب الناتج
++    كما كان. نافذة تبدأ بعد نهاية التايملاين المعلنة رفض (حرق
++    غير مرئي لا يُدّعى)، وامتداد end_s بعدها يُعلن لا يُقصّ صامتًا.
++    """
++    spec, source = _q2_graphics_spec(project_dict)
++    base = {"schema": "story-nox-q2-burn-in-gate/1", "source": source,
++            "burn_in_requested": False, "applied": False,
++            "burn_in": False, "publish": False}
++    if spec is None:
++        return {**base, "verdict": "not_declared"}
++    if not isinstance(spec, dict):
++        # لا طلب burn_in قابل للقراءة؛ خطأ الإعلان نفسه يظهر في
++        # run_q2_graphics_export بعد التصدير كما كان حرفيًا
++        return {**base, "verdict": "declared_invalid"}
++    requested = spec.get("burn_in")
++    if requested is not None and not isinstance(requested, bool):
++        raise ValueError(
++            f"Q2 burn-in محجوب قبل الرندر: burn_in={requested!r} "
++            "ملتبس — true صراحةً للحرق أو false/غياب للأصل فقط")
++    if requested is not True:
++        return {**base, "verdict": "declared_no_burn_in"}
++    plan = q2_graphics_mod().burn_in_plan(spec, width, height)
++    if not plan.get("ok"):
++        raise ValueError(
++            "Q2 burn-in محجوب قبل الرندر: "
++            + "؛ ".join(plan.get("errors") or ["خطة burn-in رُفضت"]))
++    start_s, end_s = plan["spec"]["start_s"], plan["spec"]["end_s"]
++    window = {"start_s": start_s, "end_s": end_s,
++              "timeline_duration_s": duration_s,
++              "extends_beyond_timeline": bool(
++                  duration_s and end_s > float(duration_s))}
++    if duration_s and start_s >= float(duration_s):
++        raise ValueError(
++            f"Q2 burn-in محجوب قبل الرندر: start_s={start_s} عند/بعد "
++            f"نهاية التايملاين {float(duration_s):.3f}ث — جرافيك غير "
++            "مرئي لا يُحرق ولا يُدّعى")
++    return {**base, "verdict": "burn_in_declared",
++            "burn_in_requested": True, "spec": dict(spec),
++            "plan_filter": plan["filter"], "window": window,
++            "layout": plan["layout"]}
++
++
++def apply_q2_burn_in_to_final(final, gate, out_dir,
++                              preset="veryfast", crf=23):
++    """حرق Q2 المعلن على النهائي الفعلي بتمريرة ترميز نهائية واحدة
++    لهذا الحرق، بعد كل ما يستبدل النهائي أو يزيح توقيته.
++
++    إعادة ترميز مستقلة معلنة (standalone_reencode=True,
++    single_pass=False) لا مخفية، وسببها تقني دقيق: لا ترميز نهائي
++    واحد مشترك في القانوني — حرق الكابشن غائب بلا كابشن ويُتجاوز
++    لكابشن الكلمة الذي يستبدل النهائي من الخام، ومنحنيات غراف
++    السرعة بعد run تزيح نافذة enable، وتمريرة Q1 مشروطة قد تكون
++    no-op؛ دمج overlay في أيٍّ منها وحده يضيّعه أو يزيحه صامتًا
++    في مسار آخر. هنا يُركَّب filter من burn_in_plan القائم على
++    النهائي المستقر بتوقيته المعلن، بوسائط ترميز Q1 (سلم/وسوم
++    bt709) وصوت نسخ إن كان 48k وإلا AAC 48k معلنًا. مقاس النهائي
++    الفعلي يخالف المعلن/التايملاين = خطأ صريح بلا scale صامت."""
++    if not gate.get("burn_in_requested"):
++        raise ValueError("apply_q2_burn_in_to_final بلا طلب burn_in معلن")
++    if not final or not os.path.isfile(final):
++        raise RuntimeError(f"Q2 burn-in: لا نهائي فعلي للحرق عليه: {final}")
++    meta = q1_color_mod().probe_color(final)
++    mod = q2_graphics_mod()
++    plan = mod.burn_in_plan(gate["spec"], meta["width"], meta["height"])
++    if not plan.get("ok"):
++        raise RuntimeError(
++            "Q2 burn-in على النهائي الفعلي محجوب بلا scale صامت: "
++            + "؛ ".join(plan.get("errors") or []))
++    os.makedirs(out_dir, exist_ok=True)
++    png = os.path.join(out_dir, "جرافيك-Q2.png")
++    written = mod.write_overlay_png(plan["spec"], png)
++    if not written.get("ok"):
++        raise RuntimeError("Q2 burn-in: رندر overlay تعذر: "
++                           + "؛ ".join(written.get("errors") or []))
++    audio_copy = meta["audio_rate"] in (48000, None)
++    audio_args = ["-c:a", "copy"] if audio_copy else \
++        ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
++    filt = plan["filter"] + \
++        f";[{plan['out_label']}]format=yuv420p,{Q1_SETPARAMS}[vfinal]"
++    tmp = os.path.abspath(final) + ".q2burn.tmp.mp4"
++    _run_ffmpeg(
++        ["ffmpeg", "-nostdin", "-v", "error", "-y",
++         "-i", os.path.abspath(final),
++         *plan["overlay_input_args"], "-i", png,
++         "-filter_complex", filt,
++         "-map", "[vfinal]", "-map", "0:a?"]
++        + _q1_encoder_args(meta["width"], meta["height"], meta["fps"],
++                           preset, crf)
++        + audio_args + [tmp],
++        "حرق جرافيك Q2 المعلن")
++    os.replace(tmp, final)
++    after_w, after_h, after_dur = _probe_video_size_duration(final)
++    if (after_w, after_h) != (meta["width"], meta["height"]):
++        raise RuntimeError(
++            f"Q2 burn-in غيّر مقاس النهائي {meta['width']}x"
++            f"{meta['height']} إلى {after_w}x{after_h}")
++    return {"schema": "story-nox-q2-burn-in/1", "verdict": "burned_in",
++            "applied": True, "burn_in": True, "publish": False,
++            "standalone_reencode": True, "single_pass": False,
++            "final": final, "png": png, "filter": filt,
++            "spec": plan["spec"], "layout": plan["layout"],
++            "window": gate.get("window"),
++            "width": after_w, "height": after_h,
++            "duration_s": after_dur,
++            "encoder": {"preset": preset, "crf": crf,
++                        "maxrate_mbps": _q1_ladder(
++                            meta["width"], meta["height"],
++                            meta["fps"])[0]},
++            "audio": "copy" if audio_copy else "aac_48k_reencode",
++            "note": "إعادة ترميز مستقلة معلنة بعد استقرار النهائي: "
++                    "لا ترميز نهائي مشترك يضمن بقاء overlay وتوقيته "
++                    "في مسارات الكابشن/الكلمة/الغراف/Q1 كلها"}
++
++
++def run_q2_graphics_export(project_dict, final, out_dir,
++                           burn_in_result=None):
+     """Q2 supersample داخل مسار التصدير القانوني عند إعلان المشروع.
+ 
+     الإعلان: export.graphics_q2 أو house_spec.graphics_q2 = spec
+     وحدة رندر-جرافيك-Q2 (text إلزامي؛ width/height افتراضهما مقاس
+     النهائي المقاس، scale 2-4). يُرندر الأصل supersample ويُحفظ
+-    PNG+SVG بجانب الناتج بقياسات حوافه. لا burn-in آلي: رندر PIL
+-    للنص العربي بلا تشكيل كامل وإعادة ترميز إضافية، فالحرق قرار
+-    بشري لاحق معلن، لا ادعاء. غياب الإعلان = not_declared معلن
+-    بلا حجب؛ إعلان فاسد/رندر فاشل = خطأ صريح يحجب الاعتماد.
++    PNG+SVG بجانب الناتج بقياسات حوافه. burn_in: true صراحةً
++    بتوقيت معلن صالح يُحرق في apply_q2_burn_in_to_final قبل
++    البوابات ويصل هنا burn_in_result فيُعلن burned_in؛ طلب حرق
++    بلا نتيجة تطبيق = خطأ صريح يحجب الاعتماد (الأصل وحده لا
++    يفي بالطلب ولا يُدّعى ظهوره). غياب الإعلان = not_declared
++    معلن بلا حجب؛ إعلان فاسد/رندر فاشل = خطأ صريح يحجب الاعتماد.
+     """
+-    proj = project_dict or {}
+-    spec = ((proj.get("export") or {}).get("graphics_q2")
+-            or (proj.get("house_spec") or {}).get("graphics_q2"))
++    spec, _source = _q2_graphics_spec(project_dict)
+     base = {"schema": "story-nox-q2-graphics-export/1",
+             "applied": False, "burn_in": False, "publish": False}
+     if spec is None:
+@@ -6506,6 +6673,17 @@
+         return {**base, "verdict": "error", "sign_off_blocked": True,
+                 "errors": ["graphics_q2 المعلن ليس كائن spec"],
+                 "reasons": ["graphics_q2 المعلن ليس كائن spec"]}
++    requested = spec.get("burn_in")
++    if requested is not None and not isinstance(requested, bool):
++        errs = [f"burn_in={requested!r} ملتبس — true صراحةً للحرق "
++                "أو false/غياب للأصل فقط"]
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": errs, "reasons": errs}
++    if requested is True and not (burn_in_result or {}).get("burn_in"):
++        errs = ["graphics_q2 طلب burn_in صراحةً ولم يُطبق الحرق في "
++                "مسار التصدير — الأصل بجانب الناتج لا يفي بالطلب"]
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": errs, "reasons": errs}
+     spec = dict(spec)
+     w, h, _dur = _probe_video_size_duration(final)
+     spec.setdefault("width", w)
+@@ -6530,15 +6708,24 @@
+         return {**base, "verdict": "error", "sign_off_blocked": True,
+                 "errors": [f"حفظ أصل جرافيك Q2 تعذر: {e}"],
+                 "reasons": [f"حفظ أصل جرافيك Q2 تعذر: {e}"]}
+-    return {**base, "verdict": "rendered", "sign_off_blocked": False,
+-            "applied": True, "png": png, "svg": svg,
++    burned = bool((burn_in_result or {}).get("burn_in"))
++    return {**base, "verdict": "burned_in" if burned else "rendered",
++            "sign_off_blocked": False,
++            "applied": True, "burn_in": burned, "png": png, "svg": svg,
+             "width": res["width"], "height": res["height"],
+             "scale": res["scale"], "rendered_at": res["rendered_at"],
+             "edge_supersampled": res["edge_supersampled"],
+             "edge_1x": res["edge_1x"], "font_path": res["font_path"],
+             "spec": res["spec"],
+-            "note": "أصل supersample بجانب الناتج؛ burn-in غير آلي "
+-                    "(تشكيل عربي PIL ناقص + إعادة ترميز) قرار بشري"}
++            "standalone_reencode": bool(
++                (burn_in_result or {}).get("standalone_reencode")),
++            "single_pass": (burn_in_result or {}).get("single_pass"),
++            "window": (burn_in_result or {}).get("window"),
++            "note": ("محروق في النهائي داخل نافذته المعلنة بإعادة "
++                     "ترميز مستقلة معلنة، والأصل بجانب الناتج أيضًا"
++                     if burned else
++                     "أصل supersample بجانب الناتج بلا burn-in: لم "
++                     "يُطلب burn_in صراحةً في spec")}
+ 
+ 
+ def run_q6_pixel_export_gate(final, report_dirs, q6_zoom):
+@@ -6706,7 +6893,12 @@
+         "Q2_graphics": {"verdict": verdict_of("q2_graphics_export",
+                                               "verdict"),
+                         "burn_in": (summary.get("q2_graphics_export")
+-                                    or {}).get("burn_in")},
++                                    or {}).get("burn_in"),
++                        "standalone_reencode": (
++                            summary.get("q2_graphics_export")
++                            or {}).get("standalone_reencode"),
++                        "window": (summary.get("q2_graphics_export")
++                                   or {}).get("window")},
+         "Q3_loudness": {"verdict": verdict_of("q3_loudness_gate",
+                                               "verdict"),
+                         "fully_verified": (summary.get("q3_loudness_gate")
+@@ -6884,7 +7076,9 @@
+         final, out_dir, duration_s=duration_s,
+         source_video=raw_path if raw_path and os.path.isfile(raw_path) else None)
+     summary["q1_banding_gate"] = _q1b
+-    _q2g = run_q2_graphics_export(_proj10.to_dict(), final, out_dir)
++    _q2g = run_q2_graphics_export(
++        _proj10.to_dict(), final, out_dir,
++        burn_in_result=summary.get("q2_burn_in"))
+     summary["q2_graphics_export"] = _q2g
+     for _gate in (_q1b, _q2g):
+         if _gate.get("sign_off_blocked"):
+@@ -7091,6 +7285,18 @@
+                                   conversion_filter=_conv,
+                                   source_kind=_kind)
+     summary["q1_finalize"] = q1_fin
++    # Q2 burn-in أخيرًا على النهائي المستقر (بعد غراف/كلمة/مقسّم/Q1)
++    # حتى لا يستبدله variant أو تزيح سرعةُ غرافٍ نافذتَه؛ إعادة
++    # ترميز مستقلة معلنة في النتيجة. variant/أجزاء المقسّم وسيطة
++    # قبل الحرق فلا تحمل overlay — النهائي وحده هو المحروق المعلن.
++    _q2_gate = summary.get("q2_burn_in_gate") or {}
++    if _q2_gate.get("burn_in_requested"):
++        summary["q2_burn_in"] = apply_q2_burn_in_to_final(
++            final, _q2_gate, out_dir,
++            preset=opts["preset"], crf=opts["crf"])
++        if variant and os.path.abspath(variant) != os.path.abspath(final):
++            summary["q2_burn_in"]["intermediate_variant_not_burned"] = \
++                variant
+     full = proof_mod().proof(final, outdir=out_dir, contact=True, write=True)
+     summary["proof"] = {k: full.get(k) for k in (
+         "verdict", "حكم", "درجة_من_10", "مدة_ثانية", "علو", "كونتاكت",
+--- "/home/hatch/workspace/exports/q2-burnin-wire-diff-2026-12-20/\330\247\330\256\330\252\330\250\330\247\330\261\330\247\330\252-\330\250\330\247\331\206\330\257\331\212\331\206\330\254-\331\210\330\254\330\261\330\247\331\201\331\212\331\203-\331\210\330\257\331\205\330\254-Q1-Q2-Q7.py.before"	2026-12-20 17:56:59.471830436 +0000
++++ "\330\247\330\256\330\252\330\250\330\247\330\261\330\247\330\252-\330\250\330\247\331\206\330\257\331\212\331\206\330\254-\331\210\330\254\330\261\330\247\331\201\331\212\331\203-\331\210\330\257\331\205\330\254-Q1-Q2-Q7.py"	2026-12-20 17:58:57.215095814 +0000
+@@ -426,5 +426,193 @@
+           and len(r["conflicts"]) == 3 and r["sign_off_blocked"]
+           and os.path.isfile(r["report_path"]))
+ 
++# ---------- ربط Q2 burn-in بالقانوني: بوابة + تصدير فعلي ببكسل ----------
++def _gate_raises(spec):
++    try:
++        prog.q2_burn_in_gate({"house_spec": {"graphics_q2": spec}},
++                             320, 240, duration_s=3.0)
++        return False
++    except ValueError:
++        return True
++
++
++_burn = {"text": "عنوان القصة", "scale": 2, "font_size": 24,
++         "burn_in": True, "start_s": 0.5, "end_s": 1.5}
++check("Q2 burn-in بوابة: غير معلن not_declared وبلا burn_in أصل فقط",
++      prog.q2_burn_in_gate({}, 320, 240)["verdict"] == "not_declared"
++      and prog.q2_burn_in_gate(
++          {"export": {"graphics_q2": {**_burn, "burn_in": False}}},
++          320, 240)["verdict"] == "declared_no_burn_in")
++check("Q2 burn-in بوابة: غياب/نصف/NaN/bool/معكوس/ملتبس/مقاس مخالف رفض",
++      all(_gate_raises(s) for s in (
++          {k: v for k, v in _burn.items()
++           if k not in ("start_s", "end_s")},
++          {k: v for k, v in _burn.items() if k != "end_s"},
++          {**_burn, "start_s": float("nan")},
++          {**_burn, "start_s": True},
++          {**_burn, "start_s": 1.5, "end_s": 0.5},
++          {**_burn, "burn_in": "yes"},
++          {**_burn, "width": 640},
++          {**_burn, "start_s": 3.5, "end_s": 4.0})))
++with tempfile.TemporaryDirectory() as td:
++    clean_v = os.path.join(td, "نظيف.mp4")
++    _gradient_video(clean_v, False)
++    r = prog.run_q2_graphics_export(
++        {"export": {"graphics_q2": _burn}}, clean_v, td)
++    check("Q2 burn-in: طلب حرق بلا تطبيق خطأ يحجب لا أصل مدّعى",
++          r["verdict"] == "error" and r["sign_off_blocked"]
++          and r["burn_in"] is False)
++    r = prog.run_q2_graphics_export(
++        {"export": {"graphics_q2": {**_burn, "burn_in": False}}},
++        clean_v, td)
++    check("Q2 burn-in: معلن بلا burn_in يبقى أصلًا بجانب الناتج",
++          r["verdict"] == "rendered" and r["burn_in"] is False
++          and os.path.isfile(r["png"]))
++
++
++def _clip(cid, kind, source="", start=0.0, dur=3.0, gain=0.0):
++    return {"id": cid, "kind": kind, "source": source,
++            "timeline_start": start, "source_in": 0.0,
++            "source_out": dur if kind in ("video", "audio") else None,
++            "duration": dur, "text": "", "opacity": 1.0,
++            "gain_db": gain, "scale": 1.0}
++
++
++def _track(tid, kind, clips, z=0):
++    return {"id": tid, "kind": kind, "z_order": z, "muted": False,
++            "hidden": False, "clips": clips}
++
++
++with tempfile.TemporaryDirectory() as td:
++    subprocess.run(
++        ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
++         "color=c=0xC0C0C0:s=320x240:r=24:d=3", "-f", "lavfi", "-i",
++         "sine=frequency=440:sample_rate=48000:d=3", "-vf",
++         "format=yuv420p,setparams=range=limited:color_primaries=bt709"
++         ":color_trc=bt709:colorspace=bt709", "-af", "volume=-19dB",
++         "-c:v", "libx264", "-c:a", "aac", "-ar", "48000",
++         "-color_primaries", "bt709", "-color_trc", "bt709",
++         "-colorspace", "bt709", "-color_range", "tv", "-shortest",
++         os.path.join(td, "bright.mp4")], check=True)
++    for name, vol, freq in (("dialogue.wav", "-19dB", 440),
++                            ("sfx.wav", "-45dB", 880)):
++        subprocess.run(
++            ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
++             f"sine=frequency={freq}:sample_rate=48000:d=3", "-af",
++             f"volume={vol}", "-c:a", "pcm_s16le",
++             os.path.join(td, name)], check=True)
++
++    def write_proj(name, graphics):
++        proj = {"schema": "story-nox-unified/2", "name": name,
++                "timeline": {"width": 320, "height": 240, "fps": 24,
++                             "tracks": [
++                                 _track("رئيسي", "video",
++                                        [_clip("v1", "video",
++                                               "bright.mp4")]),
++                                 _track("حوار", "audio",
++                                        [_clip("d1", "audio",
++                                               "dialogue.wav",
++                                               gain=24.0)]),
++                                 _track("مؤثرات", "audio",
++                                        [_clip("s1", "audio", "sfx.wav",
++                                               start=0.5, dur=2.0,
++                                               gain=24.0)], z=1)]},
++                "style": "horror_cold", "captions": {}, "audio": {},
++                "export": {"targets": ["draft"],
++                           "graphics_q2": graphics},
++                "notes": [], "broll": [], "house_spec": {},
++                "edit_requests": [], "approvals": {}, "provenance": {}}
++        pp = os.path.join(td, name + ".json")
++        with open(pp, "w", encoding="utf-8") as f:
++            json.dump(proj, f, ensure_ascii=False)
++        return pp
++
++    # رفض ناقص التوقيت وNaN قبل أي رندر: لا ناتج يُنتج أصلًا
++    for name, graphics in (
++            ("burn-missing-end",
++             {k: v for k, v in _burn.items() if k != "end_s"}),
++            ("burn-nan", {**_burn, "start_s": float("nan")})):
++        out = os.path.join(td, name + "-out")
++        try:
++            prog.run_project_file(write_proj(name, graphics), out, td)
++            raised = False
++        except ValueError as e:
++            raised = "قبل الرندر" in str(e)
++        produced = [f for _r, _d, fs in os.walk(out) for f in fs
++                    if f.endswith(".mp4")] if os.path.isdir(out) else []
++        check(f"Q2 burn-in تصدير: {name} رفض صريح قبل الرندر بلا ناتج",
++              raised and not produced, str(produced))
++
++    out = os.path.join(td, "burn-out")
++    s = prog.export_project_file(
++        write_proj("burn-ok", _burn), out, td)
++    q2b = s.get("q2_burn_in") or {}
++    q2g = s.get("q2_graphics_export") or {}
++    print("Q2-BURNIN-EXPORT:", json.dumps(
++        {"verdict": q2b.get("verdict"), "burn_in": q2b.get("burn_in"),
++         "standalone_reencode": q2b.get("standalone_reencode"),
++         "single_pass": q2b.get("single_pass"),
++         "audio": q2b.get("audio"), "window": q2b.get("window"),
++         "gate_verdict": q2g.get("verdict")}, ensure_ascii=False))
++
++    def _mean_at(video, t):
++        png = os.path.join(td, f"burn-{t}.png")
++        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y",
++                        "-ss", str(t), "-i", video,
++                        "-frames:v", "1", png], check=True)
++        with Image.open(png) as im:
++            a = np.asarray(im.convert("RGB"), dtype=float)
++        return a[190:215, 30:70].mean(axis=(0, 1))  # داخل صندوق Q2
++
++    before = _mean_at(s["final"], 0.25)
++    during = _mean_at(s["final"], 1.0)
++    after = _mean_at(s["final"], 1.75)
++    print("Q2-BURNIN-EXPORT-PIXELS:", json.dumps(
++        {"before": [round(float(v), 2) for v in before],
++         "during": [round(float(v), 2) for v in during],
++         "after": [round(float(v), 2) for v in after]}))
++    check("Q2 burn-in تصدير فعلي: burned_in معلن إعادة ترميز مستقلة",
++          q2b.get("verdict") == "burned_in" and q2b.get("burn_in") is True
++          and q2b.get("standalone_reencode") is True
++          and q2b.get("single_pass") is False
++          and q2g.get("verdict") == "burned_in"
++          and q2g.get("burn_in") is True
++          and os.path.isfile(q2g["png"]) and os.path.isfile(q2g["svg"]))
++    check("Q2 burn-in تصدير فعلي بكسل: ظاهر داخل النافذة فقط",
++          float(np.abs(during - before).mean()) > 20
++          and float(np.abs(after - before).mean()) < 5)
++    check("Q2 burn-in تكامل Q7: لا تعارض أصل غير محروق بعد الحرق",
++          not any("غير محروق" in c for c in
++                  (s.get("q_integration") or {}).get("conflicts", []))
++          and (s["q_integration"]["dimensions"]["Q2_graphics"]
++               ["burn_in"] is True))
++
++    # مسار التراكب المباشر في run وحده يحرق أيضًا قبل بواباته
++    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
++                    "color=c=red:s=80x80", "-frames:v", "1",
++                    os.path.join(td, "card.png")], check=True)
++    pp = write_proj("burn-direct",
++                    {**_burn, "start_s": 1.8, "end_s": 2.6})
++    with open(pp, encoding="utf-8") as f:
++        proj = json.load(f)
++    proj["timeline"]["tracks"][0]["clips"].append(
++        _clip("img", "image", "card.png", start=0.2, dur=0.6))
++    with open(pp, "w", encoding="utf-8") as f:
++        json.dump(proj, f, ensure_ascii=False)
++    s = prog.run_project_file(pp, os.path.join(td, "burn-direct-out"), td)
++    before = _mean_at(s["final"], 1.0)
++    during = _mean_at(s["final"], 2.2)
++    after = _mean_at(s["final"], 2.85)
++    print("Q2-BURNIN-DIRECT-PIXELS:", json.dumps(
++        {"before": [round(float(v), 2) for v in before],
++         "during": [round(float(v), 2) for v in during],
++         "after": [round(float(v), 2) for v in after],
++         "verdict": (s.get("q2_burn_in") or {}).get("verdict")}))
++    check("Q2 burn-in تراكب مباشر run: محروق وبكسل داخل النافذة فقط",
++          (s.get("overlay_graph") or {}).get("applied") is True
++          and (s.get("q2_burn_in") or {}).get("burn_in") is True
++          and float(np.abs(during - before).mean()) > 20
++          and float(np.abs(after - before).mean()) < 5)
++
+ print(f"\nالمجموع: {passed} ناجح، {failed} فاشل")
+ sys.exit(1 if failed else 0)

@@ -1,0 +1,372 @@
+--- "/home/hatch/workspace/exports/q1q2-export-wire-diff-2026-12-20/\330\250\330\261\331\206\330\247\331\205\330\254.py.before"	2026-12-20 17:24:41.106596989 +0000
++++ "\330\250\330\261\331\206\330\247\331\205\330\254.py"	2026-12-20 17:26:04.156057720 +0000
+@@ -6329,6 +6329,245 @@
+             "publish_blocked_count": len(blocked)}
+ 
+ 
++def _probe_video_size_duration(path):
++    """(width, height, duration_s) بـffprobe فعلي، أو (None,None,None)."""
++    try:
++        r = subprocess.run(
++            ["ffprobe", "-v", "error", "-select_streams", "v:0",
++             "-show_entries", "stream=width,height:format=duration",
++             "-of", "json", path],
++            capture_output=True, text=True, timeout=60)
++        d = json.loads(r.stdout or "{}")
++        st = (d.get("streams") or [{}])[0]
++        dur = float((d.get("format") or {}).get("duration") or 0) or None
++        return st.get("width"), st.get("height"), dur
++    except Exception:
++        return None, None, None
++
++
++def _extract_frame_png(video, at_s, out_png):
++    r = subprocess.run(
++        ["ffmpeg", "-nostdin", "-v", "error", "-y",
++         "-ss", f"{max(0.0, float(at_s)):.3f}", "-i", video,
++         "-frames:v", "1", out_png],
++        capture_output=True, text=True, timeout=120)
++    if r.returncode != 0 or not os.path.isfile(out_png):
++        raise RuntimeError(
++            f"استخراج فريم عند {at_s:.2f}ث من {os.path.basename(video)} "
++            f"فشل: {(r.stderr or '').strip()[-300:]}")
++    return out_png
++
++
++def run_q1_banding_export_gate(final, out_dir, duration_s=None,
++                               source_video=None):
++    """Q1 banding آليًا على النهائي الفعلي بعد كل تصدير قانوني.
++
++    يستخرج فريمات عند 25/50/75% من المدة ويحللها بوحدة
++    فحص-باندينج-Q1، ويكتب تقريرًا بجانب الناتج. عتبات الوحدة
++    مقترحة غير معايرة على خام حقيقي، فاكتشاف banding يحجب
++    الاعتماد الكامل (sign_off_blocked) ويُعلن، ولا يقلب ok وحده
++    ولا يحذف/يعدّل الناتج؛ فشل الاستخراج/التحليل خطأ صريح
++    يحجب الاعتماد أيضًا، لا تخطي صامت. مقارنة الخام الوسيط
++    (قبل الكابشن) إعلامية فقط: PSNR يتأثر بالكابشن/التلوين
++    فلا يُستخدم حكمًا، ودلتا banding وحدها تُسجَّل.
++    """
++    report = {"schema": "story-nox-q1-banding-export-gate/1",
++              "final": final, "frames": [], "errors": [],
++              "thresholds_proposed_unconfirmed": True,
++              "applied": False, "publish": False}
++    try:
++        _w, _h, probed = _probe_video_size_duration(final)
++        dur = float(duration_s or probed or 0)
++        if dur <= 0:
++            raise RuntimeError("مدة النهائي غير مقاسة — لا فحص banding")
++        frames_dir = os.path.join(out_dir, "فحص-باندينج-Q1")
++        os.makedirs(frames_dir, exist_ok=True)
++        mod = q1_banding_mod()
++        times = sorted({round(dur * f, 3) for f in (0.25, 0.5, 0.75)})
++        for t in times:
++            png = _extract_frame_png(
++                final, t, os.path.join(frames_dir, f"نهائي-{t:.2f}.png"))
++            entry = {"at_s": t, "frame": png,
++                     "analysis": mod.analyze_file(png)}
++            if source_video and os.path.isfile(source_video):
++                spng = _extract_frame_png(
++                    source_video, t,
++                    os.path.join(frames_dir, f"مرجع-{t:.2f}.png"))
++                cmp_ = mod.analyze_file(png, spng)
++                entry["reference_frame"] = spng
++                entry["reference_note"] = (
++                    "خام وسيط قبل الكابشن؛ PSNR إعلامي لا حكم")
++                entry["comparison"] = {
++                    k: cmp_.get(k) for k in (
++                        "same_size", "psnr_db", "mean_abs_diff",
++                        "findings", "proposed_fixes")}
++                entry["banding_new_vs_reference"] = bool(
++                    (cmp_.get("export_banding") or {}).get("banded")
++                    and not (cmp_.get("source_banding") or {}).get("banded"))
++            report["frames"].append(entry)
++        banded = [f["at_s"] for f in report["frames"]
++                  if f["analysis"].get("banded")]
++        applicable = [f for f in report["frames"]
++                      if f["analysis"].get("applicable")]
++        report["banded_at_s"] = banded
++        report["verdict"] = ("banding" if banded else
++                             "clean" if applicable else "not_applicable")
++        report["sign_off_blocked"] = bool(banded)
++        report["reasons"] = (
++            [f"banding مقاس في فريمات النهائي عند {banded}ث بعتبات "
++             "مقترحة غير معايرة — الاعتماد الكامل محجوب حتى مراجعة "
++             "بشرية/معايرة، والناتج مسودة بلا حذف آلي"] if banded else [])
++    except Exception as e:
++        report["verdict"] = "error"
++        report["sign_off_blocked"] = True
++        report["errors"] = [f"تعذر فحص banding Q1 على النهائي: {e}"]
++        report["reasons"] = list(report["errors"])
++    report_path = os.path.join(out_dir, "تقرير-باندينج-Q1.json")
++    try:
++        with open(report_path, "w", encoding="utf-8") as f:
++            json.dump(report, f, ensure_ascii=False, indent=1)
++        report["report_path"] = report_path
++    except OSError as e:
++        report["report_path"] = None
++        report["errors"].append(f"كتابة تقرير banding تعذرت: {e}")
++        report["sign_off_blocked"] = True
++    return report
++
++
++def run_q2_graphics_export(project_dict, final, out_dir):
++    """Q2 supersample داخل مسار التصدير القانوني عند إعلان المشروع.
++
++    الإعلان: export.graphics_q2 أو house_spec.graphics_q2 = spec
++    وحدة رندر-جرافيك-Q2 (text إلزامي؛ width/height افتراضهما مقاس
++    النهائي المقاس، scale 2-4). يُرندر الأصل supersample ويُحفظ
++    PNG+SVG بجانب الناتج بقياسات حوافه. لا burn-in آلي: رندر PIL
++    للنص العربي بلا تشكيل كامل وإعادة ترميز إضافية، فالحرق قرار
++    بشري لاحق معلن، لا ادعاء. غياب الإعلان = not_declared معلن
++    بلا حجب؛ إعلان فاسد/رندر فاشل = خطأ صريح يحجب الاعتماد.
++    """
++    proj = project_dict or {}
++    spec = ((proj.get("export") or {}).get("graphics_q2")
++            or (proj.get("house_spec") or {}).get("graphics_q2"))
++    base = {"schema": "story-nox-q2-graphics-export/1",
++            "applied": False, "burn_in": False, "publish": False}
++    if spec is None:
++        return {**base, "verdict": "not_declared",
++                "sign_off_blocked": False,
++                "note": "لا export/house_spec.graphics_q2 معلن في "
++                        "المشروع — لا أصل جرافيك Q2 في هذا التصدير"}
++    if not isinstance(spec, dict):
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": ["graphics_q2 المعلن ليس كائن spec"],
++                "reasons": ["graphics_q2 المعلن ليس كائن spec"]}
++    spec = dict(spec)
++    w, h, _dur = _probe_video_size_duration(final)
++    spec.setdefault("width", w)
++    spec.setdefault("height", h)
++    try:
++        res = q2_graphics_mod().render_supersampled(spec)
++    except Exception as e:
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": [f"رندر جرافيك Q2 تعذر: {e}"],
++                "reasons": [f"رندر جرافيك Q2 تعذر: {e}"]}
++    if not res.get("ok"):
++        errs = list(res.get("errors") or ["رندر Q2 رُفض بلا سبب"])
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": errs, "reasons": errs}
++    png = os.path.join(out_dir, "جرافيك-Q2.png")
++    svg = os.path.join(out_dir, "جرافيك-Q2.svg")
++    try:
++        res["image"].save(png)
++        with open(svg, "w", encoding="utf-8") as f:
++            f.write(res["svg"])
++    except OSError as e:
++        return {**base, "verdict": "error", "sign_off_blocked": True,
++                "errors": [f"حفظ أصل جرافيك Q2 تعذر: {e}"],
++                "reasons": [f"حفظ أصل جرافيك Q2 تعذر: {e}"]}
++    return {**base, "verdict": "rendered", "sign_off_blocked": False,
++            "applied": True, "png": png, "svg": svg,
++            "width": res["width"], "height": res["height"],
++            "scale": res["scale"], "rendered_at": res["rendered_at"],
++            "edge_supersampled": res["edge_supersampled"],
++            "edge_1x": res["edge_1x"], "font_path": res["font_path"],
++            "spec": res["spec"],
++            "note": "أصل supersample بجانب الناتج؛ burn-in غير آلي "
++                    "(تشكيل عربي PIL ناقص + إعادة ترميز) قرار بشري"}
++
++
++def build_q_integration_report(summary, out_dir):
++    """Q7: تصدير واحد عبر Q1–Q6 معًا وتقرير تعارضات صريح.
++
++    يجمع بوابات التصدير الفعلية من الملخص نفسه (لا قياس جديد
++    مخترع): Q1 لون+banding، Q2 جرافيك، Q3 علو، Q4 تحقق
++    motion-config، Q5 انتقالات، Q6 زوم. التعارضات تُسمّى:
++    banding محجوب الاعتماد، جرافيك Q2 أصل غير محروق، Q3 غير
++    متحقق كاملًا، أي بوابة sign_off_blocked. يكتب التقرير بجانب
++    الناتج؛ فشل كتابته خطأ صريح في التقرير نفسه.
++    """
++    def verdict_of(key, *fields):
++        d = summary.get(key) or {}
++        for f in fields:
++            if d.get(f) is not None:
++                return d.get(f)
++        return None
++    try:
++        q4_mod = _load("final_motion_q4",
++                       os.path.join(HERE, "إعدادات-موشن-Q4.py"))
++        q4 = {"verdict": "validated",
++              "elements": len(q4_mod.load_motion_config()
++                              .get("elements") or {})}
++    except Exception as e:
++        q4 = {"verdict": "error", "errors": [str(e)]}
++    dims = {
++        "Q1_color": {"verdict": verdict_of("q1_finalize", "applied"),
++                      "target": (summary.get("q1_color") or {}).get("target")},
++        "Q1_banding": {"verdict": verdict_of("q1_banding_gate", "verdict"),
++                       "banded_at_s": (summary.get("q1_banding_gate")
++                                       or {}).get("banded_at_s")},
++        "Q2_graphics": {"verdict": verdict_of("q2_graphics_export",
++                                              "verdict"),
++                        "burn_in": (summary.get("q2_graphics_export")
++                                    or {}).get("burn_in")},
++        "Q3_loudness": {"verdict": verdict_of("q3_loudness_gate",
++                                              "verdict"),
++                        "fully_verified": (summary.get("q3_loudness_gate")
++                                           or {}).get("fully_verified")},
++        "Q4_motion": q4,
++        "Q5_transitions": {"verdict": verdict_of("q5_transitions",
++                                                 "verdict")},
++        "Q6_zoom": {"ok": (summary.get("q6_zoom") or {}).get("ok"),
++                    "moves": (summary.get("q6_zoom") or {}).get("moves")},
++    }
++    conflicts = []
++    if dims["Q1_banding"]["verdict"] == "banding":
++        conflicts.append("Q1 banding مقاس بعتبات غير معايرة: "
++                         "الاعتماد الكامل محجوب حتى مراجعة/معايرة")
++    if dims["Q2_graphics"]["verdict"] == "rendered" \
++            and not dims["Q2_graphics"]["burn_in"]:
++        conflicts.append("Q2 جرافيك supersample أصل بجانب الناتج "
++                         "غير محروق فيه: لا يدّعي ظهوره في النهائي")
++    if dims["Q3_loudness"]["fully_verified"] is False:
++        conflicts.append("Q3 علو غير متحقق كاملًا (stems/غياب معلن): "
++                         "لا اعتماد كامل رغم مرور البوابة")
++    if q4["verdict"] == "error":
++        conflicts.append(f"Q4 motion-config تعذر تحققه: {q4['errors']}")
++    report = {"schema": "story-nox-q-integration/1",
++              "dimensions": dims, "conflicts": conflicts,
++              "sign_off_blocked": bool(summary.get("sign_off_blocked")
++                                       or conflicts),
++              "applied": False, "publish": False}
++    path = os.path.join(out_dir, "تقرير-تكامل-Q1-Q6.json")
++    try:
++        with open(path, "w", encoding="utf-8") as f:
++            json.dump(report, f, ensure_ascii=False, indent=1)
++        report["report_path"] = path
++    except OSError as e:
++        report["report_path"] = None
++        report["conflicts"].append(f"كتابة تقرير التكامل تعذرت: {e}")
++        report["sign_off_blocked"] = True
++    return report
++
++
+ def export_project_file(project_path: str, out_dir: str,
+                         base_dir: str | None = None,
+                         output: str | None = None,
+@@ -6611,6 +6850,27 @@
+         summary["delivery_blocked"] = list(
+             summary.get("delivery_blocked") or []) + list(
+             _q3.get("reasons") or _q3.get("errors") or [])
++    # Q1 banding آليًا على فريمات النهائي الفعلي + Q2 supersample
++    # لأصل جرافيك معلن في المشروع، داخل مسار التصدير القانوني
++    # نفسه لا HTTP/CLI فقط. banding بعتبات مقترحة غير معايرة
++    # يحجب الاعتماد الكامل معلنًا ولا يقلب ok وحده؛ جرافيك معلن
++    # فاسد يحجب الاعتماد بخطئه الصريح. الناتج مسودة بلا حذف آلي.
++    _q1b = run_q1_banding_export_gate(
++        final, out_dir, duration_s=full.get("مدة_ثانية"),
++        source_video=_raw if os.path.isfile(_raw) else None)
++    summary["q1_banding_gate"] = _q1b
++    _q2g = run_q2_graphics_export(_proj10.to_dict(), final, out_dir)
++    summary["q2_graphics_export"] = _q2g
++    for _gate in (_q1b, _q2g):
++        if _gate.get("sign_off_blocked"):
++            summary["sign_off_blocked"] = True
++            summary["delivery_blocked"] = list(
++                summary.get("delivery_blocked") or []) + list(
++                _gate.get("reasons") or _gate.get("errors") or [])
++    # Q7: تقرير تكامل Q1–Q6 لتصدير واحد بتعارضاته المسماة
++    summary["q_integration"] = build_q_integration_report(summary, out_dir)
++    if summary["q_integration"].get("sign_off_blocked"):
++        summary["sign_off_blocked"] = True
+     if output:
+         output = os.path.abspath(output)
+         os.makedirs(os.path.dirname(output) or ".", exist_ok=True)
+--- "/home/hatch/workspace/exports/q1q2-export-wire-diff-2026-12-20/\330\247\330\256\330\252\330\250\330\247\330\261\330\247\330\252.py.before"	2026-12-20 17:24:41.110391998 +0000
++++ "\330\247\330\256\330\252\330\250\330\247\330\261\330\247\330\252-\330\250\330\247\331\206\330\257\331\212\331\206\330\254-\331\210\330\254\330\261\330\247\331\201\331\212\331\203-\331\210\330\257\331\205\330\254-Q1-Q2-Q7.py"	2026-12-20 17:26:06.749468786 +0000
+@@ -271,5 +271,93 @@
+ check("ربط CLI Q2 عبر برنامج.py خروج 0", cli.returncode == 0
+       and json.loads(cli.stdout)["rendered_at"] == [3840, 2160])
+ 
++# ---------- ربط Q1 banding + Q2 supersample بمسار التصدير ----------
++def _gradient_video(path, quantized):
++    w, h = 320, 180
++    x = np.linspace(20, 235, w)
++    if quantized:
++        x = np.round(x / 24.0) * 24.0
++    frame = np.repeat(np.tile(x, (h, 1))[:, :, None], 3, axis=2)
++    png = path + ".png"
++    Image.fromarray(frame.astype(np.uint8)).save(png)
++    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y",
++                    "-loop", "1", "-i", png, "-t", "2", "-r", "10",
++                    "-c:v", "libx264", "-pix_fmt", "yuv420p",
++                    "-crf", "10", path], check=True)
++
++
++with tempfile.TemporaryDirectory() as td:
++    banded_v = os.path.join(td, "مكمم.mp4")
++    clean_v = os.path.join(td, "نظيف.mp4")
++    _gradient_video(banded_v, True)
++    _gradient_video(clean_v, False)
++    out_b = os.path.join(td, "ناتج-مكمم"); os.makedirs(out_b)
++    r = prog.run_q1_banding_export_gate(banded_v, out_b, duration_s=2.0)
++    print("Q1-EXPORT-BANDED:", json.dumps(
++        {k: r[k] for k in ("verdict", "banded_at_s", "sign_off_blocked")},
++        ensure_ascii=False))
++    check("Q1 تصدير: مكمم banding يحجب الاعتماد وتقرير بجانب الناتج",
++          r["verdict"] == "banding" and r["sign_off_blocked"]
++          and os.path.isfile(r["report_path"]) and len(r["frames"]) == 3)
++    out_c = os.path.join(td, "ناتج-نظيف"); os.makedirs(out_c)
++    r = prog.run_q1_banding_export_gate(clean_v, out_c, duration_s=2.0,
++                                        source_video=clean_v)
++    print("Q1-EXPORT-CLEAN:", json.dumps(
++        {k: r[k] for k in ("verdict", "banded_at_s", "sign_off_blocked")},
++        ensure_ascii=False))
++    check("Q1 تصدير: نظيف لا يحجب ومقارنة مرجع مسجلة",
++          r["verdict"] in ("clean", "not_applicable")
++          and not r["sign_off_blocked"]
++          and all("comparison" in f for f in r["frames"]))
++    r = prog.run_q1_banding_export_gate(
++        os.path.join(td, "مفقود.mp4"), out_c, duration_s=2.0)
++    check("Q1 تصدير: نهائي مفقود خطأ صريح يحجب لا تخطي صامت",
++          r["verdict"] == "error" and r["sign_off_blocked"] and r["errors"])
++
++    proj = {"export": {"graphics_q2": {"text": "عنوان القصة",
++                                       "scale": 3}}}
++    r = prog.run_q2_graphics_export(proj, clean_v, out_c)
++    print("Q2-EXPORT:", json.dumps(
++        {k: r.get(k) for k in ("verdict", "width", "height", "scale",
++                               "rendered_at", "burn_in")},
++        ensure_ascii=False))
++    check("Q2 تصدير: معلن يُرندر supersample بمقاس النهائي أصلًا بجانبه",
++          r["verdict"] == "rendered" and r["applied"]
++          and (r["width"], r["height"]) == (320, 180)
++          and r["rendered_at"] == [960, 540]
++          and os.path.isfile(r["png"]) and os.path.isfile(r["svg"])
++          and r["burn_in"] is False)
++    r = prog.run_q2_graphics_export({}, clean_v, out_c)
++    check("Q2 تصدير: غير معلن not_declared بلا حجب",
++          r["verdict"] == "not_declared" and not r["sign_off_blocked"])
++    r = prog.run_q2_graphics_export(
++        {"house_spec": {"graphics_q2": {"text": "x", "scale": 9}}},
++        clean_v, out_c)
++    check("Q2 تصدير: إعلان فاسد خطأ صريح يحجب الاعتماد",
++          r["verdict"] == "error" and r["sign_off_blocked"] and r["errors"])
++
++with tempfile.TemporaryDirectory() as td:
++    summary = {
++        "q1_finalize": {"applied": False},
++        "q1_color": {"target": "youtube"},
++        "q1_banding_gate": {"verdict": "banding", "banded_at_s": [1.0]},
++        "q2_graphics_export": {"verdict": "rendered", "burn_in": False},
++        "q3_loudness_gate": {"verdict": "pass_with_not_applicable",
++                             "fully_verified": False},
++        "q5_transitions": {"verdict": "pass"},
++        "q6_zoom": {"ok": True, "moves": 0},
++        "sign_off_blocked": True}
++    r = prog.build_q_integration_report(summary, td)
++    print("Q-INTEGRATION:", json.dumps(
++        {"dims": sorted(r["dimensions"]), "conflicts": len(r["conflicts"]),
++         "sign_off_blocked": r["sign_off_blocked"]}, ensure_ascii=False))
++    check("Q7 تكامل: أبعاد Q1-Q6 كلها وتعارضات مسماة وتقرير مكتوب",
++          set(r["dimensions"]) == {"Q1_color", "Q1_banding", "Q2_graphics",
++                                   "Q3_loudness", "Q4_motion",
++                                   "Q5_transitions", "Q6_zoom"}
++          and r["dimensions"]["Q4_motion"]["verdict"] == "validated"
++          and len(r["conflicts"]) == 3 and r["sign_off_blocked"]
++          and os.path.isfile(r["report_path"]))
++
+ print(f"\nالمجموع: {passed} ناجح، {failed} فاشل")
+ sys.exit(1 if failed else 0)

@@ -1,0 +1,310 @@
+--- a/استوديو-الإنتاج/دمج-موحد/أ/كابشن-هرمي.py
++++ b/استوديو-الإنتاج/دمج-موحد/أ/كابشن-هرمي.py
+@@ -14,11 +14,109 @@
+ 
+ import os
+ import re
++import shutil
+ import subprocess
++from typing import NamedTuple
+ 
+-FONT = "Noto Kufi Arabic"  # عربي أصيل مثبت على الجهاز (fc-list)، Bold
+ HIGHLIGHT = r"\c&H0000FF&"  # أحمر BGR في ASS
+ 
++_HERE = os.path.dirname(os.path.abspath(__file__))
++# دمج-موحد/أ ← استوديو-الإنتاج ← files (حيث مكتبة الملحقات)
++_FILES = os.path.abspath(os.path.join(_HERE, "..", "..", ".."))
++_FONT_LIB = os.path.join(_FILES, "مكتبة-ملحقات-Story-Nox",
++                         "04-النصوص-والفونتات")
++
++
++class FontResolutionError(RuntimeError):
++    """فشل كل مرشحي سلسلة الخطوط؛ الرسالة تسمّي كل خط وسبب فشله."""
++
++
++class FontCandidate(NamedTuple):
++    family: str          # اسم العائلة كما يقرأه libass/fontconfig
++    path: str            # ملف الخط الفعلي الذي سيُستخدم
++    license_ref: str     # مرجع الترخيص في manifest-التراخيص.json
++
++
++class ResolvedFont(NamedTuple):
++    family: str
++    path: str
++    license_ref: str
++    checked: tuple       # (family, ok, reason) لكل مرشح فُحص بالترتيب
++
++
++# سلسلة حلّ الخط: مرتبة، وكل مرشح يُفحص فعليًا قبل الاعتماد عليه.
++# الأول يحفظ السلوك القائم حرفيًا (Noto Kufi Arabic Bold المثبت)،
++# والبدائل من مكتبة الملحقات الموثقة الترخيص (SIL OFL 1.1).
++FONT_CANDIDATES = (
++    FontCandidate(
++        "Noto Kufi Arabic",
++        "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
++        "manifest: /usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"
++        " — SIL OFL 1.1 (fonts-noto-core)"),
++    FontCandidate(
++        "Almarai",
++        os.path.join(_FONT_LIB, "Almarai", "Almarai-Bold.ttf"),
++        "manifest: 04-النصوص-والفونتات/Almarai/Almarai-Bold.ttf"
++        " — SIL OFL 1.1"),
++    FontCandidate(
++        "Cairo",
++        os.path.join(_FONT_LIB, "Cairo", "Cairo-Bold.ttf"),
++        "manifest: 04-النصوص-والفونتات/Cairo/Cairo-Bold.ttf"
++        " — SIL OFL 1.1"),
++    FontCandidate(
++        "Tajawal",
++        os.path.join(_FONT_LIB, "Tajawal", "Tajawal-Bold.ttf"),
++        "manifest: 04-النصوص-والفونتات/Tajawal/Tajawal-Bold.ttf"
++        " — SIL OFL 1.1"),
++)
++
++
++def _check_font_candidate(cand: FontCandidate) -> tuple[bool, str]:
++    """فحص توفر فعلي: وجود الملف + قابلية تحميل عبر fontconfig
++    (fc-query يقرأ العائلة وتغطية العربية من الملف نفسه)."""
++    if not os.path.isfile(cand.path):
++        return False, f"الملف غير موجود: {cand.path}"
++    fc_query = shutil.which("fc-query")
++    if not fc_query:
++        return False, "fc-query (fontconfig) غير متوفر على الجهاز"
++    try:
++        r = subprocess.run(
++            [fc_query, "--format=%{family}|%{lang}", cand.path],
++            capture_output=True, text=True, timeout=30)
++    except (OSError, subprocess.TimeoutExpired) as e:
++        return False, f"fc-query فشل تشغيله: {e}"
++    if r.returncode != 0:
++        return False, (f"fc-query رفض الملف (خروج {r.returncode}): "
++                       f"{r.stderr.strip()[-200:]}")
++    parts = r.stdout.strip().split("|")
++    families = [p.strip() for p in parts[0].split(",")] if parts else []
++    # بعض ملفات Bold تعلن العائلة «Almarai Bold» وحدها؛ هي نفس العائلة
++    if not any(f == cand.family or f.startswith(cand.family + " ")
++               for f in families):
++        return False, (f"عائلة الملف {families} لا تطابق "
++                       f"المرشح {cand.family!r}")
++    if "ar" not in parts[1:]:
++        return False, "الملف لا يعلن تغطية العربية (lang=ar) في fontconfig"
++    return True, "موجود وقابل للتحميل عبر fontconfig ويغطي العربية"
++
++
++def resolve_font(candidates=None) -> ResolvedFont:
++    """أول مرشح يجتاز الفحص الفعلي؛ فشل الكل = FontResolutionError
++    يسمّي كل خط فشل ولماذا، لا OSError مبهم."""
++    cands = tuple(candidates) if candidates is not None else FONT_CANDIDATES
++    if not cands:
++        raise FontResolutionError("سلسلة خطوط فارغة: لا مرشحين للفحص")
++    checked = []
++    for cand in cands:
++        ok, reason = _check_font_candidate(cand)
++        checked.append((cand.family, ok, reason))
++        if ok:
++            return ResolvedFont(cand.family, cand.path,
++                                cand.license_ref, tuple(checked))
++    detail = "؛ ".join(f"{fam}: {why}" for fam, _, why in checked)
++    raise FontResolutionError(
++        f"فشل كل مرشحي الخطوط ({len(checked)}): {detail}")
++
+ 
+ def _ts(s: float) -> str:
+     s = max(0.0, float(s))
+@@ -54,11 +152,113 @@
+     return events
+ 
+ 
+-def build_ass(project) -> str:
+-    """ASS كامل من المشروع الموحّد؛ بلا كليبات كابشن = خطأ صريح لا ملف فارغ."""
++# ---------------------------------------------------------- أشكال الكابشن
++# Strategy Pattern: كل شكل builder مستقل لسطر Style ونص الحدث،
++# بنفس schema الـFormat أدناه؛ لا branching متضخم داخل build_ass.
++# الافتراضي karaoke يحفظ مخرجات ما قبل هذا التعديل حرفيًا.
++
++def _style_line(font_family, font_size, margin_lr, margin_v,
++                secondary="&H0000D7FF", back="&H64000000",
++                border_style=1, outline=4, shadow=2) -> str:
++    return (f"Style: Cap,{font_family},{font_size},&H00FFFFFF,{secondary},"
++            f"&H00000000,{back},-1,2,{margin_lr},{margin_lr},{margin_v},"
++            f"{border_style},{outline},{shadow}")
++
++
++def build_style_classic(font_family, font_size, margin_lr, margin_v) -> str:
++    """كلاسيك: أبيض بحد أسود وظل، بلا ملء كاراوكي."""
++    return _style_line(font_family, font_size, margin_lr, margin_v,
++                       secondary="&H00FFFFFF")
++
++
++def build_style_karaoke(font_family, font_size, margin_lr, margin_v) -> str:
++    """كاراوكي: ذهبي لملء \\kf تدريجيًا — السلوك القائم حرفيًا."""
++    return _style_line(font_family, font_size, margin_lr, margin_v)
++
++
++def build_style_boxed(font_family, font_size, margin_lr, margin_v) -> str:
++    """مؤطّر: BorderStyle=3 صندوق معتم خلف النص (Outline = حشوة الصندوق)."""
++    return _style_line(font_family, font_size, margin_lr, margin_v,
++                       secondary="&H00FFFFFF", back="&H00000000",
++                       border_style=3, outline=10, shadow=0)
++
++
++def build_style_pop_on(font_family, font_size, margin_lr, margin_v) -> str:
++    """بوب-أون: نفس قاعدة الكلاسيك، والحركة في نص الحدث لا الستايل."""
++    return _style_line(font_family, font_size, margin_lr, margin_v,
++                       secondary="&H00FFFFFF")
++
++
++def _plain_words(words) -> str:
++    parts = []
++    for word, hl in words:
++        tag = HIGHLIGHT if hl else ""
++        parts.append("{\\fad(60,60)" + tag + "}" + word
++                     + ("{\\r}" if hl else ""))
++    return " ".join(parts)
++
++
++def _event_classic(ev, words) -> str:
++    return _plain_words(words)
++
++
++def _event_boxed(ev, words) -> str:
++    return _plain_words(words)
++
++
++def _event_pop_on(ev, words) -> str:
++    # ظهور نابض: تكبير سريع ثم استقرار، مرة واحدة في أول الحدث
++    pop = ("{\\fad(0,60)\\fscx70\\fscy70"
++           "\\t(0,120,\\fscx108\\fscy108)"
++           "\\t(120,240,\\fscx100\\fscy100)}")
++    return pop + _plain_words(words)
++
++
++def _event_karaoke(ev, words) -> str:
++    # ترتيب الكلمات في النص كما هو منطقيًا؛ libass يشكّل RTL بصريًا.
++    # أي تعديل هنا يلزمه اختبار ترتيب كلمات في مخرجات ASS.
++    total_chars = sum(len(x) for x, _ in words) or 1
++    dur_cs = max(1, round((ev["end"] - ev["start"]) * 100))
++    parts, used = [], 0
++    for i, (word, hl) in enumerate(words):
++        if i == len(words) - 1:
++            cs = max(1, dur_cs - used)  # آخر كلمة تمتص باقي التقريب
++        else:
++            cs = max(1, round(dur_cs * len(word) / total_chars))
++            used += cs
++        tag = HIGHLIGHT if hl else ""
++        parts.append("{\\fad(60,60)" + tag + f"\\kf{cs}}}" + word
++                     + ("{\\r}" if hl else ""))
++    return " ".join(parts)
++
++
++class CaptionStyle(NamedTuple):
++    style_builder: object   # (font_family, font_size, margin_lr, margin_v)
++    event_builder: object   # (event, words) -> نص Dialogue
++
++
++CAPTION_STYLES = {
++    "classic": CaptionStyle(build_style_classic, _event_classic),
++    "karaoke": CaptionStyle(build_style_karaoke, _event_karaoke),
++    "boxed": CaptionStyle(build_style_boxed, _event_boxed),
++    "pop-on": CaptionStyle(build_style_pop_on, _event_pop_on),
++}
++DEFAULT_CAPTION_STYLE = "karaoke"  # يحفظ السلوك القائم للمستدعين الحاليين
++
++
++def build_ass(project, caption_style: str = DEFAULT_CAPTION_STYLE,
++              font_candidates=None) -> str:
++    """ASS كامل من المشروع الموحّد؛ بلا كليبات كابشن = خطأ صريح لا ملف فارغ.
++    caption_style أحد CAPTION_STYLES، والخط من سلسلة حلّ مفحوصة فعليًا."""
++    strategy = CAPTION_STYLES.get(caption_style)
++    if strategy is None:
++        raise ValueError(
++            f"شكل كابشن غير معروف: {caption_style!r} "
++            f"(المتاح: {sorted(CAPTION_STYLES)})")
+     events = caption_events(project)
+     if not events:
+         raise ValueError("لا كليبات كابشن ظاهرة في المشروع الهرمي")
++    font = resolve_font(font_candidates)
+     cfg = project.caption_config()
+     w, h = int(cfg["width"]), int(cfg["height"])
+     font_size = int(cfg.get("font_size") or
+@@ -72,55 +272,58 @@
+         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, "
+         "OutlineColour, BackColour, Bold, Alignment, MarginL, MarginR, "
+         "MarginV, BorderStyle, Outline, Shadow",
+-        # أبيض أساسي، ذهبي لملء الكاراوكي، حد أسود سميك وظل: مقروء على أي خلفية
+-        f"Style: Cap,{FONT},{font_size},&H00FFFFFF,&H0000D7FF,&H00000000,"
+-        f"&H64000000,-1,2,{margin_lr},{margin_lr},{margin_v},1,4,2",
++        # أبيض أساسي، حد أسود سميك وظل: مقروء على أي خلفية
++        strategy.style_builder(font.family, font_size, margin_lr, margin_v),
+         "", "[Events]",
+         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, "
+         "MarginV, Effect, Text",
+     ]
+     for ev in events:
+         words = _words_with_highlight(ev["text"])
+-        total_chars = sum(len(x) for x, _ in words) or 1
+-        dur_cs = max(1, round((ev["end"] - ev["start"]) * 100))
+-        parts, used = [], 0
+-        for i, (word, hl) in enumerate(words):
+-            if i == len(words) - 1:
+-                cs = max(1, dur_cs - used)  # آخر كلمة تمتص باقي التقريب
+-            else:
+-                cs = max(1, round(dur_cs * len(word) / total_chars))
+-                used += cs
+-            tag = HIGHLIGHT if hl else ""
+-            parts.append("{\\fad(60,60)" + tag + f"\\kf{cs}}}" + word
+-                         + ("{\\r}" if hl else ""))
++        text = strategy.event_builder(ev, words)
+         lines.append(f"Dialogue: 0,{_ts(ev['start'])},{_ts(ev['end'])},"
+-                     f"Cap,,0,0,0,,{' '.join(parts)}")
++                     f"Cap,,0,0,0,,{text}")
+     return "\n".join(lines) + "\n"
+ 
+ 
+-def write_ass(project, path: str) -> dict:
+-    ass = build_ass(project)
++def write_ass(project, path: str,
++              caption_style: str = DEFAULT_CAPTION_STYLE,
++              font_candidates=None) -> dict:
++    ass = build_ass(project, caption_style=caption_style,
++                    font_candidates=font_candidates)
++    font = resolve_font(font_candidates)
+     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+     tmp = path + ".tmp"
+     with open(tmp, "w", encoding="utf-8") as f:
+         f.write(ass)
+     os.replace(tmp, path)
+     return {"ass": path, "events": len(caption_events(project)),
+-            "bytes": os.path.getsize(path)}
++            "bytes": os.path.getsize(path), "caption_style": caption_style,
++            "font_family": font.family, "font_path": font.path,
++            "font_license_ref": font.license_ref}
+ 
+ 
+-def burn(video: str, ass_path: str, out: str) -> dict:
++def burn(video: str, ass_path: str, out: str, font_path: str = None) -> dict:
+     """حرق ASS على الفيديو. يُشغَّل ffmpeg من مجلد ASS وباسم نسبي:
+-    مسارات عربية مطلقة داخل فلتر ass تنكسر على ':' و'\\' (ضعف موثق)."""
++    مسارات عربية مطلقة داخل فلتر ass تنكسر على ':' و'\\' (ضعف موثق).
++    font_path (من write_ass) يمرَّر fontsdir حتى يجد libass خطًا
++    من مكتبة الملحقات غير المثبت على النظام."""
+     for p in (video, ass_path):
+         if not os.path.isfile(p):
+             raise FileNotFoundError(f"ملف غير موجود: {p}")
++    if font_path is not None and not os.path.isfile(font_path):
++        raise FontResolutionError(f"ملف الخط غير موجود: {font_path}")
+     out = os.path.abspath(out)  # ffmpeg يعمل من مجلد ASS: النسبي ينكسر
+     ass_dir = os.path.dirname(os.path.abspath(ass_path))
+     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+     tmp = out + ".tmp.mp4"
++    vf = f"ass={os.path.basename(ass_path)}"
++    if font_path:
++        fontsdir = os.path.dirname(os.path.abspath(font_path))
++        vf += ":fontsdir=" + fontsdir.replace("\\", "\\\\").replace(
++            ":", "\\:").replace("'", "\\'")
+     cmd = ["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(video),
+-           "-vf", f"ass={os.path.basename(ass_path)}",
++           "-vf", vf,
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "copy", tmp]
+     r = subprocess.run(cmd, cwd=ass_dir, capture_output=True, text=True,

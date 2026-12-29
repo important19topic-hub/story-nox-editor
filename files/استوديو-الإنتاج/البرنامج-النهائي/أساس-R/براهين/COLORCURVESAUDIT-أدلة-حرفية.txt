@@ -1,0 +1,10 @@
+Color Curves — أدلة حرفية (21 ديسمبر 2026)
+regression قبل: VERIFY ناجح (5/5 فحص)؛ تشغيل-كل-الاختبارات.py 19/19 ['المجموع: 19/19 مجموعة ناجحة'] في 100.5ث EXIT=0
+prompt07 بعد: Prompt07: 289 ناجح، 0 فاشل EXIT=0 (قبل 283)
+regression بعد: VERIFY ناجح (5/5 فحص)؛ 19/19 في 130.9ث EXIT=0
+منطق node: y,r,g,b true false 0 0.18 0.5 0.82 1 0.0837 true 0/0.18/0.5/0.82/1 0/0.2752/0.7/0.902/1
+برهان .cube بكسلي: ffmpeg lut3d لون 0x804020 -> 176 45 20 ؛ حساب JS -> 179 46 21 ؛ فرق <=3 (استيفاء 17^3)
+HTML مصدر: 521689 بايت sha256 78f814e827d62eff515d6275a49ceb4276dd5cd2c067c4dabdc5249f5c07ca38
+فحص HTML ذاته: قريبًا=0، صفحات Media/Photo/Cut/Edit/Fusion/Color/Fairlight/Deliver، detail V4/V3/V2/A2/V1/A1 clips=5، overview tracks=3 clips=4، wave_peaks=120، فيديو مضمن data URI، 100dvh وoverflow:hidden، rzCurveStage وrzColorCurvesFilter موجودان
+STATE: 80 بندًا: 77 done و2 blocked (R7/P1) و1 pending (P2)
+unverified: لقط/مشاهدة بصري حقيقي R7، فحص هاتف، خام راوٍ حقيقي P1

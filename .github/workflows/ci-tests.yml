@@ -1,0 +1,53 @@
+name: CI tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libraqm-dev
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "numpy==1.26.4" "Pillow==10.2.0" "scipy==1.11.4"
+
+      - name: Guard against json.load(open(...)) without with
+        run: |
+          if grep -rn 'json\.load(open(' --include='*.py' files; then
+            echo "::error::رجع نمط json.load(open(...)) بلا with — استخدم read_json من أدوات-مشتركة.py"
+            exit 1
+          fi
+          echo "لا استخدامات للنمط القديم"
+
+      - name: Run all test suites (baseline >= 18/19)
+        run: |
+          set +e
+          python3 "files/استوديو-الإنتاج/البرنامج-النهائي/تشغيل-كل-الاختبارات.py" 2>&1 | tee /tmp/suites.log
+          set -e
+          passed=$(grep -oE 'المجموع: [0-9]+/19' /tmp/suites.log | tail -1 | grep -oE '[0-9]+' | head -1)
+          echo "suites passed: ${passed:-unknown}/19 (baseline 18)"
+          test -n "$passed" && test "$passed" -ge 18
+
+      - name: Run verify (baseline >= 4/5)
+        run: |
+          set +e
+          python3 "files/استوديو-الإنتاج/البرنامج-النهائي/أساس-R/تحقق-verify.py" 2>&1 | tee /tmp/verify.log
+          set -e
+          passed=$(grep -oE 'VERIFY: [^ ]+ \([0-9]+/5' /tmp/verify.log | tail -1 | grep -oE '[0-9]+/5' | cut -d/ -f1)
+          echo "verify passed: ${passed:-unknown}/5 (baseline 4)"
+          test -n "$passed" && test "$passed" -ge 4

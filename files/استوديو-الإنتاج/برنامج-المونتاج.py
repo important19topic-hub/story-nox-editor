@@ -32,6 +32,12 @@ LIB = os.path.join(FILES, "مكتبة-ملحقات-Story-Nox")
 FONT = "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf"
 FONT2 = "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf"
 
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location("صوت_منصة", os.path.join(HERE, "صوت-منصة.py"))
+_صوت = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_صوت)
+measure_loudnorm, loudnorm_filter, amix_filter = (
+    _صوت.measure_loudnorm, _صوت.loudnorm_filter, _صوت.amix_filter)
+
 
 def run(cmd, check=True):
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -268,7 +274,7 @@ def sync_offset(ref, other):
     return -lag / 100.0  # موجبة = other متأخرة عن ref
 
 
-def build_twocam(cam_a, cam_b, out, switch_at=2.0, length=4.0):
+def build_twocam(cam_a, cam_b, out, switch_at=2.0, length=4.0, platform=None):
     """مزامنة كاميرتين بالصوت والقطع بين الزاويتين في اللحظة نفسها."""
     off = sync_offset(cam_a, cam_b)
     with tempfile.TemporaryDirectory() as td:
@@ -280,8 +286,10 @@ def build_twocam(cam_a, cam_b, out, switch_at=2.0, length=4.0):
         lst = os.path.join(td, "l.txt")
         with open(lst, "w") as _f2_file:
             _f2_file.write(f"file '{p1}'\nfile '{p2}'")
+        measured = measure_loudnorm(
+            ["-f", "concat", "-safe", "0", "-i", lst], platform=platform)
         run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
-             "-i", lst, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+             "-i", lst, "-af", loudnorm_filter(platform, measured),
              "-c:v", "copy", "-c:a", "aac", out])
     return off
 
@@ -412,7 +420,8 @@ def broll_placement_face_aware(width, height, face_box=None,
 def overlay_broll(base, broll, out, start=0.8, end=3.6, broll_start=0.0,
                   caption_ass=None,
                   fonts_dir=None, audio=None, audio_start=0.0,
-                  seconds=None, color="رعب-بارد-محسّن", face_box=None):
+                  seconds=None, color="رعب-بارد-محسّن", face_box=None,
+                  platform=None):
     """B-roll فيديو من المكتبة فوق الخام كنافذة بتلاشي دخول/خروج،
     وكابشن ASS في الأسفل إن أُعطي — منطقتان منفصلتان حسابيًا،
     والنافذة تتجنب صندوق الوجه إن مُرِّر face_box.
@@ -447,8 +456,13 @@ def overlay_broll(base, broll, out, start=0.8, end=3.6, broll_start=0.0,
            "-stream_loop", "-1", "-ss", str(broll_start), "-i", broll]
     if audio:
         cmd += ["-ss", str(audio_start), "-i", audio]
-        fc += (";[2:a]aresample=48000,highpass=f=80,"
-               "loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.70:level=false,aresample=48000[a]")
+        pre = "aresample=48000,highpass=f=80"
+        m_args = ["-ss", str(audio_start), "-i", audio]
+        if seconds:
+            m_args = ["-ss", str(audio_start), "-t", str(seconds), "-i", audio]
+        measured = measure_loudnorm(m_args, platform=platform, pre_filter=pre)
+        fc += (f";[2:a]{pre}," + loudnorm_filter(platform, measured)
+               + ",alimiter=limit=0.70:level=false,aresample=48000[a]")
         amap = "[a]"
     elif has_audio(base):
         fc += ";[0:a]aresample=48000[a]"
@@ -631,10 +645,13 @@ def animated_captions(src, words, out):
 
 # ---------------------------------------------------------------- المرحلة 4
 # أولويات 20 ميزة
-def voice_cleanup(src, out):
+def voice_cleanup(src, out, platform=None):
+    pre = ("highpass=f=80,afftdn=nf=-25,"
+           "acompressor=threshold=-18dB:ratio=3")
+    measured = measure_loudnorm(["-i", src], platform=platform, pre_filter=pre)
     run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af",
-         "highpass=f=80,afftdn=nf=-25,acompressor=threshold=-18dB:ratio=3,"
-         "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:v", "copy", out])
+         pre + "," + loudnorm_filter(platform, measured),
+         "-c:v", "copy", out])
     return out
 
 
@@ -652,9 +669,11 @@ def batch_platforms(src, outdir):
     outs = []
     for name, (w, h) in specs.items():
         dst = os.path.join(outdir, f"{name}.mp4")
+        # هدف علو كل منصة (-14/-1) بتمريرتين بدل نسخ الصوت كما هو
+        measured = measure_loudnorm(["-i", src], platform=name)
         run(["ffmpeg", "-y", "-v", "error", "-i", src, "-vf",
              f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
-             "-c:a", "copy", dst])
+             "-af", loudnorm_filter(name, measured), "-c:a", "aac", dst])
         outs.append(dst)
     return outs
 
@@ -834,7 +853,7 @@ def agent_training(outdir):
         run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-i", wind, "-i", knock,
              "-filter_complex",
              "[1:a]volume=0.25,atrim=0:7.5[a1];[2:a]adelay=800|800,volume=0.8[a2];"
-             "[a1][a2]amix=inputs=2:duration=first[a]",
+             f"[a1][a2]{amix_filter(2, duration='first')}[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac",
              "-shortest", with_audio])
     else:

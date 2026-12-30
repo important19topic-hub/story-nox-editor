@@ -17,6 +17,12 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location("صوت_منصة", os.path.join(HERE, "صوت-منصة.py"))
+_صوت = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_صوت)
+measure_loudnorm, loudnorm_filter, amix_filter = (
+    _صوت.measure_loudnorm, _صوت.loudnorm_filter, _صوت.amix_filter)
 FONT_CANDIDATES = [
     os.path.expanduser("~/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Cairo/Cairo-ExtraBold.ttf"),
     os.path.expanduser("~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf"),
@@ -365,15 +371,20 @@ def main():
             wf.writeframes(pcm.tobytes())
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", "-i", wav]
+        # تمريرتا loudnorm: نرندر الصورة والمكساج أولًا لملف مؤقت،
+        # نقيس، ثم نطبّق measured_* + aresample=48000. المنصة من
+        # cfg["platform"] (افتراضي -16/-1.5، يوتيوب/ريلز -14/-1).
+        platform = cfg.get("platform") or cfg.get("منصة")
+        raw = os.path.join(td, "raw.mp4")
         vo = cfg.get("voiceover")
         if vo and os.path.exists(vo):
             cmd += ["-i", vo, "-filter_complex",
-                    "[1:a][2:a]amix=inputs=2:duration=first:weights=0.7 1,loudnorm=I=-16:TP=-1.5[a]",
+                    f"[1:a][2:a]{amix_filter(2, duration='first', weights='0.7 1')}[a]",
                     "-map", "0:v", "-map", "[a]"]
         else:
-            cmd += ["-filter_complex", "[1:a]loudnorm=I=-16:TP=-1.5[a]", "-map", "0:v", "-map", "[a]"]
+            cmd += ["-map", "0:v", "-map", "1:a"]
         cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "medium",
-                "-c:a", "aac", "-b:a", "160k", "-t", str(total), args.out]
+                "-c:a", "aac", "-b:a", "160k", "-t", str(total), raw]
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         n = 0
         for sc in scenes:
@@ -386,6 +397,15 @@ def main():
         proc.wait()
         if proc.returncode != 0:
             sys.exit(f"ffmpeg failed {proc.returncode}")
+        measured = measure_loudnorm(["-i", raw], platform=platform)
+        r = subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-i", raw, "-map", "0:v",
+             "-map", "0:a", "-c:v", "copy",
+             "-af", loudnorm_filter(platform, measured),
+             "-c:a", "aac", "-b:a", "160k", args.out],
+            capture_output=True, text=True)
+        if r.returncode != 0:
+            sys.exit(f"ffmpeg loudnorm failed {r.returncode}: {r.stderr[-500:]}")
     print(f"تم: {args.out} | {W}x{H} | {fps}fps | {total:.1f}s | {n} فريم")
 
 if __name__ == "__main__":

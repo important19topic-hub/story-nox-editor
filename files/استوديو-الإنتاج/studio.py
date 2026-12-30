@@ -14,7 +14,29 @@
 """
 import argparse, json, math, os, subprocess, sys, tempfile
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, features
+
+# direction/language/features في PIL تتطلب libraqm؛ عجلة Pillow قد
+# تخلو منها حتى مع تثبيت libraqm-dev (CI). لا نفترضها: بلا raqm
+# نرسم بلا direction مع تنبيه صريح بدل KeyError، ومع raqm يبقى
+# تشكيل العربية واتجاهها صحيحين كما كانا.
+_RAQM_AVAILABLE = features.check("raqm")
+_RAQM_WARNED = False
+
+
+def rtl_kwargs(raqm=None):
+    """وسائط اتجاه النص العربي حسب دعم libraqm الفعلي."""
+    global _RAQM_WARNED
+    if raqm is None:
+        raqm = _RAQM_AVAILABLE
+    if raqm:
+        return {"direction": "rtl"}
+    if not _RAQM_WARNED:
+        _RAQM_WARNED = True
+        print("تنبيه: Pillow بلا libraqm — يُرسم النص العربي بلا "
+              "direction؛ ثبّت Pillow مبنيًا ضد libraqm لتشكيل صحيح",
+              file=sys.stderr)
+    return {}
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -161,13 +183,13 @@ def draw_text_center(d, text, cx, y, size, color, keyword=None, kw_color=None, a
         x = cx + total / 2
         for i, p in enumerate(parts):
             if p:
-                d.text((x, y), p, font=f, fill=color + (alpha,), anchor="ra", direction="rtl")
+                d.text((x, y), p, font=f, fill=color + (alpha,), anchor="ra", **rtl_kwargs())
                 x -= widths[i]
             if i < len(parts) - 1:
-                d.text((x, y), keyword, font=f, fill=(kw_color or COLORS["green"]) + (alpha,), anchor="ra", direction="rtl")
+                d.text((x, y), keyword, font=f, fill=(kw_color or COLORS["green"]) + (alpha,), anchor="ra", **rtl_kwargs())
                 x -= kw_w
     else:
-        d.text((cx, y), text, font=f, fill=color + (alpha,), anchor="ma", direction="rtl")
+        d.text((cx, y), text, font=f, fill=color + (alpha,), anchor="ma", **rtl_kwargs())
 
 _BG = {}
 def _bg(W, H):
@@ -282,7 +304,7 @@ def render_scene(scene, t, W, H, cfg):
             f = font(64)
             tw = d.textlength(label, font=f)
             x = W - 70 - tw * ease_out_back(p)
-            d.text((W - 70, int(H * (0.255 if stype in ("checklist", "schedule") else 0.335))), label, font=f, fill=col + (255,), anchor="ra", direction="rtl")
+            d.text((W - 70, int(H * (0.255 if stype in ("checklist", "schedule") else 0.335))), label, font=f, fill=col + (255,), anchor="ra", **rtl_kwargs())
     # نص الضربة
     text = scene.get("text")
     if text:

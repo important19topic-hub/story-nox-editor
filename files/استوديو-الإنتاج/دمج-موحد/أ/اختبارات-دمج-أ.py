@@ -123,7 +123,21 @@ check("قواعد منزل بلا كليبات: تحذير واعتراض تحق
 ass = capmod.build_ass(sample_project())
 check("ASS: فونت عربي أصيل ومنطقة آمنة",
       any(f in ass for f in ("Noto Kufi Arabic", "Almarai", "Cairo",
-                             "Tajawal")) and "PlayResX: 720" in ass)
+                             "Tajawal"))
+      and "PlayResX: 720" in ass)
+# CI بلا fc-query: غياب fontconfig لا يُسقط خطوط المكتبة الموجودة
+_old_path = os.environ.get("PATH", "")
+os.environ["PATH"] = ""
+try:
+    _resolved = capmod.resolve_font()
+    check("حل الخط بلا fc-query (PATH فارغ) ينجح من المكتبة",
+          _resolved.family in ("Noto Kufi Arabic", "Almarai", "Cairo",
+                               "Tajawal"),
+          _resolved.family)
+except Exception as e:
+    check("حل الخط بلا fc-query (PATH فارغ) ينجح من المكتبة", False, repr(e))
+finally:
+    os.environ["PATH"] = _old_path
 check("ASS: إبراز صدمة التوكن #FF4040 وكاراوكي", "\\c&H4040FF&" in ass and "\\kf" in ass)
 check("ASS: حدثان بتوقيت الكليبات", ass.count("Dialogue:") == 2
       and "0:00:02.00" in ass)

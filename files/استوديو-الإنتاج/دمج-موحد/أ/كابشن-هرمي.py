@@ -116,7 +116,26 @@ def _check_font_candidate(cand: FontCandidate) -> tuple[bool, str]:
         return False, f"الملف غير موجود: {cand.path}"
     fc_query = shutil.which("fc-query")
     if not fc_query:
-        return False, "fc-query (fontconfig) غير متوفر على الجهاز"
+        # بيئة CI قد تخلو من fontconfig (fc-query) رغم وجود ملفات
+        # الخطوط في المكتبة؛ غياب أداة الفحص لا يعني غياب الخط.
+        # بديل فعلي بـPillow: تحميل الملف، مطابقة العائلة، ورسم
+        # حرف عربي فعلي يختلف عن رسم حرف مفقود (.notdef).
+        try:
+            from PIL import ImageFont
+            font = ImageFont.truetype(cand.path, 40)
+            family = font.getname()[0]
+            if not (family == cand.family
+                    or family.startswith(cand.family + " ")):
+                return False, (f"عائلة الملف {family!r} لا تطابق "
+                               f"المرشح {cand.family!r} (فحص Pillow)")
+            arabic = font.getmask("سلام").getbbox()
+            missing = font.getmask("\uFFFF").getbbox()
+            if not arabic or arabic == missing:
+                return False, "الملف لا يرسم العربية فعليًا (فحص Pillow)"
+        except Exception as e:
+            return False, f"فحص Pillow للخط فشل: {e}"
+        return True, ("موجود وقابل للتحميل عبر Pillow ويرسم العربية "
+                      "(بلا fc-query)")
     try:
         r = subprocess.run(
             [fc_query, "--format=%{family}|%{lang}", cand.path],

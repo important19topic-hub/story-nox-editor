@@ -25,10 +25,10 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install "numpy==1.26.4" "scipy==1.11.4"
-          # عجلة Pillow الجاهزة قد تخلو من libraqm رغم تثبيت
-          # libraqm-dev، فيفشل direction="rtl" بـKeyError.
-          # ابنِ Pillow من المصدر ضد libraqm وتحقق فعليًا.
-          python -m pip install --no-binary Pillow "Pillow==10.2.0"
+          # عجلات Pillow منذ 8.2.0 تتضمن libraqm معدّلة تحمّل libfribidi
+          # وقت التشغيل (توثيق Pillow)، وlibraqm-dev يوفّرها هنا.
+          # استخدم العجلة الجاهزة بدل البناء من المصدر، وتحقق فعليًا من raqm.
+          python -m pip install "Pillow==10.2.0"
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow built without libraqm'; print('raqm: True')"
 
       - name: Guard against json.load(open(...)) without with

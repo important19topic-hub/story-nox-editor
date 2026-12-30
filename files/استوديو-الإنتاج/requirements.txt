@@ -22,5 +22,5 @@ scipy==1.11.4        # import scipy في ملفين (ndimage/signal؛ جزئيً
 
 # --- اختيارية: غير مثبتة في البيئة الحالية، فلا إصدار مثبّتًا يُدّعى ---
 # الكود يعمل بدونها ببدائل/رسائل صريحة؛ فعّلها فقط عند الحاجة:
-opencv-python        # import cv2 في بصري.py فقط (كشف Haar اختياري، بديله حركة numpy)
+opencv-python-headless  # GAP-1: كشف وجه Haar اختياري في تأطير-ذكي.py/بصري.py (الأخف بلا GUI؛ بديله حركة numpy، وmediapipe أثقل فلا يُفرض)
 faster-whisper       # import faster_whisper في ملفين (تفريغ ASR؛ رسالة تطلب asr-venv)

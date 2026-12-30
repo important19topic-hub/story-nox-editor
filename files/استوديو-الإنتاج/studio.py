@@ -23,6 +23,7 @@ _spec = _ilu.spec_from_file_location("صوت_منصة", os.path.join(HERE, "صو
 _صوت = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_صوت)
 measure_loudnorm, loudnorm_filter, amix_filter = (
     _صوت.measure_loudnorm, _صوت.loudnorm_filter, _صوت.amix_filter)
+loudnorm_chain = _صوت.loudnorm_chain
 FONT_CANDIDATES = [
     os.path.expanduser("~/workspace/goals/story-nox-2/files/مكتبة-ملحقات-Story-Nox/04-النصوص-والفونتات/Cairo/Cairo-ExtraBold.ttf"),
     os.path.expanduser("~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf"),
@@ -397,11 +398,13 @@ def main():
         proc.wait()
         if proc.returncode != 0:
             sys.exit(f"ffmpeg failed {proc.returncode}")
-        measured = measure_loudnorm(["-i", raw], platform=platform)
+        # raw دائمًا فيه مسار صوت (مكساج sfx/voiceover) فلا حالة
+        # بلا مسار هنا؛ الصامت تمامًا يتخطاه loudnorm_chain ويُبلّغ.
+        chain = loudnorm_chain(["-i", raw], platform=platform)
         r = subprocess.run(
             ["ffmpeg", "-y", "-v", "error", "-i", raw, "-map", "0:v",
              "-map", "0:a", "-c:v", "copy",
-             "-af", loudnorm_filter(platform, measured),
+             "-af", chain or "aresample=48000",
              "-c:a", "aac", "-b:a", "160k", args.out],
             capture_output=True, text=True)
         if r.returncode != 0:

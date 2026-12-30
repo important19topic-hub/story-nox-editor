@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-"""R8 — بوابة دمج: regression 19/19 قبل أي دمج + feature flags opt-in فقط.
+"""R8 — بوابة دمج: regression كل المجموعات (20/20) قبل أي دمج + feature flags opt-in فقط.
 
 - عينة أوامر مرشحين بلا --opt-in: يجب candidate_ran=False وopt_in=False
   وproposals فارغة (لا فرض افتراضي من بيانات مركبة).
-- --full: يشغّل تشغيل-كل-الاختبارات.py كاملًا ويفرض 19/19؛ بدونه يفحص
+- --full: يشغّل تشغيل-كل-الاختبارات.py كاملًا ويفرض كل المجموعات 20/20؛ بدونه يفحص
   آخر نتائج-كل-الاختبارات.json موجودة ويصرّح أنها ليست تشغيلًا جديدًا.
 يكتب براهين/R8-دمج.json. خروج غير صفري = لا دمج.
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
@@ -39,14 +39,16 @@ def regression(full):
                             os.path.join(BASE, "تشغيل-كل-الاختبارات.py")],
                            capture_output=True, text=True, timeout=3600)
         tail = (r.stdout + r.stderr).strip().splitlines()[-3:]
+        m = re.search(r"المجموع: (\d+)/(\d+)", "\n".join(tail))
         return {"mode": "تشغيل جديد كامل", "exit": r.returncode, "tail": tail,
-                "ok": r.returncode == 0 and any("19/19" in t for t in tail)}
+                "ok": r.returncode == 0 and bool(m)
+                and m.group(1) == m.group(2) and int(m.group(2)) >= 20}
     p = os.path.join(BASE, "نتائج-كل-الاختبارات.json")
     if not os.path.exists(p):
         return {"mode": "لا نتائج سابقة", "ok": False}
     with open(p, encoding="utf-8") as _json_file:
         results = json.load(_json_file)
-    ok = len(results) == 19 and all(x["exit"] == 0 for x in results)
+    ok = len(results) >= 20 and all(x["exit"] == 0 for x in results)
     return {"mode": "آخر نتائج محفوظة (ليست تشغيلًا جديدًا — الدمج يفرض --full)",
             "suites": len(results),
             "passed": sum(1 for x in results if x["exit"] == 0), "ok": ok}
@@ -57,7 +59,7 @@ def main():
     report = {"optin_samples": samples, "regression": reg,
               "merge_allowed": all(s["ok"] for s in samples) and reg["ok"]
                                and full,
-              "rule": "لا دمج بلا --full ناجح 19/19 وcandidate_ran=False بلا --opt-in"}
+              "rule": "لا دمج بلا --full ناجح كل المجموعات 20/20 وcandidate_ran=False بلا --opt-in"}
     os.makedirs(os.path.join(HERE, "براهين"), exist_ok=True)
     with open(os.path.join(HERE, "براهين", "R8-دمج.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)

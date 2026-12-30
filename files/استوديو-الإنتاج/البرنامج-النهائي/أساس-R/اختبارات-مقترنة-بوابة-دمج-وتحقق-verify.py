@@ -2,10 +2,10 @@
 # -*- coding: utf-8 -*-
 """اختبارات مقترنة: بوابة-دمج.py + تحقق-verify.py (أساس-R).
 
-بوابة دمج: regression محفوظة (19/19، ناقصة، فاشلة، غائبة) وحارس
+بوابة دمج: regression محفوظة (20/20، ناقصة، فاشلة، غائبة) وحارس
 أن الخروج الصفري يعني merge_allowed فعلًا — بلا --full لا دمج ولو
 كانت النتائج المحفوظة سليمة. تحقق: --quick يصرّح بالتخطي ولا
-يدّعي 19/19، وفشل أي فحص يقلب الحكم. كل الكتابة في مجلد مؤقت.
+يدّعي 20/20، وفشل أي فحص يقلب الحكم. كل الكتابة في مجلد مؤقت.
 """
 import contextlib
 import importlib.util
@@ -63,9 +63,9 @@ with tempfile.TemporaryDirectory() as td:
               reg["ok"] is False, reg["mode"])
         results_path = os.path.join(base, "نتائج-كل-الاختبارات.json")
         with open(results_path, "w", encoding="utf-8") as f:
-            json.dump([{"suite": f"s{i}", "exit": 0} for i in range(19)], f)
+            json.dump([{"suite": f"s{i}", "exit": 0} for i in range(20)], f)
         reg = gate.regression(False)
-        check("دمج: نتائج محفوظة 19/19 ok مع تصريح أنها ليست تشغيلًا جديدًا",
+        check("دمج: نتائج محفوظة 20/20 ok مع تصريح أنها ليست تشغيلًا جديدًا",
               reg["ok"] is True and "ليست تشغيلًا جديدًا" in reg["mode"])
         with open(results_path, "w", encoding="utf-8") as f:
             json.dump([{"suite": f"s{i}", "exit": 0} for i in range(18)], f)
@@ -73,7 +73,7 @@ with tempfile.TemporaryDirectory() as td:
               gate.regression(False)["ok"] is False)
         with open(results_path, "w", encoding="utf-8") as f:
             json.dump([{"suite": f"s{i}", "exit": 1 if i == 0 else 0}
-                       for i in range(19)], f)
+                       for i in range(20)], f)
         check("دمج: مجموعة فاشلة واحدة تقلب ok",
               gate.regression(False)["ok"] is False)
     finally:
@@ -139,10 +139,10 @@ with tempfile.TemporaryDirectory() as td:
         with open(os.path.join(here, "براهين", "R2-verify.json"),
                   encoding="utf-8") as f:
             vrep = json.load(f)
-        check("تحقق: --quick ناجح بلا ادعاء 19/19",
+        check("تحقق: --quick ناجح بلا ادعاء 20/20",
               code == 0 and vrep["quick"] is True
               and "تخطي" in vrep["suites"]
-              and "19/19" not in vrep["suites"].replace("لا ادعاء 19/19", ""))
+              and "20/20" not in vrep["suites"].replace("لا ادعاء 20/20", ""))
         check("تحقق: --quick يطبع التخطي صراحة",
               "تخطي" in buf.getvalue())
 

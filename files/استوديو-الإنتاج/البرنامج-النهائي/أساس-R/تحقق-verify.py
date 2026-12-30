@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""R2 — verify واحد: ملفات أساسية + 19 مجموعة + STATE.json + اختبارات الأساس.
+"""R2 — verify واحد: ملفات أساسية + 20 مجموعة + STATE.json + اختبارات الأساس.
 
-python3 تحقق-verify.py           # كامل: يشغّل تشغيل-كل-الاختبارات.py (19/19)
-python3 تحقق-verify.py --quick   # بلا المجموعات الـ19 (يصرّح بذلك، لا يدّعيها)
+python3 تحقق-verify.py           # كامل: يشغّل تشغيل-كل-الاختبارات.py (20/20)
+python3 تحقق-verify.py --quick   # بلا المجموعات الـ20 (يصرّح بذلك، لا يدّعيها)
 يخرج بتقرير ناجح/فاشل صريح لكل فحص، ويكتب براهين/R2-verify.json.
 خروج 0 ناجح، 1 فاشل. لا نشر ولا حذف.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
@@ -43,16 +43,18 @@ def main():
                   timeout=120)
     add("STATE.json: كل done ببرهان على القرص", r.returncode == 0,
         f"خروج {r.returncode}")
-    suites = "تخطي --quick (لا ادعاء 19/19)"
+    suites = "تخطي --quick (لا ادعاء 20/20)"
     if not quick:
         r, secs = run([sys.executable,
                        os.path.join(BASE, "تشغيل-كل-الاختبارات.py")])
         tail = (r.stdout + r.stderr).strip().splitlines()[-1:]
         suites = f"{tail} في {secs}ث"
-        add("تشغيل-كل-الاختبارات.py 19/19", r.returncode == 0
-            and any("19/19" in t for t in tail), suites)
+        m = re.search(r"المجموع: (\d+)/(\d+)", tail[0]) if tail else None
+        add("تشغيل-كل-الاختبارات.py كل المجموعات (20/20)", r.returncode == 0
+            and bool(m) and m.group(1) == m.group(2)
+            and int(m.group(2)) >= 20, suites)
     else:
-        print(f"[تخطي] المجموعات الـ19 — {suites}", flush=True)
+        print(f"[تخطي] المجموعات الـ20 — {suites}", flush=True)
     ok = all(c["ok"] for c in checks)
     report = {"ok": ok, "quick": quick, "suites": suites, "checks": checks}
     os.makedirs(os.path.join(HERE, "براهين"), exist_ok=True)

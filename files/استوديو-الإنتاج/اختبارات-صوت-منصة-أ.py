@@ -135,5 +135,128 @@ with tempfile.TemporaryDirectory() as td:
           single is not None and mixed is not None and mixed >= single - 1.0,
           f"single={single} mixed={mixed}")
 
+# ---------- regression 2fbc762: بلا مسار صوت / صوت صامت تمامًا ----------
+# كانا يعملان في f7d9aa4؛ بلا مسار = تصدير بلا فلاتر صوت،
+# وصامت (قياس -inf) = تخطّي loudnorm مع إبلاغ المستخدم، لا استثناء.
+import contextlib
+import io
+import json as _json
+
+_spec2 = importlib.util.spec_from_file_location(
+    "برنامج_المونتاج", os.path.join(HERE, "برنامج-المونتاج.py"))
+_editor = importlib.util.module_from_spec(_spec2)
+_spec2.loader.exec_module(_editor)
+
+
+def _streams(path):
+    r = run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type",
+             "-of", "csv=p=0", path])
+    return r.stdout.split()
+
+
+with tempfile.TemporaryDirectory() as td:
+    noaudio = os.path.join(td, "noaudio.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", "color=c=black:s=320x240:r=24:d=1", "-c:v", "libx264",
+         "-pix_fmt", "yuv420p", noaudio])
+    silentv = os.path.join(td, "silent.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", "color=c=black:s=320x240:r=24:d=1", "-f", "lavfi",
+         "-i", "anullsrc=r=48000:cl=stereo", "-t", "1", "-c:v", "libx264",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", silentv])
+
+    for label, src, want_audio in (("بلا مسار صوت", noaudio, False),
+                                   ("صوت صامت تمامًا", silentv, True)):
+        out = os.path.join(td, f"vc-{want_audio}.mp4")
+        buf = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(buf), \
+                    contextlib.redirect_stderr(buf):
+                _editor.voice_cleanup(src, out)
+            ok = os.path.isfile(out) and (("audio" in _streams(out)) == want_audio)
+            check(f"voice_cleanup {label}: يصدّر بلا استثناء", ok,
+                  f"streams={_streams(out) if os.path.isfile(out) else 'لا ملف'}")
+        except Exception as e:  # regression: RuntimeError/Numerical out of range
+            check(f"voice_cleanup {label}: يصدّر بلا استثناء", False, repr(e))
+        if want_audio:
+            check("voice_cleanup صامت: يُبلَّغ المستخدم بتخطي loudnorm",
+                  "صامت" in buf.getvalue() and "loudnorm" in buf.getvalue(),
+                  buf.getvalue().strip()[-200:])
+
+        odir = os.path.join(td, f"batch-{want_audio}")
+        buf = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(buf), \
+                    contextlib.redirect_stderr(buf):
+                outs = _editor.batch_platforms(src, odir)
+            ok = len(outs) == 3 and all(
+                os.path.isfile(o) and (("audio" in _streams(o)) == want_audio)
+                for o in outs)
+            check(f"batch_platforms {label}: يصدّر الثلاثة بلا استثناء", ok)
+        except Exception as e:
+            check(f"batch_platforms {label}: يصدّر الثلاثة بلا استثناء",
+                  False, repr(e))
+        if want_audio:
+            check("batch_platforms صامت: يُبلَّغ المستخدم بتخطي loudnorm",
+                  "صامت" in buf.getvalue() and "loudnorm" in buf.getvalue(),
+                  buf.getvalue().strip()[-200:])
+
+    # نفس الحالتين: overlay_broll بصوت بديل صامت، وbuild_twocam بلا صوت/صامت
+    broll = os.path.join(td, "broll.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", "color=c=red:s=160x120:r=24:d=2", "-c:v", "libx264",
+         "-pix_fmt", "yuv420p", broll])
+    silent_wav = os.path.join(td, "silent.wav")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", "anullsrc=r=48000:cl=stereo", "-t", "2", silent_wav])
+    base_big = os.path.join(td, "base-big.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", "color=c=black:s=720x1280:r=24:d=1", "-f", "lavfi",
+         "-i", "anullsrc=r=48000:cl=stereo", "-t", "1", "-c:v", "libx264",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", base_big])
+    buf = io.StringIO()
+    try:
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+            _editor.overlay_broll(base_big, broll, os.path.join(td, "ov.mp4"),
+                                  start=0.2, end=0.8, audio=silent_wav,
+                                  seconds=1)
+        check("overlay_broll صوت بديل صامت: يصدّر بلا استثناء",
+              os.path.isfile(os.path.join(td, "ov.mp4")))
+    except Exception as e:
+        check("overlay_broll صوت بديل صامت: يصدّر بلا استثناء", False, repr(e))
+    check("overlay_broll صامت: يُبلَّغ المستخدم بتخطي loudnorm",
+          "صامت" in buf.getvalue() and "loudnorm" in buf.getvalue(),
+          buf.getvalue().strip()[-200:])
+
+    for label, cam in (("بلا مسار صوت", noaudio), ("صامت", silentv)):
+        buf = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(buf), \
+                    contextlib.redirect_stderr(buf):
+                _editor.build_twocam(cam, cam, os.path.join(td, "two.mp4"),
+                                     switch_at=0.5, length=1.0)
+            check(f"build_twocam {label}: يصدّر بلا استثناء",
+                  os.path.isfile(os.path.join(td, "two.mp4")))
+        except Exception as e:
+            check(f"build_twocam {label}: يصدّر بلا استثناء", False, repr(e))
+
+    # studio.py: مشهد بلا sfx ولا voiceover = صوت صامت تمامًا في raw
+    script = os.path.join(td, "script.json")
+    with open(script, "w", encoding="utf-8") as f:
+        _json.dump({"width": 270, "height": 480, "fps": 24,
+                    "scenes": [{"duration": 1.0, "type": "figure",
+                                "text": "اختبار", "sfx": "none"}]}, f,
+                   ensure_ascii=False)
+    r = subprocess.run([sys.executable, os.path.join(HERE, "studio.py"),
+                        script, "-o", os.path.join(td, "studio.mp4")],
+                       capture_output=True, text=True)
+    check("studio.py صوت صامت: يصدّر بلا استثناء",
+          r.returncode == 0 and os.path.isfile(os.path.join(td, "studio.mp4")),
+          (r.stdout + r.stderr).strip()[-300:])
+    check("studio.py صامت: يُبلَّغ المستخدم بتخطي loudnorm",
+          "صامت" in (r.stdout + r.stderr)
+          and "loudnorm" in (r.stdout + r.stderr),
+          (r.stdout + r.stderr).strip()[-200:])
+
 print(f"\nالمجموع: {'الكل ناجح' if not FAIL else 'فشل ' + str(len(FAIL)) + ': ' + '، '.join(FAIL)}")
 sys.exit(1 if FAIL else 0)

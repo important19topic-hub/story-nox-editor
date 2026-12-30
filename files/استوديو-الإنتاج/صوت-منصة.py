@@ -10,8 +10,10 @@
    -14 LUFS / -1 dBTP، والافتراضي يبقى -16 / -1.5 بلا فرض -14.
 """
 import json
+import math
 import re
 import subprocess
+import sys
 
 # {منصة: (I LUFS, TP dBTP, LRA)}
 PLATFORM_TARGETS = {
@@ -68,6 +70,9 @@ def loudnorm_filter(platform=None, measured=None):
     if not measured:
         raise ValueError("loudnorm بلا قياس measured_* مرفوض: قِس أولًا "
                          "بـ measure_loudnorm")
+    if is_silent_measured(measured):
+        raise ValueError("صوت صامت تمامًا (قياس -inf): تخطَّ loudnorm "
+                         "عبر loudnorm_chain بدل تمرير measured_I=-inf")
     i, tp, lra = loudness_target(platform)
     return (
         f"loudnorm=I={i:g}:TP={tp:g}:LRA={lra:g}"
@@ -77,6 +82,31 @@ def loudnorm_filter(platform=None, measured=None):
         f":measured_thresh={measured['input_thresh']}"
         f":offset={measured['target_offset']}:linear=true"
         ",aresample=48000")
+
+
+def is_silent_measured(measured):
+    """صوت صامت تمامًا: قياس input_i ‏-inf (أو دون حد measured_I
+    الأدنى -99 فيرفضه ffmpeg بـ Numerical result out of range)."""
+    try:
+        v = float((measured or {}).get("input_i"))
+    except (TypeError, ValueError):
+        return True
+    return not math.isfinite(v) or v < -99.0
+
+
+def loudnorm_chain(input_args, platform=None, pre_filter=None, runner=None):
+    """قياس ثم سلسلة تطبيق، أو None إن كان الصوت صامتًا تمامًا:
+    يُتخطّى loudnorm ويُبلَّغ المستخدم صراحة بدل تمرير measured_I=-inf
+    فيفشل ffmpeg. المستدعي عند None يصدّر بلا loudnorm (مع بقية
+    فلاتره إن وجدت). غياب مسار الصوت أصلًا مسؤولية المستدعي قبل
+    القياس (لا قياس يُقرأ منه)."""
+    measured = measure_loudnorm(input_args, platform=platform,
+                                pre_filter=pre_filter, runner=runner)
+    if is_silent_measured(measured):
+        print("تنبيه: الصوت صامت تمامًا (قياس loudnorm ‏-inf) — "
+              "تُخطّي loudnorm ويُصدَّر الصوت كما هو", file=sys.stderr)
+        return None
+    return loudnorm_filter(platform, measured)
 
 
 def amix_filter(inputs, duration="first", weights=None, limiter=0.89):

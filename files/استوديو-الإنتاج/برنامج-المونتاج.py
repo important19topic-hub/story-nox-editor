@@ -37,6 +37,7 @@ _spec = _ilu.spec_from_file_location("صوت_منصة", os.path.join(HERE, "صو
 _صوت = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_صوت)
 measure_loudnorm, loudnorm_filter, amix_filter = (
     _صوت.measure_loudnorm, _صوت.loudnorm_filter, _صوت.amix_filter)
+loudnorm_chain, is_silent_measured = _صوت.loudnorm_chain, _صوت.is_silent_measured
 
 
 def run(cmd, check=True):
@@ -276,7 +277,12 @@ def sync_offset(ref, other):
 
 def build_twocam(cam_a, cam_b, out, switch_at=2.0, length=4.0, platform=None):
     """مزامنة كاميرتين بالصوت والقطع بين الزاويتين في اللحظة نفسها."""
-    off = sync_offset(cam_a, cam_b)
+    if has_audio(cam_a) and has_audio(cam_b):
+        off = sync_offset(cam_a, cam_b)
+    else:
+        print("تنبيه: كاميرا بلا مسار صوت — مزامنة بالصوت متعذرة، "
+              "الإزاحة 0", file=sys.stderr)
+        off = 0.0
     with tempfile.TemporaryDirectory() as td:
         p1, p2 = os.path.join(td, "1.mp4"), os.path.join(td, "2.mp4")
         normalize_clip(cam_a, p1, 0, switch_at, 1080, 1920, 24)
@@ -286,10 +292,12 @@ def build_twocam(cam_a, cam_b, out, switch_at=2.0, length=4.0, platform=None):
         lst = os.path.join(td, "l.txt")
         with open(lst, "w") as _f2_file:
             _f2_file.write(f"file '{p1}'\nfile '{p2}'")
-        measured = measure_loudnorm(
+        # normalize_clip يضيف صمتًا إن غاب الصوت، فالحالة هنا صامت
+        # لا بلا مسار: loudnorm_chain يتخطى ويُبلّغ عند -inf.
+        chain = loudnorm_chain(
             ["-f", "concat", "-safe", "0", "-i", lst], platform=platform)
         run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
-             "-i", lst, "-af", loudnorm_filter(platform, measured),
+             "-i", lst, "-af", chain or "aresample=48000",
              "-c:v", "copy", "-c:a", "aac", out])
     return off
 
@@ -454,15 +462,20 @@ def overlay_broll(base, broll, out, start=0.8, end=3.6, broll_start=0.0,
           f"enable='between(t,{start},{end})'[v]")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", base,
            "-stream_loop", "-1", "-ss", str(broll_start), "-i", broll]
+    if audio and not has_audio(audio):
+        print("تنبيه: ملف الصوت البديل بلا مسار صوت — يُتجاهل "
+              "ويُستخدم صوت الأساس أو الصمت", file=sys.stderr)
+        audio = None
     if audio:
         cmd += ["-ss", str(audio_start), "-i", audio]
         pre = "aresample=48000,highpass=f=80"
         m_args = ["-ss", str(audio_start), "-i", audio]
         if seconds:
             m_args = ["-ss", str(audio_start), "-t", str(seconds), "-i", audio]
-        measured = measure_loudnorm(m_args, platform=platform, pre_filter=pre)
-        fc += (f";[2:a]{pre}," + loudnorm_filter(platform, measured)
-               + ",alimiter=limit=0.70:level=false,aresample=48000[a]")
+        chain = loudnorm_chain(m_args, platform=platform, pre_filter=pre)
+        fc += (f";[2:a]{pre},"
+               + (chain + "," if chain else "")
+               + "alimiter=limit=0.70:level=false,aresample=48000[a]")
         amap = "[a]"
     elif has_audio(base):
         fc += ";[0:a]aresample=48000[a]"
@@ -646,11 +659,17 @@ def animated_captions(src, words, out):
 # ---------------------------------------------------------------- المرحلة 4
 # أولويات 20 ميزة
 def voice_cleanup(src, out, platform=None):
+    if not has_audio(src):
+        print("تنبيه: بلا مسار صوت — يُصدَّر بدون فلاتر صوت",
+              file=sys.stderr)
+        run(["ffmpeg", "-y", "-v", "error", "-i", src,
+             "-c:v", "copy", "-an", out])
+        return out
     pre = ("highpass=f=80,afftdn=nf=-25,"
            "acompressor=threshold=-18dB:ratio=3")
-    measured = measure_loudnorm(["-i", src], platform=platform, pre_filter=pre)
-    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af",
-         pre + "," + loudnorm_filter(platform, measured),
+    chain = loudnorm_chain(["-i", src], platform=platform, pre_filter=pre)
+    af = pre + ("," + chain if chain else ",aresample=48000")
+    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af,
          "-c:v", "copy", out])
     return out
 
@@ -667,13 +686,28 @@ def batch_platforms(src, outdir):
     os.makedirs(outdir, exist_ok=True)
     specs = {"يوتيوب": (1920, 1080), "shorts": (1080, 1920), "تيك-توك": (1080, 1920)}
     outs = []
+    audio = has_audio(src)
+    silent = False
+    if not audio:
+        print("تنبيه: بلا مسار صوت — تُصدَّر المنصات بدون فلاتر صوت",
+              file=sys.stderr)
+    elif is_silent_measured(measure_loudnorm(["-i", src])):
+        silent = True
+        print("تنبيه: الصوت صامت تمامًا (قياس loudnorm ‏-inf) — "
+              "تُخطّي loudnorm ويُصدَّر الصوت كما هو", file=sys.stderr)
     for name, (w, h) in specs.items():
         dst = os.path.join(outdir, f"{name}.mp4")
-        # هدف علو كل منصة (-14/-1) بتمريرتين بدل نسخ الصوت كما هو
-        measured = measure_loudnorm(["-i", src], platform=name)
-        run(["ffmpeg", "-y", "-v", "error", "-i", src, "-vf",
-             f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
-             "-af", loudnorm_filter(name, measured), "-c:a", "aac", dst])
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", src, "-vf",
+               f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}"]
+        if not audio:
+            cmd += ["-an"]
+        elif silent:
+            cmd += ["-af", "aresample=48000", "-c:a", "aac"]
+        else:
+            # هدف علو كل منصة (-14/-1) بتمريرتين بدل نسخ الصوت كما هو
+            chain = loudnorm_chain(["-i", src], platform=name)
+            cmd += ["-af", chain or "aresample=48000", "-c:a", "aac"]
+        run(cmd + [dst])
         outs.append(dst)
     return outs
 

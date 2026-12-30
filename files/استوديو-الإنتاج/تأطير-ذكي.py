@@ -58,7 +58,8 @@ def follow_subject(frames_gray):
     return _load_visual().motion_subject_boxes(frames_gray)
 
 
-def _extract_frames(src, seconds, start, fps=24, width=960):
+# عرض الاستخراج 1280 لا 960: تصغير ثم تكبير القص كان يدمّر الحدة (حكم المستخدم)
+def _extract_frames(src, seconds, start, fps=24, width=1280):
     td = tempfile.mkdtemp(prefix="autoframe-")
     subprocess.run(
         ["ffmpeg", "-y", "-v", "error", "-ss", str(start), "-i", src,
@@ -75,13 +76,18 @@ def smart_crop(src, out, w=720, h=1280, seconds=6.0, start=0.0, fps=24):
     td, files = _extract_frames(src, seconds, start, fps=fps)
     if not files:
         raise RuntimeError("لا فريمات في المصدر")
-    imgs, grays = [], []
+    # لا نحمل كل الفريمات ملونة في الذاكرة (OOM عند 1280): رمادي فقط،
+    # والملون يُعاد فتحه فريمًا فريمًا وقت القص
+    grays = []
     for f in files:
-        im = Image.open(os.path.join(td, f)).convert("RGB")
-        imgs.append(im)
-        grays.append(np.asarray(im.convert("L"), dtype=float))
+        with Image.open(os.path.join(td, f)) as im:
+            grays.append(np.asarray(im.convert("L"), dtype=float))
+    class _Sz:  # حجم أول فريم فقط لبقية الحسابات
+        pass
+    _sz = _Sz(); _sz.height, _sz.width = grays[0].shape; _sz.size = (_sz.width, _sz.height)
+    imgs = [_sz] * len(files)
     # كشف وجه فعلي أولًا إن توفر؛ وإلا تتبع حركة معلن
-    faces = track_face([np.asarray(im) for im in imgs])
+    faces = [[] for _ in files] if not detector_status()['opencv']['usable'] else track_face([np.asarray(Image.open(os.path.join(td,f)).convert('RGB')) for f in files])
     face_hits = sum(1 for f in faces if f)
     if face_hits >= max(3, len(imgs) // 3):
         subjects, method = [], "opencv-haar-face"
@@ -163,14 +169,15 @@ def smart_crop(src, out, w=720, h=1280, seconds=6.0, start=0.0, fps=24):
     cmd += ["-c:v", "libx264", "-preset", "veryfast",
             "-pix_fmt", "yuv420p", out]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for im, cx in zip(imgs, path):
+    for f, cx in zip(files, path):
+        im = Image.open(os.path.join(td, f)).convert("RGB")
         if crop_w >= im.width:
             crop = im.resize((w, h))
         else:
             x = int(min(max(cx * im.width - crop_w / 2, 0),
                         im.width - crop_w))
             crop = im.crop((x, 0, x + crop_w, im.height)).resize((w, h))
-        proc.stdin.write(crop.tobytes())
+        proc.stdin.write(crop.tobytes()); im.close()
     proc.stdin.close(); proc.wait()
     if proc.returncode != 0:
         raise RuntimeError("فشل ترميز التأطير الذكي")

@@ -34,6 +34,12 @@ def main():
     el = load("إليفن", "موصل-إليفن-لابس.py")
     vp = load("برهان", "برهان-بصري-بعد-التصدير.py")
     cm = load("ألوان", "مطابقة-ألوان.py")
+    tr = load("تفريغ", "تفريغ-وقص.py")
+    check("كابشن base مرفوض", not tr.caption_gate({"sentences": []}, "base")["ok"])
+    check("كابشن ثقة منخفضة مرفوض", not tr.caption_gate(
+        {"sentences": [{"words": [{"prob": 0.2}, {"prob": 0.3}]}]}, "small")["ok"])
+    check("كابشن ثقة عالية مقبول", tr.caption_gate(
+        {"sentences": [{"words": [{"prob": 0.95}]}]}, "small")["ok"])
 
     st = af.detector_status()
     check("GAP1 كاشف معلن بلا ادعاء", st["active"] in

@@ -55,6 +55,19 @@ def duration(path):
 
 
 # ------------------------------------------------------------ التفريغ المحلي
+def caption_gate(result, model_size="small"):
+    """بوابة كابشن: ترفض نموذج base وغالبية كلمات منخفضة الثقة.
+    حكم المستخدم 30 ديسمبر: كابشن Whisper base مشوّه = فشل، فلا حرق له."""
+    if model_size in ("tiny", "base"):
+        return {"ok": False, "reason": f"نموذج {model_size} مرفوض للكابشن العربي؛ استخدم small فأعلى"}
+    probs=[float(w.get("prob",1)) for s in result.get("sentences",[]) for w in s.get("words",[])]
+    if not probs:
+        return {"ok": False, "reason": "لا كلمات مفرّغة"}
+    low=sum(1 for x in probs if x<0.6)/len(probs)
+    return {"ok": low<=0.35, "low_confidence_ratio": round(low,3),
+            "words": len(probs), "reason": "" if low<=0.35 else "غالبية الكلمات منخفضة الثقة؛ مراجعة بشرية قبل الحرق"}
+
+
 def transcribe(path, model_size="small", language="ar"):
     """تفريغ محلي بكلمات موقوتة. يعيد قائمة جمل [{start,end,text,words}]."""
     if not path or not os.path.isfile(path) or os.path.getsize(path) == 0:

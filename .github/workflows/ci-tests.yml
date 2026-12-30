@@ -19,12 +19,17 @@ jobs:
       - name: Install system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg libraqm-dev
+          sudo apt-get install -y ffmpeg fontconfig fonts-noto-core libraqm-dev libfreetype6-dev libjpeg-dev zlib1g-dev liblcms2-dev libwebp-dev libtiff-dev libopenjp2-7-dev
 
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install "numpy==1.26.4" "Pillow==10.2.0" "scipy==1.11.4"
+          python -m pip install "numpy==1.26.4" "scipy==1.11.4"
+          # عجلة Pillow الجاهزة قد تخلو من libraqm رغم تثبيت
+          # libraqm-dev، فيفشل direction="rtl" بـKeyError.
+          # ابنِ Pillow من المصدر ضد libraqm وتحقق فعليًا.
+          python -m pip install --no-binary Pillow "Pillow==10.2.0"
+          python -c "from PIL import features; assert features.check('raqm'), 'Pillow built without libraqm'; print('raqm: True')"
 
       - name: Guard against json.load(open(...)) without with
         run: |
@@ -43,6 +48,7 @@ jobs:
           passed=$(echo "$line" | grep -oE '[0-9]+' | head -1)
           total=$(echo "$line" | grep -oE '[0-9]+' | tail -1)
           echo "suites passed: ${passed:-unknown}/${total:-unknown} (all groups required)"
+          grep -E '^\[فاشل\]|^✗|Traceback|Error:' /tmp/suites.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
           test -n "$passed" && test -n "$total" && test "$total" -ge 20 && test "$passed" -eq "$total"
 
       - name: Run verify (5/5 required)
@@ -52,4 +58,5 @@ jobs:
           set -e
           passed=$(grep -oE 'VERIFY: [^ ]+ \([0-9]+/5' /tmp/verify.log | tail -1 | grep -oE '[0-9]+/5' | cut -d/ -f1)
           echo "verify passed: ${passed:-unknown}/5 (5/5 required)"
+          grep -E '^\[فاشل\]|VERIFY' /tmp/verify.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
           test -n "$passed" && test "$passed" -eq 5

@@ -8,6 +8,10 @@
 شرائح تتراكم، كاراوكي، وانتقالات ويب/زوم/شريط لوني — بلا قطع صلب
 وبلا موسيقى مفروضة وبلا اختراع أحداث: النص من تفريغ/مشروع المستخدم.
 """
+import importlib.util as _ilu, os as _os  # read_json المركزية
+_spec = _ilu.spec_from_file_location("أدوات_مشتركة", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "أدوات-مشتركة.py"))
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+read_json = _mod.read_json
 import json, math, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -925,11 +929,11 @@ def main(argv=None):
     if cmd == "preset":
         print(json.dumps(PRESET, ensure_ascii=False, indent=1)); return 0
     if cmd == "plan":
-        words = json.load(open(argv[1], encoding="utf-8"))
+        words = read_json(argv[1])
         print(json.dumps(build_plan(words, float(argv[2])),
                          ensure_ascii=False, indent=1)); return 0
     if cmd == "render":
-        words = json.load(open(argv[3], encoding="utf-8"))
+        words = read_json(argv[3])
         rest = argv[4:]
         scene_s = (float(rest[rest.index("--scene-s") + 1])
                    if "--scene-s" in rest else None)

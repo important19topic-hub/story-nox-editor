@@ -154,6 +154,19 @@ def contact_sheet(path, out, dur, cols=4, rows=3, thumb_w=270):
     return out
 
 
+def measure_ebur128(path):
+    """قياس EBU R128 بـpeak=true: LUFS متكامل وtrue peak فعلي، لا sample peak."""
+    import re as _re
+    r = _run(["ffmpeg", "-i", path, "-af", "ebur128=peak=true",
+              "-f", "null", "-"])
+    txt = r.stderr or ""
+    mi = _re.findall(r"I:\s+(-?[\d.]+) LUFS", txt)
+    mp = _re.findall(r"Peak:\s+(-?[\d.]+) dBFS", txt)
+    if not mi or not mp:
+        return None
+    return {"LUFS": float(mi[-1]), "ذروة_dBTP": float(mp[-1])}
+
+
 def _score(fails, warns, br, fr, sr, loud, th):
     """درجة صريحة من 10: خصم معلن لكل عيب، لا حكم ذوقي."""
     s, why = 10.0, []

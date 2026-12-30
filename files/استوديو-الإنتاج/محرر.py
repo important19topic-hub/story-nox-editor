@@ -42,8 +42,62 @@ def probe(path):
     return json.loads(r.stdout)
 
 
-def cut_silence(src, dst, threshold_db=-38, min_silence=0.45):
-    """قص الصمت الطويل من الصوت والصورة معًا (كشف ثم قص مقاطع وتجميع)."""
+def plan_silence_cuts(silences, dur, min_silence=0.35, keep_silence=0.30):
+    """خطة قص صمت: الصمت الأطول من min يُقص من منتصفه ويبقى keep_silence
+    موزعًا نفسًا على الطرفين، فلا قص ملاصق للكلام. يعيد keep وcuts بسبب."""
+    cuts = []
+    for s0, e0 in silences:
+        s0, e0 = max(0.0, float(s0)), min(float(dur), float(e0))
+        if e0 - s0 <= min_silence:
+            continue
+        if s0 <= 0.01:  # صمت بداية: أبقِ نفسًا قصيرًا فقط
+            cs, ce = 0.0, max(0.0, e0 - keep_silence / 2)
+        elif e0 >= dur - 0.01:  # صمت نهاية
+            cs, ce = min(dur, s0 + keep_silence / 2), float(dur)
+        else:  # من المنتصف: نفس متساوٍ على الطرفين
+            mid = (s0 + e0) / 2
+            cs, ce = mid - (e0 - s0 - keep_silence) / 2, mid + (e0 - s0 - keep_silence) / 2
+        if ce > cs:
+            cuts.append({"start": round(cs, 3), "end": round(ce, 3),
+                         "reason": f"صمت {e0-s0:.2f}ث أطول من {min_silence}ث؛ قُص من منتصفه وبقي نفس {keep_silence/2:.2f}ث على الطرفين"})
+    keep, cur = [], 0.0
+    for c in cuts:
+        if c["start"] - cur > 0.05:
+            keep.append((round(cur, 3), c["start"]))
+        cur = max(cur, c["end"])
+    if dur - cur > 0.05:
+        keep.append((round(cur, 3), round(float(dur), 3)))
+    return {"keep": keep or [(0.0, round(float(dur), 3))], "cuts": cuts}
+
+
+def cut_filter_complex(keep, fade=0.02):
+    """trim/concat مع فيد صوتي fade (10-30ms) على كل نقطة قص لمنع الطقطقة."""
+    if not 0.01 <= fade <= 0.03:
+        raise ValueError(f"فيد القص يجب 10-30ms: {fade}")
+    parts, labels = [], []
+    for i, (s0, e0) in enumerate(keep):
+        d = max(0.0, e0 - s0)
+        parts.append(f"[0:v]trim={s0}:{e0},setpts=PTS-STARTPTS[v{i}];"
+                     f"[0:a]atrim={s0}:{e0},asetpts=PTS-STARTPTS,"
+                     f"afade=t=in:st=0:d={fade},afade=t=out:st={max(0.0, d-fade):.3f}:d={fade}[a{i}]")
+        labels.append(f"[v{i}][a{i}]")
+    return ";".join(parts) + ";" + "".join(labels) + f"concat=n={len(keep)}:v=1:a=1[v][a]"
+
+
+def jl_cut_plan(cut_at, j=0.0, l=0.0):
+    """J-cut: صوت اللقطة التالية يبدأ قبل صورتها بـj. L-cut: صوت الحالية
+    يستمر بعد صورتها بـl. لا يجتمعان على نفس القطع."""
+    if j < 0 or l < 0 or (j and l):
+        raise ValueError("J/L: قيمة واحدة موجبة فقط")
+    return {"video_cut": round(float(cut_at), 3),
+            "audio_next_start": round(float(cut_at) - j, 3) if j else round(float(cut_at), 3),
+            "audio_prev_end": round(float(cut_at) + l, 3) if l else round(float(cut_at), 3),
+            "type": "J-cut" if j else "L-cut" if l else "straight"}
+
+
+def cut_silence(src, dst, threshold_db=-38, min_silence=0.35):
+    """قص الصمت الطويل من منتصفه مع نفس وفيد 20ms، بإعادة ترميز دقيقة
+    (لا -c copy الذي يقص على keyframes فقط). يعيد قائمة القصات وسببها."""
     import re
     r = subprocess.run(["ffmpeg", "-i", src, "-af",
                         f"silencedetect=noise={threshold_db}dB:d={min_silence}",
@@ -52,26 +106,16 @@ def cut_silence(src, dst, threshold_db=-38, min_silence=0.45):
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
     silences = list(zip(starts, ends + [dur] * (len(starts) - len(ends))))
-    keep, cur = [], 0.0
-    for s, e in silences:
-        if s - cur > 0.05:
-            keep.append((cur, min(dur, s + 0.12)))  # هامش أمان بعد الكلام
-        cur = max(cur, e - 0.12)                   # هامش أمان قبل الكلام
-    if dur - cur > 0.05:
-        keep.append((cur, dur))
-    if not keep or len(keep) == 1 and keep[0] == (0.0, dur):
+    plan = plan_silence_cuts(silences, dur, min_silence=min_silence)
+    keep = plan["keep"]
+    if not plan["cuts"]:
         run(["ffmpeg", "-y", "-v", "error", "-i", src,
-             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", dst])
-        return
-    parts, labels = [], []
-    for i, (s, e) in enumerate(keep):
-        parts.append(f"[0:v]trim={s}:{e},setpts=PTS-STARTPTS[v{i}];"
-                     f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS[a{i}]")
-        labels.append(f"[v{i}][a{i}]")
-    fc = ";".join(parts) + ";" + "".join(labels) + f"concat=n={len(keep)}:v=1:a=1[v][a]"
-    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex", fc,
-         "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", dst])
+             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", dst])
+        return plan
+    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex",
+         cut_filter_complex(keep), "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", dst])
+    return plan
 
 
 def caption_png(text, keyword, w, h, path):

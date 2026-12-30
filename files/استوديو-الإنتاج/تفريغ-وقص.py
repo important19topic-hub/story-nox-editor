@@ -319,7 +319,12 @@ def detect(sentences, total_duration, dup_window=8.0, silence_min=0.9,
             nj = norm(sj["text"])
             sim = similarity(si["text"], sj["text"])
             gap = sj["start"] - si["end"]
-            near = jj == i + 1 and gap <= dup_window
+            # الإعادة تُقارن بآخر جملة كلام حقيقية: حشو وحده بينهما
+            # (مثل «امم») لا يكسر التجاور.
+            between_filler = all(
+                set(norm(x["text"]).split()) <= FILLERS
+                for x in sentences[i + 1:jj])
+            near = between_filler and gap <= dup_window
             # محاولة ناقصة: نص الأولى بداية الثانية والأقصر بوضوح
             if len(ni) < 0.85 * len(nj) and nj.startswith(ni) and near:
                 add("محاولة ناقصة", si["start"], si["end"],

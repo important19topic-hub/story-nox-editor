@@ -942,8 +942,10 @@ def _draw_layer_frame(curves, t, duration, width, height, trail,
                                       _gl["title_size_px"])
             small = ImageFont.truetype(_gl["font_path"],
                                        _gl["label_size_px"])
-        except OSError:
-            font = small = ImageFont.load_default()
+        except OSError as exc:
+            raise FileNotFoundError(
+                "لا خط متاح لرندر الغراف — أوقف بدل خط افتراضي بلا "
+                f"تشكيل: {_gl['font_bold_path']} / {_gl['font_path']}") from exc
         d.text((x0, y0 - _gl["title_offset_y_px"]), "GRAPH LAYER (isolated, alpha)",
                fill=tuple(_gl["title_rgba"]), font=font)
         # شبكة

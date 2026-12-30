@@ -783,6 +783,7 @@ def measure_q4(path: str) -> dict:
 
 # ------------------------------------------------------------------ تنفيذ
 _FONT_CANDIDATES = [
+    os.path.normpath(os.path.join(HERE, "..", "..", "مكتبة-ملحقات-Story-Nox", "04-النصوص-والفونتات", "Cairo", "Cairo-ExtraBold.ttf")),
     os.path.expanduser("~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf"),
     "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
@@ -795,7 +796,7 @@ def _font(size: int):
     for p in _FONT_CANDIDATES:
         if os.path.isfile(p):
             return ImageFont.truetype(p, size)
-    return ImageFont.load_default()
+    raise FileNotFoundError("لا خط عربي متاح للرندر — أوقف بدل تصدير عربي مكسور؛ المرشحات: " + "، ".join(_FONT_CANDIDATES))
 
 
 def make_title_card(path_png: str, width: int, height: int, title: str,

@@ -43,12 +43,15 @@ import os
 import subprocess
 import tempfile
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 FFPROBE = os.environ.get("FFPROBE", "ffprobe")
 _HDR_TRC = {"smpte2084", "arib-std-b67"}
 _PRESETS_ENC = {"ultrafast", "superfast", "veryfast", "faster",
                 "fast", "medium", "slow", "slower", "veryslow"}
 _FONT_CANDIDATES = [
+    os.path.normpath(os.path.join(HERE, "..", "..", "مكتبة-ملحقات-Story-Nox", "04-النصوص-والفونتات", "Cairo", "Cairo-ExtraBold.ttf")),
     "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",

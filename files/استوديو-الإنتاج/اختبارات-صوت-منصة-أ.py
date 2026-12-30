@@ -258,23 +258,27 @@ with tempfile.TemporaryDirectory() as td:
           and "loudnorm" in (r.stdout + r.stderr),
           (r.stdout + r.stderr).strip()[-200:])
 
-# ---------- CI بلا libraqm: direction="rtl" لا يُمرَّر بلا دعم ----------
-# عجلة Pillow في CI قد تخلو من libraqm رغم تثبيت libraqm-dev،
-# فيرفع PIL KeyError عند direction/language/features. الكود يجب أن
-# يتحقق من features.check("raqm") ولا يفترضه، وCI يجب أن يبني
-# Pillow ضد libraqm ويتحقق فعليًا حتى يبقى تشكيل العربية صحيحًا.
+# ---------- خط عربي داخل الريبو + raqm صريح ----------
+# سبب فشل CI الحقيقي: FONT_CANDIDATES كلها خارج الريبو فسقط إلى
+# load_default بلا تشكيل ثم KeyError عند direction=rtl.
 _studio_src = open(os.path.join(HERE, "studio.py"), encoding="utf-8").read()
-check("studio.py: لا direction حرفي غير مشروط بـlibraqm",
-      'direction="rtl"' not in _studio_src
-      and 'features.check("raqm")' in _studio_src)
+check("studio.py: أول FONT_CANDIDATES خط داخل الريبو بمسار نسبي من HERE",
+      '"..", "مكتبة-ملحقات-Story-Nox"' in _studio_src
+      and "Cairo-ExtraBold.ttf" in _studio_src)
+check("studio.py: لا load_default ولا rtl_kwargs",
+      "load_default" not in _studio_src and "rtl_kwargs" not in _studio_src)
 _spec3 = importlib.util.spec_from_file_location(
-    "studio_raqm", os.path.join(HERE, "studio.py"))
+    "studio_font", os.path.join(HERE, "studio.py"))
 _studio = importlib.util.module_from_spec(_spec3)
 _spec3.loader.exec_module(_studio)
-check("rtl_kwargs بلا libraqm: لا direction (لا KeyError)",
-      getattr(_studio, "rtl_kwargs", lambda raqm=None: None)(False) == {})
-check("rtl_kwargs مع libraqm: direction=rtl (تشكيل عربي صحيح)",
-      getattr(_studio, "rtl_kwargs", lambda raqm=None: None)(True)
-      == {"direction": "rtl"})
+check("studio.py: أول مرشح موجود فعليًا داخل الريبو",
+      os.path.isfile(_studio.FONT_CANDIDATES[0]), _studio.FONT_CANDIDATES[0])
+try:
+    _f = _studio.font(40)
+    _font_ok = _f is not None
+except Exception as _e:
+    _font_ok = False
+    print("font error:", _e)
+check("studio.py: font() يرجع خطًا عربيًا حقيقيًا لا افتراضيًا", _font_ok)
 print(f"\nالمجموع: {'الكل ناجح' if not FAIL else 'فشل ' + str(len(FAIL)) + ': ' + '، '.join(FAIL)}")
 sys.exit(1 if FAIL else 0)

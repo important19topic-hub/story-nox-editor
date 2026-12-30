@@ -16,6 +16,7 @@ import math, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = os.path.join(os.path.dirname(HERE), "مكتبة-ملحقات-Story-Nox")
 FONT_CANDIDATES = [
+    os.path.normpath(os.path.join(HERE, "..", "مكتبة-ملحقات-Story-Nox", "04-النصوص-والفونتات", "Cairo", "Cairo-ExtraBold.ttf")),
     os.path.join(LIB, "04-النصوص-والفونتات", "Cairo", "Cairo-Bold.ttf"),
     "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
 ]
@@ -28,7 +29,7 @@ def font(size):
     for p in FONT_CANDIDATES:
         if os.path.exists(p):
             return ImageFont.truetype(p, size)
-    return ImageFont.load_default()
+    raise FileNotFoundError("لا خط عربي متاح للرندر — أوقف بدل تصدير عربي مكسور؛ المرشحات: " + "، ".join(FONT_CANDIDATES))
 
 
 def clamp01(x):

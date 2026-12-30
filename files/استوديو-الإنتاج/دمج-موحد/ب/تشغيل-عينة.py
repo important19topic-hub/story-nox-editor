@@ -33,13 +33,19 @@ ui = load("تشخيص_مصادر_عينة", os.path.join(
 rubric = ui.rubric_mod
 
 
+FONT_CANDIDATES = [
+    os.path.normpath(os.path.join(HERE, "..", "..", "..", "مكتبة-ملحقات-Story-Nox", "04-النصوص-والفونتات", "Cairo", "Cairo-ExtraBold.ttf")),
+    "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
+    "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
+]
+
+
 def font(size):
-    for p in ("/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
-              "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
-              "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"):
+    for p in FONT_CANDIDATES:
+
         if os.path.exists(p):
             return ImageFont.truetype(p, size)
-    return ImageFont.load_default()
+    raise FileNotFoundError("لا خط عربي متاح للرندر — أوقف بدل تصدير عربي مكسور؛ المرشحات: " + "، ".join(FONT_CANDIDATES))
 
 
 def frame_strip(video, dur, n=6, w=180):

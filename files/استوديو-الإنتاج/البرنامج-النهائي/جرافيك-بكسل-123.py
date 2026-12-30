@@ -47,6 +47,7 @@ CRITERIA = {
     "progress_bar_max_run_ratio": 0.5,
 }
 FONT_CANDIDATES = [
+    os.path.normpath(os.path.join(HERE, "..", "..", "مكتبة-ملحقات-Story-Nox", "04-النصوص-والفونتات", "Cairo", "Cairo-ExtraBold.ttf")),
     os.path.expanduser("~/.local/share/fonts/Almarai/Almarai-ExtraBold.ttf"),
     "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf",
     "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",

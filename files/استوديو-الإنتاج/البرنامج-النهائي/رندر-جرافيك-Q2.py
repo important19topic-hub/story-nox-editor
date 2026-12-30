@@ -71,7 +71,7 @@ def _font(tokens, size):
                 return ImageFont.truetype(path, size), path
             except OSError:
                 continue
-    return ImageFont.load_default(), None
+    raise FileNotFoundError("لا خط عربي متاح للرندر — أوقف بدل تصدير عربي مكسور")
 
 
 def _is_int(v):

@@ -44,7 +44,8 @@ class Clip:
     text: str = ""
     opacity: float = 1.0
     gain_db: float = 0.0
-    scale: float = 1.0             # نسبة من عرض القماش للتركيب
+    scale: float = 1.0             # نسبة من عرض القماش للتركيب (حجم الكليب فوق الإطار)
+    zoom: float = 1.0              # زوم حقيقي 1..3: تكبير وقص من المنتصف، أبعاد الإطار ثابتة
 
     @property
     def length(self) -> float:
@@ -83,6 +84,8 @@ class Clip:
             e.append(f"clip {self.id}: opacity خارج [0,1]: {self.opacity!r}")
         if not _num(self.scale) or not 0.05 <= self.scale <= 1.0:
             e.append(f"clip {self.id}: scale خارج [0.05,1]: {self.scale!r}")
+        if not _num(self.zoom) or not 1.0 <= self.zoom <= 3.0:
+            e.append(f"clip {self.id}: zoom خارج [1,3]: {self.zoom!r}")
         if not _num(self.gain_db) or not -60 <= self.gain_db <= 24:
             e.append(f"clip {self.id}: gain_db خارج [-60,24]: {self.gain_db!r}")
         return e
@@ -92,7 +95,8 @@ class Clip:
                 "timeline_start": self.timeline_start, "source_in": self.source_in,
                 "source_out": self.source_out, "duration": self.duration,
                 "text": self.text, "opacity": self.opacity,
-                "gain_db": self.gain_db, "scale": self.scale}
+                "gain_db": self.gain_db, "scale": self.scale,
+                "zoom": self.zoom}
 
     @classmethod
     def from_dict(cls, d: dict) -> "Clip":
@@ -105,7 +109,15 @@ class Clip:
         for req in ("id", "kind"):
             if req not in d:
                 raise ValueError(f"كليب بلا {req}")
-        return cls(**d)
+        clip = cls(**d)  # مشروع قديم بلا zoom يأخذ الافتراضي 1 كما هو
+        # قيم خارج المدى خطأ واضح عند الفتح، لا قبول صامت (scale=-2 كان يمر)
+        for name, lo, hi in (("scale", 0.05, 1.0), ("zoom", 1.0, 3.0)):
+            v = getattr(clip, name)
+            if not _num(v) or not lo <= v <= hi:
+                raise ValueError(
+                    f"كليب {clip.id}: {name} خارج المدى [{lo},{hi}]: {v!r} "
+                    f"— صحّح القيمة في ملف المشروع ثم أعد الفتح")
+        return clip
 
 
 @dataclass
@@ -374,16 +386,17 @@ def render(project: Project, out_path: str, base_dir: str | None = None) -> dict
             continue
         for c in sorted(tr.clips, key=lambda c: (c.timeline_start, c.id)):
             src, length = resolved[c.id]
+            # zoom حقيقي: قص من المنتصف أولًا ثم scale لحجم الكليب فوق
+            # الإطار — يعملان معًا وأبعاد الإطار النهائية ثابتة
+            zoomcrop = (f"crop='trunc(iw/{c.zoom:.4f}/2)*2':"
+                        f"'trunc(ih/{c.zoom:.4f}/2)*2',") if c.zoom > 1.0 else ""
             if c.kind == "image":
                 inputs += ["-loop", "1", "-t", f"{length:.3f}", "-i", src]
-                prep = (f"[{idx}:v]scale={int(tl.width*c.scale)}:-2,"
-                        f"format=rgba,colorchannelmixer=aa={c.opacity},"
-                        f"setpts=PTS+{c.timeline_start:.3f}/TB[v{idx}]")
             else:
                 inputs += ["-ss", f"{c.source_in:.3f}", "-t", f"{length:.3f}", "-i", src]
-                prep = (f"[{idx}:v]scale={int(tl.width*c.scale)}:-2,"
-                        f"format=rgba,colorchannelmixer=aa={c.opacity},"
-                        f"setpts=PTS+{c.timeline_start:.3f}/TB[v{idx}]")
+            prep = (f"[{idx}:v]{zoomcrop}scale={int(tl.width*c.scale)}:-2,"
+                    f"format=rgba,colorchannelmixer=aa={c.opacity},"
+                    f"setpts=PTS+{c.timeline_start:.3f}/TB[v{idx}]")
             filters.append(prep)
             end = c.timeline_start + length
             filters.append(

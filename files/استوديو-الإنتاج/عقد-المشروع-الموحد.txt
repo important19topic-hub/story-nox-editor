@@ -1,4 +1,4 @@
-عقد ملف المشروع — الخطوة 1: تجميد العقد الحالي
+عقد ملف المشروع — الخطوة 1: تجميد العقد الحالي + الخطوة 2: zoom
 ================================================
 المخطط القانوني الوحيد: story-nox-unified/2
 المصدر: دمج-موحد/أ/مخطط-موحد.py (SCHEMA وFIELDS وUnifiedProject)
@@ -12,7 +12,12 @@ broll, house_spec, edit_requests, approvals, provenance
 timeline: {width, height, fps, tracks[]}
 track: {id, kind: video|audio|caption, z_order, muted, hidden, clips[]}
 clip: {id, kind: video|image|audio|text, source, timeline_start,
-       source_in, source_out, duration, text, opacity, gain_db, scale}
+       source_in, source_out, duration, text, opacity, gain_db, scale, zoom}
+scale ‏[0.05,1]: حجم الكليب فوق الإطار (معناه القديم كما هو).
+zoom ‏1..3، الافتراضي 1 (الخطوة 2، 31 ديسمبر 2026): زوم حقيقي،
+قيمة أكبر من 1 تكبّر وتقص من المنتصف وتبقي أبعاد الإطار كما هي.
+المشاريع القديمة بلا zoom تفتح كما هي بالافتراضي 1، وzoom وscale
+معًا على نفس الكليب يعملان (قص المنتصف أولًا ثم حجم الكليب).
 
 قواعد العقد المجمّدة في هذه الخطوة:
 1) from_dict يرفض أي حقل غير معروف على مستوى المشروع والتايملاين
@@ -23,10 +28,12 @@ clip: {id, kind: video|image|audio|text, source, timeline_start,
    provenance/captions/audio/export/notes/broll كما هي).
 4) load_project معرّفة مرة واحدة في البرنامج-النهائي/برنامج.py،
    وهي النسخة التي تستشير قواعد المنزل عند الفتح.
-5) لا مزايا جديدة في هذه الخطوة: لا effects[] ولا keyframes على
-   الكليب ولا revision ولا sources — تأتي في خطواتها المعتمدة
-   (أول مؤثر معتمد لاحقًا: scale).
+5) لا مزايا جديدة في الخطوة 1: لا effects[] ولا keyframes على
+   الكليب ولا revision ولا sources — تأتي في خطواتها المعتمدة.
+6) الخطوة 2: zoom أول مؤثر، والتصدير يطبقه فعلًا من project.json
+   (قص من المنتصف في رندر نموذج-متعدد-المسارات)، وقيم scale أو
+   zoom خارج المدى خطأ واضح عند الفتح لا قبول صامت.
 
-الاختبار الحارس: اختبارات-عقد-مشروع-خطوة1.py
+الاختباران الحارسان: اختبارات-عقد-مشروع-خطوة1.py واختبارات-zoom-خطوة2.py
 (مجموعة في تشغيل-كل-الاختبارات.py، وCI يشترط نجاح كل المجموعات
 وverify ‏5/5).

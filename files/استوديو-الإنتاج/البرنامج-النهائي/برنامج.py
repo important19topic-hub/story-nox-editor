@@ -5066,21 +5066,6 @@ def run_slip_later_eleventh(rest) -> int:
             "needs_human_approval": True}); return 0
 
 
-def load_project(path: str):
-    """يقرأ أي مخطط معروف ويرجع (مشروع موحّد, نوع الأصل, تحذيرات التحويل)."""
-    path = os.path.abspath(path)
-    if not os.path.isfile(path):
-        raise FileNotFoundError(f"مشروع غير موجود: {path}")
-    with open(path, encoding="utf-8") as f:
-        data = json.load(f)
-    r = runner()
-    if isinstance(data, dict) and data.get("schema") == r.schema.SCHEMA:
-        return r.schema.UnifiedProject.from_dict(data), "موحّد", []
-    result = r.conv.convert(data)       # 8 مخططات قديمة؛ المجهول خطأ صريح
-    if result["errors"]:
-        raise ValueError("تعذر تحويل المشروع: " + "؛ ".join(result["errors"]))
-    return result["project"], result["kind"], result["warnings"]
-
 # ------------------------------------------------------------------ المشروع
 def load_project(path: str):
     """يقرأ أي مخطط معروف ويرجع (مشروع موحّد, نوع الأصل, تحذيرات التحويل).

@@ -1,0 +1,32 @@
+عقد ملف المشروع — الخطوة 1: تجميد العقد الحالي
+================================================
+المخطط القانوني الوحيد: story-nox-unified/2
+المصدر: دمج-موحد/أ/مخطط-موحد.py (SCHEMA وFIELDS وUnifiedProject)
+قرار المستخدم 31 ديسمبر 2026: توسيع هذا المخطط، لا مخطط جديد.
+أي تغيير كاسر لاحق يرفع إصدار المخطط صراحة، ولا يُبتلع حقل مجهول صامتًا.
+
+الحقول العليا (13) — بالترتيب كما في FIELDS:
+schema, name, timeline, style, captions, audio, export, notes,
+broll, house_spec, edit_requests, approvals, provenance
+
+timeline: {width, height, fps, tracks[]}
+track: {id, kind: video|audio|caption, z_order, muted, hidden, clips[]}
+clip: {id, kind: video|image|audio|text, source, timeline_start,
+       source_in, source_out, duration, text, opacity, gain_db, scale}
+
+قواعد العقد المجمّدة في هذه الخطوة:
+1) from_dict يرفض أي حقل غير معروف على مستوى المشروع والتايملاين
+   والمسار والكليب — لا فقد صامت ولا ابتلاع صامت.
+2) save يتحقق validate قبل الكتابة ويكتب ذرّيًا (tmp + os.replace).
+3) ذهاب وعودة بلا فقد: to_dict بعد load يساوي الوثيقة الأصلية
+   حرفيًا بكل حقولها المتداخلة (house_spec/edit_requests/approvals/
+   provenance/captions/audio/export/notes/broll كما هي).
+4) load_project معرّفة مرة واحدة في البرنامج-النهائي/برنامج.py،
+   وهي النسخة التي تستشير قواعد المنزل عند الفتح.
+5) لا مزايا جديدة في هذه الخطوة: لا effects[] ولا keyframes على
+   الكليب ولا revision ولا sources — تأتي في خطواتها المعتمدة
+   (أول مؤثر معتمد لاحقًا: scale).
+
+الاختبار الحارس: اختبارات-عقد-مشروع-خطوة1.py
+(مجموعة في تشغيل-كل-الاختبارات.py، وCI يشترط نجاح كل المجموعات
+وverify ‏5/5).

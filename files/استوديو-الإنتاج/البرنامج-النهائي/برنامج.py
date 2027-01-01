@@ -10597,29 +10597,30 @@ N.effectsPanel=panel('rzEffectsPanel','Effects — جرافيك ومؤثرات',
  .map(function(c){return '<button class="rzFxCat" data-rz-fx="'+c[0]+
   '" data-rz-fx-panel="'+c[3]+'">'+
   c[1]+'<small>'+c[2]+'</small></button>'}).join(''));
-var sliderRow=function(label,id,min,max,val){
+var sliderRow=function(label,id,min,max,val,soon){
  return '<div class="rzSliderRow"><label>'+label+'</label>'+
- '<input type="range" id="'+id+'" min="'+min+'" max="'+max+'" value="'+val+'"></div>'};
+ '<input type="range" id="'+id+'" min="'+min+'" max="'+max+'" value="'+val+'"'+
+ (soon?' disabled':'')+'>'+(soon?'<small>قريباً</small>':'')+'</div>'};
 N.inspector=panel('rzInspector','Inspector',
  '<div dir="ltr" style="text-align:left"><b>Scopes — Histogram</b></div>'+
  '<canvas id="rzScopes" width="280" height="110"></canvas>'+
  '<div class="bar"><button id="rzScopesBtn" class="alt">تحديث Scopes من الفريم الحالي</button></div>'+
  '<div dir="ltr" style="text-align:left;margin-top:8px"><b>Transform</b></div>'+
  sliderRow('Zoom','rzZoom',100,300,100)+
- sliderRow('Position X','rzPosX',-40,40,0)+
- sliderRow('Position Y','rzPosY',-40,40,0)+
- sliderRow('Rotation','rzRot',-45,45,0)+
+ sliderRow('Position X','rzPosX',-40,40,0,true)+
+ sliderRow('Position Y','rzPosY',-40,40,0,true)+
+ sliderRow('Rotation','rzRot',-45,45,0,true)+
  '<div dir="ltr" style="text-align:left;margin-top:8px"><b>Cropping</b></div>'+
- '<div class="rzSliderRow"><label>Ratio</label><select id="rzCropRatio" style="flex:1">'+
+ '<div class="rzSliderRow"><label>Ratio</label><select id="rzCropRatio" disabled style="flex:1">'+
  '<option value="">حر (As Shot)</option><option value="9:16">9:16 عمودي</option>'+
  '<option value="16:9">16:9</option><option value="1:1">1:1</option>'+
- '<option value="4:5">4:5</option></select></div>'+
- sliderRow('Crop Left %','rzCropL',0,45,0)+
- sliderRow('Crop Right %','rzCropR',0,45,0)+
- sliderRow('Crop Top %','rzCropT',0,45,0)+
- sliderRow('Crop Bottom %','rzCropB',0,45,0)+
+ '<option value="4:5">4:5</option></select><small>قريباً</small></div>'+
+ sliderRow('Crop Left %','rzCropL',0,45,0,true)+
+ sliderRow('Crop Right %','rzCropR',0,45,0,true)+
+ sliderRow('Crop Top %','rzCropT',0,45,0,true)+
+ sliderRow('Crop Bottom %','rzCropB',0,45,0,true)+
  '<div class="bar"><button id="rzTransformReset" class="alt">إعادة ضبط Transform/Crop</button></div>'+
- '<small>Zoom يكتب حقل zoom في الكليب المحدد بالمشروع ويظهر في المعاينة والتصدير؛ بقية Transform معاينة حية.</small>');
+ '<small>Zoom يكتب حقل zoom في الكليب المحدد بالمشروع ويظهر في المعاينة والتصدير؛ Position وRotation وCrop قريباً ولا تصل للتصدير بعد.</small>');
 N.filmstrip=panel('rzFilmCard','شريط الفيلم — كليبات التايملاين',
  '<div id="rzFilmStrip"><small>تُحمَّل المصغرات من المشروع…</small></div>');
 var meter=document.createElement('div');meter.id='rzMeterWrap';
@@ -11234,19 +11235,29 @@ function applyTransform(){if(!vid)return;
    بعملية clip_zoom المحفوظة القابلة للتراجع، ثم تُعاد المعاينة
    من الكليبات فيظهر الزوم فعليًا ويظهر نفسه في التصدير. */
 var rzZoomEl=document.getElementById('rzZoom');
+/* مصدر التحديد الواحد لكل الأدوات هو SEL؛ الزوم يقرأ الكليب
+   المحدد نفسه طازجًا من TL بمعرّفه ونوعه، بلا أي fallback
+   لأول كليب: بلا تحديد فيديو يكون المنزلق معطّلًا. */
+function rzSelectedClip(){
+ if(typeof SEL==='undefined'||!SEL||!SEL.id)return null;
+ if(typeof TL==='undefined'||!TL||!TL.tracks)return null;
+ for(var i=0;i<TL.tracks.length;i++){
+  var hit=TL.tracks[i].clips.find(function(x){
+   return x.id===SEL.id&&x.kind===SEL.kind});
+  if(hit)return hit}
+ return null}
 function rzSyncZoom(){if(!rzZoomEl)return;
- var c=(typeof SEL!=='undefined'&&SEL)?SEL:null;
- if(!c&&typeof TL!=='undefined'&&TL&&TL.tracks){
-  for(var i=0;i<TL.tracks.length&&!c;i++)
-   c=TL.tracks[i].clips.find(function(x){return x.kind==='video'})}
- if(c&&typeof c.zoom==='number')rzZoomEl.value=String(Math.round(c.zoom*100))}
-setInterval(rzSyncZoom,1200);
+ var c=rzSelectedClip();
+ var usable=!!(c&&c.kind==='video');
+ rzZoomEl.disabled=!usable;
+ if(usable&&typeof c.zoom==='number'
+    &&document.activeElement!==rzZoomEl)
+  rzZoomEl.value=String(Math.round(c.zoom*100))}
+window.__rzSyncZoomSlider=rzSyncZoom;
+setInterval(rzSyncZoom,300);rzSyncZoom();
 if(rzZoomEl)rzZoomEl.addEventListener('change',function(){
- var c=(typeof SEL!=='undefined'&&SEL)?SEL:null;
- if(!c&&typeof TL!=='undefined'&&TL&&TL.tracks){
-  for(var i=0;i<TL.tracks.length&&!c;i++)
-   c=TL.tracks[i].clips.find(function(x){return x.kind==='video'})}
- if(!c)return;
+ var c=rzSelectedClip();
+ if(!c||c.kind!=='video'){rzSyncZoom();return}
  var z=Math.min(3,Math.max(1,parseFloat(rzZoomEl.value)/100||1));
  fetch('/api/edit',{method:'POST',headers:{'Content-Type':'application/json'},
   body:JSON.stringify({op:'clip_zoom',clip_id:c.id,zoom:z})})
@@ -39786,6 +39797,14 @@ function selectFrom(clipEl,both){
   unlinked:clipEl.classList.contains('unlinked')
    ||(clipEl.title||'').indexOf('مفصول فعليًا')>=0,
   partnerId:partnerIdOf(clipEl)};
+ /* مصدر التحديد الواحد: SEL يتبع تحديد التفصيلي نفسه دائمًا
+    (كان يبقى null/قديمًا فتعدّل أدوات Inspector كليبًا آخر) */
+ try{var trs=(typeof TL!=='undefined'&&TL)
+   ?(TL.display_tracks||TL.tracks||[]):[],hit=null;
+  trs.forEach(function(tr){(tr.clips||[]).forEach(function(c){
+   if(c.id===state.clipId&&c.kind===kind)hit=c})});
+  SEL=hit}catch(_){ }
+ if(window.__rzSyncZoomSlider)window.__rzSyncZoomSlider();
  apply();
  if(typeof setTimeout==='function')
   setTimeout(apply,0);
@@ -39910,6 +39929,8 @@ window.__rzAvSelectClip=function(id,kind){
 window.__rzAvSelectRestore=function(st){
  if(!st||!st.clipId||!st.part){
   state=null;
+  try{SEL=null}catch(_){ }
+  if(window.__rzSyncZoomSlider)window.__rzSyncZoomSlider();
   clips().forEach(function(x){
    x.classList.remove('sel');x.classList.remove('linked-sel');
    x.classList.remove('rzSelAudio');
@@ -40002,6 +40023,11 @@ document.addEventListener('pointerdown',function(e){
  drag={el:clipEl,c:c,x0:e.clientX,moved:false,dt:0,
   w:lane?lane.getBoundingClientRect().width:0,
   dur:TL.duration||c.end||1};
+ /* التحديد قبل إيقاف الانتشار: SEL هو مصدر كل الأدوات */
+ try{SEL=c}catch(_){ }
+ var info=document.getElementById('selInfo');
+ if(info)info.textContent='المحدد: '+c.id+' · '+c.start+'–'+c.end+'ث';
+ if(window.__rzSyncZoomSlider)window.__rzSyncZoomSlider();
  e.stopPropagation();
 },true);
 window.addEventListener('pointermove',function(e){
@@ -40010,22 +40036,22 @@ window.addEventListener('pointermove',function(e){
  if(Math.abs(dx)>6)drag.moved=true;
  if(!drag.moved)return;
  drag.dt=Math.round((-dx/drag.w*drag.dur)*20)/20;
- drag.el.style.right=Math.max(0,(drag.c.start+drag.dt)
-  /drag.dur*100)+'%';});
+ var pct=Math.max(0,(drag.c.start+drag.dt)/drag.dur*100)+'%';
+ drag.el.style.right=pct;
+ var link=drag.el.dataset?drag.el.dataset.linkId:null;
+ if(link)document.querySelectorAll('#tlDetail .clip').forEach(
+  function(x){if(x!==drag.el&&x.dataset
+    &&x.dataset.linkId===link)x.style.right=pct})});
 window.addEventListener('pointerup',function(){
  if(!drag)return;var d=drag;drag=null;
- if(!d.moved||!d.dt){if(typeof load==='function')load();return}
+ if(!d.moved||!d.dt)return;  /* نقرة تحديد فقط: SEL مضبوط */
  var start=Math.max(0,Math.round((d.c.start+d.dt)*1000)/1000);
- var partner=null;
- try{var st=window.__rzAvSelectState
-  &&window.__rzAvSelectState();
-  if(st&&st.partnerId)partner=st.partnerId}catch(_){}
- function post(body){return fetch('/api/edit',{method:'POST',
+ /* عملية خادم واحدة ذرية تنقل الكليب وشريكه المرتبط معًا:
+    خطوة تراجع واحدة، وفشل أحدهما لا يغيّر شيئًا */
+ fetch('/api/edit',{method:'POST',
   headers:{'Content-Type':'application/json'},
-  body:JSON.stringify(body)}).then(function(r){return r.json()})}
- post({op:'move',clip_id:d.c.id,start:start})
-  .then(function(){if(partner)
-   return post({op:'move',clip_id:partner,start:start})})
+  body:JSON.stringify({op:'move_linked',clip_id:d.c.id,start:start})})
+  .then(function(r){return r.json()})
   .then(function(){if(typeof load==='function')load()})
   .catch(function(){if(typeof load==='function')load()});});})();
 </script>"""
@@ -41199,6 +41225,10 @@ class UiState:
         """عملية تحرير واحدة محفوظة: move/trim/reorder/delete/undo/redo.
 
         move:    {clip_id, start, track_id?} سحب لبداية جديدة (≥0).
+        move_linked: {clip_id, start} سحب الكليب وشريكه المرتبط
+                 (صوت حقيقي مقترن بنفس المصدر ومتداخل، غير مفصول)
+                 لبداية واحدة بعملية واحدة ذرية وخطوة تراجع واحدة؛
+                 قفل مسار أيٍّ منهما يفشل قبل أي تغيير.
         trim:    {clip_id, edge: start|end, delta} قص بالثواني؛ قص البداية
                  يحرّك timeline_start وsource_in معًا ويقصّر المدة، وقص
                  النهاية يعدّل duration/source_out. حد أدنى MIN_CLIP.
@@ -41250,7 +41280,7 @@ class UiState:
                     "backup": self.backup_path,
                     "can_undo": hist.can_undo, "can_redo": hist.can_redo,
                     "timeline": self.timeline(validation_errors=[])}
-        if op not in ("move", "trim", "reorder", "delete",
+        if op not in ("move", "move_linked", "trim", "reorder", "delete",
                       "split", "add_clip", "caption_text", "move_track",
                       "ripple", "roll", "slip", "slide", "graph_curve", "clip_zoom",
                       "track_state", "unlink_audio", "relink_audio"):
@@ -41278,6 +41308,14 @@ class UiState:
                 dest = body.get("track_id")
                 if dest and locks.get(str(dest)):
                     raise ValueError(f"المسار {dest} مقفل — فكّ القفل أولًا")
+                if op == "move_linked" and cid:
+                    found = self.project.timeline.find_clip(str(cid))
+                    if found:
+                        partner = self._linked_partner(found[1])
+                        if partner and locks.get(partner[0].id):
+                            raise ValueError(
+                                f"المسار {partner[0].id} مقفل — "
+                                "فكّ القفل أولًا")
         before = self.project.to_dict()
         try:
             detail = self._apply(op, body)
@@ -41668,6 +41706,50 @@ class UiState:
                 "unlinked": False,
                 "restored_embedded": removed is None}
 
+    def _linked_partner(self, clip):
+        """شريك الكليب المرتبط (نفس اقتران _display_tracks):
+        فيديو↔صوت حقيقي بنفس المصدر ومتداخل زمنيًا وغير مفصول.
+        عند تعدد المرشحين يُفضَّل المطابق بدايةً ومدةً ثم الأقرب
+        بدايةً. بلا شريك = None (صوت مضمّن مشتق يتحرك مع فيديوه)."""
+        if clip.kind not in ("video", "audio") or not clip.source:
+            return None
+        unlinked = _audio_unlinked_map(self.project)
+        if clip.id in unlinked:
+            return None
+        unlinked_audio = {aid for ids in unlinked.values() for aid in ids}
+        if clip.id in unlinked_audio:
+            return None
+        want_kind = "audio" if clip.kind == "video" else "video"
+        try:
+            c_end = float(clip.timeline_start) + clip.length
+        except ValueError:
+            return None
+        cands = []
+        for tr in self.project.timeline.tracks:
+            if tr.kind != want_kind:
+                continue
+            for ac in tr.clips:
+                if ac.id == clip.id or ac.id in unlinked_audio \
+                        or ac.id in unlinked or ac.source != clip.source:
+                    continue
+                try:
+                    ac_end = float(ac.timeline_start) + ac.length
+                except ValueError:
+                    continue
+                if ac.timeline_start < c_end \
+                        and clip.timeline_start < ac_end:
+                    exact = (abs(float(ac.timeline_start)
+                                 - float(clip.timeline_start)) <= 1e-3
+                             and abs(ac.length - clip.length) <= 1e-3)
+                    cands.append((0 if exact else 1,
+                                  abs(float(ac.timeline_start)
+                                      - float(clip.timeline_start)),
+                                  tr, ac))
+        if not cands:
+            return None
+        cands.sort(key=lambda x: (x[0], x[1], x[3].id))
+        return cands[0][2], cands[0][3]
+
     def _apply(self, op: str, body: dict) -> dict:
         if op == "track_state":
             # رؤوس المسارات: كتم/إخفاء على Track نفسه (يؤثران في
@@ -41810,10 +41892,29 @@ class UiState:
                 detail["audio_unlinked_pruned"] = unlinked.pop(clip.id)
                 self._set_audio_unlinked(unlinked)
             return detail
-        if op == "move":
+        if op in ("move", "move_linked"):
             start = body.get("start")
             if not isinstance(start, (int, float)) or isinstance(start, bool):
-                raise ValueError("move يحتاج start رقميًا بالثواني")
+                raise ValueError(f"{op} يحتاج start رقميًا بالثواني")
+            if op == "move_linked":
+                if body.get("track_id") and \
+                        str(body["track_id"]) != track.id:
+                    raise ValueError(
+                        "move_linked ينقل داخل المسارين الحاليين فقط — "
+                        "نقل لمسار آخر عملية move منفصلة باعتماد")
+                partner = self._linked_partner(clip)
+                if partner and self._track_locked(partner[0].id):
+                    raise ValueError(
+                        f"المسار {partner[0].id} مقفل — فكّ القفل أولًا")
+                new_start = _r3(max(0.0, float(start)))
+                clip.timeline_start = new_start
+                detail = {"clip_id": clip.id, "track_id": track.id,
+                          "start": clip.timeline_start,
+                          "partner_id": partner[1].id if partner else None}
+                if partner:
+                    partner[1].timeline_start = new_start
+                    detail["partner_track_id"] = partner[0].id
+                return detail
             target_id = body.get("track_id")
             if target_id and str(target_id) != track.id:
                 target = next((t for t in self.project.timeline.tracks

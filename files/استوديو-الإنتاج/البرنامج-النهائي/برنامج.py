@@ -5364,6 +5364,8 @@ def timeline_view(project, validation_errors=None) -> dict:
                 "source_out": (round(float(c.source_out), 3)
                                if c.source_out is not None else None),
                 "label": label, "source": c.source or "", "text": c.text or "",
+                "zoom": float(getattr(c, "zoom", 1.0) or 1.0),
+                "scale": float(c.scale or 1.0),
                 "graph_curves": graph_curves.get(c.id, {}),
                 "details": _clip_details(c, graph_curves, house),
             })
@@ -9666,7 +9668,12 @@ async function load(){
  else if(window.__EMBEDDED_VIDEO__){if(!_pv.src)
    _pv.src=window.__EMBEDDED_VIDEO__;
   $('vstate').textContent='المعاينة: فيديو عيّنة مضمّن في الملف — يعمل بلا خادم'}
- else $('vstate').textContent='لا تصدير بعد — اضغط «تصدير»';
+ else{_pv.src='/media/preview.mp4?t='+Date.now();
+  if(_pt>0)_pv.addEventListener('loadedmetadata',function _h(){
+   _pv.removeEventListener('loadedmetadata',_h);
+   _pv.currentTime=Math.min(_pt,Math.max(0,(_pv.duration||_pt)-0.05));
+   if(!_pp)_pv.play().catch(()=>{})});
+  $('vstate').textContent='المعاينة: من كليبات التايملاين قبل أي تصدير'}
  loadNotes().catch(()=>{});loadWave();}
 async function loadNotes(){const ns=await api('/api/notes');
  $('notes').innerHTML=ns.map(n=>'<div class="row" onclick="seek('+n.time+')">'
@@ -10598,7 +10605,7 @@ N.inspector=panel('rzInspector','Inspector',
  '<canvas id="rzScopes" width="280" height="110"></canvas>'+
  '<div class="bar"><button id="rzScopesBtn" class="alt">تحديث Scopes من الفريم الحالي</button></div>'+
  '<div dir="ltr" style="text-align:left;margin-top:8px"><b>Transform</b></div>'+
- sliderRow('Zoom','rzZoom',50,250,100)+
+ sliderRow('Zoom','rzZoom',100,300,100)+
  sliderRow('Position X','rzPosX',-40,40,0)+
  sliderRow('Position Y','rzPosY',-40,40,0)+
  sliderRow('Rotation','rzRot',-45,45,0)+
@@ -10612,7 +10619,7 @@ N.inspector=panel('rzInspector','Inspector',
  sliderRow('Crop Top %','rzCropT',0,45,0)+
  sliderRow('Crop Bottom %','rzCropB',0,45,0)+
  '<div class="bar"><button id="rzTransformReset" class="alt">إعادة ضبط Transform/Crop</button></div>'+
- '<small>معاينة حية؛ الالتقاط في Photo يحترم Crop، وTransform للمعاينة فقط.</small>');
+ '<small>Zoom يكتب حقل zoom في الكليب المحدد بالمشروع ويظهر في المعاينة والتصدير؛ بقية Transform معاينة حية.</small>');
 N.filmstrip=panel('rzFilmCard','شريط الفيلم — كليبات التايملاين',
  '<div id="rzFilmStrip"><small>تُحمَّل المصغرات من المشروع…</small></div>');
 var meter=document.createElement('div');meter.id='rzMeterWrap';
@@ -11217,12 +11224,35 @@ function applyTransform(){if(!vid)return;
  var g=function(id,d){var e=document.getElementById(id);
   return e?parseFloat(e.value):d};
  vid.style.transform='translate('+g('rzPosX',0)+'%,'+g('rzPosY',0)+
-  '%) scale('+(g('rzZoom',100)/100)+') rotate('+g('rzRot',0)+'deg)';
+  '%) rotate('+g('rzRot',0)+'deg)';
  vid.style.clipPath='inset('+g('rzCropT',0)+'% '+g('rzCropR',0)+'% '+
   g('rzCropB',0)+'% '+g('rzCropL',0)+'%)'}
-['rzZoom','rzPosX','rzPosY','rzRot','rzCropL','rzCropR','rzCropT','rzCropB']
+['rzPosX','rzPosY','rzRot','rzCropL','rzCropR','rzCropT','rzCropB']
 .forEach(function(id){var e=document.getElementById(id);
  if(e)e.addEventListener('input',applyTransform)});
+/* زوم Inspector = حقل zoom بالمشروع (1..3): يُكتب عند الإفلات
+   بعملية clip_zoom المحفوظة القابلة للتراجع، ثم تُعاد المعاينة
+   من الكليبات فيظهر الزوم فعليًا ويظهر نفسه في التصدير. */
+var rzZoomEl=document.getElementById('rzZoom');
+function rzSyncZoom(){if(!rzZoomEl)return;
+ var c=(typeof SEL!=='undefined'&&SEL)?SEL:null;
+ if(!c&&typeof TL!=='undefined'&&TL&&TL.tracks){
+  for(var i=0;i<TL.tracks.length&&!c;i++)
+   c=TL.tracks[i].clips.find(function(x){return x.kind==='video'})}
+ if(c&&typeof c.zoom==='number')rzZoomEl.value=String(Math.round(c.zoom*100))}
+setInterval(rzSyncZoom,1200);
+if(rzZoomEl)rzZoomEl.addEventListener('change',function(){
+ var c=(typeof SEL!=='undefined'&&SEL)?SEL:null;
+ if(!c&&typeof TL!=='undefined'&&TL&&TL.tracks){
+  for(var i=0;i<TL.tracks.length&&!c;i++)
+   c=TL.tracks[i].clips.find(function(x){return x.kind==='video'})}
+ if(!c)return;
+ var z=Math.min(3,Math.max(1,parseFloat(rzZoomEl.value)/100||1));
+ fetch('/api/edit',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({op:'clip_zoom',clip_id:c.id,zoom:z})})
+  .then(function(r){return r.json()})
+  .then(function(d){if(d&&d.ok&&typeof load==='function')load()})
+  .catch(function(){})});
 var ratioSel=document.getElementById('rzCropRatio');
 if(ratioSel)ratioSel.addEventListener('change',function(){
  var wrap=document.getElementById('previewWrap');if(!wrap)return;
@@ -23458,6 +23488,7 @@ var KeyframeEditorLogic={
    timeBase:'clip-relative seconds',
    tracks:JSON.parse(JSON.stringify(state.tracks))}}};
 window.__rzKeyframeLogic=KeyframeEditorLogic;
+function el(id){return document.getElementById(id)}
 var L=KeyframeEditorLogic,LS='storynox.keyframes.v1';
 var host=el('rzGfxInspector'),vid=el('vid');
 if(!host||!vid)return;
@@ -39914,6 +39945,106 @@ def _patch_av_select_html(html: str) -> tuple[str, dict]:
 
 HTML, _AV_SELECT_REPORT = _patch_av_select_html(HTML)
 
+# ===== واجهة قابلة للاستخدام: تايملاين ظاهر + معاينة بحجم مناسب =====
+_USABLE_UI_CSS = """<style>
+/* __USABLE_UI__ التايملاين كاملًا داخل الشاشة بلا تمرير على
+   1366×768 و1920×1080، والمعاينة Program بحجم مناسب لا شريط. */
+html,body{height:100dvh!important;overflow:hidden!important}
+#rzMain{display:flex!important;flex-direction:column!important;
+ height:calc(100dvh - 56px)!important;min-height:0!important}
+#rzWorkspace{flex:1 1 0!important;min-height:0!important;
+ height:auto!important;overflow:hidden!important}
+.rzPage.active{height:100%!important;min-height:0!important}
+#rzMain>#rzTimelineDock{flex:0 0 212px!important;height:212px!important;
+ min-height:212px!important;overflow:hidden!important}
+#rzTimelineDockBody{height:100%!important;overflow:hidden!important}
+#rzTimelineDockBody>.card{height:100%!important;box-sizing:border-box!important;
+ margin:0!important;overflow:hidden!important}
+#dualTl{height:152px!important;overflow:hidden!important}
+#rzTimelineDockBody #graphSvg,#rzTimelineDockBody #gRead{display:none!important}
+#rzMonitors.show-program{grid-template-rows:minmax(0,1fr)!important}
+#rzMonitors.show-program #rzSourceMonitor{display:none!important}
+#rzMonitors.show-source{grid-template-rows:minmax(0,1fr)!important}
+#rzMonitors.show-source #rzProgramMonitor{display:none!important}
+#rzProgramMonitor,#rzSourceMonitor{min-height:0!important;height:100%!important}
+.rzProgBody,#previewWrap{flex:1 1 auto!important;min-height:0!important;
+ height:100%!important}
+#vid,#rzSrcVid{width:100%!important;height:100%!important;
+ min-height:0!important;object-fit:contain!important;aspect-ratio:auto!important}
+@media(min-height:900px){
+ #rzMain>#rzTimelineDock{flex-basis:252px!important;height:252px!important;min-height:252px!important}
+ #dualTl{height:202px!important}}
+</style>"""
+_USABLE_UI_JS = """<script>
+/* __USABLE_UI__ تثبيت التايملاين داخل الشاشة عند التحميل والتحجيم */
+(function(){function fit(){
+ var dock=document.getElementById('rzTimelineDock');
+ if(dock)dock.scrollTop=0;
+ window.scrollTo(0,0)}
+window.addEventListener('resize',fit);
+setTimeout(fit,300);setTimeout(fit,1200)})();
+/* سحب كليب التفصيلي: تفويض واحد ينقل الكليب وشريكه المرتبط
+   بنفس البداية (RTL: اليسار لاحقًا)، بلا كسر التحديد أو القص
+   من الحواف. التحرير عبر /api/edit المحفوظ القابل للتراجع. */
+(function(){var drag=null;
+document.addEventListener('pointerdown',function(e){
+ if(e.button!==undefined&&e.button!==0)return;
+ var t=e.target,clipEl=t&&t.closest?t.closest('#tlDetail .clip'):null;
+ if(!clipEl)return;
+ if(t.classList&&(t.classList.contains('hstart')
+  ||t.classList.contains('hend')))return;
+ if(typeof TL==='undefined'||!TL)return;
+ var c=null;(TL.tracks||[]).forEach(function(tr){
+  (tr.clips||[]).forEach(function(x){
+   if(x.id===clipEl.dataset.clipId)c=x})});
+ if(!c)return;
+ var lane=clipEl.closest('.lane');
+ drag={el:clipEl,c:c,x0:e.clientX,moved:false,dt:0,
+  w:lane?lane.getBoundingClientRect().width:0,
+  dur:TL.duration||c.end||1};
+ e.stopPropagation();
+},true);
+window.addEventListener('pointermove',function(e){
+ if(!drag||!drag.w)return;
+ var dx=e.clientX-drag.x0;
+ if(Math.abs(dx)>6)drag.moved=true;
+ if(!drag.moved)return;
+ drag.dt=Math.round((-dx/drag.w*drag.dur)*20)/20;
+ drag.el.style.right=Math.max(0,(drag.c.start+drag.dt)
+  /drag.dur*100)+'%';});
+window.addEventListener('pointerup',function(){
+ if(!drag)return;var d=drag;drag=null;
+ if(!d.moved||!d.dt){if(typeof load==='function')load();return}
+ var start=Math.max(0,Math.round((d.c.start+d.dt)*1000)/1000);
+ var partner=null;
+ try{var st=window.__rzAvSelectState
+  &&window.__rzAvSelectState();
+  if(st&&st.partnerId)partner=st.partnerId}catch(_){}
+ function post(body){return fetch('/api/edit',{method:'POST',
+  headers:{'Content-Type':'application/json'},
+  body:JSON.stringify(body)}).then(function(r){return r.json()})}
+ post({op:'move',clip_id:d.c.id,start:start})
+  .then(function(){if(partner)
+   return post({op:'move',clip_id:partner,start:start})})
+  .then(function(){if(typeof load==='function')load()})
+  .catch(function(){if(typeof load==='function')load()});});})();
+</script>"""
+
+
+def _patch_usable_ui_html(html: str) -> tuple[str, dict]:
+    if "__USABLE_UI__" in html:
+        return html, {"already_patched": True}
+    if "</head>" not in html or "</body>" not in html:
+        return html, {"already_patched": False, "applied": False}
+    html = html.replace("</head>", _USABLE_UI_CSS + "\n</head>", 1)
+    html = html.replace("</body>", _USABLE_UI_JS + "\n</body>", 1)
+    return html, {"already_patched": False, "applied": True,
+                  "features": ["timeline-visible-no-scroll",
+                               "program-preview-sized"]}
+
+
+HTML, _USABLE_UI_REPORT = _patch_usable_ui_html(HTML)
+
 
 
 
@@ -40295,6 +40426,44 @@ class UiState:
     @property
     def warnings(self) -> list:
         return self._e.warnings
+
+    def preview_path(self) -> str:
+        """معاينة من كليبات التايملاين قبل أي تصدير، بكاش بصمة.
+
+        تُرندر نسخة مصغّرة (عرض ≤960) من المشروع الحالي نفسه
+        بمحرّك نموذج-متعدد-المسارات الذي يطبّق zoom/scale، فزمن
+        المعاينة هو زمن التايملاين وزر التشغيل والمؤشر متزامنان.
+        بصمة المشروع + أزمنة المصادر مفتاح الكاش: أي تحرير يولّد
+        معاينة جديدة، وبلا تغيير يُبث الملف الجاهز فورًا."""
+        import hashlib
+        payload = json.dumps(self.project.to_dict(), ensure_ascii=False,
+                             sort_keys=True).encode("utf-8")
+        h = hashlib.sha256(payload)
+        for tr in self.project.timeline.tracks:
+            for c in tr.clips:
+                if c.source:
+                    src = c.source if os.path.isabs(c.source) else \
+                        os.path.join(self.base_dir, c.source)
+                    try:
+                        st = os.stat(src)
+                        h.update(f"{src}:{st.st_mtime_ns}:{st.st_size}"
+                                 .encode("utf-8"))
+                    except OSError:
+                        h.update(f"{src}:missing".encode("utf-8"))
+        cache = os.path.join(self.out_dir, "preview-cache")
+        out = os.path.join(cache, h.hexdigest()[:24] + ".mp4")
+        if os.path.isfile(out) and os.path.getsize(out) > 0:
+            return out
+        os.makedirs(cache, exist_ok=True)
+        hier = runner().schema.hier
+        tl = copy.deepcopy(self.project.timeline)
+        if tl.width > 960:
+            ratio = 960 / tl.width
+            tl.width = 960
+            tl.height = max(2, int(tl.height * ratio) // 2 * 2)
+        hier.render(hier.Project(name=self.project.name, timeline=tl),
+                    out, base_dir=self.base_dir)
+        return out
 
     @property
     def final_path(self) -> str:
@@ -41083,7 +41252,7 @@ class UiState:
                     "timeline": self.timeline(validation_errors=[])}
         if op not in ("move", "trim", "reorder", "delete",
                       "split", "add_clip", "caption_text", "move_track",
-                      "ripple", "roll", "slip", "slide", "graph_curve",
+                      "ripple", "roll", "slip", "slide", "graph_curve", "clip_zoom",
                       "track_state", "unlink_audio", "relink_audio"):
             raise ValueError(f"عملية تحرير غير معروفة: {op!r}")
         if op == "add_clip":                 # مصدر محلي داخل الاستوديو/المشروع
@@ -41621,6 +41790,16 @@ class UiState:
             return {"track_id": track_id,
                     "order": self._reorder_track(track, order)}
         track, clip = self._find(body.get("clip_id"))
+        if op == "clip_zoom":
+            zoom = body.get("zoom")
+            if (not isinstance(zoom, (int, float))
+                    or isinstance(zoom, bool)
+                    or not 1.0 <= float(zoom) <= 3.0):
+                raise ValueError(
+                    f"zoom خارج [1,3] للكليب {clip.id}: {zoom!r}")
+            clip.zoom = round(float(zoom), 3)
+            return {"clip_id": clip.id, "track_id": track.id,
+                    "zoom": clip.zoom}
         if op == "delete":
             track.clips.remove(clip)
             detail = {"deleted": clip.id, "track_id": track.id}
@@ -42098,6 +42277,8 @@ def make_server(state: UiState, port: int = 8770, *, tls_cert=None,
                     qs = parse_qs(urlparse(self.path).query)
                     return self._media(state.source_media_path(
                         (qs.get("clip_id") or [""])[0]))
+                if path == "/media/preview.mp4":
+                    return self._media(state.preview_path())
                 if path == "/media/final.mp4":
                     qs = parse_qs(urlparse(self.path).query)
                     return self._media(

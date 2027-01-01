@@ -4,6 +4,10 @@
 إصلاح el + زوم Inspector يكتب zoom في المشروع."""
 import importlib.util, json, os, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
+_spec = importlib.util.spec_from_file_location(
+    "أدوات_مشتركة", os.path.join(HERE, "أدوات-مشتركة.py"))
+_shared = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_shared)
+read_json = _shared.read_json
 fails = []
 def check(name, cond, detail=""):
     print(("[ناجح] " if cond else "[فاشل] ") + name + (f" — {detail}" if detail else ""))
@@ -69,7 +73,7 @@ with tempfile.TemporaryDirectory() as td:
         msg = ""
     except Exception as e:
         out, msg = {}, str(e)
-    saved = json.load(open(ppath, encoding="utf-8"))
+    saved = read_json(ppath)
     check("clip_zoom يكتب zoom=1.3 في project.json",
           saved["timeline"]["tracks"][0]["clips"][0].get("zoom") == 1.3,
           msg or str(saved["timeline"]["tracks"][0]["clips"][0].get("zoom")))
@@ -79,7 +83,7 @@ with tempfile.TemporaryDirectory() as td:
         msg = str(e)
     check("clip_zoom خارج 1..3 مرفوض برسالة واضحة", "zoom" in msg, msg[:100])
     state.edit({"op": "undo"})
-    saved = json.load(open(ppath, encoding="utf-8"))
+    saved = read_json(ppath)
     check("التراجع يعيد zoom=1",
           saved["timeline"]["tracks"][0]["clips"][0].get("zoom") == 1.0)
 

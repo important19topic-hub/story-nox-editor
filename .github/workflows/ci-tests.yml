@@ -25,6 +25,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install "numpy==1.26.4" "scipy==1.11.4"
+          python -m pip install playwright
           # عجلات Pillow منذ 8.2.0 تتضمن libraqm معدّلة تحمّل libfribidi
           # وقت التشغيل (توثيق Pillow)، وlibraqm-dev يوفّرها هنا.
           # استخدم العجلة الجاهزة بدل البناء من المصدر، وتحقق فعليًا من raqm.
@@ -60,3 +61,7 @@ jobs:
           echo "verify passed: ${passed:-unknown}/5 (5/5 required)"
           grep -E '^\[فاشل\]|VERIFY' /tmp/verify.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
           test -n "$passed" && test "$passed" -eq 5
+
+      - name: Run UI acceptance test (bugs group only)
+        run: |
+          python3 "files/استوديو-الإنتاج/اختبار-قبول-الواجهة.py" --repo . --group bugs

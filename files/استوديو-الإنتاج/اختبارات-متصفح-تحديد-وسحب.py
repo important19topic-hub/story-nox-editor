@@ -7,8 +7,8 @@
 - سحب c2: c2 وa2 ينتقلان معًا، وCtrl+Z واحدة تعيدهما معًا.
 - Position/Rotation/Crop معطلة وبجانبها «قريباً».
 - خادميًا: move_linked عملية واحدة ذرية (قفل شريك = لا تغيير).
-في CI بلا Playwright/Chrome يُعلن التخطي (الفحص الخادمي يبقى)؛
-محليًا غيابهما فشل صريح لا تخطٍّ صامت."""
+غياب Playwright/Chrome فشل صريح دائمًا، في CI ومحليًا، بلا تخطٍّ.
+في CI يستعمل /usr/bin/google-chrome الموجود على ubuntu-latest."""
 import glob, importlib.util, json, os, socket, subprocess, sys, tempfile, time, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -132,6 +132,7 @@ def chrome_path():
     ws = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
     home = os.path.expanduser("~")
     for cand in [os.environ.get("CHROME_PATH") or "",
+                 "/usr/bin/google-chrome",
                  os.path.join(ws, "tools", "ui-test",
                               "chrome-headless-shell-linux64",
                               "chrome-headless-shell"),
@@ -163,11 +164,7 @@ def browser_checks(td):
     sync_playwright = load_playwright()
     exe = chrome_path()
     if sync_playwright is None or exe is None:
-        if os.environ.get("CI"):
-            print("[تخطي معلن] لا Playwright/Chrome في CI — "
-                  "فحص المتصفح يعمل محليًا قبل الدفع", flush=True)
-            return
-        check("Playwright وChrome متاحان محليًا", False,
+        check("Playwright وChrome متاحان (غيابهما فشل، بلا تخطٍّ)", False,
               f"playwright={bool(sync_playwright)} chrome={exe}")
         return
     ppath = os.path.join(td, "project.json")

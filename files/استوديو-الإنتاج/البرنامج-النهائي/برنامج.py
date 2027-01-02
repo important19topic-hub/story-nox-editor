@@ -42245,6 +42245,9 @@ def make_server(state: UiState, port: int = 8770, *, tls_cert=None,
         def do_GET(self):
             path = urlparse(self.path).path
             try:
+                if path == "/favicon.ico":
+                    # Chrome العادي يطلبها تلقائيًا؛ 404 يظهر خطأ console
+                    return self._send(b"", code=204)
                 if path == "/phone-approval":
                     # Prompt 12: صفحة هاتف عربية RTL بالجاهز فقط من
                     # المصدر الخادمي؛ غياب/فساد المصدر = 503 fail-closed
